@@ -543,6 +543,46 @@ router.post('/:id/delete', ensureAuth, ensureOwner(findStoryByParam), async (req
 /* =========================
    SHOW: full story (slug or id)
    ========================= */
+const mexicoVideoStory = 'how-my-cat-and-two-dogs-flew-to-puerto-vallarta-with-me';
+const mexicoVideoSources = ['facebook', 'instagram', 'youtube'];
+const mexicoVideoLinks = new Map([
+  ['scout', '/plan'],
+  ['vet', '/findAVet'],
+  ['video', 'https://youtu.be/ASl0X7sFM2o']
+]);
+
+function mexicoVideoSource(value) {
+  return mexicoVideoSources.includes(value) ? value : 'direct_or_other';
+}
+
+router.get('/' + mexicoVideoStory + '/go/:action', (req, res) => {
+  const action = req.params.action;
+  const destination = mexicoVideoLinks.get(action);
+  if (!destination) return res.sendStatus(404);
+
+  res.set('Cache-Control', 'no-store');
+  const day = new Date().toISOString().slice(0, 10);
+  const source = mexicoVideoSource(req.query.source);
+  const key = [day, source, action].join(':');
+  if (req.method === 'GET' && !/prefetch|preview/i.test(req.get('Sec-Purpose') || req.get('Purpose') || '')) {
+    Story.db.collection('mexico_video_click_totals').updateOne(
+      { _id: key }, { $inc: { clicks: 1 }, $setOnInsert: { day, source, action } }, { upsert: true }
+    ).catch(error => console.error('Mexico video click counter:', error.name));
+  }
+  return res.redirect(302, destination);
+});
+
+router.get('/' + mexicoVideoStory + '/click-report', require('../middleware').ensureAdmin, async (req, res, next) => {
+  try {
+    const rows = await Story.db.collection('mexico_video_click_totals').find().sort({ day: -1, source: 1, action: 1 }).limit(500).toArray();
+    const report = rows.map(row => [row.day, row.source, row.action, row.clicks].join(',')).join('\n');
+    res.set('Cache-Control', 'private, no-store');
+    res.type('text/plain').send('Date (UTC),Source,Link,Clicks\n' + report);
+  } catch (error) {
+    next(error);
+  }
+});
+
 router.get('/:slugOrId', async (req, res) => {
   try {
     const key = req.params.slugOrId;
@@ -591,7 +631,14 @@ router.get('/:slugOrId', async (req, res) => {
       || (story.summary && story.summary.trim())
       || stripHtml(story.body || '').slice(0, 160);
 
+    const mexicoVideoCampaign = story.slug === mexicoVideoStory
+      ? Object.fromEntries([...mexicoVideoLinks.keys()].map(action => [
+          action, '/blog/' + mexicoVideoStory + '/go/' + action + '?source=' + mexicoVideoSource(req.query.utm_source)
+        ]))
+      : null;
+
     res.render('regulations/blog_show', {
+      mexicoVideoCampaign,
       story,
       airlineDoc,
       user: req.user || null,

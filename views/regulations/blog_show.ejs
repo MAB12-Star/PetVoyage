@@ -140,6 +140,17 @@
     <section class="fs-5" itemprop="articleBody">
       <%- story.body %>
     </section>
+<% if (mexicoVideoCampaign) { %>
+  <section class="pv-note my-4" aria-labelledby="mexico-video-heading">
+    <h2 id="mexico-video-heading" class="h4">From our Mexico trip to yours</h2>
+    <p>Watch how we traveled to Mexico with our pets, then get ready for your own trip.</p>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="pv-button" href="<%= mexicoVideoCampaign.scout %>">Plan my trip with Scout</a>
+      <a class="btn btn-outline-secondary" href="<%= mexicoVideoCampaign.vet %>">Find a vet</a>
+      <a class="btn btn-outline-secondary" href="<%= mexicoVideoCampaign.video %>">Watch the Mexico video</a>
+    </div>
+  </section>
+<% } %>
 <section id="comments" class="mt-5">
   <h2 class="h4 fw-bold mb-3">Comments</h2>
 
