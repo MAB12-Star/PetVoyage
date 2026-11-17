@@ -1,0 +1,43 @@
+<% layout('layouts/boilerplate') %>
+<div class="pv-wrap">
+  <section class="pv-section" aria-labelledby="hotels-title">
+    <h1 id="hotels-title">Hotels</h1>
+    <p class="pv-lead">Search Nuitée’s sandbox for pet policies in Puerto Vallarta and Belize City.</p>
+    <form class="pv-note row g-3 align-items-end" action="/hotels" method="get">
+      <input type="hidden" name="search" value="1">
+      <div class="col-12 col-md-5">
+        <label class="form-label" for="hotel-city">Destination</label>
+        <select class="form-select" name="city" id="hotel-city">
+          <% for (const [value, destination] of destinations) { %>
+            <option value="<%= value %>" <%= city === value ? 'selected' : '' %>><%= destination.label %></option>
+          <% } %>
+        </select>
+      </div>
+      <div class="col-12 col-md-4">
+        <label class="form-label" for="hotels-pets">Pet filter</label>
+        <select class="form-select" name="pets" id="hotels-pets">
+          <option value="allowed" <%= onlyPets ? 'selected' : '' %>>Pets allowed</option>
+          <option value="all" <%= !onlyPets ? 'selected' : '' %>>All hotels</option>
+        </select>
+      </div>
+      <div class="col-12 col-md-3"><button type="submit" class="pv-button">Search hotels</button></div>
+    </form>
+    <% if (error) { %><p role="alert"><%= error %></p><% } %>
+    <% if (hotels) { %>
+      <h2 class="mt-4"><%= destinations.get(city).label %></h2>
+      <p>Sandbox sample of up to 12 properties. Room availability is not checked.</p>
+      <% if (!hotels.length) { %><p>No matching properties in this sample. Try All hotels to review unverified policies.</p><% } %>
+      <div class="pv-resource-grid">
+        <% for (const hotel of hotels) { %>
+          <article class="pv-note">
+            <h3><%= hotel.name %></h3>
+            <p><strong><%= hotel.status %></strong></p>
+            <p><strong>Dogs</strong> · <%= hotel.dogs %><br><strong>Cats</strong> · <%= hotel.cats %></p>
+            <% if (hotel.policy) { %><p><%= hotel.policy %></p><% } %>
+            <% if (hotel.source) { %><a href="<%= hotel.source %>" target="_blank" rel="noopener">Read the hotel’s published policy</a><% } %>
+          </article>
+        <% } %>
+      </div>
+    <% } %>
+  </section>
+</div>

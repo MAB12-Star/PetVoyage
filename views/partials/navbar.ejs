@@ -35,6 +35,7 @@
           <ul class="dropdown-menu position-absolute" id="airlineDropdown" style="display:none;"></ul>
         </form></li></ul></li>
         <li class="nav-item"><a class="nav-link" href="/guides">Guides</a></li>
+        <% if (currentUser?.role === "admin") { %><li class="nav-item"><a class="nav-link" href="/hotels">Hotels</a></li><% } %>
         <li class="nav-item"><a class="nav-link" href="/blog">Community</a></li>
         <li class="nav-item">
           <a class="nav-link" href="https://petsvoyage.myshopify.com/">Shop</a>

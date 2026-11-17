@@ -19,6 +19,8 @@ function allowedPlannerRequest(req) {
   try { return origin===new URL(process.env.PUBLIC_BASE_URL || 'https://www.petvoyage.ai').origin; }
   catch { return false; }
 }
+router.get('/hotels', require('../middleware').ensureAdmin, require('../helpers/nuiteeHotelSandbox').show);
+
 router.get('/plan/hotels', (req, res) => {
   const destination = typeof req.query.destination === 'string' ? req.query.destination.trim() : '';
   if (!destination || destination.length > 160) return res.status(400).send('Enter a city or country to search for hotels.');
