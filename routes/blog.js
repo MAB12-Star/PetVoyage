@@ -548,6 +548,7 @@ const mexicoVideoSources = ['facebook', 'instagram', 'youtube'];
 const mexicoVideoLinks = new Map([
   ['scout', '/plan'],
   ['vet', '/findAVet'],
+  ['hotels', 'https://tp.media/r?campaign_id=594&marker=582248&p=8645&sub_id=mexico_blog_hotels&trs=361070&u=https%3A%2F%2Fwww.expedia.com%2FPuerto-Vallarta-Hotels-Pet-Friendly-Hotel.0-0-d180016-tPetfriendlyHotel.Travel-Guide-Filter-Hotels'],
   ['video', 'https://youtu.be/ASl0X7sFM2o']
 ]);
 
