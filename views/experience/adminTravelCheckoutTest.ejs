@@ -1,0 +1,102 @@
+<% layout('layouts/boilerplate') %>
+<style>
+.pv-checkout{max-width:1120px;margin:30px auto 60px;padding:0 18px;color:#17333f}.pv-checkout h1{font-size:clamp(30px,5vw,46px);font-weight:800}.pv-checkout-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:22px}.pv-checkout-card{background:white;border:1px solid #bddbd9;border-radius:18px;padding:24px;margin:16px 0;min-width:0}.pv-checkout-photo{width:100%;max-height:280px;object-fit:cover;border-radius:12px}.pv-checkout a{color:#266773}.pv-checkout-alert{background:#e0f1ef;padding:16px;border-radius:12px}.pv-checkout-price{font-size:32px;font-weight:800}.pv-checkout .pv-pay-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #176b70;border-radius:10px;padding:12px 18px;font:inherit;font-weight:750;background:#176b70;color:white!important;text-decoration:none;min-height:46px;cursor:pointer;max-width:100%}.pv-checkout .pv-pay-button:hover{background:#104e54}.pv-checkout .pv-pay-button:focus-visible{outline:3px solid #103747;outline-offset:3px}.pv-traveler-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pv-checkout label{display:grid;gap:5px;font-weight:700}.pv-checkout input,.pv-checkout select{width:100%;min-width:0;border:1px solid #87a7aa;border-radius:8px;padding:10px;font:inherit;color:#17333f;background:white}.pv-checkout .pv-check{display:flex;align-items:start;gap:10px;font-weight:500;margin:14px 0}.pv-checkout .pv-check input{width:18px;height:18px;flex-shrink:0;margin-top:3px}.pv-checkout fieldset{border:1px solid #bddbd9;border-radius:12px;padding:15px;margin:18px 0;min-width:0}.pv-checkout legend{font-size:19px;font-weight:750;width:auto;padding:0 5px}.pv-checkout details{border-top:1px solid #d5e5e2;padding-top:12px;margin:14px 0}.pv-checkout summary{font-weight:750;cursor:pointer}.pv-checkout [role=alert]{background:#fff1df;border:1px solid #d99538;padding:14px;border-radius:10px}.pv-checkout .pv-small{font-size:14px;line-height:1.45}.pv-checkout #pv-test-payment button{background:#176b70;color:white;border:1px solid #176b70;padding:12px 18px;border-radius:10px;font-weight:750;min-height:46px}.pv-checkout #pv-test-payment{min-height:220px;max-width:100%}.pv-checkout .pv-total-line{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #e1eceb;padding:8px 0}.pv-checkout .pv-total-line span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:720px){.pv-checkout-grid{grid-template-columns:1fr}.pv-checkout-card{padding:18px}.pv-checkout aside{grid-row:1}.pv-traveler-fields{grid-template-columns:1fr}.pv-checkout .pv-pay-button{width:100%}}
+</style>
+<main class="pv-checkout">
+<a href="<%= selection.kind==='hotel'?'/hotels':'/flights/searchFlights' %>">← Back to search</a>
+<p>ADMIN ONLY · <%= canTest?'TEST CHECKOUT · NO REAL TICKET OR CHARGE':'PRODUCTION SEARCH · PAYMENTS DISABLED' %></p>
+<h1><%= selection.stage==='confirmed'?'Test booking result':'Review your '+(selection.kind==='hotel'?'stay':'flight') %></h1>
+<p>Flight → Traveler details → Seats, bags & pets → Test payment → Test confirmation</p>
+<% if(checkoutError){ %><p role="alert"><%= checkoutError %></p><% } %>
+<div class="pv-checkout-grid"><section>
+<div class="pv-checkout-card">
+<% if(selection.image){ %><img class="pv-checkout-photo" src="<%= selection.image %>" alt="<%= selection.name %>"><% } %>
+<h2><%= selection.name %></h2>
+<details <%= selection.stage==='review'?'open':'' %>><summary>Flight or stay details</summary><% for(const line of selection.lines){ %><p><%= line %></p><% } %></details>
+<details><summary>Your pet and operating-airline policies</summary><% for(const line of selection.petLines){ %><p><%= line %></p><% } %></details>
+</div>
+<% if(!canTest){ %>
+<div class="pv-checkout-card"><h2>Test checkout uses test inventory</h2><p>Live payment and reservations remain disabled. To test the full flight checkout, start a sandbox flight search.</p><a class="pv-pay-button" href="/flights/searchFlights?environment=sandbox">Start test flight search</a></div>
+<% }else if(selection.stage==='review'){ %>
+<div class="pv-checkout-card"><h2>1. Test traveler details</h2>
+<p class="pv-checkout-alert">Sample details are filled in for testing. Use fictional details only. No real passport or payment information is needed.</p>
+<% if(verification){ %>
+<form method="post" action="/travel-checkout/<%= selection.id %>/start">
+<input type="hidden" name="csrf" value="<%= selection.csrf %>"><input type="hidden" name="acceptedAmount" value="<%= verification.amount %>">
+<% for(let i=0;i<passengers.length;i++){ const person=passengers[i]; %>
+<fieldset><legend>Passenger <%= i+1 %> · <%= ['Adult','Child','Infant'][person.passengerType] %></legend><div class="pv-traveler-fields">
+<label>First name<input name="passengers[<%= i %>][firstName]" value="<%= person.firstName %>" maxlength="60" required autocomplete="off"></label>
+<label>Last name<input name="passengers[<%= i %>][lastName]" value="<%= person.lastName %>" maxlength="60" required autocomplete="off"></label>
+<label>Date of birth<input type="date" name="passengers[<%= i %>][birthday]" value="<%= person.birthday %>" required></label>
+<label>Travel document gender<select name="passengers[<%= i %>][gender]"><option value="F" <%= person.gender==='F'?'selected':'' %>>Female</option><option value="M" <%= person.gender==='M'?'selected':'' %>>Male</option></select></label>
+<label>Nationality<select name="passengers[<%= i %>][nationality]"><% for(const c of countries){ %><option value="<%= c.code %>" <%= person.nationality===c.code?'selected':'' %>><%= c.name %></option><% } %></select></label>
+<label>Sample passport number<input name="passengers[<%= i %>][documentNumber]" value="<%= person.documentNumber %>" pattern="[A-Za-z0-9]{5,20}" required autocomplete="off"></label>
+<label>Passport expiry<input type="date" name="passengers[<%= i %>][documentExpiry]" value="<%= person.documentExpiry %>" required></label>
+<label>Passport issued by<select name="passengers[<%= i %>][documentIssueCountry]"><% for(const c of countries){ %><option value="<%= c.code %>" <%= person.documentIssueCountry===c.code?'selected':'' %>><%= c.name %></option><% } %></select></label>
+</div></fieldset><% } %>
+<label class="pv-check"><input type="checkbox" name="testAcknowledged" value="yes" required>I’m using fictional details and accept the verified test fare of <%= money(verification.amount,selection.currency) %>.</label>
+<button class="pv-pay-button" type="submit">Continue to seats, bags & pets →</button>
+</form><% }else{ %><p>A verified test fare is needed before continuing. Please search again.</p><% } %></div>
+<% }else if(selection.stage==='extras'){ %>
+<div class="pv-checkout-card"><h2>2. Seats, bags & pet services</h2>
+<form method="post" action="/travel-checkout/<%= selection.id %>/extras">
+<input type="hidden" name="csrf" value="<%= selection.csrf %>">
+<% const services=selection.services||[]; const segments=[...new Set(services.filter(s=>s.category==='seat').map(s=>s.segmentKey))]; %>
+<% for(let p=0;p<selection.passengerCount;p++){ %>
+<fieldset><legend>Passenger <%= p+1 %></legend>
+<% for(const segment of segments){ %>
+<label>Seat · <%= selection.segmentLabels?.[segment]||'Flight leg' %><select name="choice"><option value="">No paid seat selected</option>
+<% for(let i=0;i<services.length;i++){ const service=services[i];if(service.category==='seat'&&service.segmentKey===segment){ %><option value="<%= i %>:<%= p %>"><%= service.name %> · <%= money(service.pricing.display.amount,selection.currency) %></option><% }} %></select></label>
+<% } %>
+<% for(const category of ['baggage','pet']){ const matching=services.map((service,index)=>({service,index})).filter(x=>x.service.category===category); %>
+<details <%= category==='pet'?'open':'' %>><summary><%= category==='pet'?'Pet services':'Extra baggage' %></summary>
+<% if(!matching.length){ %><p><%= category==='pet'?'No pet service was returned for this test fare. Pet space and price cannot be confirmed or purchased here.':'No extra baggage returned for this fare.' %></p><% } %>
+<% for(const {service,index} of matching){ %><label class="pv-check"><input type="checkbox" name="choice" value="<%= index %>:<%= p %>"><span><%= service.name %> · <%= money(service.pricing.display.amount,selection.currency) %><br><%= selection.segmentLabels?.[service.segmentKey]||'Confirm flight leg coverage' %></span></label><% } %>
+</details><% } %></fieldset><% } %>
+<p class="pv-checkout-alert">Pet requests must cover every flight leg. Paying the passenger fare does not confirm pet acceptance or pet space. This test does not create a real airline pet reservation.</p>
+<label class="pv-check"><input type="checkbox" name="petAcknowledged" value="yes" required>I understand that pet space is not confirmed. Any pet service shown is for this test only; missing pet charges are excluded.</label>
+<button type="submit" class="pv-pay-button">Review total & open test payment →</button>
+</form></div>
+<% }else if(selection.stage==='payment'){ %>
+<div class="pv-checkout-card"><h2>3. Secure test payment</h2>
+<p>Use test card <strong>4242 4242 4242 4242</strong>, a future expiry and any three-digit security code. Do not use a real card.</p>
+<p class="pv-small">The payment form is provided by Nuitée. Pet charges not returned by the provider are excluded. After payment, return here to confirm the test booking.</p>
+<div id="pv-test-payment"><p id="pv-payment-loading">Loading secure test payment…</p></div>
+<p id="pv-payment-fallback" hidden role="alert">The payment form could not load. Refresh this page or check that your browser allows the payment provider.</p>
+<form method="post" action="/travel-checkout/<%= selection.id %>/complete">
+<input type="hidden" name="csrf" value="<%= selection.csrf %>">
+<label class="pv-check"><input type="checkbox" name="confirmTest" value="yes" required>I completed test payment and want to submit the test booking.</label>
+<button class="pv-pay-button" type="submit">Confirm test booking</button>
+<p class="pv-small">The server checks payment with the provider. This button cannot authorize a real booking or charge.</p>
+</form></div>
+<script src="https://payment-wrapper.liteapi.travel/dist/liteAPIPayment.js?v=a1"></script>
+<script>
+(function(){
+ const fallback=document.getElementById('pv-payment-fallback');
+ const config=<%- paymentConfig %>;
+ if(typeof LiteAPIPayment==='undefined'){fallback.hidden=false;return;}
+ try{const payment=new LiteAPIPayment(config);Promise.resolve(payment.handlePayment()).catch(()=>{fallback.hidden=false;});}
+ catch(e){fallback.hidden=false;}
+ const observer=new MutationObserver(()=>{if(document.querySelector('#pv-test-payment iframe')){const loading=document.getElementById('pv-payment-loading');if(loading)loading.hidden=true;observer.disconnect();}});observer.observe(document.getElementById('pv-test-payment'),{childList:true,subtree:true});
+ setTimeout(()=>{if(!document.querySelector('#pv-test-payment iframe'))fallback.hidden=false;},15000);
+})();
+</script>
+<% }else if(selection.stage==='confirmed'){ %>
+<div class="pv-checkout-card"><h2>4. Test booking submitted</h2>
+<p>This is a test result, not a real ticket.</p><p>Provider status · <strong><%= selection.receipt.status %></strong></p>
+<% if(selection.receipt.id){ %><p>Test booking ID · <%= selection.receipt.id %></p><% } %>
+<% if(selection.receipt.reference){ %><p>Test reference · <%= selection.receipt.reference %></p><% } %>
+<p>Pet acceptance and space have not been confirmed for a real flight.</p>
+<a class="pv-pay-button" href="/flights/searchFlights?environment=sandbox">Try another test search</a>
+</div>
+<% }else{ %><div class="pv-checkout-card"><h2>Test request needs checking</h2><p>The provider response was interrupted or incomplete. To avoid a duplicate request, this session will not submit again automatically. Start a fresh test search.</p><a href="/flights/searchFlights?environment=sandbox">Return to test search</a></div><% } %>
+</section><aside><div class="pv-checkout-card">
+<h2><%= canTest?'Test total':'Search price' %></h2>
+<p class="pv-checkout-price"><%= money(selection.total??verification?.amount??selection.amount,selection.currency) %></p>
+<div class="pv-total-line"><span>Passenger fare</span><strong><%= money(verification?.amount??selection.amount,selection.currency) %></strong></div>
+<% for(const line of selection.selectedLines||[]){ %><div class="pv-total-line"><span><%= line.name %> · passenger <%= line.passengerIndex+1 %></span><strong><%= money(line.amount,selection.currency) %></strong></div><% } %>
+<% if(!(selection.selectedLines||[]).some(line=>line.category==='pet')){ %><p><strong>Pet fee · Not quoted or included</strong></p><% } %>
+<% if(verification?.changed){ %><p>The passenger price changed since search. The verified test fare is shown here.</p><% } %>
+<p class="pv-checkout-alert"><%= canTest?'Test environment. No real ticket, pet reservation or charge.':'Live payment remains disabled. This is a search quote.' %></p>
+</div></aside></div></main>

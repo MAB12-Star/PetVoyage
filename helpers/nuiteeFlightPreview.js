@@ -1,3 +1,4 @@
+const guestCountries=require('../data/nuitee-guest-countries.json');
 const {readFile}=require('node:fs/promises');
 const {homedir}=require('node:os');
 const {join}=require('node:path');
@@ -30,7 +31,7 @@ function validate(form){
  const maxDate=new Date();maxDate.setMonth(maxDate.getMonth()+11);
  if(new Date(form.depart)>maxDate)throw Error('Choose a departure within the next 11 months.');
  if(form.returnDate&&(!validDate(form.returnDate)||form.returnDate<form.depart||new Date(form.returnDate)>maxDate))throw Error('Choose a return date after departure and within the next 11 months.');
- if(!/^[A-Z]{2}$/.test(form.country))throw Error('Enter your booking country as a two-letter code.');
+ if(form.country&&!guestCountries.some(country=>country.code===form.country))throw Error('Choose a valid booking country, or leave it blank.');
  const children=form.children?form.children.split(',').map(value=>value.trim()):[];
  if(children.length>6||children.some(value=>!/^\d+$/.test(value)||Number(value)<2||Number(value)>11))throw Error('Enter child ages from 2 to 11, separated by commas.');
  if(form.infants>form.adults)throw Error('Each infant needs an accompanying adult.');
@@ -71,7 +72,7 @@ async function search(form){
    method:'POST',redirect:'error',signal:AbortSignal.timeout(25000),
    headers:{'X-API-Key':key,'Content-Type':'application/json',Accept:'application/json'},
    body:JSON.stringify({legs,adults:form.adults,children:childAges.length,childrenAges:childAges,infants:form.infants,
-    currency:form.currency,country:form.country,cabinClass:form.cabin})
+    currency:form.currency,...(form.country?{country:form.country}:{}),cabinClass:form.cabin})
   });
   if(response.status===403)throw Error('Nuitée has not enabled flight access for this environment.');
   if(!response.ok)throw Error('Nuitée flight search returned HTTP '+response.status+'. Try again shortly.');
@@ -118,14 +119,14 @@ async function show(req,res,next){
   try{result=await search(form);
 for(const journey of result.journeys)for(const offer of journey.offers){
  offer.selectionId=offer.offerId?require('./adminTravelCheckout').keep(req,{
- kind:'flight',environment:form.environment,offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
+ kind:'flight',environment:form.environment,flightForm:form,segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
  lines:[form.depart+(form.returnDate?' to '+form.returnDate:''),offer.fare||'Passenger fare',form.adults+' adult(s), '+(form.children?form.children.split(',').length:0)+' child(ren), '+form.infants+' infant(s)',...journey.segments.map(segment=>segment.from+' → '+segment.to+' · '+segment.operator),...offer.bags,...offer.terms],
  petLines:[form.pet+' · '+(form.breed||'Breed not supplied')+' · '+(form.weight||'?')+' kg including carrier · '+(form.dimensions||'Carrier dimensions not supplied'),...journey.segments.map(segment=>segment.operator+': cabin '+segment.policy.cabin+'; hold/cargo '+segment.policy.hold),'Per-leg pet space and service availability have not been confirmed.']
  }):'';
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/adminFlightSearch',{title:'Flight search preview | PetVoyage',robots:'noindex, nofollow',form,result,error});}
+ try{res.render('regulations/adminFlightSearchTest',{title:'Flight search preview | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};
