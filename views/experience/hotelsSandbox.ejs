@@ -1,16 +1,41 @@
 <% layout('layouts/boilerplate') %>
 <style>
-.pv-hotel-form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.pv-hotel-form label{display:grid;gap:6px;font-weight:650}.pv-hotel-form input,.pv-hotel-form select{width:100%;min-width:0;font:inherit;padding:10px;border:1px solid #8cb4b2;border-radius:8px;background:white;color:#103747}.pv-hotel-wide{grid-column:1/-1}.pv-hotel-checks{display:flex;gap:16px;flex-wrap:wrap}.pv-hotel-checks label{display:flex;align-items:center;font-weight:500}.pv-hotel-checks input{width:auto}.pv-hotel-results{display:grid;gap:20px}.pv-hotel-card{display:grid;grid-template-columns:minmax(220px,32%) 1fr;gap:22px;background:white;border:1px solid #bddad7;border-radius:18px;overflow:hidden}.pv-hotel-photo{width:100%;height:100%;min-height:260px;object-fit:cover}.pv-hotel-copy{padding:22px}.pv-hotel-gallery{display:flex;overflow:auto;gap:10px;margin:12px 0}.pv-hotel-gallery img{width:180px;height:125px;object-fit:cover;border-radius:8px}.pv-hotel-price{font-size:24px;font-weight:750;color:#17696a}.pv-hotel-tags{display:flex;gap:6px;flex-wrap:wrap}.pv-hotel-tags span{font-size:14px;background:#e2f3ef;border-radius:6px;padding:3px 8px}@media(max-width:720px){.pv-hotel-form{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-hotel-card{grid-template-columns:1fr}.pv-hotel-photo{height:230px;min-height:0}.pv-hotel-copy{padding:16px}}@media(max-width:420px){.pv-hotel-form{grid-template-columns:1fr}}
+.pv-hotel-shop{--hotel-ink:#103747;--hotel-teal:#176b70;color:var(--hotel-ink);padding-block:26px 60px}
+.pv-hotel-shop h1{font-size:clamp(30px,4vw,42px);margin:6px 0 12px;line-height:1.1}
+.pv-hotel-searchbar{display:grid;grid-template-columns:minmax(200px,1.5fr) 1fr 1fr auto;gap:12px;align-items:end;padding:20px;background:white;border:1px solid #c2dcd9;border-radius:18px;box-shadow:0 8px 28px #153a4310;margin:22px 0}
+.pv-hotel-shop label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.pv-hotel-shop input,.pv-hotel-shop select{min-width:0;width:100%;padding:11px;border:1px solid #87a7aa;border-radius:9px;font:inherit;color:var(--hotel-ink);background:white}
+.pv-hotel-searchbar .pv-button{min-height:48px;white-space:nowrap}
+.pv-hotel-shop-body{display:grid;grid-template-columns:255px minmax(0,1fr);gap:26px;align-items:start}
+.pv-hotel-filters{background:white;border:1px solid #c2dcd9;border-radius:16px;padding:18px;display:grid;gap:16px}
+.pv-hotel-filters>summary{font-size:21px;font-weight:750;cursor:pointer}
+.pv-hotel-filter-content{display:grid;gap:16px;padding-top:16px}
+.pv-hotel-checks{display:grid;gap:10px}.pv-hotel-checks label{display:flex;gap:9px;align-items:start;font-weight:500;line-height:1.35}.pv-hotel-checks input{width:17px;height:17px;flex-shrink:0;margin-top:2px;padding:0;accent-color:#176b70}
+.pv-hotel-filters details{border-top:1px solid #d9e7e6;padding-top:14px}.pv-hotel-filters details summary{font-weight:700;cursor:pointer}.pv-hotel-filters details>.pv-hotel-checks{max-height:350px;overflow:auto;margin-top:14px}
+.pv-hotel-results{display:grid;gap:18px}.pv-hotel-results-panel h2{font-size:27px;margin:0 0 6px}
+.pv-hotel-card{display:grid;grid-template-columns:minmax(185px,33%) minmax(0,1fr);background:#fff;border:1px solid #bdd7d6;border-radius:16px;overflow:hidden;box-shadow:0 3px 14px #153a4308}
+.pv-hotel-photo{width:100%;height:100%;min-height:310px;object-fit:cover}
+.pv-hotel-copy{padding:20px;min-width:0}.pv-hotel-copy h3{font-size:23px;line-height:1.2;margin:0 0 8px}.pv-hotel-copy>p{font-size:14px;line-height:1.45;margin:0 0 10px}.pv-hotel-copy p.pv-hotel-price{font-size:29px;line-height:1.2;font-weight:800;color:#14585f;margin:16px 0 3px}
+.pv-hotel-gallery{display:flex;overflow:auto;gap:8px;margin:12px 0}.pv-hotel-gallery img{width:160px;height:110px;object-fit:cover;border-radius:8px}
+.pv-hotel-tags{display:flex;flex-wrap:wrap;gap:6px}.pv-hotel-tags span{background:#e2f3ef;border-radius:6px;padding:3px 7px;font-size:12px}
+.pv-hotel-copy details{border-top:1px solid #e1eceb;margin-top:14px;padding-top:10px}.pv-hotel-copy details summary{cursor:pointer;font-weight:650}
+.pv-hotel-empty{background:white;border-radius:18px;padding:26px}.pv-hotel-empty img{width:100%;max-height:310px;object-fit:cover;border-radius:12px;margin-bottom:20px}
+@media(max-width:1000px){.pv-hotel-searchbar{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-hotel-shop-body{grid-template-columns:220px minmax(0,1fr)}.pv-hotel-card{grid-template-columns:1fr}.pv-hotel-photo{min-height:0;height:230px}}
+@media(max-width:700px){.pv-hotel-shop-body{grid-template-columns:1fr}.pv-hotel-searchbar{padding:14px;gap:12px}.pv-hotel-searchbar>label:first-child,.pv-hotel-searchbar>button{grid-column:1/-1}.pv-hotel-filter-content{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-hotel-filter-content>details,.pv-hotel-filter-content>.pv-hotel-checks,.pv-hotel-filter-content>button,.pv-hotel-filter-content>p{grid-column:1/-1}.pv-hotel-photo{height:220px}.pv-hotel-copy{padding:16px}.pv-hotel-card h3{font-size:21px}}
 </style>
-<div class="pv-wrap"><section class="pv-section" aria-labelledby="hotels-title">
-  <p class="pv-eyebrow">PetVoyage Hotels · Sandbox preview</p>
-  <h1 id="hotels-title">Find a stay for the whole crew.</h1>
-  <p>Choose your dates and preferences, then compare hotels and their pet policies.</p>
-  <form class="pv-note pv-hotel-form" action="/hotels" method="get">
-    <input type="hidden" name="search" value="1">
+<div class="pv-wrap pv-hotel-shop">
+<p class="pv-eyebrow">PetVoyage Hotels · Sandbox preview</p>
+<h1>Find your stay. Bring your best friend.</h1>
+<form id="hotel-search" action="/hotels" method="get">
+<input type="hidden" name="search" value="1">
+<div class="pv-hotel-searchbar">
     <label>Destination<select name="city"><% for(const [value,destination] of destinations){ %><option value="<%= value %>" <%= city===value?'selected':'' %>><%= destination.label %></option><% } %></select></label>
     <label>Check-in<input type="date" name="checkin" value="<%= hotelSettings.checkin %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
     <label>Check-out<input type="date" name="checkout" value="<%= hotelSettings.checkout %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
+<button type="submit" class="pv-button">Search hotels</button>
+</div>
+<div class="pv-hotel-shop-body">
+<details class="pv-hotel-filters" open><summary>Filter your stay</summary><div class="pv-hotel-filter-content">
     <label>Pet filter<select name="pets"><option value="allowed" <%= onlyPets?'selected':'' %>>Pets allowed</option><option value="all" <%= !onlyPets?'selected':'' %>>All hotels</option></select></label>
     <label>Rooms<select name="rooms"><% for(let n=1;n<=3;n++){ %><option <%= hotelSettings.rooms===n?'selected':'' %>><%= n %></option><% } %></select></label>
     <label>Adults per room<select name="adults"><% for(let n=1;n<=6;n++){ %><option <%= hotelSettings.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
@@ -31,12 +56,14 @@
       <% if(!amenities.length){ %><p>Search to load all amenities available in this destination sample, including Wi-Fi, parking, pools, dining and accessibility.</p><% } %>
       <div class="pv-hotel-checks"><% for(const amenity of amenities){ %><label><input type="checkbox" name="amenity" value="<%= amenity %>" <%= hotelSettings.amenities.includes(amenity)?'checked':'' %>><%= amenity %></label><% } %></div>
     </details>
-    <div class="pv-hotel-wide"><button type="submit" class="pv-button">Search hotels</button></div>
-    <p class="pv-hotel-wide small">The guest counts above apply to each room. Sandbox prices are for testing. Pet charges and property fees may be payable separately.</p>
-  </form>
+
+<button type="submit" class="pv-button">Apply filters</button>
+<p class="small">Guest counts apply to each room. Sandbox prices are for testing. Confirm pet charges and property fees with the hotel.</p>
+</div></details>
+<div class="pv-hotel-results-panel">
   <% if(error){ %><p class="pv-note" role="alert"><%= error %></p><% } %>
   <% if(hotels){ %>
-    <h2><%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from a sandbox sample of up to 12. Rates cover <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
+    <h2>Stays in <%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from a sandbox sample of up to 12. Rates cover <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
     <% if(!hotels.length){ %><p>Try fewer filters or different dates.</p><% } %>
     <div class="pv-hotel-results"><% for(const hotel of hotels){ %>
       <article class="pv-hotel-card">
@@ -59,4 +86,11 @@
       </article>
     <% } %></div>
   <% } %>
-</section></div>
+
+<% if(!hotels && !error){ %>
+<div class="pv-hotel-empty"><img src="/images/petvoyage-two-dogs-beach.jpg" alt="Two PetVoyage dogs at the beach"><h2>A place for the whole crew</h2><p>Choose dates to see hotel photos, sandbox room offers, amenities and pet policies.</p></div>
+<% } %>
+</div>
+</div>
+</form>
+</div>
