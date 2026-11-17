@@ -19,6 +19,29 @@ function allowedPlannerRequest(req) {
   try { return origin===new URL(process.env.PUBLIC_BASE_URL || 'https://www.petvoyage.ai').origin; }
   catch { return false; }
 }
+router.get('/plan/hotels', (req, res) => {
+  const destination = typeof req.query.destination === 'string' ? req.query.destination.trim() : '';
+  if (!destination || destination.length > 160) return res.status(400).send('Enter a city or country to search for hotels.');
+  const search = new URL('https://www.expedia.com/Hotel-Search');
+  search.searchParams.set('destination', destination);
+  if (req.query.pets === 'allowed') search.searchParams.set('amenities', 'PET_FRIENDLY');
+
+  const affiliate = new URL('https://tp.media/r?campaign_id=594&marker=582248&p=8645&trs=361070');
+  affiliate.searchParams.set('sub_id', 'scout_hotels');
+  affiliate.searchParams.set('u', search.href);
+
+  res.set('Cache-Control', 'no-store');
+  if (req.method === 'GET' && !/prefetch|preview/i.test(req.get('Sec-Purpose') || req.get('Purpose') || '')) {
+    const day = new Date().toISOString().slice(0, 10);
+    Story.db.collection('mexico_video_click_totals').updateOne(
+      { _id: day + ':scout:hotels' },
+      { $inc: { clicks: 1 }, $setOnInsert: { day, source: 'scout', action: 'hotels' } },
+      { upsert: true }
+    ).catch(error => console.error('Scout hotel click counter:', error.name));
+  }
+  return res.redirect(302, affiliate.href);
+});
+
 const slug = value => String(value).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 async function countries() { return Country.find({}, 'destinationCountry regulationsByPetType').sort({ destinationCountry: 1 }).lean(); }
 function planFrom(input, rows) {
