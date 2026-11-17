@@ -110,7 +110,7 @@ router.get('/location-maps.js', (_req,res)=>{try{const source=require('fs').read
 router.post('/discover',(req,res)=>{try{if(/^[a-f0-9]{24}$/i.test(String(req.body.airline||'')))return res.redirect(307,'/plan/start');const helper=require('../helpers/flightSearchIntent');if(!helper.sameSite(req))return res.sendStatus(403);const id=helper.start(req,req.body);const params=new URLSearchParams(Object.entries(req.body).filter(([k])=>['origin','destination','destinationCity','destinationAirport','petType','departureCity','departureAirport','departureDate','returnDate','departureSource','flightNumber'].includes(k)));params.set('searchId',id);return res.redirect(303,'/flights/searchFlights?'+params);}catch(error){const message=require('../helpers/departureDetails').check(req.body).error||'Please check your trip details.';return res.status(400).send(message+' <a href="/flights/searchFlights">Return to flight search</a>');}});
 router.get('/searchFlights', (req, res, next) => {
   if (req.user?.role !== 'admin' || req.query.legacy === '1') return next();
-  return require('../helpers/nuiteeFlightPreview').show(req, res, next);
+  return require('../helpers/nuiteeFlightProduction').show(req, res, next);
 });
 router.get('/searchFlights', (req, res) => {
   // user is available via res.locals.user from your app.js middleware

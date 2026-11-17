@@ -1,0 +1,222 @@
+const { timingSafeEqual, randomUUID } = require('node:crypto');
+const store = require('./travelCheckoutStore');
+const provider = require('./travelProvider');
+const countries = require('../data/nuitee-guest-countries.json');
+const PUBLIC = 'https://www.petvoyage.ai';
+const first = value => Array.isArray(value) ? value[0] : value;
+const plain = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const money = (value, currency) => new Intl.NumberFormat('en', { style: 'currency', currency }).format(value);
+const json = value => JSON.stringify(value).replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026');
+function same(a, b) { if (typeof a !== 'string' || typeof b !== 'string') return false; const x = Buffer.from(a), y = Buffer.from(b); return x.length === y.length && timingSafeEqual(x, y); }
+function headers(res) { res.set('Cache-Control', 'private, no-store'); res.set('X-Robots-Tag', 'noindex, nofollow'); res.set('Referrer-Policy', 'same-origin'); }
+function allowed(req, item) { const origin = req.get('origin'); return req.user?.role === 'admin' && req.get('sec-fetch-site') !== 'cross-site' && (!origin || origin === PUBLIC) && same(req.body?.csrf, item.csrf); }
+function expired(item) { return item.expires < Date.now(); }
+function validateEnvironment(item) { if (!['hotel', 'flight'].includes(item.kind) || !['sandbox', 'production'].includes(item.environment)) throw Error('Invalid checkout.'); }
+async function keep(req, selection) { validateEnvironment(selection); return store.create(req, selection); }
+function countTypes(item) {
+  const f = item.flightForm || {}; return [...Array(Number(f.adults) || 1).fill(0), ...Array(f.children ? f.children.split(',').length : 0).fill(1), ...Array(Number(f.infants) || 0).fill(2)];
+}
+function sampleTravelers(item) {
+  const types = countTypes(item), adults = types.filter(t => t === 0).length;
+  return types.map((type, index) => ({ passengerType: type, firstName: ['Elena', 'Marco', 'Sofia', 'Lucas', 'Clara', 'Mateo', 'Isabel', 'Daniel', 'Julia'][index % 9], lastName: 'Martinez',
+    birthday: type === 0 ? '1990-06-15' : (Number(item.flightForm.depart.slice(0, 4)) - (type === 1 ? Number(item.flightForm.children.split(',')[index - adults]) : 1)) + item.flightForm.depart.slice(4),
+    gender: index % 2 ? 'M' : 'F', nationality: 'US', documentType: 'passport', documentNumber: 'X12345' + (600 + index), documentExpiry: '2032-08-01', documentIssueCountry: 'US' }));
+}
+const dateValid = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
+function name(value) { if (typeof value !== 'string' || !value.trim() || value.length > 60 || /[<>\d]/.test(value)) throw Error('Enter a valid traveler name.'); return value.trim(); }
+function email(value) { if (typeof value !== 'string' || value.length > 200 || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(value)) throw Error('Enter a valid email address.'); return value.trim(); }
+function phone(value) { if (typeof value !== 'string' || !/^\+?[0-9 ()-]{6,25}$/.test(value)) throw Error('Enter a valid contact phone number.'); return value.trim(); }
+function travelersFrom(item, body) {
+  const types = countTypes(item), rows = Array.isArray(body.passengers) ? body.passengers : [];
+  if (rows.length !== types.length) throw Error('Enter details for every passenger.');
+  return rows.map((p, i) => {
+    if (!p || typeof p !== 'object') throw Error('Check passenger details.');
+    const row = { passengerType: types[i], firstName: name(p.firstName), lastName: name(p.lastName), documentType: 'passport' };
+    if (!dateValid(p.birthday) || !dateValid(p.documentExpiry) || p.birthday >= item.flightForm.depart || p.documentExpiry <= (item.flightForm.returnDate || item.flightForm.depart)) throw Error('Check birth dates and passport expiry dates.');
+    let age = Number(item.flightForm.depart.slice(0, 4)) - Number(p.birthday.slice(0, 4)); if (item.flightForm.depart.slice(5) < p.birthday.slice(5)) age--;
+    if (types[i] === 0 && age < 12 || types[i] === 1 && (age < 2 || age > 11) || types[i] === 2 && age >= 2) throw Error('Passenger age must match the search.');
+    if (!countries.some(c => c.code === p.nationality) || !countries.some(c => c.code === p.documentIssueCountry) || !['M', 'F'].includes(p.gender) || typeof p.documentNumber !== 'string' || !/^[A-Za-z0-9]{5,20}$/.test(p.documentNumber)) throw Error('Check nationality and passport details.');
+    return { ...row, birthday: p.birthday, gender: p.gender, nationality: p.nationality, documentNumber: p.documentNumber, documentExpiry: p.documentExpiry, documentIssueCountry: p.documentIssueCountry };
+  });
+}
+function contactFrom(item, body, travelers) {
+  if (item.environment === 'sandbox') return { firstName: travelers[0].firstName, lastName: travelers[0].lastName, email: 'petvoyage-qa@example.invalid', phoneCountryCode: '1', phoneNumber: '2025550123' };
+  const c = body.contact || {}; if (!/^\d{1,4}$/.test(c.phoneCountryCode || '')) throw Error('Choose the phone calling code.');
+  return { firstName: name(c.firstName), lastName: name(c.lastName), email: email(c.email), phoneCountryCode: c.phoneCountryCode, phoneNumber: phone(c.phoneNumber).replace(/[ ()-]/g, '') };
+}
+function hotelGuestsFrom(item, body) {
+  const test = item.environment === 'sandbox', holder = test ? { firstName: 'Elena', lastName: 'Martinez', email: 'petvoyage-qa@example.invalid', phone: '+12025550123' } :
+    { firstName: name(body.holder?.firstName), lastName: name(body.holder?.lastName), email: email(body.holder?.email), phone: phone(body.holder?.phone) };
+  const rooms = Number(item.hotelSettings.rooms), submitted = body.guests;
+  if (!test && (!Array.isArray(submitted) || submitted.length !== rooms)) throw Error('Enter a primary guest for each room.');
+  const remarks = typeof body.petRequest === 'string' ? body.petRequest.trim().slice(0, 300) : '';
+  const guests = Array.from({ length: rooms }, (_, i) => ({ occupancyNumber: i + 1, firstName: test ? 'Elena' : name(submitted[i]?.firstName),
+    lastName: test ? 'Martinez' : name(submitted[i]?.lastName), email: holder.email, phone: holder.phone, ...(remarks ? { remarks: 'Pet request (not confirmed): ' + remarks } : {}) }));
+  return { holder, guests };
+}
+function servicesFrom(data) {
+  return (data.servicesAttachable?.groups || []).flatMap(group => (group.services || []).map(s => ({ ...s, category: group.category || s.category })))
+    .filter(s => typeof s.serviceId === 'string' && ['seat', 'baggage', 'pet'].includes(s.category) && s.metadata?.seat?.available !== false && Number.isFinite(s.pricing?.display?.amount) && s.pricing.display.amount >= 0).slice(0, 1500);
+}
+async function verify(item) {
+  if (item.kind !== 'flight') return null;
+  const data = first(await provider.request('flight', item.environment, 'verify', { offerId: item.offerId })), journey = data?.journey;
+  const price = journey?.pricing?.display;
+  if (!price || !Number.isFinite(price.total) || price.currency !== item.currency) throw Error('The final fare could not be confirmed. Please search again.');
+  item.verified = { amount: price.total, currency: price.currency, changed: price.total !== item.amount };
+  // Any operating itinerary change requires a fresh search and policy match.
+  if (item.flightSegments?.length && journey.segments?.length) {
+    const route = rows => rows.map(s => [s.originCode || s.from, s.destinationCode || s.to, s.carrier?.operatingCode || s.code].join(':')).join('|');
+    if (route(item.flightSegments) !== route(journey.segments)) throw Error('The operating itinerary changed. Search again to refresh its pet policies.');
+  }
+  return item.verified;
+}
+function applyPrebook(item, data) {
+  if (typeof data.prebookId === 'string') item.prebookId = data.prebookId;
+  if (typeof data.transactionId === 'string') item.transactionId = data.transactionId;
+  if (typeof data.prebookId !== 'string' || typeof data.transactionId !== 'string' || typeof data.secretKey !== 'string' || !Number.isFinite(data.price) || data.currency !== item.currency) throw Error('The provider did not return a complete payment session. Payment is blocked.');
+  item.prebookId = data.prebookId; item.transactionId = data.transactionId; item.secretKey = data.secretKey; item.paymentIntentId = data.secretKey.split('_secret_')[0];
+  item.total = data.price; item.paymentVersion = (item.paymentVersion || 0) + 1; item.returnNonce = randomUUID(); item.expires = Date.now() + 25 * 60000;
+  if (item.kind === 'flight') {
+    item.services = servicesFrom(data); const segments = data.booking?.journey?.segments || [];
+    if (segments.length) item.segmentLabels = Object.fromEntries(segments.map(s => [s.segmentKey, s.originCode + ' → ' + s.destinationCode]));
+  } else {
+    item.quoteChanged = Boolean(data.cancellationChanged || data.boardChanged || data.priceDifferencePercent || data.price !== item.amount);
+    item.hotelTerms = (data.roomTypes || []).flatMap(room => (room.rates || []).map(rate => ({ occupancyNumber: rate.occupancyNumber, name: plain(rate.name), meal: plain(rate.boardName),
+      refundable: rate.cancellationPolicies?.refundableTag === 'RFN', cancellation: rate.cancellationPolicies?.cancelPolicyInfos || [], fees: rate.retailRate?.taxesAndFees || [] })));
+    item.termsAndConditions = plain(typeof data.termsAndConditions === 'string' ? data.termsAndConditions : data.termsAndConditions?.description);
+    const numbers = [...new Set(item.hotelTerms.map(room => Number(room.occupancyNumber)).filter(n => Number.isInteger(n) && n > 0))];
+    if (numbers.length && numbers.length !== item.guests.length) throw Error('The provider room assignment changed. Payment is blocked.');
+    if (numbers.length) item.guests = item.guests.map((guest, i) => ({ ...guest, occupancyNumber: numbers[i] }));
+  }
+}
+function choicesFrom(item, body) {
+  const choices = (Array.isArray(body.choice) ? body.choice : body.choice ? [body.choice] : []).filter(Boolean);
+  if (choices.length > 100) throw Error('Too many add-ons selected.');
+  const unique = new Set(), seats = new Set(), assignments = new Set(), selected = [], lines = [];
+  for (const choice of choices) {
+    if (typeof choice !== 'string' || !/^\d+:\d+$/.test(choice) || unique.has(choice)) throw Error('Check the selected add-ons.'); unique.add(choice);
+    const [index, passengerIndex] = choice.split(':').map(Number), service = item.services?.[index];
+    if (!service || passengerIndex >= item.passengerCount || service.pricing.display.currency !== item.currency || service.passengerIndex !== undefined && service.passengerIndex !== passengerIndex) throw Error('An add-on is no longer available for this passenger.');
+    if (service.category === 'seat') { const assignment = passengerIndex + ':' + service.segmentKey; if (seats.has(assignment) || assignments.has(service.serviceId)) throw Error('Choose one seat per passenger and leg.'); seats.add(assignment); assignments.add(service.serviceId); }
+    selected.push({ passengerIndex, serviceId: service.serviceId, quantity: 1 });
+    lines.push({ name: plain(service.name), category: service.category, amount: service.pricing.display.amount, passengerIndex, segmentKey: service.segmentKey });
+  }
+  return { selected, lines };
+}
+function receiptFrom(item, value) {
+  const booking = value?.booking || value;
+  if (typeof booking?.bookingId !== 'string' || !booking.status) throw Error('The provider has not returned a booking result yet.');
+  return { id: booking.bookingId, reference: booking.bookingRef || booking.hotelConfirmationCode || booking.order?.reference || '', status: String(booking.status),
+    paymentStatus: String(booking.paymentStatus || 'not returned'), time: new Date().toISOString() };
+}
+async function reconcile(item) {
+  if (item.receipt?.id) { item.receipt = receiptFrom(item, first(await provider.request(item.kind, item.environment, 'bookings/' + encodeURIComponent(item.receipt.id), null, 'GET'))); return true; }
+  if (item.kind === 'hotel' && item.clientReference) {
+    const result = await provider.request('hotel', item.environment, 'bookings/?clientReference=' + encodeURIComponent(item.clientReference), null, 'GET');
+    const rows = Array.isArray(result) ? result : result.bookings || [];
+    const match = rows.find(row => row.clientReference === item.clientReference || row.prebookId === item.prebookId);
+    if (match) { item.receipt = receiptFrom(item, match); return true; }
+  }
+  if (item.kind === 'flight' && item.prebookId) {
+    const result = first(await provider.request('flight', item.environment, 'prebooks/' + encodeURIComponent(item.prebookId), null, 'GET'));
+    if (result.booking?.bookingId) { item.receipt = receiptFrom(item, result.booking); return true; }
+  }
+  return false;
+}
+async function render(req, res, item, checkoutError = '') {
+  headers(res); const test = item.environment === 'sandbox';
+  const enabled = await provider.enabled(item.kind, item.environment);
+  const returnUrl = PUBLIC + '/travel-checkout/' + item.id + '/payment-return?nonce=' + encodeURIComponent(item.returnNonce);
+  const sample = item.kind === 'flight' ? item.travelers || (test ? sampleTravelers(item) : countTypes(item).map(type => ({ passengerType: type, firstName: '', lastName: '', birthday: '', gender: '', nationality: '', documentNumber: '', documentExpiry: '', documentIssueCountry: '' }))) : [];
+  return res.render('experience/productionTravelCheckout', { title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
+    checkoutError, countries, passengers: sample, money, expired: expired(item),
+    paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,
+      targetElement: '#pv-payment', returnUrl, options: { business: { name: test ? 'PetVoyage TEST' : 'PetVoyage' } }, appearance: { theme: 'flat' }, submitButton: { text: test ? 'Pay test amount' : 'Pay ' + money(item.total, item.currency) } }) : null,
+    autoFinalize: req.path.endsWith('/payment-return') && same(req.query.nonce, item.returnNonce) && item.stage === 'payment' });
+}
+async function show(req, res, next) {
+  headers(res);
+  try {
+    const item = await store.get(req.params.id, req.user._id); if (!item) return res.status(404).send('This checkout was not found. Please search again.');
+    await store.touch(item.id, item.owner);
+    let message = '';
+    if (item.stage === 'review' && item.kind === 'flight' && !expired(item)) { try { await verify(item); } catch (err) { message = err.message; } }
+    return render(req, res, item, message);
+  } catch (err) { next(err); }
+}
+async function list(req, res, next) { try { headers(res); return res.render('experience/travelBookings', { title: 'Your bookings | PetVoyage', robots: 'noindex, nofollow', checkouts: await store.list(req.user._id), money }); } catch (err) { next(err); } }
+async function mutate(req, res, next) {
+  headers(res); let item;
+  try {
+    const saved = await store.get(req.params.id, req.user._id); if (!saved) return res.sendStatus(404);
+    if (!allowed(req, saved)) return res.sendStatus(403);
+    validateEnvironment(saved);
+    if (req.params.action !== 'refresh' && !await provider.enabled(saved.kind, saved.environment)) return res.status(403).send('This booking environment is not enabled.');
+    item = await store.claim(saved.id, saved.owner); if (!item) return res.status(409).send('This checkout is already processing. Return to your saved checkout shortly.');
+    const action = req.params.action;
+    if (action === 'start') {
+      if (item.stage !== 'review') return res.redirect(303, '/travel-checkout/' + item.id);
+      if (expired(item)) throw Error('This search quote expired. Start a fresh search.');
+      if (req.body.detailsAccepted !== 'yes') throw Error('Confirm the traveler details before continuing.');
+      if (item.kind === 'flight') {
+        const travelers = travelersFrom(item, req.body), contact = contactFrom(item, req.body, travelers);
+        const verified = await verify(item); if (Number(req.body.acceptedAmount) !== verified.amount) throw Error('The fare changed. Review and accept the updated amount.');
+        item.travelers = travelers; item.contact = contact; item.passengerCount = travelers.length;
+      } else { Object.assign(item, hotelGuestsFrom(item, req.body)); }
+      item.clientReference = item.clientReference || 'PV-' + item.id; item.stage = 'preparing'; await store.save(item);
+      const body = item.kind === 'flight' ? { offerId: item.offerId, usePaymentSdk: true, contact: item.contact, passengers: item.travelers, sessionId: item.id } : { offerId: item.offerId, usePaymentSdk: true };
+      applyPrebook(item, first(await provider.request(item.kind, item.environment, item.kind === 'flight' ? 'prebooks' : 'rates/prebook', body)));
+      item.stage = 'extras'; await store.save(item, true);
+    } else if (action === 'extras') {
+      if (item.stage !== 'extras') throw Error('Return to your saved checkout before changing add-ons.');
+      if (expired(item)) throw Error('This checkout quote expired. Do not pay this old quote.');
+      if (req.body.quoteAccepted !== 'yes' || Number(req.body.acceptedAmount) !== item.total) throw Error('Review and accept the current price and terms.');
+      if (req.body.petAcknowledged !== 'yes') throw Error('Review the pet acceptance and fee information before payment.');
+      if (item.kind === 'flight') {
+        const { selected, lines } = choicesFrom(item, req.body);
+        const petLines = lines.filter(line => line.category === 'pet');
+        if (item.environment === 'production' && petLines.length) throw Error('Production pet-ticket support has not been confirmed by Nuitée. Do not pay for an unverified pet service.');
+        if (!petLines.length && req.body.passengerOnly !== 'yes') throw Error('No pet service is selected. Explicitly choose passenger-flight payment only, or stop and confirm pet space with the airline.');
+        item.stage = 'updating'; await store.save(item);
+        applyPrebook(item, first(await provider.request('flight', item.environment, 'prebooks/' + encodeURIComponent(item.prebookId) + '/services', { selectedServices: selected })));
+        item.selected = selected; item.selectedLines = lines;
+      }
+      // The provider may change the price after service attachment. Obtain fresh consent to its returned total.
+      item.stage = 'payment-review'; await store.save(item, true);
+    } else if (action === 'pay') {
+      if (item.stage !== 'payment-review' || expired(item)) throw Error('Refresh the final quote before payment.');
+      if (req.body.finalAccepted !== 'yes' || Number(req.body.acceptedAmount) !== item.total || Number(req.body.paymentVersion) !== item.paymentVersion) throw Error('Review and accept the final provider total and cancellation terms.');
+      await provider.verifyPayment(item); // Validate intent amount, currency and environment before showing card entry.
+      item.acceptedTotal = item.total; item.acceptedCurrency = item.currency; item.stage = 'payment'; await store.save(item, true);
+    } else if (action === 'complete') {
+      if (item.receipt) return res.redirect(303, '/travel-checkout/' + item.id);
+      if (item.stage !== 'payment') throw Error('Return to the saved payment step. If confirmation is pending, refresh its status first.');
+      if (Number(req.body.paymentVersion) !== item.paymentVersion) throw Error('The payment session changed. Refresh checkout before continuing.');
+      const payment = await provider.verifyPayment(item); item.paymentStatus = payment.status;
+      if (!payment.ready) { await store.save(item, true); return render(req, res, item, 'Payment is not yet authorized. Complete the secure payment form first.'); }
+      if (item.acceptedTotal !== item.total || item.acceptedCurrency !== item.currency) throw Error('The accepted total no longer matches this checkout.');
+      item.stage = 'finalizing'; await store.save(item);
+      const body = item.kind === 'flight' ? { prebookId: item.prebookId, payment: { method: 'TRANSACTION_ID', transactionId: item.transactionId } } :
+        { prebookId: item.prebookId, holder: item.holder, guests: item.guests, clientReference: item.clientReference, payment: { method: 'TRANSACTION_ID', transactionId: item.transactionId } };
+      item.receipt = receiptFrom(item, first(await provider.request(item.kind, item.environment, item.kind === 'flight' ? 'bookings' : 'rates/book', body)));
+      item.stage = 'booked'; await store.save(item); await store.recordBooking(item); await store.save(item, true);
+    } else if (action === 'refresh') {
+      if (await reconcile(item)) { item.stage = 'booked'; await store.save(item); await store.recordBooking(item); }
+      await store.save(item, true);
+    } else return res.sendStatus(404);
+    return res.redirect(303, '/travel-checkout/' + item.id);
+  } catch (err) {
+    if (!item) return next(err);
+    if (item.stage === 'finalizing') {
+      item.stage = item.kind === 'flight' && err.status !== 409 ? 'payment' : 'needs-review';
+      if (item.kind === 'hotel' && err.code === 2014) item.stage = 'payment';
+    } else if (['preparing', 'updating'].includes(item.stage)) {
+      const definite = err.status >= 400 && err.status < 500 && ![408, 409].includes(err.status);
+      item.stage = definite ? item.stage === 'preparing' && !item.prebookId ? 'review' : 'extras' : 'needs-review';
+    }
+    try { await store.save(item, true); return render(req, res, item, err.message); }
+    catch { return res.status(503).send('Your checkout could not be updated safely. Do not submit another payment. Return to Your bookings to review it.'); }
+  } finally { if (item?._lease) await store.release(item).catch(() => {}); }
+}
+module.exports = { keep, show, mutate, list, verify, travelersFrom, hotelGuestsFrom, choicesFrom, applyPrebook, receiptFrom, reconcile };

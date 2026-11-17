@@ -1,0 +1,92 @@
+<% layout('layouts/boilerplate') %>
+<style>
+.pv-flight-admin{color:#103747;padding-block:26px 60px}.pv-flight-admin h1{font-size:clamp(30px,4vw,44px);line-height:1.1}.pv-flight-search{display:grid;grid-template-columns:1fr 1fr 1fr 1fr auto;gap:12px;background:white;border:1px solid #bcd8d6;border-radius:18px;padding:18px;margin:22px 0}.pv-flight-admin label{display:grid;gap:6px;font-size:14px;font-weight:700}.pv-flight-admin input,.pv-flight-admin select{min-width:0;width:100%;padding:10px;font:inherit;border:1px solid #86a8aa;border-radius:8px;color:#103747;background:white}.pv-flight-body{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px;align-items:start}.pv-flight-filters{background:white;border:1px solid #bfdad6;border-radius:15px;padding:18px}.pv-flight-filter-fields{display:grid;gap:15px;margin-top:15px}.pv-flight-filters summary{font-size:20px;font-weight:750;cursor:pointer}.pv-flight-check{display:flex!important;gap:10px;align-items:center}.pv-flight-check input{width:18px;height:18px}.pv-flight-card{background:white;border:1px solid #bfdad6;border-radius:16px;padding:20px;margin-bottom:18px}.pv-flight-card h2{font-size:24px;margin:0}.pv-flight-leg{display:grid;grid-template-columns:45px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #dce8e7}.pv-flight-leg img{width:40px;height:40px;object-fit:contain}.pv-flight-leg p{margin:0 0 5px}.pv-flight-price{font-size:27px;font-weight:800;color:#14696d}.pv-flight-tags{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.pv-flight-tags span{padding:4px 8px;border-radius:6px;background:#e2f4ef;font-size:14px;font-weight:650}.pv-flight-card details{padding:12px 0;border-top:1px solid #dce8e7}.pv-flight-card summary{font-weight:700;cursor:pointer}.pv-flight-policy p{margin:9px 0}.pv-flight-fare{border:1px solid #c1dad6;border-radius:10px;padding:14px;margin:10px 0}.pv-flight-context{background:#e2f3ef;padding:14px;border-radius:10px;font-size:14px}.pv-flight-empty img{width:100%;max-height:300px;object-fit:cover;border-radius:16px}
+@media(max-width:1000px){.pv-flight-search{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-flight-search button{grid-column:1/-1}.pv-flight-body{grid-template-columns:220px minmax(0,1fr)}}
+@media(max-width:700px){.pv-flight-body{grid-template-columns:1fr}.pv-flight-search{padding:14px}.pv-flight-filter-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-flight-filter-fields>p,.pv-flight-filter-fields>button{grid-column:1/-1}.pv-flight-card{padding:15px}}
+.pv-flight-admin .pv-select-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 18px;border:1px solid #176b70;border-radius:10px;background:#176b70;color:#fff!important;font:inherit;font-weight:750;line-height:1.35;text-decoration:none;cursor:pointer;box-shadow:none;max-width:100%;text-align:center}
+.pv-flight-admin .pv-select-button:visited{color:#fff!important}
+.pv-flight-admin .pv-select-button:hover,.pv-flight-admin .pv-select-button:active{background:#104e54;border-color:#104e54;color:#fff!important;text-decoration:none}
+.pv-flight-admin .pv-select-button:focus-visible{outline:3px solid #103747;outline-offset:3px}
+.pv-flight-admin label{min-width:0}.pv-flight-admin input,.pv-flight-admin select{box-sizing:border-box;max-width:100%}.pv-flight-admin input[type="date"]{min-inline-size:0;max-inline-size:100%;-webkit-appearance:none;appearance:none}.pv-flight-admin input[type="date"]::-webkit-date-and-time-value{min-width:0;text-align:left}.pv-flight-search{grid-template-columns:repeat(4,minmax(0,1fr)) auto}@media(max-width:1000px){.pv-flight-search{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.pv-flight-search .pv-flight-date{grid-column:1/-1}.pv-flight-filter-fields{gap:14px}.pv-flight-filter-fields>label{min-width:0}}
+</style>
+<div class="pv-wrap pv-flight-admin">
+<p class="pv-eyebrow">Scout Flights · Admin preview · <%= form.environment==='production'?'Live search':'Sandbox search' %></p>
+<h1>Find your flight. Plan your pet’s place.</h1>
+<p>Compare passenger fares and each operating airline’s pet policy.</p>
+<p><a href="/flights/searchFlights?environment=sandbox&amp;nuiteeSearch=1&amp;from=LAX&amp;to=MEX&amp;depart=<%= new Date(Date.now()+21*86400000).toISOString().slice(0,10) %>&amp;airline=ND">Try full checkout with a Nuitée Air test flight →</a></p>
+<form method="get" action="/flights/searchFlights">
+<input type="hidden" name="nuiteeSearch" value="1">
+<div class="pv-flight-search">
+<label>From<input name="from" value="<%= form.from %>" maxlength="3" pattern="[A-Za-z]{3}" placeholder="Airport code · LAX" required></label>
+<label>To<input name="to" value="<%= form.to %>" maxlength="3" pattern="[A-Za-z]{3}" placeholder="Airport code · MEX" required></label>
+<label class="pv-flight-date">Departure<input type="date" name="depart" value="<%= form.depart %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
+<label class="pv-flight-date">Return (optional)<input type="date" name="returnDate" value="<%= form.returnDate %>" min="<%= form.depart || new Date().toISOString().slice(0,10) %>"></label>
+<button type="submit" class="pv-button">Search flights</button>
+</div>
+<div class="pv-flight-body">
+<details class="pv-flight-filters" open><summary>Trip and pet filters</summary><div class="pv-flight-filter-fields">
+<label>Environment<select name="environment"><option value="sandbox" <%= form.environment==='sandbox'?'selected':'' %>>Sandbox</option><option value="production" <%= form.environment==='production'?'selected':'' %>>Production search</option></select></label>
+<label>Adults<select name="adults"><% for(let n=1;n<=9;n++){ %><option <%= form.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
+<label>Child ages<input name="children" value="<%= form.children %>" placeholder="Ages 2–11 · e.g. 5, 8"></label>
+<label>Infants under 2<select name="infants"><% for(let n=0;n<=2;n++){ %><option <%= form.infants===n?'selected':'' %>><%= n %></option><% } %></select></label>
+<label>Booking country (optional)<select name="country"><option value="">Provider default</option><% for(const c of guestCountries){ %><option value="<%= c.code %>" <%= form.country===c.code?'selected':'' %>><%= c.name %></option><% } %></select></label><p class="small">This is your booking market, not traveler nationality. Leave blank for the provider’s default search. Nationality is collected at checkout.</p>
+<label>Currency<select name="currency"><% for(const code of ['USD','CAD','EUR','GBP','MXN']){ %><option <%= form.currency===code?'selected':'' %>><%= code %></option><% } %></select></label>
+<label>Cabin<select name="cabin"><% for(const cabin of ['Economy','PremiumEconomy','Business','First']){ %><option <%= form.cabin===cabin?'selected':'' %>><%= cabin %></option><% } %></select></label>
+<label>Traveling with<select name="pet"><% for(const [value,label] of [['dog','Dog'],['cat','Cat'],['dog-and-cat','Dog and cat'],['bird','Bird'],['other','Other pet']]){ %><option value="<%= value %>" <%= form.pet===value?'selected':'' %>><%= label %></option><% } %></select></label>
+<label>Pet placement<select name="placement"><option value="any" <%= form.placement==='any'?'selected':'' %>>All flight options</option><option value="cabin" <%= form.placement==='cabin'?'selected':'' %>>Cabin listed in policy</option><option value="hold" <%= form.placement==='hold'?'selected':'' %>>Hold / cargo listed in policy</option></select></label>
+<label>Breed (optional)<input name="breed" value="<%= form.breed %>" maxlength="80"></label>
+<label>Pet + carrier weight, kg<input name="weight" value="<%= form.weight %>" type="number" min="0.1" max="200" step="0.1"></label>
+<label>Carrier dimensions, cm<input name="dimensions" value="<%= form.dimensions %>" placeholder="Length × width × height" maxlength="40"></label>
+<p class="small">Breed, weight and carrier details stay alongside the airline policies for review. Automated airline acceptance checks are pending.</p>
+<label>Operating airline code<input name="airline" value="<%= form.airline %>" maxlength="3" placeholder="Any · e.g. Y4, TK"></label>
+<label>Maximum passenger total<input type="number" min="1" name="maxPrice" value="<%= form.maxPrice %>"></label>
+<label class="pv-flight-check"><input type="checkbox" name="nonstop" value="1" <%= form.nonstop?'checked':'' %>> Nonstop only</label>
+<label class="pv-flight-check"><input type="checkbox" name="refundable" value="1" <%= form.refundable?'checked':'' %>> Refundable fares</label>
+<button type="submit" class="pv-button">Apply filters</button>
+</div></details>
+<section aria-label="Flight results">
+<% if(error){ %><p role="alert" class="pv-note"><%= error %></p><% } %>
+<% if(result){ %>
+<h2><%= form.from %> → <%= form.to %></h2>
+<p><%= result.total %> matching options<%= result.total>30?' · showing the first 30':'' %>. <%= form.environment==='sandbox'?'Sandbox prices and availability are for testing.':'Live passenger offers require a final price check before booking.' %></p>
+<p class="pv-flight-context">Checkout is available to admins only. Test inventory creates no real booking or charge. Pet acceptance and fees are separate from passenger fares; only confirmed provider services can be sold.</p>
+<% if(form.breed||form.weight||form.dimensions){ %><p>Your pet details · <%= form.pet %><%= form.breed?' · '+form.breed:'' %><%= form.weight?' · '+form.weight+' kg including carrier':'' %><%= form.dimensions?' · '+form.dimensions+' cm':'' %></p><% } %>
+<% if(!result.journeys.length){ %><p>No matching options. Try fewer filters or different dates.</p><% } %>
+<% for(const flight of result.journeys){ %>
+<article class="pv-flight-card">
+<div class="pv-flight-price"><%= new Intl.NumberFormat('en',{style:'currency',currency:form.currency}).format(flight.offers[0].amount) %></div>
+<p>Passenger total · Pet fees shown separately when returned</p><% if(flight.offers[0]?.selectionId){ %><p><a class="pv-select-button" href="/travel-checkout/<%= flight.offers[0].selectionId %>">Choose this flight →</a></p><% } %>
+<% for(const segment of flight.segments){ %>
+<div class="pv-flight-leg">
+<% if(segment.logo){ %><img src="<%= segment.logo %>" alt="<%= segment.operator %> logo" loading="lazy"><% }else{ %><span aria-hidden="true">✈</span><% } %>
+<div><h2><%= segment.from %> → <%= segment.to %></h2><p><%= segment.depart.replace('T',' ') %> → <%= segment.arrive.replace('T',' ') %></p><p>Operated by <strong><%= segment.operator %></strong> · <%= segment.code %><%= segment.number %></p><% if(segment.marketing && segment.marketing!==segment.operator){ %><p>Sold as <%= segment.marketing %></p><% } %></div>
+</div>
+<% } %>
+<div class="pv-flight-tags"><span><%= flight.cabin?'Cabin listed in airline policies · space unconfirmed':'Cabin acceptance needs review' %></span><span><%= flight.hold?'Hold / cargo listed in policies · confirm service':'Hold / cargo needs review' %></span></div>
+<details><summary>Review fares, baggage and pet booking options</summary>
+<% for(const offer of flight.offers){ %><div class="pv-flight-fare">
+<h3><%= offer.fare||'Passenger fare' %> · <%= new Intl.NumberFormat('en',{style:'currency',currency:form.currency}).format(offer.amount) %></h3>
+<p><%= offer.refundable?'Refundable fare':'Review refund conditions' %></p>
+<% for(const term of offer.terms){ %><p><%= term %></p><% } %>
+<% if(offer.selectionId){ %><p><a class="pv-select-button" href="/travel-checkout/<%= offer.selectionId %>">Select fare →</a></p><% } %>
+<p>Included baggage · <%= offer.bags.join(', ')||'No baggage details returned' %></p>
+<% if(offer.petServices.length){ %><h4>Pet services returned by API</h4><% for(const petService of offer.petServices){ %><p><%= petService.name %><%= Number.isFinite(petService.amount)?' · '+petService.amount+' '+petService.currency:'' %> · Leg <%= petService.segment||'not specified' %></p><% } %><% }else{ %><p><strong>Pet reservation needs confirmation</strong><br>Pet services are checked after traveler details. An airline policy listing does not confirm pet space or a pet fee.</p><% } %>
+</div><% } %>
+</details>
+<details class="pv-flight-policy"><summary>Pet policies for each operating airline</summary>
+<% for(const segment of flight.segments){ %>
+<h3><%= segment.from %> → <%= segment.to %> · <%= segment.operator %></h3>
+<p>Cabin · <%= segment.policy.cabin %><br>Hold / cargo · <%= segment.policy.hold %><br>Dedicated cargo · <%= segment.policy.cargo %></p>
+<% for(const [label,value] of segment.policy.details){ %><p><strong><%= label %></strong><br><%= value %></p><% } %>
+<% if(segment.policy.url){ %><a href="<%= segment.policy.url %>" target="_blank" rel="noopener">View PetVoyage airline policy</a><% } %>
+<% if(segment.policy.official){ %> · <a href="<%= segment.policy.official %>" target="_blank" rel="noopener">Official airline pet policy</a><% } %>
+<% } %>
+<p class="small">PetVoyage policy records may have route, breed, aircraft, season or species restrictions. A hold/cargo record alone does not identify checked-baggage versus separate cargo booking.</p>
+</details>
+</article>
+<% } %>
+<% }else if(!error){ %><div class="pv-flight-empty"><img src="/images/carriers.jpg" alt="Pet carriers ready for a journey" loading="lazy"><h2>Flights for you. Clearer choices for your pet.</h2><p>Search a route to compare passenger fares with the pet policy of each operating airline.</p></div><% } %>
+</section>
+</div>
+</form>
+</div>
