@@ -1,0 +1,43 @@
+{
+  "reviewDate": "2026-11-17",
+  "historicalRecoveryStillIncomplete": true,
+  "store": {
+    "verifiedDomain": "petsvoyage.myshopify.com",
+    "ordersTotal": 13,
+    "ordersCreatedSince20261110": 0,
+    "ordersUpdatedSince20261116": 0,
+    "openOrders": 6,
+    "openPaidUnfulfilled": 5,
+    "returnsRequestedOrInProgress": 0,
+    "newActionableDelta": false,
+    "mutations": false
+  },
+  "website": {
+    "boundedEndpointsPassed": ["/", "/getCountryRegulationList", "/regulations/airlineList", "/robots.txt", "/sitemap.xml", "/country/Mexico?petType=dog-cat", "/airlines/aeromexico"],
+    "sitemapUrls": 755,
+    "sampleHtmlChecks": "Self-canonical, index/follow, one H1; sampled regulation URLs sitemap-listed and server-rendered; JSON-LD syntax parsed",
+    "actualIndexing": "Unverified. Authorized Google/Bing URL Inspection unavailable; public query evidence inconclusive.",
+    "sitemapSubmission": "Unverified"
+  },
+  "regulationInventory": {"countryDocuments": 131, "distinctDestinations": 131, "airlines": 143, "completeCoverage": false},
+  "travelReview": {
+    "scope": "Bounded U.S.-Mexico dog/cat rules in both directions; federal versus state distinction",
+    "officialSources": ["https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico", "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs", "https://direct.aphis.usda.gov/pet-travel/another-country-to-us-import/cats", "https://www.bah.state.mn.us/Board-Issues-New-Import-Requirements-for-Dogs-Cats-Coming-from-Mexico"],
+    "finding": "Reviewed U.S.-Mexico substantive wording matches current primary sources. This is not a global no-change finding.",
+    "pending": "Verify and broaden Mexico-only screwworm certificate field to clearly describe other affected origins/history, without conflating federal cats and state overlays."
+  },
+  "publishedRegulationTemplateCorrection": {
+    "prior": "No origin-specific requirements for this pet.",
+    "corrected": "Origin-specific details are not recorded in this section. Requirements may depend on your departure country, transit history and pet type. Check the linked official sources.",
+    "reason": "Empty origin data must not imply that no origin-dependent requirements apply.",
+    "effectiveDate": null,
+    "sourceCheckedDate": "2026-11-17",
+    "liveVerifiedUrls": ["/country/Mexico?petType=dog-cat", "/country/United%20States?petType=dog", "/country/United%20States?petType=cat"],
+    "status": "PUBLISHED",
+    "httpStatus": 200
+  },
+  "checkoutRelease": "operations/PRODUCTION-ADMIN-CHECKOUT-2026-11-17.md",
+  "existingCustomerDataModified": false,
+  "realPaymentsOrBookingsByAssistant": false,
+  "adSpend": 0
+}
