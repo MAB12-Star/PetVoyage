@@ -54,6 +54,8 @@
       return section;
     }
     main.append(policyCard('Destination requirements','destination','pv-destination-requirements'));
+    const hotels = document.getElementById('scout-hotels');
+    if (hotels) main.append(hotels);
     if (data.plan.airlineName) aside.append(policyCard(data.plan.airlineName + ' pet policy', 'airline', 'pv-airline-section'));
     if (flightOptions) {
       flightOptions.classList.add('pv-flight-sidebar');

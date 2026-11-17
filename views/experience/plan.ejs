@@ -11,9 +11,10 @@
     <%- include('../partials/tripForm',{countries,airlines,plan,refineTrip:true}) %>
   </details>
   <div id="journey-status" class="pv-scout-status" role="status" aria-live="polite" aria-busy="true"><span class="pv-ai-spinner" aria-hidden="true"></span><div><strong>Scout is putting your itinerary together</strong><p>Bringing destination requirements, airline guidance and preparation into one plan.</p></div></div>
-  <section class="pv-note my-4" aria-labelledby="scout-hotels-title">
+  <div id="journey-result" hidden aria-busy="true"></div>
+  <section id="scout-hotels" class="pv-note my-4" aria-labelledby="scout-hotels-title">
     <h2 id="scout-hotels-title" class="h4">Find a hotel for your trip</h2>
-    <form action="/plan/hotels" method="get" class="row g-3 align-items-end">
+    <form action="/plan/hotels" method="get" target="_blank" rel="noopener" class="row g-3 align-items-end">
       <div class="col-12 col-md-5">
         <label class="form-label" for="scout-hotel-destination">Destination</label>
         <input class="form-control" id="scout-hotel-destination" name="destination" required maxlength="160"
@@ -26,11 +27,10 @@
           <option value="all">All hotels</option>
         </select>
       </div>
-      <div class="col-12 col-md-4"><button class="pv-button" type="submit">Search on Expedia</button></div>
+      <div class="col-12 col-md-4"><button class="pv-button" type="submit">Search on Expedia (opens in a new tab)</button></div>
     </form>
-    <p class="small mt-3 mb-0">PetVoyage may earn a commission if you book through Expedia. Check the hotel’s pet fees and restrictions before booking.</p>
+    <p class="small mt-3 mb-0">PetVoyage may earn a commission if you book through Expedia. If Expedia shows the Pet friendly filter unchecked, select it under Property amenities. Check the hotel’s pet fees and restrictions before booking.</p>
   </section>
-  <div id="journey-result" hidden aria-busy="true"></div>
   <p class="pv-fine-print">AI organises the available policy information; it does not grant entry or confirm a booking. Official sources and any missing details are included with your plan.</p>
   <% if(plan.airlineId){ %>
   <details id="journey-flight-comparison" class="pv-itinerary-card pv-flight-sidebar">
@@ -42,7 +42,7 @@
   </div>
   <% if(plan.airlineId){ %></details><% } %>
   <script id="journey-input" type="application/json"><%- JSON.stringify({plan,saved:savedJourney || null,signedIn:!!currentUser}).replace(/</g,'\\u003c') %></script>
-  <script src="/journey-planner.js" defer></script>
+  <script src="/journey-planner.js?v=scout-hotels-2" defer></script>
 <% }else{ %>
   <section class="pv-hero pv-plan-hero" aria-labelledby="plan-title">
     <div>
