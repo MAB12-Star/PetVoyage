@@ -199,7 +199,7 @@ async function show(req, res) {
   const amenities=[...new Set([...settings.amenities,...all.flatMap(hotel=>hotel.amenities || [])])].sort();
   const types=[...new Set([settings.type,...all.map(hotel=>hotel.type)].filter(Boolean))].sort();
   res.render('experience/hotelsSandbox',{ title:'Hotels sandbox | PetVoyage', robots:'noindex, nofollow',
-    destinations,city,onlyPets,hotels,error,settings,amenities,types });
+    destinations,city,onlyPets,hotels,error,hotelSettings:settings,amenities,types });
 }
 
 module.exports={show,search,settingsFrom,validate,ratesFor};

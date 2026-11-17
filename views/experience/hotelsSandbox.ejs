@@ -9,34 +9,34 @@
   <form class="pv-note pv-hotel-form" action="/hotels" method="get">
     <input type="hidden" name="search" value="1">
     <label>Destination<select name="city"><% for(const [value,destination] of destinations){ %><option value="<%= value %>" <%= city===value?'selected':'' %>><%= destination.label %></option><% } %></select></label>
-    <label>Check-in<input type="date" name="checkin" value="<%= settings.checkin %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
-    <label>Check-out<input type="date" name="checkout" value="<%= settings.checkout %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
+    <label>Check-in<input type="date" name="checkin" value="<%= hotelSettings.checkin %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
+    <label>Check-out<input type="date" name="checkout" value="<%= hotelSettings.checkout %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
     <label>Pet filter<select name="pets"><option value="allowed" <%= onlyPets?'selected':'' %>>Pets allowed</option><option value="all" <%= !onlyPets?'selected':'' %>>All hotels</option></select></label>
-    <label>Rooms<select name="rooms"><% for(let n=1;n<=3;n++){ %><option <%= settings.rooms===n?'selected':'' %>><%= n %></option><% } %></select></label>
-    <label>Adults per room<select name="adults"><% for(let n=1;n<=6;n++){ %><option <%= settings.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
-    <label>Child ages per room<input name="children" value="<%= settings.children %>" placeholder="Optional · e.g. 5, 12" maxlength="35"></label>
-    <label>Guest nationality<input name="nationality" value="<%= settings.nationality %>" placeholder="Country code · e.g. MX, CA" pattern="[A-Za-z]{2}" maxlength="2" required></label>
-    <label>Currency<select name="currency"><% for(const currency of ['USD','CAD','EUR','GBP','MXN']){ %><option <%= currency===settings.currency?'selected':'' %>><%= currency %></option><% } %></select></label>
-    <label>Maximum stay total<input type="number" name="maxTotal" min="1" max="1000000" step="0.01" placeholder="Any budget" value="<%= settings.maxTotal %>"></label>
-    <label>Guest rating<select name="rating"><option value="">Any rating</option><% for(const r of ['7','8','9']){ %><option value="<%= r %>" <%= settings.rating===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
-    <label>Hotel stars<select name="stars"><option value="">Any stars</option><% for(const r of ['3','4','5']){ %><option value="<%= r %>" <%= settings.stars===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
-    <label>Property type<select name="type"><option value="">All property types</option><% for(const type of types){ %><option <%= settings.type===type?'selected':'' %>><%= type %></option><% } %></select></label>
-    <label>Hotel name<input name="name" value="<%= settings.name %>" maxlength="100" placeholder="Any hotel"></label>
-    <label>Sort by<select name="sort"><option value="name" <%= settings.sort==='name'?'selected':'' %>>Hotel name</option><option value="price" <%= settings.sort==='price'?'selected':'' %>>Lowest stay total</option><option value="rating" <%= settings.sort==='rating'?'selected':'' %>>Highest guest rating</option></select></label>
+    <label>Rooms<select name="rooms"><% for(let n=1;n<=3;n++){ %><option <%= hotelSettings.rooms===n?'selected':'' %>><%= n %></option><% } %></select></label>
+    <label>Adults per room<select name="adults"><% for(let n=1;n<=6;n++){ %><option <%= hotelSettings.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
+    <label>Child ages per room<input name="children" value="<%= hotelSettings.children %>" placeholder="Optional · e.g. 5, 12" maxlength="35"></label>
+    <label>Guest nationality<input name="nationality" value="<%= hotelSettings.nationality %>" placeholder="Country code · e.g. MX, CA" pattern="[A-Za-z]{2}" maxlength="2" required></label>
+    <label>Currency<select name="currency"><% for(const currency of ['USD','CAD','EUR','GBP','MXN']){ %><option <%= currency===hotelSettings.currency?'selected':'' %>><%= currency %></option><% } %></select></label>
+    <label>Maximum stay total<input type="number" name="maxTotal" min="1" max="1000000" step="0.01" placeholder="Any budget" value="<%= hotelSettings.maxTotal %>"></label>
+    <label>Guest rating<select name="rating"><option value="">Any rating</option><% for(const r of ['7','8','9']){ %><option value="<%= r %>" <%= hotelSettings.rating===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
+    <label>Hotel stars<select name="stars"><option value="">Any stars</option><% for(const r of ['3','4','5']){ %><option value="<%= r %>" <%= hotelSettings.stars===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
+    <label>Property type<select name="type"><option value="">All property types</option><% for(const type of types){ %><option <%= hotelSettings.type===type?'selected':'' %>><%= type %></option><% } %></select></label>
+    <label>Hotel name<input name="name" value="<%= hotelSettings.name %>" maxlength="100" placeholder="Any hotel"></label>
+    <label>Sort by<select name="sort"><option value="name" <%= hotelSettings.sort==='name'?'selected':'' %>>Hotel name</option><option value="price" <%= hotelSettings.sort==='price'?'selected':'' %>>Lowest stay total</option><option value="rating" <%= hotelSettings.sort==='rating'?'selected':'' %>>Highest guest rating</option></select></label>
     <div class="pv-hotel-checks pv-hotel-wide">
-      <label><input type="checkbox" name="refundable" value="1" <%= settings.refundable?'checked':'' %>> Refundable rates</label>
-      <label><input type="checkbox" name="breakfast" value="1" <%= settings.breakfast?'checked':'' %>> Breakfast included</label>
+      <label><input type="checkbox" name="refundable" value="1" <%= hotelSettings.refundable?'checked':'' %>> Refundable rates</label>
+      <label><input type="checkbox" name="breakfast" value="1" <%= hotelSettings.breakfast?'checked':'' %>> Breakfast included</label>
     </div>
-    <details class="pv-hotel-wide" <%= settings.amenities.length?'open':'' %>><summary>Hotel amenities</summary>
+    <details class="pv-hotel-wide" <%= hotelSettings.amenities.length?'open':'' %>><summary>Hotel amenities</summary>
       <% if(!amenities.length){ %><p>Search to load all amenities available in this destination sample, including Wi-Fi, parking, pools, dining and accessibility.</p><% } %>
-      <div class="pv-hotel-checks"><% for(const amenity of amenities){ %><label><input type="checkbox" name="amenity" value="<%= amenity %>" <%= settings.amenities.includes(amenity)?'checked':'' %>><%= amenity %></label><% } %></div>
+      <div class="pv-hotel-checks"><% for(const amenity of amenities){ %><label><input type="checkbox" name="amenity" value="<%= amenity %>" <%= hotelSettings.amenities.includes(amenity)?'checked':'' %>><%= amenity %></label><% } %></div>
     </details>
     <div class="pv-hotel-wide"><button type="submit" class="pv-button">Search hotels</button></div>
     <p class="pv-hotel-wide small">The guest counts above apply to each room. Sandbox prices are for testing. Pet charges and property fees may be payable separately.</p>
   </form>
   <% if(error){ %><p class="pv-note" role="alert"><%= error %></p><% } %>
   <% if(hotels){ %>
-    <h2><%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from a sandbox sample of up to 12. Rates cover <%= settings.checkin %> to <%= settings.checkout %>.</p>
+    <h2><%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from a sandbox sample of up to 12. Rates cover <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
     <% if(!hotels.length){ %><p>Try fewer filters or different dates.</p><% } %>
     <div class="pv-hotel-results"><% for(const hotel of hotels){ %>
       <article class="pv-hotel-card">
@@ -45,8 +45,8 @@
           <h3><%= hotel.name %></h3><p><%= hotel.address %></p>
           <p><% if(hotel.stars){ %><%= hotel.stars %> stars · <% } %><% if(hotel.rating){ %><%= hotel.rating %>/10 guest rating<% } %></p>
           <% if(hotel.rate){ %>
-            <p class="pv-hotel-price"><%= new Intl.NumberFormat('en',{style:'currency',currency:settings.currency}).format(hotel.rate.total) %></p>
-            <p>Sandbox total for the stay · <%= settings.rooms %> room(s)<br><%= hotel.rate.room %><br><%= hotel.rate.meal %> · <%= hotel.rate.refundable?'Refundable rate':'Review cancellation conditions' %></p>
+            <p class="pv-hotel-price"><%= new Intl.NumberFormat('en',{style:'currency',currency:hotelSettings.currency}).format(hotel.rate.total) %></p>
+            <p>Sandbox total for the stay · <%= hotelSettings.rooms %> room(s)<br><%= hotel.rate.room %><br><%= hotel.rate.meal %> · <%= hotel.rate.refundable?'Refundable rate':'Review cancellation conditions' %></p>
           <% }else{ %><p>No sandbox room offer returned for these dates and guests.</p><% } %>
           <p><strong><%= hotel.status %></strong><br>Dogs · <%= hotel.dogs %><br>Cats · <%= hotel.cats %></p>
           <% if(hotel.policy){ %><p><%= hotel.policy %></p><% } %>
