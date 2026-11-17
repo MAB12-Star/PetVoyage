@@ -94,7 +94,7 @@ async function search(form){
     .filter(offer=>!form.refundable||offer.terms?.refundable===true)
     .filter(offer=>!form.maxPrice||Number(offer.pricing.display.total)<=Number(form.maxPrice))
     .sort((a,b)=>a.pricing.display.total-b.pricing.display.total).slice(0,3)
-    .map(offer=>({amount:offer.pricing.display.total,currency:form.currency,fare:plain(offer.fare?.family),refundable:offer.terms?.refundable===true,
+    .map(offer=>({offerId:offer.offerId,amount:offer.pricing.display.total,currency:form.currency,fare:plain(offer.fare?.family),refundable:offer.terms?.refundable===true,
       terms:(offer.terms?.summary||[]).map(item=>plain(item.message)),bags:(offer.baggage?.included||[]).map(item=>plain(item.description)),
       petServices:(offer.servicesAttachable?.groups||[]).filter(group=>group.category==='pet').flatMap(group=>group.services||[])
        .map(service=>({name:plain(service.name),amount:service.pricing?.display?.amount,currency:service.pricing?.display?.currency,segment:service.segmentKey}))}));
@@ -115,7 +115,15 @@ async function show(req,res,next){
  let result=null,error='';
  res.set('Cache-Control','private, no-store');res.set('X-Robots-Tag','noindex, nofollow');
  if(req.query.nuiteeSearch==='1'){
-  try{result=await search(form);}catch(err){error=err.message;}
+  try{result=await search(form);
+for(const journey of result.journeys)for(const offer of journey.offers){
+ offer.selectionId=offer.offerId?require('./adminTravelCheckout').keep(req,{
+ kind:'flight',environment:form.environment,offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
+ lines:[form.depart+(form.returnDate?' to '+form.returnDate:''),offer.fare||'Passenger fare',form.adults+' adult(s), '+(form.children?form.children.split(',').length:0)+' child(ren), '+form.infants+' infant(s)',...journey.segments.map(segment=>segment.from+' → '+segment.to+' · '+segment.operator),...offer.bags,...offer.terms],
+ petLines:[form.pet+' · '+(form.breed||'Breed not supplied')+' · '+(form.weight||'?')+' kg including carrier · '+(form.dimensions||'Carrier dimensions not supplied'),...journey.segments.map(segment=>segment.operator+': cabin '+segment.policy.cabin+'; hold/cargo '+segment.policy.hold),'Per-leg pet space and service availability have not been confirmed.']
+ }):'';
+}
+}catch(err){error=err.message;}
  }
  try{res.render('regulations/adminFlightSearch',{title:'Flight search preview | PetVoyage',robots:'noindex, nofollow',form,result,error});}
  catch(err){next(err);}

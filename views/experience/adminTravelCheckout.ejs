@@ -1,0 +1,32 @@
+<% layout('layouts/boilerplate') %>
+<style>
+.pv-checkout{max-width:1100px;margin:40px auto;padding:0 20px;color:#17333f}.pv-checkout h1{font-size:clamp(30px,5vw,48px);font-weight:800}.pv-checkout-grid{display:grid;grid-template-columns:2fr 1fr;gap:24px}.pv-checkout-card{background:white;border:1px solid #bddbd9;border-radius:18px;padding:24px;margin:16px 0}.pv-checkout-photo{width:100%;max-height:300px;object-fit:cover;border-radius:12px}.pv-checkout a{color:#266773}.pv-checkout-alert{background:#e0f1ef;padding:18px;border-radius:12px}.pv-checkout button{border-radius:10px;padding:14px;font-weight:700}.pv-checkout-price{font-size:32px;font-weight:800}@media(max-width:700px){.pv-checkout-grid{grid-template-columns:1fr}.pv-checkout{margin-top:24px}.pv-checkout-card{padding:18px}}
+</style>
+<main class="pv-checkout">
+<a href="<%= selection.kind==='hotel'?'/hotels':'/flights/searchFlights' %>">← Back to search</a>
+<p>ADMIN ONLY · <%= selection.environment==='sandbox'?'TEST INVENTORY':'PRODUCTION INVENTORY' %></p>
+<h1>Review your <%= selection.kind==='hotel'?'stay':'flight' %></h1>
+<p>1. Select · 2. Review · 3. Traveler details · 4. Payment · 5. Confirmation</p>
+<div class="pv-checkout-grid"><section>
+<div class="pv-checkout-card">
+<% if(selection.image){ %><img class="pv-checkout-photo" src="<%= selection.image %>" alt="<%= selection.name %>"><% } %>
+<h2><%= selection.name %></h2>
+<% for(const line of selection.lines){ %><p><%= line %></p><% } %>
+<h3>Pets traveling with you</h3>
+<% for(const line of selection.petLines){ %><p><%= line %></p><% } %>
+<p><strong>Pet charges are not included unless explicitly quoted. Pet acceptance and space still need confirmation.</strong></p>
+</div>
+<div class="pv-checkout-card"><h2>Checkout connection</h2>
+<p>This selection is saved for review for 12 minutes. <%= selection.kind==='hotel'?'The room still needs a final availability and cancellation check through Nuitée before payment.':'The passenger fare is rechecked with Nuitée when this review opens.' %></p>
+<p>Traveler details, secure payment and the final booking connection are still being connected. Purchasing is unavailable here.</p>
+<button disabled aria-disabled="true">Payment not enabled yet</button>
+<p>No reservation or charge has been made.</p>
+</div></section>
+<aside><div class="pv-checkout-card"><h2>Price review</h2>
+<p class="pv-checkout-price"><%= new Intl.NumberFormat('en',{style:'currency',currency:selection.currency}).format(verification?.amount??selection.amount) %></p>
+<p><%= selection.kind==='hotel'?'Room total for the stay':'Passenger fare total' %></p>
+<% if(verification){ %><p><%= verification.changed?'The fare has changed since search. Review the updated price above.':'Fare rechecked with Nuitée.' %></p><% }else{ %><p>Search price. Final total has not been confirmed.</p><% } %>
+<p>Pet fees · Not confirmed</p>
+<% if(error){ %><p role="alert"><%= error %></p><% } %>
+<p class="pv-checkout-alert">Only admin accounts can open this page. <%= selection.environment==='sandbox'?'These are test offers.':'These are live search offers. Live payment remains disabled.' %></p>
+</div></aside></div></main>

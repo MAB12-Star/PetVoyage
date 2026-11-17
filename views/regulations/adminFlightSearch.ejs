@@ -62,6 +62,7 @@
 <h3><%= offer.fare||'Passenger fare' %> · <%= new Intl.NumberFormat('en',{style:'currency',currency:form.currency}).format(offer.amount) %></h3>
 <p><%= offer.refundable?'Refundable fare':'Review refund conditions' %></p>
 <% for(const term of offer.terms){ %><p><%= term %></p><% } %>
+<% if(offer.selectionId){ %><p><a class="btn btn-primary" href="/admin/travel-checkout/<%= offer.selectionId %>">Select fare →</a></p><% } %>
 <p>Included baggage · <%= offer.bags.join(', ')||'No baggage details returned' %></p>
 <% if(offer.petServices.length){ %><h4>Pet services returned by API</h4><% for(const petService of offer.petServices){ %><p><%= petService.name %><%= Number.isFinite(petService.amount)?' · '+petService.amount+' '+petService.currency:'' %> · Leg <%= petService.segment||'not specified' %></p><% } %><% }else{ %><p><strong>Pet reservation needs confirmation</strong><br>The search response has no pet service to select. Review each operating airline below; checkout service availability is still unverified.</p><% } %>
 </div><% } %>

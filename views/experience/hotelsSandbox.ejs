@@ -40,7 +40,8 @@
     <label>Rooms<select name="rooms"><% for(let n=1;n<=3;n++){ %><option <%= hotelSettings.rooms===n?'selected':'' %>><%= n %></option><% } %></select></label>
     <label>Adults per room<select name="adults"><% for(let n=1;n<=6;n++){ %><option <%= hotelSettings.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
     <label>Child ages per room<input name="children" value="<%= hotelSettings.children %>" placeholder="Optional · e.g. 5, 12" maxlength="35"></label>
-    <label>Guest nationality<input name="nationality" value="<%= hotelSettings.nationality %>" placeholder="Country code · e.g. MX, CA" pattern="[A-Za-z]{2}" maxlength="2" required></label>
+    <label>Guest nationality <span style="font-weight:400">(optional for browsing)</span><select id="guest-nationality" name="nationality" aria-describedby="nationality-help"><option value="">Browse without prices</option><% for(const country of guestCountries){ %><option value="<%= country.code %>" <%= hotelSettings.nationality===country.code?'selected':'' %>><%= country.name %></option><% } %></select></label>
+<p id="nationality-help" class="small">Choose this when you want room prices. Some hotel rates depend on guest nationality.</p>
     <label>Currency<select name="currency"><% for(const currency of ['USD','CAD','EUR','GBP','MXN']){ %><option <%= currency===hotelSettings.currency?'selected':'' %>><%= currency %></option><% } %></select></label>
     <label>Maximum stay total<input type="number" name="maxTotal" min="1" max="1000000" step="0.01" placeholder="Any budget" value="<%= hotelSettings.maxTotal %>"></label>
     <label>Guest rating<select name="rating"><option value="">Any rating</option><% for(const r of ['7','8','9']){ %><option value="<%= r %>" <%= hotelSettings.rating===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
@@ -63,7 +64,8 @@
 <div class="pv-hotel-results-panel">
   <% if(error){ %><p class="pv-note" role="alert"><%= error %></p><% } %>
   <% if(hotels){ %>
-    <h2>Stays in <%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from up to 12 hotels checked. Rates cover <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
+    <h2>Stays in <%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from up to 12 hotels checked. Stay dates · <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
+    <% if(!hotelSettings.nationality){ %><p class="pv-note">Browse photos, amenities and pet policies now. Choose guest nationality in the filters and apply to see room prices. Budget, refundability, breakfast-rate filters and price sorting take effect with a priced search.</p><% } %>
     <% if(!hotels.length){ %><p>Try fewer filters or different dates.</p><% } %>
     <div class="pv-hotel-results"><% for(const hotel of hotels){ %>
       <article class="pv-hotel-card">
@@ -74,8 +76,11 @@
           <% if(hotel.rate){ %>
             <p class="pv-hotel-price"><%= new Intl.NumberFormat('en',{style:'currency',currency:hotelSettings.currency}).format(hotel.rate.total) %></p>
             <p>Total for the stay · <%= hotelSettings.rooms %> room(s)<br><%= hotel.rate.room %><br><%= hotel.rate.meal %> · <%= hotel.rate.refundable?'Refundable rate':'Review cancellation conditions' %></p>
-          <% }else{ %><p>No live room offer returned for these dates and guests.</p><% } %>
-          <p><strong><%= hotel.status %></strong><br>Dogs · <%= hotel.dogs %><br>Cats · <%= hotel.cats %></p>
+          <% }else if(!hotelSettings.nationality){ %><p><a href="#guest-nationality">See room prices →</a></p><% }else{ %><p>No live room offer returned for these dates and guests.</p><% } %>
+          <% if(hotel.roomOptions?.length){ %><details><summary>Choose a room · <%= hotel.roomOptions.length %> offers</summary>
+<% for(const room of hotel.roomOptions){ %><div style="border-top:1px solid #bddbd9;padding:14px 0"><strong><%= room.room %></strong><p><%= room.meal %> · <%= new Intl.NumberFormat('en',{style:'currency',currency:hotelSettings.currency}).format(room.total) %> total</p>
+<% if(room.selectionId){ %><a class="btn btn-primary" href="/admin/travel-checkout/<%= room.selectionId %>">Select room →</a><% } %></div><% } %></details><% } %>
+<p><strong><%= hotel.status %></strong><br>Dogs · <%= hotel.dogs %><br>Cats · <%= hotel.cats %></p>
           <% if(hotel.policy){ %><p><%= hotel.policy %></p><% } %>
           <% if(hotel.source){ %><a href="<%= hotel.source %>" target="_blank" rel="noopener">Read the hotel’s pet policy</a><% } %>
           <details><summary>Photos and amenities</summary>

@@ -1,3 +1,4 @@
+const guestCountries = require('../data/nuitee-guest-countries.json');
 const { readFile } = require('node:fs/promises');
 const { homedir } = require('node:os');
 const { join } = require('node:path');
@@ -126,13 +127,13 @@ function settingsFrom(query) {
   };
 }
 
-function validate(settings) {
+function validate(settings, requireNationality = true) {
   const dateValid = value => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
   if (!dateValid(settings.checkin) || !dateValid(settings.checkout) ||
       settings.checkout <= settings.checkin || settings.checkin < new Date().toISOString().slice(0,10)) {
     throw Error('Choose valid future check-in and check-out dates.');
   }
-  if (!/^[A-Z]{2}$/.test(settings.nationality)) throw Error('Enter the guest nationality as a two-letter country code.');
+  if ((requireNationality || settings.nationality) && !guestCountries.some(country => country.code === settings.nationality)) throw Error('Choose a guest nationality to request bookable room prices.');
   const ages = settings.children.trim() ? settings.children.split(',').map(value => value.trim()) : [];
   if (ages.length > 4 || ages.some(value => !/^\d{1,2}$/.test(value) || Number(value) > 17)) {
     throw Error('Enter up to four child ages from 0 to 17, separated by commas.');
@@ -169,7 +170,7 @@ async function ratesFor(hotels, settings) {
     if(settings.refundable&&!refundable || settings.breakfast&&!breakfast)return [];
     const total=totals.reduce((sum,value)=>sum+value,0);
     if(settings.maxTotal&&total>settings.maxTotal)return [];
-    return [{total,refundable,breakfast,room:rates.map(rate=>rate.name).join(' + '),meal:rates.map(rate=>rate.boardName).join(' + ')}];
+    return [{offerId:room.offerId,total,refundable,breakfast,room:rates.map(rate=>rate.name).join(' + '),meal:rates.map(rate=>rate.boardName).join(' + ')}];
   }).sort((a,b)=>a.total-b.total)]));
 }
 
@@ -182,7 +183,7 @@ async function show(req, res) {
   res.set('X-Robots-Tag','noindex, nofollow');
   if(req.query.search==='1') {
     try {
-      validate(settings);
+      validate(settings, false);
       all=await search(city);
       hotels=all.filter(hotel=>(!onlyPets||hotel.allowed) &&
         (!settings.rating || hotel.rating>=Number(settings.rating)) &&
@@ -190,9 +191,16 @@ async function show(req, res) {
         (!settings.type || hotel.type===settings.type) &&
         (!settings.name || hotel.name.toLowerCase().includes(settings.name.toLowerCase())) &&
         settings.amenities.every(amenity=>hotel.amenities.includes(amenity)));
-      const rates=await ratesFor(hotels,settings);
-      hotels=hotels.map(hotel=>({...hotel,rate:rates.get(hotel.id)?.[0]}));
-      if(settings.refundable||settings.breakfast||settings.maxTotal)hotels=hotels.filter(hotel=>hotel.rate);
+      const rates=settings.nationality ? await ratesFor(hotels,settings) : new Map();
+      hotels=hotels.map(hotel=>{
+ const roomOptions=(rates.get(hotel.id)||[]).slice(0,10).map(rate=>({...rate,selectionId:rate.offerId?require('./adminTravelCheckout').keep(req,{
+ kind:'hotel',environment:'production',offerId:rate.offerId,amount:rate.total,currency:settings.currency,name:hotel.name,image:hotel.image,
+ lines:[settings.checkin+' to '+settings.checkout,settings.rooms+' room(s), '+settings.adults+' adult(s) per room',rate.room,rate.meal,rate.refundable?'Refundable rate; confirm cancellation deadline before payment':'Review cancellation conditions before payment'],
+ petLines:[hotel.status,'Dogs: '+hotel.dogs,'Cats: '+hotel.cats,hotel.policy||'Detailed policy unavailable']
+ }):''}));
+ return {...hotel,rate:roomOptions[0],roomOptions};
+});
+      if(settings.nationality && (settings.refundable||settings.breakfast||settings.maxTotal))hotels=hotels.filter(hotel=>hotel.rate);
       hotels.sort((a,b)=>settings.sort==='price'?(a.rate?.total??Infinity)-(b.rate?.total??Infinity):
         settings.sort==='rating'?(b.rating||0)-(a.rating||0):a.name.localeCompare(b.name));
     } catch(err) {error=err.message;hotels=null;}
@@ -200,7 +208,7 @@ async function show(req, res) {
   const amenities=[...new Set([...settings.amenities,...all.flatMap(hotel=>hotel.amenities || [])])].sort();
   const types=[...new Set([settings.type,...all.map(hotel=>hotel.type)].filter(Boolean))].sort();
   res.render('experience/hotelsSandbox',{ title:'Hotels production preview | PetVoyage', robots:'noindex, nofollow',
-    destinations,city,onlyPets,hotels,error,hotelSettings:settings,amenities,types });
+    destinations,city,onlyPets,hotels,error,hotelSettings:settings,amenities,types,guestCountries });
 }
 
 module.exports={show,search,settingsFrom,validate,ratesFor};
