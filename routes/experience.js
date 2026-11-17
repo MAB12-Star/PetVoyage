@@ -22,20 +22,9 @@ function allowedPlannerRequest(req) {
 router.get('/plan/hotels', (req, res) => {
   const destination = typeof req.query.destination === 'string' ? req.query.destination.trim() : '';
   if (!destination || destination.length > 160) return res.status(400).send('Enter a city or country to search for hotels.');
-  const petFriendly = req.query.pets === 'allowed';
-  const place = destination.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const petHotelPage = petFriendly && (
-    /^(puerto vallarta)(?:,\s*(?:jalisco,\s*)?mexico)?$/.test(place)
-      ? '/Puerto-Vallarta-Hotels-Pet-Friendly-Hotel.0-0-d180016-tPetfriendlyHotel.Travel-Guide-Filter-Hotels'
-      : /^(vancouver)(?:,\s*(?:british columbia,\s*)?canada)?$/.test(place)
-        ? '/Vancouver-Hotels-Pet-Friendly-Hotel.0-0-d178315-tPetfriendlyHotel.Travel-Guide-Filter-Hotels'
-        : ''
-  );
-  const search = new URL(petHotelPage || '/Hotel-Search', 'https://www.expedia.com');
-  if (!petHotelPage) {
-    search.searchParams.set('destination', destination);
-    if (petFriendly) search.searchParams.set('amenities', 'PET_FRIENDLY');
-  }
+  const search = new URL('https://www.expedia.com/Hotel-Search');
+  search.searchParams.set('destination', destination);
+  if (req.query.pets === 'allowed') search.searchParams.set('amenities', 'PETS');
 
   const affiliate = new URL('https://tp.media/r?campaign_id=594&marker=582248&p=8645&trs=361070');
   affiliate.searchParams.set('sub_id', 'scout_hotels');
