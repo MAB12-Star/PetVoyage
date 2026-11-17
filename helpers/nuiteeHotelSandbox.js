@@ -28,14 +28,26 @@ function policyFor(item, details) {
     : [];
   const policy = [...new Set([details.pets_allowed, ...descriptions].filter(value => typeof value === 'string' && value.trim()))].join(' · ');
   const prohibited = descriptions.some(value => /^(no pets|pets not allowed)\.?$/i.test(value));
-  const allowed = details.petsAllowed === true && !prohibited;
+  const facilities = [...new Set([...(details.hotelFacilities || []), ...(details.facilities || []).map(value => value.name)].filter(value => typeof value === 'string'))];
+  const amenityPets = facilities.some(value => /^pets allowed$/i.test(value));
+  const conflict = prohibited && (details.petsAllowed === true || amenityPets) || details.petsAllowed === false && amenityPets;
+  const allowed = !prohibited && (details.petsAllowed === true || amenityPets);
   const base = {
+    id: item.id,
     name: details.name || item.name || 'Unnamed property',
+    image: /^https:\/\//.test(details.main_photo || item.main_photo || '') ? (details.main_photo || item.main_photo) : '',
+    images: (details.hotelImages || []).filter(image => /^https:\/\//.test(image.url || '')).slice(0, 6),
+    amenities: facilities,
+    stars: Number(details.starRating) || null,
+    rating: Number(details.rating || item.rating) || null,
+    address: details.address || item.address || '',
+    type: details.hotelType || '',
+    conflict,
     allowed,
     policy,
     dogs: prohibited && !allowed ? 'Pets prohibited in provider policy' : 'Confirm with the hotel',
     cats: prohibited && !allowed ? 'Pets prohibited in provider policy' : 'Confirm with the hotel',
-    status: allowed ? 'Pets allowed or accepted on request' : prohibited ? 'Pets not allowed' : 'Pet policy unverified'
+    status: conflict ? 'Pet information conflicts; confirm with hotel' : allowed ? 'Pets allowed or accepted on request' : prohibited ? 'Pets not allowed' : 'Pet policy unverified'
   };
   if (/^best western plus belize biltmore plaza$/i.test(item.name)) {
     return { ...base, allowed: true, status: allowed ? 'Pets allowed' : 'Hotel policy differs from Nuitée',
@@ -87,26 +99,107 @@ async function search(city) {
   return result;
 }
 
+
+function settingsFrom(query) {
+  const number = (value, min, max, fallback) => {
+    const parsed = Number(value);
+    return Number.isInteger(parsed) && parsed >= min && parsed <= max ? parsed : fallback;
+  };
+  return {
+    checkin: typeof query.checkin === 'string' ? query.checkin : '',
+    checkout: typeof query.checkout === 'string' ? query.checkout : '',
+    nationality: typeof query.nationality === 'string' ? query.nationality.toUpperCase() : '',
+    adults: number(query.adults, 1, 6, 2),
+    rooms: number(query.rooms, 1, 3, 1),
+    children: typeof query.children === 'string' ? query.children.slice(0, 35) : '',
+    currency: ['USD','CAD','EUR','GBP','MXN'].includes(query.currency) ? query.currency : 'USD',
+    rating: ['7','8','9'].includes(query.rating) ? query.rating : '',
+    stars: ['3','4','5'].includes(query.stars) ? query.stars : '',
+    refundable: query.refundable === '1',
+    breakfast: query.breakfast === '1',
+    amenities: (Array.isArray(query.amenity) ? query.amenity : query.amenity ? [query.amenity] : [])
+      .filter(value => typeof value === 'string').slice(0, 100),
+    name: typeof query.name === 'string' ? query.name.slice(0, 100) : '',
+    type: typeof query.type === 'string' ? query.type : '',
+    maxTotal: Number(query.maxTotal) > 0 && Number(query.maxTotal) <= 1000000 ? Number(query.maxTotal) : '',
+    sort: ['price','rating','name'].includes(query.sort) ? query.sort : 'name'
+  };
+}
+
+function validate(settings) {
+  const dateValid = value => /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
+  if (!dateValid(settings.checkin) || !dateValid(settings.checkout) ||
+      settings.checkout <= settings.checkin || settings.checkin < new Date().toISOString().slice(0,10)) {
+    throw Error('Choose valid future check-in and check-out dates.');
+  }
+  if (!/^[A-Z]{2}$/.test(settings.nationality)) throw Error('Enter the guest nationality as a two-letter country code.');
+  const ages = settings.children.trim() ? settings.children.split(',').map(value => value.trim()) : [];
+  if (ages.length > 4 || ages.some(value => !/^\d{1,2}$/.test(value) || Number(value) > 17)) {
+    throw Error('Enter up to four child ages from 0 to 17, separated by commas.');
+  }
+  return ages.map(Number);
+}
+
+async function ratesFor(hotels, settings) {
+  const children = validate(settings);
+  if (!hotels.length) return new Map();
+  const key = (await readFile(join(homedir(), '.petvoyage-nuitee-sandbox'), 'utf8')).trim();
+  if (!/^sand(?:box)?[_-]/i.test(key)) throw Error('Sandbox credentials unavailable.');
+  const response = await fetch('https://api.liteapi.travel/v3.0/hotels/rates', {
+    method:'POST', redirect:'error', signal:AbortSignal.timeout(18000),
+    headers:{'X-API-Key':key,Accept:'application/json','Content-Type':'application/json'},
+    body:JSON.stringify({
+      hotelIds:hotels.map(hotel=>hotel.id), checkin:settings.checkin, checkout:settings.checkout,
+      currency:settings.currency, guestNationality:settings.nationality,
+      occupancies:Array.from({length:settings.rooms},()=>({adults:settings.adults, ...(children.length?{children}: {})})),
+      roomMapping:true,maxRatesPerHotel:10
+    })
+  });
+  if (!response.ok) throw Error('Sandbox room rates could not be retrieved. Try again shortly.');
+  const payload = await response.json();
+  if (!Array.isArray(payload.data)) throw Error('Sandbox returned no room rates. Try different dates.');
+  return new Map(payload.data.map(hotel=>[hotel.hotelId,(hotel.roomTypes||[]).flatMap(room=>{
+    const rates=room.rates || [];
+    if (rates.length !== settings.rooms) return [];
+    const totals=rates.map(rate=>rate.retailRate?.total?.find(total=>total.currency===settings.currency)?.amount);
+    if(totals.some(total=>!Number.isFinite(total))) return [];
+    const refundable=rates.every(rate=>rate.cancellationPolicies?.refundableTag==='RFN');
+    const breakfast=rates.every(rate=>/breakfast|all inclusive|full board|half board/i.test(rate.boardName||''));
+    if(settings.refundable&&!refundable || settings.breakfast&&!breakfast)return [];
+    const total=totals.reduce((sum,value)=>sum+value,0);
+    if(settings.maxTotal&&total>settings.maxTotal)return [];
+    return [{total,refundable,breakfast,room:rates.map(rate=>rate.name).join(' + '),meal:rates.map(rate=>rate.boardName).join(' + ')}];
+  }).sort((a,b)=>a.total-b.total)]));
+}
+
 async function show(req, res) {
   const city = destinations.has(req.query.city) ? req.query.city : 'pv';
   const onlyPets = req.query.pets !== 'all';
-  let hotels = null;
-  let error = '';
-  res.set('Cache-Control', 'private, no-store');
-  res.set('X-Robots-Tag', 'noindex, nofollow');
-  if (req.query.search === '1') {
+  const settings=settingsFrom(req.query);
+  let hotels = null, all=[], error='';
+  res.set('Cache-Control','private, no-store');
+  res.set('X-Robots-Tag','noindex, nofollow');
+  if(req.query.search==='1') {
     try {
-      const all = await search(city);
-      hotels = onlyPets ? all.filter(hotel => hotel.allowed) : all;
-    } catch (err) {
-      console.error('Nuitée sandbox search:', err.message);
-      error = 'Sandbox results are temporarily unavailable. Please try again shortly.';
-    }
+      validate(settings);
+      all=await search(city);
+      hotels=all.filter(hotel=>(!onlyPets||hotel.allowed) &&
+        (!settings.rating || hotel.rating>=Number(settings.rating)) &&
+        (!settings.stars || hotel.stars>=Number(settings.stars)) &&
+        (!settings.type || hotel.type===settings.type) &&
+        (!settings.name || hotel.name.toLowerCase().includes(settings.name.toLowerCase())) &&
+        settings.amenities.every(amenity=>hotel.amenities.includes(amenity)));
+      const rates=await ratesFor(hotels,settings);
+      hotels=hotels.map(hotel=>({...hotel,rate:rates.get(hotel.id)?.[0]}));
+      if(settings.refundable||settings.breakfast||settings.maxTotal)hotels=hotels.filter(hotel=>hotel.rate);
+      hotels.sort((a,b)=>settings.sort==='price'?(a.rate?.total??Infinity)-(b.rate?.total??Infinity):
+        settings.sort==='rating'?(b.rating||0)-(a.rating||0):a.name.localeCompare(b.name));
+    } catch(err) {error=err.message;hotels=null;}
   }
-  res.render('experience/hotelsSandbox', {
-    title: 'Hotels sandbox | PetVoyage', robots: 'noindex, nofollow',
-    destinations, city, onlyPets, hotels, error
-  });
+  const amenities=[...new Set([...settings.amenities,...all.flatMap(hotel=>hotel.amenities || [])])].sort();
+  const types=[...new Set([settings.type,...all.map(hotel=>hotel.type)].filter(Boolean))].sort();
+  res.render('experience/hotelsSandbox',{ title:'Hotels sandbox | PetVoyage', robots:'noindex, nofollow',
+    destinations,city,onlyPets,hotels,error,settings,amenities,types });
 }
 
-module.exports = { show, search };
+module.exports={show,search,settingsFrom,validate,ratesFor};

@@ -1,43 +1,62 @@
 <% layout('layouts/boilerplate') %>
-<div class="pv-wrap">
-  <section class="pv-section" aria-labelledby="hotels-title">
-    <h1 id="hotels-title">Hotels</h1>
-    <p class="pv-lead">Search Nuitée’s sandbox for pet policies in Puerto Vallarta and Belize City.</p>
-    <form class="pv-note row g-3 align-items-end" action="/hotels" method="get">
-      <input type="hidden" name="search" value="1">
-      <div class="col-12 col-md-5">
-        <label class="form-label" for="hotel-city">Destination</label>
-        <select class="form-select" name="city" id="hotel-city">
-          <% for (const [value, destination] of destinations) { %>
-            <option value="<%= value %>" <%= city === value ? 'selected' : '' %>><%= destination.label %></option>
-          <% } %>
-        </select>
-      </div>
-      <div class="col-12 col-md-4">
-        <label class="form-label" for="hotels-pets">Pet filter</label>
-        <select class="form-select" name="pets" id="hotels-pets">
-          <option value="allowed" <%= onlyPets ? 'selected' : '' %>>Pets allowed</option>
-          <option value="all" <%= !onlyPets ? 'selected' : '' %>>All hotels</option>
-        </select>
-      </div>
-      <div class="col-12 col-md-3"><button type="submit" class="pv-button">Search hotels</button></div>
-    </form>
-    <% if (error) { %><p role="alert"><%= error %></p><% } %>
-    <% if (hotels) { %>
-      <h2 class="mt-4"><%= destinations.get(city).label %></h2>
-      <p>Sandbox sample of up to 12 properties. Room availability is not checked.</p>
-      <% if (!hotels.length) { %><p>No matching properties in this sample. Try All hotels to review unverified policies.</p><% } %>
-      <div class="pv-resource-grid">
-        <% for (const hotel of hotels) { %>
-          <article class="pv-note">
-            <h3><%= hotel.name %></h3>
-            <p><strong><%= hotel.status %></strong></p>
-            <p><strong>Dogs</strong> · <%= hotel.dogs %><br><strong>Cats</strong> · <%= hotel.cats %></p>
-            <% if (hotel.policy) { %><p><%= hotel.policy %></p><% } %>
-            <% if (hotel.source) { %><a href="<%= hotel.source %>" target="_blank" rel="noopener">Read the hotel’s published policy</a><% } %>
-          </article>
-        <% } %>
-      </div>
-    <% } %>
-  </section>
-</div>
+<style>
+.pv-hotel-form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.pv-hotel-form label{display:grid;gap:6px;font-weight:650}.pv-hotel-form input,.pv-hotel-form select{width:100%;min-width:0;font:inherit;padding:10px;border:1px solid #8cb4b2;border-radius:8px;background:white;color:#103747}.pv-hotel-wide{grid-column:1/-1}.pv-hotel-checks{display:flex;gap:16px;flex-wrap:wrap}.pv-hotel-checks label{display:flex;align-items:center;font-weight:500}.pv-hotel-checks input{width:auto}.pv-hotel-results{display:grid;gap:20px}.pv-hotel-card{display:grid;grid-template-columns:minmax(220px,32%) 1fr;gap:22px;background:white;border:1px solid #bddad7;border-radius:18px;overflow:hidden}.pv-hotel-photo{width:100%;height:100%;min-height:260px;object-fit:cover}.pv-hotel-copy{padding:22px}.pv-hotel-gallery{display:flex;overflow:auto;gap:10px;margin:12px 0}.pv-hotel-gallery img{width:180px;height:125px;object-fit:cover;border-radius:8px}.pv-hotel-price{font-size:24px;font-weight:750;color:#17696a}.pv-hotel-tags{display:flex;gap:6px;flex-wrap:wrap}.pv-hotel-tags span{font-size:14px;background:#e2f3ef;border-radius:6px;padding:3px 8px}@media(max-width:720px){.pv-hotel-form{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-hotel-card{grid-template-columns:1fr}.pv-hotel-photo{height:230px;min-height:0}.pv-hotel-copy{padding:16px}}@media(max-width:420px){.pv-hotel-form{grid-template-columns:1fr}}
+</style>
+<div class="pv-wrap"><section class="pv-section" aria-labelledby="hotels-title">
+  <p class="pv-eyebrow">PetVoyage Hotels · Sandbox preview</p>
+  <h1 id="hotels-title">Find a stay for the whole crew.</h1>
+  <p>Choose your dates and preferences, then compare hotels and their pet policies.</p>
+  <form class="pv-note pv-hotel-form" action="/hotels" method="get">
+    <input type="hidden" name="search" value="1">
+    <label>Destination<select name="city"><% for(const [value,destination] of destinations){ %><option value="<%= value %>" <%= city===value?'selected':'' %>><%= destination.label %></option><% } %></select></label>
+    <label>Check-in<input type="date" name="checkin" value="<%= settings.checkin %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
+    <label>Check-out<input type="date" name="checkout" value="<%= settings.checkout %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
+    <label>Pet filter<select name="pets"><option value="allowed" <%= onlyPets?'selected':'' %>>Pets allowed</option><option value="all" <%= !onlyPets?'selected':'' %>>All hotels</option></select></label>
+    <label>Rooms<select name="rooms"><% for(let n=1;n<=3;n++){ %><option <%= settings.rooms===n?'selected':'' %>><%= n %></option><% } %></select></label>
+    <label>Adults per room<select name="adults"><% for(let n=1;n<=6;n++){ %><option <%= settings.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
+    <label>Child ages per room<input name="children" value="<%= settings.children %>" placeholder="Optional · e.g. 5, 12" maxlength="35"></label>
+    <label>Guest nationality<input name="nationality" value="<%= settings.nationality %>" placeholder="Country code · e.g. MX, CA" pattern="[A-Za-z]{2}" maxlength="2" required></label>
+    <label>Currency<select name="currency"><% for(const currency of ['USD','CAD','EUR','GBP','MXN']){ %><option <%= currency===settings.currency?'selected':'' %>><%= currency %></option><% } %></select></label>
+    <label>Maximum stay total<input type="number" name="maxTotal" min="1" max="1000000" step="0.01" placeholder="Any budget" value="<%= settings.maxTotal %>"></label>
+    <label>Guest rating<select name="rating"><option value="">Any rating</option><% for(const r of ['7','8','9']){ %><option value="<%= r %>" <%= settings.rating===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
+    <label>Hotel stars<select name="stars"><option value="">Any stars</option><% for(const r of ['3','4','5']){ %><option value="<%= r %>" <%= settings.stars===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
+    <label>Property type<select name="type"><option value="">All property types</option><% for(const type of types){ %><option <%= settings.type===type?'selected':'' %>><%= type %></option><% } %></select></label>
+    <label>Hotel name<input name="name" value="<%= settings.name %>" maxlength="100" placeholder="Any hotel"></label>
+    <label>Sort by<select name="sort"><option value="name" <%= settings.sort==='name'?'selected':'' %>>Hotel name</option><option value="price" <%= settings.sort==='price'?'selected':'' %>>Lowest stay total</option><option value="rating" <%= settings.sort==='rating'?'selected':'' %>>Highest guest rating</option></select></label>
+    <div class="pv-hotel-checks pv-hotel-wide">
+      <label><input type="checkbox" name="refundable" value="1" <%= settings.refundable?'checked':'' %>> Refundable rates</label>
+      <label><input type="checkbox" name="breakfast" value="1" <%= settings.breakfast?'checked':'' %>> Breakfast included</label>
+    </div>
+    <details class="pv-hotel-wide" <%= settings.amenities.length?'open':'' %>><summary>Hotel amenities</summary>
+      <% if(!amenities.length){ %><p>Search to load all amenities available in this destination sample, including Wi-Fi, parking, pools, dining and accessibility.</p><% } %>
+      <div class="pv-hotel-checks"><% for(const amenity of amenities){ %><label><input type="checkbox" name="amenity" value="<%= amenity %>" <%= settings.amenities.includes(amenity)?'checked':'' %>><%= amenity %></label><% } %></div>
+    </details>
+    <div class="pv-hotel-wide"><button type="submit" class="pv-button">Search hotels</button></div>
+    <p class="pv-hotel-wide small">The guest counts above apply to each room. Sandbox prices are for testing. Pet charges and property fees may be payable separately.</p>
+  </form>
+  <% if(error){ %><p class="pv-note" role="alert"><%= error %></p><% } %>
+  <% if(hotels){ %>
+    <h2><%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from a sandbox sample of up to 12. Rates cover <%= settings.checkin %> to <%= settings.checkout %>.</p>
+    <% if(!hotels.length){ %><p>Try fewer filters or different dates.</p><% } %>
+    <div class="pv-hotel-results"><% for(const hotel of hotels){ %>
+      <article class="pv-hotel-card">
+        <% if(hotel.image){ %><img class="pv-hotel-photo" src="<%= hotel.image %>" alt="<%= hotel.name %>" loading="lazy" referrerpolicy="no-referrer"><% }else{ %><div class="pv-hotel-copy">Hotel photo unavailable</div><% } %>
+        <div class="pv-hotel-copy">
+          <h3><%= hotel.name %></h3><p><%= hotel.address %></p>
+          <p><% if(hotel.stars){ %><%= hotel.stars %> stars · <% } %><% if(hotel.rating){ %><%= hotel.rating %>/10 guest rating<% } %></p>
+          <% if(hotel.rate){ %>
+            <p class="pv-hotel-price"><%= new Intl.NumberFormat('en',{style:'currency',currency:settings.currency}).format(hotel.rate.total) %></p>
+            <p>Sandbox total for the stay · <%= settings.rooms %> room(s)<br><%= hotel.rate.room %><br><%= hotel.rate.meal %> · <%= hotel.rate.refundable?'Refundable rate':'Review cancellation conditions' %></p>
+          <% }else{ %><p>No sandbox room offer returned for these dates and guests.</p><% } %>
+          <p><strong><%= hotel.status %></strong><br>Dogs · <%= hotel.dogs %><br>Cats · <%= hotel.cats %></p>
+          <% if(hotel.policy){ %><p><%= hotel.policy %></p><% } %>
+          <% if(hotel.source){ %><a href="<%= hotel.source %>" target="_blank" rel="noopener">Read the hotel’s pet policy</a><% } %>
+          <details><summary>Photos and amenities</summary>
+            <div class="pv-hotel-gallery"><% for(const image of hotel.images){ %><img src="<%= image.url %>" alt="<%= hotel.name %> · <%= image.caption || 'Property photo' %>" loading="lazy" referrerpolicy="no-referrer"><% } %></div>
+            <div class="pv-hotel-tags"><% for(const amenity of hotel.amenities){ %><span><%= amenity %></span><% } %></div>
+          </details>
+        </div>
+      </article>
+    <% } %></div>
+  <% } %>
+</section></div>
