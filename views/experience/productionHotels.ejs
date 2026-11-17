@@ -33,7 +33,7 @@
 <form id="hotel-search" action="/hotels" method="get">
 <input type="hidden" name="search" value="1">
 <div class="pv-hotel-searchbar">
-    <label>Destination<select name="city"><% for(const [value,destination] of destinations){ %><option value="<%= value %>" <%= city===value?'selected':'' %>><%= destination.label %></option><% } %></select></label>
+    <label>Destination<input type="hidden" name="placeId" value="<%= placeId %>"><input name="destination" value="<%= destinationLabel %>" data-travel-lookup="places" data-value-field="placeId" placeholder="City, state, country or hotel" required></label>
     <label>Check-in<input type="date" name="checkin" value="<%= hotelSettings.checkin %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
     <label>Check-out<input type="date" name="checkout" value="<%= hotelSettings.checkout %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
 <button type="submit" class="pv-button">Search hotels</button>
@@ -69,7 +69,7 @@
 <div class="pv-hotel-results-panel">
   <% if(error){ %><p class="pv-note" role="alert"><%= error %></p><% } %>
   <% if(hotels){ %>
-    <h2>Stays in <%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from up to 12 hotels checked. Stay dates · <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
+    <p><%= scopeLabel %></p><h2>Stays in <%= destinationLabel %></h2><p><%= hotels.length %> matching properties from up to 24 hotels checked. Stay dates · <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
     <% if(!hotelSettings.nationality){ %><p class="pv-note">Browse photos, amenities and pet policies now. Choose guest nationality in the filters and apply to see room prices. Budget, refundability, breakfast-rate filters and price sorting take effect with a priced search.</p><% } %>
     <% if(!hotels.length){ %><p>Try fewer filters or different dates.</p><% } %>
     <div class="pv-hotel-results"><% for(const hotel of hotels){ %>
@@ -104,3 +104,5 @@
 </div>
 </form>
 </div>
+
+<script src="/js/travel-typeahead.js" defer></script>

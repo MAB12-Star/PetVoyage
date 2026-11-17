@@ -21,7 +21,7 @@ function fields(query){
   nonstop:query.nonstop==='1',refundable:query.refundable==='1',
   environment:query.environment==='production'?'production':'sandbox',
   placement:['any','cabin','hold'].includes(text('placement'))?text('placement'):'any',
-  airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
+  fromText:text('fromText',220),toText:text('toText',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
  };
 }
 function validate(form){
@@ -108,7 +108,7 @@ async function search(form){
    .filter(journey=>!form.airline||journey.segments.every(segment=>segment.code===form.airline))
    .filter(journey=>form.placement==='any'||journey[form.placement])
    .sort((a,b)=>a.offers[0].amount-b.offers[0].amount);
-  return {journeys:all.slice(0,30),total:all.length,airlines:codes};
+  return {journeys:all.slice(0,30),total:all.length,airlines:codes,airlineChoices:codes.map(code=>{const segment=journeys.flatMap(j=>j.segments||[]).find(s=>s.carrier?.operatingCode===code);return {value:code,label:(segment?.carrier?.operatingName||code)+' ('+code+')',detail:'Operating airline returned for this route'};})};
  }finally{activeSearches--;}
 }
 async function show(req,res,next){
@@ -116,7 +116,7 @@ async function show(req,res,next){
  let result=null,error='';
  res.set('Cache-Control','private, no-store');res.set('X-Robots-Tag','noindex, nofollow');
  if(req.query.nuiteeSearch==='1'){
-  try{result=await search(form);
+  try{result=await search(form);req.session.flightAirlineOptions={key:[form.from,form.to,form.depart,form.returnDate,form.environment].join('|'),choices:result.airlineChoices,at:Date.now()};
 for(const journey of result.journeys)for(const offer of journey.offers){
  offer.selectionId=offer.offerId?await require('./productionTravelCheckout').keep(req,{
  kind:'flight',environment:form.environment,flightForm:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo})=>({from,to,code,operator,key,depart,arrive,logo})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',

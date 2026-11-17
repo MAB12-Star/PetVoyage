@@ -1,0 +1,166 @@
+const mongoose = require('mongoose');
+const { randomUUID, createHash } = require('node:crypto');
+const User = require('../models/User');
+const Airline = require('../models/airline');
+const checkoutStore = require('./travelCheckoutStore');
+const defaults = require('./todoDefaults');
+const groups = () => mongoose.connection.collection('travel_trip_links');
+const dismissals = () => mongoose.connection.collection('travel_task_dismissals');
+const SECTIONS = ['To-Do', 'in-progress', 'completed'];
+const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const taskId = value => typeof value === 'string' ? value.match(/data-pv-booking-task="([a-f0-9]{24})"/)?.[1] : null;
+const sourceId = value => typeof value === 'string' ? value.match(/data-pv-checkout="([a-f0-9-]{36})"/)?.[1] : null;
+const https = value => typeof value === 'string' && /^https:\/\//.test(value) ? value : '';
+const date = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}/.test(value) ? value.slice(0, 10) : '';
+const lists = user => Object.fromEntries(SECTIONS.map(s => [s, [...((user.toDoList?.get ? user.toDoList.get(s) : user.toDoList?.[s]) || [])]]));
+function sameSite(req) { const origin = req.get('origin'); return req.get('sec-fetch-site') !== 'cross-site' && (!origin || origin === 'https://www.petvoyage.ai'); }
+async function choices(owner) {
+  const existing = await groups().find({ owner: String(owner) }).sort({ updatedAt: -1 }).limit(100).toArray();
+  const user = mongoose.isValidObjectId(owner) ? await User.findById(owner).select('researchPlans').lean() : null;
+  return { groups: existing.map(g => ({ id: g._id, title: (g.environment === 'sandbox' ? 'Test · ' : '') + g.title })), plans: (user?.researchPlans || []).filter(p => !p.deletedAt).map(p => ({ id: String(p._id), title: [p.origin, p.destinationCity || p.destination].filter(Boolean).join(' → ') || 'Saved Scout plan' })) };
+}
+async function link(item, selection, title) {
+  const owner = item.owner;
+  if (selection === 'none') { if (item.tripId) await groups().updateOne({ _id: item.tripId, owner }, { $pull: { checkoutIds: item.id }, $set: { updatedAt: new Date() } }); delete item.tripId; return; }
+  let group;
+  if (selection === 'new') {
+    const label = typeof title === 'string' ? title.trim().slice(0, 120) : '';
+    group = { _id: randomUUID(), owner, environment: item.environment, title: label || item.name, checkoutIds: [], createdAt: new Date(), updatedAt: new Date() };
+    await groups().insertOne(group);
+  } else if (typeof selection === 'string' && selection.startsWith('plan:')) {
+    const planId = selection.slice(5); if (!mongoose.isValidObjectId(planId) || !mongoose.isValidObjectId(owner)) throw Error('Choose a saved trip belonging to your account.');
+    const user = await User.findById(owner).select('researchPlans').lean(); const plan = user?.researchPlans?.find(p => String(p._id) === planId && !p.deletedAt);
+    if (!plan) throw Error('That saved trip was not found in your account.');
+    const id = 'plan-' + planId + '-' + item.environment;
+    await groups().updateOne({ _id: id, owner }, { $setOnInsert: { owner, environment: item.environment, title: [plan.origin, plan.destinationCity || plan.destination].filter(Boolean).join(' → ') || 'Saved Scout trip', planId, checkoutIds: [], createdAt: new Date() }, $set: { updatedAt: new Date() } }, { upsert: true });
+    group = await groups().findOne({ _id: id, owner });
+  } else if (typeof selection === 'string' && selection.startsWith('group:')) { group = await groups().findOne({ _id: selection.slice(6), owner }); }
+  if (!group) throw Error('Choose one of your trips, or create a new trip.');
+  if (group.environment && group.environment !== item.environment) throw Error('Keep test bookings in a separate trip from live bookings.');
+  if (item.tripId && item.tripId !== group._id) await groups().updateOne({ _id: item.tripId, owner }, { $pull: { checkoutIds: item.id }, $set: { updatedAt: new Date() } });
+  await groups().updateOne({ _id: group._id, owner }, { $addToSet: { checkoutIds: item.id }, $set: { updatedAt: new Date() } });
+  item.tripId = group._id;
+}
+function species(item) { const pet = String(item.flightForm?.pet || '').toLowerCase(); return pet.includes('dog') && pet.includes('cat') ? ['dog', 'cat'] : [pet || 'pet']; }
+function guideFor(code, record) {
+  if (String(code).toUpperCase() === 'Y4') return { name: 'Volaris', policy: 'https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet', manage: 'https://www.volaris.com/mytrips', contact: 'https://cms.volaris.com/en/travel-info/contact-us/', checked: '2026-11-17' };
+  return { name: record?.name || code || 'Operating airline', policy: https(record?.petPolicyURL), manage: '', contact: https(record?.airlineURL) || https(record?.petPolicyURL), checked: '' };
+}
+function descriptor(item, group, suffix, title, due, steps, links = []) {
+  const id = createHash('sha256').update(item.id + '|' + suffix).digest('hex').slice(0, 24);
+  if (item.environment === 'sandbox') steps = ['Test reminder only. Do not contact an airline or hotel about this fictional booking.', ...steps];
+  const html = '<span data-pv-booking-task="' + id + '" data-pv-checkout="' + escape(item.id) + '" data-pv-trip="' + escape(group._id) + '"><strong>' + escape((item.environment === 'sandbox' ? 'Test · ' : '') + group.title) + '</strong><br>' + escape(title) + (due ? '<br><small>Before / on ' + escape(due) + '</small>' : '') + '</span>' +
+    '<details class="pv-booking-task-guide"><summary>What to do</summary><ol>' + steps.map(step => '<li>' + escape(step) + '</li>').join('') + '</ol>' + links.filter(l => l.url && (l.url.startsWith('/') && !l.url.startsWith('//') || https(l.url))).map(l => '<a href="' + escape(l.url) + '"' + (l.url.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(l.label) + '</a>').join(' · ') + '</details>';
+  return { id, checkoutId: item.id, html };
+}
+function buildTasks(item, group, airlineRecords) {
+  const bookingLink = { url: '/travel-checkout/' + item.id, label: 'Open booking / airline code' };
+  if (/CANCELLED|FAILED|REJECTED/.test(item.receipt?.status || '')) return [descriptor(item, group, 'review-cancelled', 'Review this changed or cancelled booking', '', ['Check the current provider status and adjust your trip plans. Do not assume a refund or replacement booking has been completed.'], [bookingLink])];
+  const tasks = [];
+  if (item.kind === 'hotel') {
+    const start = date(item.hotelSettings?.checkin), end = date(item.hotelSettings?.checkout);
+    tasks.push(descriptor(item, group, 'hotel-pet', 'Confirm pets and any pet fee with ' + item.name, start, ['Tell the property the species, number and size of your pets and the room you are booking for ' + start + ' to ' + end + '.', 'Ask the property to confirm acceptance, restrictions and any additional pet charge in writing. A room booking or special-request remark alone does not confirm your pet.', 'Mark this done only after you receive the property’s confirmation.'], [bookingLink]));
+    tasks.push(descriptor(item, group, 'hotel-arrival', 'Plan arrival, check-in and transport to ' + item.name, start, ['Compare your flight arrival with the property’s check-in arrangements. Allow for the airport-to-property journey.', 'Check the property address and how you will travel there with your pets.'], [bookingLink]));
+    tasks.push(descriptor(item, group, 'hotel-checkout', 'Check out of ' + item.name, end, ['Confirm the property’s local check-out time and your onward transport or return-flight arrangements.'], [bookingLink]));
+  } else {
+    const legs = item.flightSegments || [];
+    for (let i = 0; i < legs.length; i++) {
+      const leg = legs[i], guide = guideFor(leg.code, airlineRecords.get(leg.code)), when = date(leg.depart), label = (leg.from || '?') + ' → ' + (leg.to || '?') + ' · ' + guide.name;
+      const links = [bookingLink, { url: guide.policy, label: 'Official pet policy' }, { url: guide.manage, label: 'Airline My Trips' }, { url: guide.contact, label: 'Official airline contact' }];
+      for (const pet of species(item)) {
+        tasks.push(descriptor(item, group, 'space|' + i + '|' + pet, 'Confirm ' + pet + ' acceptance and space · ' + label, when,
+          ['Before paying a passenger fare, ask the operating airline whether this ' + pet + ' can travel on this specific flight and whether space is available.', 'Confirm cabin, checked hold or separate cargo arrangements, breed restrictions, and the pet-plus-carrier weight and dimensions. Check connecting and return flights individually.', 'Keep the airline’s written reply with your trip documents.'], links));
+        const steps = guide.manage ? [
+          'Once your passenger ticket is issued, open Volaris My Trips. Use the Volaris airline reservation code and the passenger’s last name from the ticket, not the PetVoyage/provider booking ID.',
+          'Look for the pet service and review the offered cabin or checked option for this flight. If the service is unavailable online or your ticket is not recognized, use Volaris’s official reservation contact for your country.',
+          'Ask for this ' + pet + ' to be added to ' + label + ' on ' + when + '. Confirm the quoted fee and space for every relevant leg, then pay the airline directly if required.',
+          'Keep the separate pet-service confirmation. Mark this task complete only after the airline has confirmed the pet; paying for the passenger ticket does not complete it.'
+        ] : [
+          'Open your booking to obtain the operating airline’s reservation code once available. Ask the airline/provider for it if only a platform reference is shown.',
+          'Use the linked official airline policy/contact to check how to add this ' + pet + ' to the issued ticket. Online pet booking is not assumed for this airline.',
+          'Confirm this flight’s pet space, method of transport and exact fee directly with the airline. Keep written pet-service confirmation for each leg before marking the task complete.'
+        ];
+        tasks.push(descriptor(item, group, 'reserve|' + i + '|' + pet, 'Arrange separate ' + pet + ' reservation · ' + label, when, steps, links));
+      }
+    }
+    tasks.push(descriptor(item, group, 'flight-checkin', 'Prepare check-in, documents and carriers · ' + item.name, date(item.flightForm?.depart), ['Check the airline’s current check-in window, arrival instructions, pet forms and required travel documents.', 'Take the passenger and pet confirmations. For a return trip, recheck the requirements for that direction as well.'], [bookingLink]));
+  }
+  return tasks;
+}
+function nightGaps(items) {
+  const hotels = items.filter(i => i.kind === 'hotel' && !/CANCELLED|FAILED/.test(i.receipt?.status || ''));
+  const flight = items.find(i => i.kind === 'flight' && i.flightForm?.returnDate && !/CANCELLED|FAILED/.test(i.receipt?.status || ''));
+  if (!flight || !hotels.length) return [];
+  const arrival = (flight.flightSegments || []).find(l => l.to === flight.flightForm.to)?.arrive;
+  const start = date(arrival), end = date(flight.flightForm.returnDate); if (!start || !end || end <= start) return [];
+  const gaps = []; let current = start;
+  for (let n = 0; current < end && n < 370; n++) {
+    if (!hotels.some(h => date(h.hotelSettings?.checkin) <= current && date(h.hotelSettings?.checkout) > current)) gaps.push(current);
+    current = new Date(Date.parse(current + 'T12:00:00Z') + 86400000).toISOString().slice(0, 10);
+  }
+  return gaps;
+}
+async function workspace(owner) {
+  const records = await groups().find({ owner: String(owner) }).sort({ updatedAt: -1 }).limit(100).toArray();
+  const output = [];
+  for (const group of records) {
+    const items = (await Promise.all((group.checkoutIds || []).slice(0, 100).map(id => checkoutStore.get(id, owner)))).filter(item => item && item.tripId === group._id);
+    if (items.length) output.push({ id: group._id, title: group.title, environment: group.environment, planId: group.planId || '', items, nightGaps: nightGaps(items) });
+  }
+  return output;
+}
+async function updateLists(owner, transform) {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const user = await User.findById(owner).select('toDoList updatedAt').lean(); if (!user) throw Error('Your task workspace could not be found.');
+    const before = lists(user), next = await transform(before);
+    if (JSON.stringify(before) === JSON.stringify(next)) return before;
+    const write = await User.updateOne({ _id: user._id, updatedAt: user.updatedAt }, { $set: Object.fromEntries(SECTIONS.map(s => ['toDoList.' + s, next[s]])) });
+    if (write.matchedCount) return next;
+  }
+  const err = Error('Your task board changed. Refresh and try again; your existing tasks are safe.'); err.status = 409; throw err;
+}
+async function sync(owner) {
+  const trips = await workspace(owner);
+  if (!trips.length && !mongoose.isValidObjectId(owner)) return [];
+  const codes = [...new Set(trips.flatMap(g => g.items.flatMap(i => (i.flightSegments || []).map(l => l.code))).filter(Boolean))];
+  const airlines = new Map((await Airline.find({ airlineCode: { $in: codes } }).select('airlineCode name petPolicyURL airlineURL').lean()).map(a => [a.airlineCode, a]));
+  const desired = new Map(trips.flatMap(g => g.items.flatMap(i => buildTasks(i, { _id: g.id, title: g.title, environment: g.environment }, airlines))).map(t => [t.id, t]));
+  if (desired.size > 500) throw Error('This workspace has too many booking reminders. Link fewer active bookings before syncing.');
+  const dismissed = new Set((await dismissals().find({ owner: String(owner) }).project({ taskId: 1 }).toArray()).map(d => d.taskId));
+  await updateLists(owner, before => {
+    const next = Object.fromEntries(SECTIONS.map(s => [s, []])), seen = new Set();
+    if (desired.size && SECTIONS.every(section => before[section].length === 0)) next['To-Do'].push(...defaults['To-Do']);
+    for (const section of ['completed', 'in-progress', 'To-Do']) for (const text of before[section]) {
+      const id = taskId(text);
+      if (!id) { next[section].push(text); continue; }
+      if (seen.has(id) || dismissed.has(id)) continue; seen.add(id);
+      const wanted = desired.get(id);
+      next[section].push(wanted ? wanted.html : text.includes('data-pv-archived') ? text : '<small data-pv-archived="true">Previous trip details — review this older reminder.</small><br>' + text);
+    }
+    for (const task of desired.values()) if (!seen.has(task.id) && !dismissed.has(task.id)) next['To-Do'].push(task.html);
+    return next;
+  });
+  return trips;
+}
+async function mutateTask(owner, action, supplied, from, to) {
+  if (typeof supplied !== 'string' || !supplied || supplied.length > 18000) throw Error('Invalid task.');
+  if (action !== 'add' && !SECTIONS.includes(from) || action === 'move' && !SECTIONS.includes(to)) throw Error('Invalid task section.');
+  let canonical = supplied;
+  const result = await updateLists(owner, async before => {
+    const next = Object.fromEntries(SECTIONS.map(s => [s, [...before[s]]]));
+    if (action === 'add') { next['To-Do'].push(supplied); return next; }
+    const id = taskId(supplied), index = id ? next[from].findIndex(t => taskId(t) === id) : next[from].indexOf(supplied);
+    if (index < 0) { const err = Error('This task changed. Refresh the board before moving it.'); err.status = 409; throw err; }
+    canonical = next[from][index]; next[from].splice(index, 1);
+    if (action === 'move') { if (!next[to].includes(canonical)) next[to].push(canonical); }
+    else if (action === 'delete' && id) await dismissals().updateOne({ _id: String(owner) + ':' + id, owner: String(owner) }, { $set: { taskId: id, checkoutId: sourceId(canonical), at: new Date() } }, { upsert: true });
+    return next;
+  });
+  return { ...result, _canonicalTask: canonical };
+}
+async function restore(owner, tripId) {
+  const group = await groups().findOne({ _id: tripId, owner: String(owner) }); if (!group) throw Error('Trip not found.');
+  await dismissals().deleteMany({ owner: String(owner), checkoutId: { $in: group.checkoutIds || [] } });
+  return sync(owner);
+}
+module.exports = { choices, link, sync, workspace, mutateTask, restore, sameSite, taskId, buildTasks, nightGaps };

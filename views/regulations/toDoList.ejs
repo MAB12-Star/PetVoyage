@@ -4,6 +4,10 @@
   <h2 class="alert-heading text-primary-emphasis text-center"><strong>Manage Your Pet Travel Here</strong></h2>
   <hr>
 
+  <%- include('../partials/bookingTripDates',{bookingTrips:typeof bookingTrips!=='undefined'?bookingTrips:[],bookingWorkspaceToken:typeof bookingWorkspaceToken!=='undefined'?bookingWorkspaceToken:''}) %>
+  <% if(typeof workspaceWarning!=='undefined'&&workspaceWarning){ %><p class="alert alert-warning" role="status"><%= workspaceWarning %></p><% } %>
+  <% if(typeof bookingTrips!=='undefined'&&bookingTrips.length){ %><div class="pv-trip-filter mb-3"><label>Show booking tasks for <select id="pv-trip-filter" data-selected="<%= selectedBookingTrip||'' %>"><option value="">All trips</option><% for(const trip of bookingTrips){ %><option value="<%= trip.id %>"><%= trip.environment==='sandbox'?'Test · ':'' %><%= trip.title %></option><% } %></select></label><p class="small">Your general tasks remain visible. Completing a task records your own progress; it does not create an airline pet reservation.</p></div><% } %>
+  <p id="todo-feedback" role="status" aria-live="polite"></p>
   <% if (isAuthenticated) { %>
     <div class="alert alert-info mt-2" role="alert">
       <p class="mb-0">
@@ -29,7 +33,7 @@
     const todo = Array.isArray(toDoList?.["To-Do"]) ? toDoList["To-Do"] : [];
     const inprog = Array.isArray(toDoList?.["in-progress"]) ? toDoList["in-progress"] : [];
     const done = Array.isArray(toDoList?.["completed"]) ? toDoList["completed"] : [];
-    const total = todo.length + done.length;
+    const total = todo.length + inprog.length + done.length;
     const pct = total ? Math.round((done.length / total) * 100) : 0;
   %>
   <div class="progress mb-3">
@@ -76,7 +80,8 @@
       <% } %>
     </div>
 
-  </li>
+  <% if(isAuthenticated){ %><%- include('../partials/taskStatus',{task,section:'To-Do'}) %><% } %>
+</li>
 <% }) %>
 
         </ul>
@@ -112,7 +117,8 @@
             </div>
             <% } %>
           </div>
-        </li>
+        <% if(isAuthenticated){ %><%- include('../partials/taskStatus',{task,section:'in-progress'}) %><% } %>
+</li>
       <% }) %>
     </ul>
   </div>
@@ -148,7 +154,8 @@
             </div>
             <% } %>
           </div>
-        </li>
+        <% if(isAuthenticated){ %><%- include('../partials/taskStatus',{task,section:'completed'}) %><% } %>
+</li>
       <% }) %>
     </ul>
   </div>
@@ -250,9 +257,9 @@
           body: JSON.stringify({ task }),
         });
         if (res.ok) {
-          appendTask('To-Do', task);
+          window.petVoyageTodo.appendTask('To-Do', task);
           inp.value = '';
-          recalcProgress();
+          window.petVoyageTodo.recalcProgress();
         }
       } catch (err) { console.error('Error adding task:', err); }
     });
@@ -271,7 +278,8 @@
         e.preventDefault();
         const json = e.dataTransfer.getData('text/plain');
         if (!json) return;
-        const { task, section: fromSection } = JSON.parse(json);
+        let parsed;try{parsed=JSON.parse(json);}catch{return;}
+        const { task, section: fromSection } = parsed;
         const toSection = e.currentTarget.getAttribute('data-section');
         if (!task || !fromSection || !toSection || fromSection === toSection) return;
 
@@ -284,8 +292,9 @@
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({ task, fromSection, toSection }),
             });
-            if (!res.ok) console.error('Failed to update task on server.');
-          } catch (err) { console.error('Update failed:', err); }
+            if (!res.ok) { const body=await res.json();throw Error(body.error||'Task could not be saved.'); }
+            const body=await res.json();applyCanonical(task,body._canonicalTask||task,toSection);
+          } catch (err) { moveTaskDOM(task,toSection,fromSection);feedback(err.message||'Task could not be saved.'); }
         } else {
           alert('Please log in to save your progress.');
         }
@@ -314,8 +323,7 @@
       // Remove from DOM first for snappy UI
       const list = document.getElementById(section);
       const el = list && list.querySelector(`.task-item[data-task="${cssEscape(task)}"][data-section="${cssEscape(section)}"]`);
-      if (el) el.remove();
-      recalcProgress();
+      // Remove only after the server confirms, so a failed request does not hide work.
 
       try {
         const res = await fetch('/toDoList/deleteTask', {
@@ -323,9 +331,10 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ task, section }),
         });
-        if (!res.ok) console.error('Failed to delete task on server.');
+        if (!res.ok) { const body=await res.json();throw Error(body.error||'Task could not be deleted.'); }
+        if(el)el.remove();recalcProgress();
       } catch (err) {
-        console.error('Delete task failed:', err);
+        feedback(err.message||'Task could not be deleted.');
       }
     });
 
@@ -378,13 +387,13 @@
     function appendTask(section, task) {
       const list = document.getElementById(section);
       const li = document.createElement('li');
-      li.className = 'card border-dark shadow-sm p-2 mb-2 bg-light rounded task-item d-flex justify-content-between align-items-center';
+      li.className = 'card border-dark shadow-sm p-2 mb-2 bg-light rounded task-item';
       li.setAttribute('draggable', 'true');
       li.dataset.task = task;
       li.dataset.section = section;
 
       const span = document.createElement('span');
-      span.className = 'me-2';
+      span.className = 'task-text me-2';
       span.textContent = task;
 
       li.appendChild(span);
@@ -400,6 +409,12 @@
         li.appendChild(del);
       }
 
+      if(isAuth){
+        const label=document.createElement('label');label.className='pv-task-status-wrap';label.textContent='Task status';
+        const select=document.createElement('select');select.className='pv-task-status';select.dataset.task=task;select.dataset.section=section;
+        for(const [value,text] of [['To-Do','To-Do'],['in-progress','In progress'],['completed','Completed by me']]){const option=document.createElement('option');option.value=value;option.textContent=text;select.appendChild(option);}
+        select.value=section;label.appendChild(select);li.appendChild(label);
+      }
       list.appendChild(li);
       enableDragOnItems(list);
     }
@@ -413,6 +428,7 @@
       if (!el) return;
 
       el.dataset.section = to;
+      el.querySelectorAll('.delete-task-btn,.pv-task-status').forEach(control=>{control.dataset.section=to;if(control.matches('select'))control.value=to;});
       toList.appendChild(el);
       recalcProgress();
     }
@@ -420,7 +436,7 @@
     function recalcProgress() {
       const todo = document.querySelectorAll('#To-Do .task-item').length;
       const completed = document.querySelectorAll('#completed .task-item').length;
-      const total = todo + completed;
+      const total = todo + document.querySelectorAll('#in-progress .task-item').length + completed;
       const pct = total ? Math.round((completed / total) * 100) : 0;
 
       const bar = document.getElementById('progress-bar');
@@ -430,6 +446,26 @@
       bar.textContent = `${completed}/${total} Done`;
     }
 
+    function feedback(message){const notice=document.getElementById('todo-feedback');if(notice)notice.textContent=message;}
+    function applyCanonical(oldTask,currentTask,section){
+      const list=document.getElementById(section);const item=list?.querySelector('.task-item[data-task="'+cssEscape(oldTask)+'"]');if(!item)return;
+      item.dataset.task=currentTask;item.querySelectorAll('.delete-task-btn,.pv-task-status').forEach(control=>{control.dataset.task=currentTask;control.dataset.section=section;if(control.matches('select'))control.value=section;});
+      if(currentTask!==oldTask&&currentTask.includes('data-pv-booking-task')){const text=item.querySelector('.task-text');if(text)text.innerHTML=currentTask;}
+      applyTripFilter();
+    }
+    document.addEventListener('change',async event=>{
+      const select=event.target.closest('.pv-task-status');if(!select)return;
+      const task=select.dataset.task,from=select.dataset.section,to=select.value;if(from===to)return;
+      select.disabled=true;
+      try{const response=await fetch('/toDoList/update',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({task,fromSection:from,toSection:to})});const body=await response.json();if(!response.ok)throw Error(body.error||'Task could not be saved.');moveTaskDOM(task,from,to);applyCanonical(task,body._canonicalTask||task,to);feedback('Task saved.');}
+      catch(err){select.value=from;feedback(err.message||'Task could not be saved.');}finally{select.disabled=false;}
+    });
+    function applyTripFilter(){
+      const select=document.getElementById('pv-trip-filter'),chosen=select?.value||'';
+      document.querySelectorAll('.task-item').forEach(item=>{const marker=item.querySelector('[data-pv-trip]');item.hidden=!!(chosen&&marker&&marker.dataset.pvTrip!==chosen);});
+    }
+    const tripFilter=document.getElementById('pv-trip-filter');if(tripFilter){tripFilter.value=tripFilter.dataset.selected||'';tripFilter.addEventListener('change',applyTripFilter);applyTripFilter();}
+    window.petVoyageTodo={appendTask,recalcProgress};
     function cssEscape(str) {
       return str.replace(/["\\]/g, '\\$&');
     }

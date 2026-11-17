@@ -2,6 +2,7 @@ const { timingSafeEqual, randomUUID } = require('node:crypto');
 const store = require('./travelCheckoutStore');
 const provider = require('./travelProvider');
 const countries = require('../data/nuitee-guest-countries.json');
+const workspace = require('./bookingWorkspace');
 const PUBLIC = 'https://www.petvoyage.ai';
 const first = value => Array.isArray(value) ? value[0] : value;
 const plain = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -107,7 +108,19 @@ function choicesFrom(item, body) {
 function receiptFrom(item, value) {
   const booking = value?.booking || value;
   if (typeof booking?.bookingId !== 'string' || !booking.status) throw Error('The provider has not returned a booking result yet.');
-  return { id: booking.bookingId, reference: booking.bookingRef || booking.hotelConfirmationCode || booking.order?.reference || '', status: String(booking.status),
+  const segments = booking.journey?.segments;
+  if (item.kind === 'flight' && Array.isArray(segments) && segments.length) {
+    item.flightSegments = segments.map(s => ({ from: s.originCode, to: s.destinationCode, depart: s.departureTime, arrive: s.arrivalTime, direction: s.direction, code: s.carrier?.operatingCode || '', operator: s.carrier?.operatingName || 'Operating airline', logo: /^https:\/\//.test(s.carrier?.operatingLogo || '') ? s.carrier.operatingLogo : '', key: s.segmentKey }));
+    const outward = segments.find(s => s.direction === 'OUTBOUND') || segments[0], inward = segments.find(s => s.direction === 'INBOUND');
+    if (dateValid(String(outward.departureTime || '').slice(0,10))) item.flightForm.depart = outward.departureTime.slice(0,10);
+    if (inward && dateValid(String(inward.departureTime || '').slice(0,10))) item.flightForm.returnDate = inward.departureTime.slice(0,10);
+  }
+  if (item.kind === 'hotel') {
+    if (dateValid(booking.checkin)) item.hotelSettings.checkin = booking.checkin;
+    if (dateValid(booking.checkout)) item.hotelSettings.checkout = booking.checkout;
+  }
+  const airlineReservations = (Array.isArray(booking.airlineLocators) ? booking.airlineLocators : []).filter(l => typeof l.airlineCode === 'string' && typeof l.airlinePnr === 'string' && l.airlinePnr.trim()).map(l => ({ airlineCode: l.airlineCode.slice(0,3).toUpperCase(), airlinePnr: l.airlinePnr.slice(0,40) }));
+  return { airlineReservations, id: booking.bookingId, reference: booking.bookingRef || booking.hotelConfirmationCode || booking.order?.reference || '', status: String(booking.status),
     paymentStatus: String(booking.paymentStatus || 'not returned'), time: new Date().toISOString() };
 }
 async function reconcile(item) {
@@ -130,7 +143,7 @@ async function render(req, res, item, checkoutError = '') {
   const returnUrl = PUBLIC + '/travel-checkout/' + item.id + '/payment-return?nonce=' + encodeURIComponent(item.returnNonce);
   const sample = item.kind === 'flight' ? item.travelers || (test ? sampleTravelers(item) : countTypes(item).map(type => ({ passengerType: type, firstName: '', lastName: '', birthday: '', gender: '', nationality: '', documentNumber: '', documentExpiry: '', documentIssueCountry: '' }))) : [];
   return res.render('experience/productionTravelCheckout', { title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
-    checkoutError, countries, passengers: sample, money, expired: expired(item),
+    checkoutError, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
     paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,
       targetElement: '#pv-payment', returnUrl, options: { business: { name: test ? 'PetVoyage TEST' : 'PetVoyage' } }, appearance: { theme: 'flat' }, submitButton: { text: test ? 'Pay test amount' : 'Pay ' + money(item.total, item.currency) } }) : null,
     autoFinalize: req.path.endsWith('/payment-return') && same(req.query.nonce, item.returnNonce) && item.stage === 'payment' });
@@ -152,10 +165,16 @@ async function mutate(req, res, next) {
     const saved = await store.get(req.params.id, req.user._id); if (!saved) return res.sendStatus(404);
     if (!allowed(req, saved)) return res.sendStatus(403);
     validateEnvironment(saved);
-    if (req.params.action !== 'refresh' && !await provider.enabled(saved.kind, saved.environment)) return res.status(403).send('This booking environment is not enabled.');
+    if (!['refresh','organize'].includes(req.params.action) && !await provider.enabled(saved.kind, saved.environment)) return res.status(403).send('This booking environment is not enabled.');
     item = await store.claim(saved.id, saved.owner); if (!item) return res.status(409).send('This checkout is already processing. Return to your saved checkout shortly.');
     const action = req.params.action;
-    if (action === 'start') {
+    if (action === 'organize') {
+      if (item.receipt) { try { await reconcile(item); } catch {} }
+      await workspace.link(item, req.body.tripChoice, req.body.tripTitle);
+      await store.save(item, true);
+      try { await workspace.sync(item.owner); } catch { return render(req,res,item,'Trip linked. Task sync is pending; open My To-Do again to retry without making another payment.'); }
+      return res.redirect(303, '/toDoList' + (item.tripId ? '?trip=' + encodeURIComponent(item.tripId) : ''));
+    } else if (action === 'start') {
       if (item.stage !== 'review') return res.redirect(303, '/travel-checkout/' + item.id);
       if (expired(item)) throw Error('This search quote expired. Start a fresh search.');
       if (req.body.detailsAccepted !== 'yes') throw Error('Confirm the traveler details before continuing.');
@@ -205,6 +224,7 @@ async function mutate(req, res, next) {
       if (await reconcile(item)) { item.stage = 'booked'; await store.save(item); await store.recordBooking(item); }
       await store.save(item, true);
     } else return res.sendStatus(404);
+    if (item.tripId) { try { await workspace.sync(item.owner); } catch { console.error('Booking task sync needs retry.'); } }
     return res.redirect(303, '/travel-checkout/' + item.id);
   } catch (err) {
     if (!item) return next(err);

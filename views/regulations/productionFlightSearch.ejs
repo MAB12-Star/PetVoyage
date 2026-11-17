@@ -8,6 +8,7 @@
 .pv-flight-admin .pv-select-button:hover,.pv-flight-admin .pv-select-button:active{background:#104e54;border-color:#104e54;color:#fff!important;text-decoration:none}
 .pv-flight-admin .pv-select-button:focus-visible{outline:3px solid #103747;outline-offset:3px}
 .pv-flight-admin label{min-width:0}.pv-flight-admin input,.pv-flight-admin select{box-sizing:border-box;max-width:100%}.pv-flight-admin input[type="date"]{min-inline-size:0;max-inline-size:100%;-webkit-appearance:none;appearance:none}.pv-flight-admin input[type="date"]::-webkit-date-and-time-value{min-width:0;text-align:left}.pv-flight-search{grid-template-columns:repeat(4,minmax(0,1fr)) auto}@media(max-width:1000px){.pv-flight-search{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.pv-flight-search .pv-flight-date{grid-column:1/-1}.pv-flight-filter-fields{gap:14px}.pv-flight-filter-fields>label{min-width:0}}
+.pv-flight-admin label{align-content:start}@media(max-width:700px){.pv-flight-search label:has([data-travel-lookup]){grid-column:1/-1}}
 </style>
 <div class="pv-wrap pv-flight-admin">
 <p class="pv-eyebrow">Scout Flights · Admin preview · <%= form.environment==='production'?'Live search':'Sandbox search' %></p>
@@ -17,8 +18,8 @@
 <form method="get" action="/flights/searchFlights">
 <input type="hidden" name="nuiteeSearch" value="1">
 <div class="pv-flight-search">
-<label>From<input name="from" value="<%= form.from %>" maxlength="3" pattern="[A-Za-z]{3}" placeholder="Airport code · LAX" required></label>
-<label>To<input name="to" value="<%= form.to %>" maxlength="3" pattern="[A-Za-z]{3}" placeholder="Airport code · MEX" required></label>
+<label>From<input type="hidden" name="from" value="<%= form.from %>"><input name="fromText" value="<%= form.fromText || form.from %>" data-travel-lookup="airports" data-value-field="from" placeholder="City or airport" required></label>
+<label>To<input type="hidden" name="to" value="<%= form.to %>"><input name="toText" value="<%= form.toText || form.to %>" data-travel-lookup="airports" data-value-field="to" placeholder="City or airport" required></label>
 <label class="pv-flight-date">Departure<input type="date" name="depart" value="<%= form.depart %>" min="<%= new Date().toISOString().slice(0,10) %>" required></label>
 <label class="pv-flight-date">Return (optional)<input type="date" name="returnDate" value="<%= form.returnDate %>" min="<%= form.depart || new Date().toISOString().slice(0,10) %>"></label>
 <button type="submit" class="pv-button">Search flights</button>
@@ -38,7 +39,7 @@
 <label>Pet + carrier weight, kg<input name="weight" value="<%= form.weight %>" type="number" min="0.1" max="200" step="0.1"></label>
 <label>Carrier dimensions, cm<input name="dimensions" value="<%= form.dimensions %>" placeholder="Length × width × height" maxlength="40"></label>
 <p class="small">Breed, weight and carrier details stay alongside the airline policies for review. Automated airline acceptance checks are pending.</p>
-<label>Operating airline code<input name="airline" value="<%= form.airline %>" maxlength="3" placeholder="Any · e.g. Y4, TK"></label>
+<label>Operating airline (optional)<input type="hidden" name="airline" value="<%= form.airline %>"><input name="airlineText" value="<%= form.airlineText || form.airline %>" data-travel-lookup="airlines" data-value-field="airline" placeholder="Any airline � type a name"></label>
 <label>Maximum passenger total<input type="number" min="1" name="maxPrice" value="<%= form.maxPrice %>"></label>
 <label class="pv-flight-check"><input type="checkbox" name="nonstop" value="1" <%= form.nonstop?'checked':'' %>> Nonstop only</label>
 <label class="pv-flight-check"><input type="checkbox" name="refundable" value="1" <%= form.refundable?'checked':'' %>> Refundable fares</label>
@@ -90,3 +91,5 @@
 </div>
 </form>
 </div>
+
+<script src="/js/travel-typeahead.js" defer></script>

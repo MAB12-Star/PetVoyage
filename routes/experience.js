@@ -24,6 +24,7 @@ router.get('/travel-checkout/:id/payment-return', require('../middleware').ensur
 router.post('/travel-checkout/:id/:action', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').mutate);
 router.get('/my-bookings', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').list);
 router.get('/admin/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/adminTravelCheckout').show);
+router.get('/travel-search/:kind', require('../middleware').ensureAdmin, require('../helpers/travelLookups').handle);
 router.get('/hotels', require('../middleware').ensureAdmin, require('../helpers/nuiteeHotelProduction').show);
 
 router.get('/plan/hotels', (req, res) => {
@@ -189,7 +190,7 @@ router.get('/my-trips', async (req,res,next) => { try {
   const user=req.user ? await User.findById(req.user._id).select('researchPlans savedItineraries').lean() : null;
   const removed=req.query.removed==='1';
   res.set('Cache-Control','no-store');
-  res.render('experience/trips',{ removed, plans:(user?.researchPlans || []).filter(p=>Boolean(p.deletedAt)===removed), itineraries:(user?.savedItineraries || []).filter(p=>Boolean(p.deletedAt)===removed), title:'My trips | PetVoyage', robots:'noindex, nofollow' });
+  res.render('experience/trips',{ bookingTrips:req.user?await require('../helpers/bookingWorkspace').workspace(req.user._id):[], removed, plans:(user?.researchPlans || []).filter(p=>Boolean(p.deletedAt)===removed), itineraries:(user?.savedItineraries || []).filter(p=>Boolean(p.deletedAt)===removed), title:'My trips | PetVoyage', robots:'noindex, nofollow' });
 } catch(e) { next(e); } });
 router.post('/my-trips/:kind/:id/:action', async (req,res,next)=>{try{
   if(!req.user) return res.redirect(303,'/auth/login');

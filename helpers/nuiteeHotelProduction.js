@@ -176,7 +176,9 @@ async function ratesFor(hotels, settings) {
 }
 
 async function show(req, res) {
-  const city = destinations.has(req.query.city) ? req.query.city : 'pv';
+  const city = destinations.has(req.query.city) ? req.query.city : '';
+  const placeId=typeof req.query.placeId==='string'?req.query.placeId:'';
+  let destinationLabel=city?destinations.get(city).label:(typeof req.query.destination==='string'?req.query.destination.slice(0,220):''),scopeLabel='';
   const onlyPets = req.query.pets !== 'all';
   const settings=settingsFrom(req.query);
   let hotels = null, all=[], error='';
@@ -185,7 +187,15 @@ async function show(req, res) {
   if(req.query.search==='1') {
     try {
       validate(settings, false);
-      all=await search(city);
+      if(placeId){
+        const lookup=require('./travelLookups');const place=await lookup.resolvePlace(placeId,settings.environment,req.session.placeSearchSessionId);const scope=lookup.geography(place);destinationLabel=place.label;scopeLabel=scope.label;
+        const inventory=await lookup.get(settings.environment,'hotels',{...scope.params,limit:24},180000);
+        const items=Array.isArray(inventory.data)?inventory.data:[];all=[];
+        for(const item of items.slice(0,24)){try{const detail=await lookup.get(settings.environment,'hotel',{hotelId:item.id},180000);all.push(policyFor(item,detail.data||{}));}catch{all.push(policyFor(item,{}));}}
+      }else if(city){all=await search(city);scopeLabel='Hotels in '+destinationLabel;}
+      else throw Error('Choose a destination from the suggestions.');
+      settings.destination=destinationLabel;settings.placeId=placeId;
+
       hotels=all.filter(hotel=>(!onlyPets||hotel.allowed) &&
         (!settings.rating || hotel.rating>=Number(settings.rating)) &&
         (!settings.stars || hotel.stars>=Number(settings.stars)) &&
@@ -209,7 +219,7 @@ async function show(req, res) {
   const amenities=[...new Set([...settings.amenities,...all.flatMap(hotel=>hotel.amenities || [])])].sort();
   const types=[...new Set([settings.type,...all.map(hotel=>hotel.type)].filter(Boolean))].sort();
   res.render('experience/productionHotels',{ title:'Hotels | PetVoyage', robots:'noindex, nofollow',
-    destinations,city,onlyPets,hotels,error,hotelSettings:settings,amenities,types,guestCountries });
+    destinations,city,placeId,destinationLabel,scopeLabel,onlyPets,hotels,error,hotelSettings:settings,amenities,types,guestCountries });
 }
 
 module.exports={show,search,settingsFrom,validate,ratesFor};

@@ -1,6 +1,8 @@
 const express = require('express');
 const router = express.Router();
 const User = require('../models/User');
+const workspace = require('../helpers/bookingWorkspace');
+const { randomUUID } = require('node:crypto');
 
 
 function ensureToDoSections(user) {
@@ -26,154 +28,57 @@ const STARTER_LIST = {
 // GET To-Do List Page
 // routes/toDoList.js
 // routes/toDoList.js
-router.get('/', async (req, res) => {
-  let toDoListForView = STARTER_LIST;
-
-  if (req.isAuthenticated()) {
-    try {
-      const user = await User.findById(req.user._id);
-      if (!user) {
-        return res.render('regulations/toDoList', {
-          toDoList: STARTER_LIST,
-          isAuthenticated: false,
-          user: null,                    // ✅ add this
-        });
+router.get('/', async (req,res) => {
+  res.set('Cache-Control','private, no-store');res.set('X-Robots-Tag','noindex, nofollow');
+  let bookingTrips=[],workspaceWarning='';
+  const token=req.isAuthenticated()?(req.session.bookingWorkspaceToken ||= randomUUID()):'';
+  if(req.isAuthenticated()){
+    try{
+      let user=await User.findById(req.user._id);
+      if(user){
+        ensureToDoSections(user);
+        if(['To-Do','in-progress','completed'].every(section=>!user.toDoList.get(section)?.length)){
+          user.toDoList=new Map(Object.entries(STARTER_LIST));await user.save();
+        }
+        try{bookingTrips=await workspace.sync(req.user._id);}catch{workspaceWarning='Your existing tasks are available. Connected travel dates could not refresh; try again shortly.';}
+        user=await User.findById(req.user._id);
+        const toDoList=Object.fromEntries(['To-Do','in-progress','completed'].map(section=>[section,user.toDoList.get(section)||[]]));
+        return res.render('regulations/toDoList',{toDoList,isAuthenticated:true,user,bookingTrips,workspaceWarning,bookingWorkspaceToken:token,selectedBookingTrip:typeof req.query.trip==='string'?req.query.trip:''});
       }
-
-      const m = user.toDoList;
-      const saved = {
-        "To-Do": (m?.get ? m.get("To-Do") : m?.["To-Do"]) || [],
-        "in-progress": (m?.get ? m.get("in-progress") : m?.["in-progress"]) || [],
-        "completed": (m?.get ? m.get("completed") : m?.["completed"]) || [],
-      };
-
-      const isEmpty =
-        (saved["To-Do"]?.length || 0) +
-        (saved["in-progress"]?.length || 0) +
-        (saved["completed"]?.length || 0) === 0;
-
-      if (isEmpty) {
-        user.toDoList = new Map(Object.entries(STARTER_LIST));
-        await user.save();
-        toDoListForView = STARTER_LIST;
-      } else {
-        toDoListForView = saved;
-      }
-
-      return res.render('regulations/toDoList', {
-        toDoList: toDoListForView,
-        isAuthenticated: true,
-        user,                           // ✅ add this
-      });
-
-    } catch (error) {
-      console.error('Error fetching user to-do list:', error);
-    }
+    }catch{console.error('Task workspace could not load.');}
   }
-
-  // guest render
-  res.render('regulations/toDoList', {
-    toDoList: toDoListForView,
-    isAuthenticated: req.isAuthenticated(),
-    user: req.user || null,            // ✅ add this
-  });
+  return res.render('regulations/toDoList',{toDoList:STARTER_LIST,isAuthenticated:false,user:null,bookingTrips,workspaceWarning,bookingWorkspaceToken:'',selectedBookingTrip:''});
 });
 
-
 // POST route to update the to-do list
-router.post('/update', async (req, res) => {
-  if (!req.isAuthenticated()) {
-    return res.status(401).json({ error: 'Unauthorized' });
-  }
-
-  const { task, fromSection, toSection } = req.body;
-  if (!task || !fromSection || !toSection) {
-    return res.status(400).json({ error: 'Invalid data received' });
-  }
-
-  try {
-    const user = await User.findById(req.user._id);
-    if (!user) return res.status(404).json({ error: 'User not found' });
-
-    // Ensure sections exist
-    if (!user.toDoList.has("To-Do")) user.toDoList.set("To-Do", []);
-    if (!user.toDoList.has("in-progress")) user.toDoList.set("in-progress", []);
-    if (!user.toDoList.has("completed")) user.toDoList.set("completed", []);
-
-    const fromTasks = user.toDoList.get(fromSection) || [];
-    const toTasks   = user.toDoList.get(toSection)   || [];
-
-    // Remove from 'fromSection' if present
-    const idx = fromTasks.indexOf(task);
-    if (idx > -1) fromTasks.splice(idx, 1);
-
-    // Add to 'toSection' if not already there
-    if (!toTasks.includes(task)) toTasks.push(task);
-
-    user.toDoList.set(fromSection, fromTasks);
-    user.toDoList.set(toSection, toTasks);
-
-    await user.save();
-
-    res.status(200).json(Object.fromEntries(user.toDoList));
-  } catch (error) {
-    console.error('Error updating task:', error);
-    res.status(500).json({ error: 'Failed to update task' });
-  }
+router.post('/update',async(req,res)=>{
+  if(!req.isAuthenticated())return res.status(401).json({error:'Unauthorized'});
+  if(!workspace.sameSite(req))return res.sendStatus(403);
+  try{res.json(await workspace.mutateTask(req.user._id,'move',req.body.task,req.body.fromSection,req.body.toSection));}
+  catch(err){res.status(err.status||400).json({error:err.message});}
 });
 
 // Add a task
 
-router.post('/add', async (req, res) => {
-  if (!req.isAuthenticated()) return res.status(401).json({ error: 'Unauthorized' });
-  const { task } = req.body;
-  if (!task) return res.status(400).json({ error: 'No task provided' });
-
-  try {
-    const user = await User.findById(req.user._id);
-    if (!user) return res.status(404).json({ error: 'User not found' });
-
-    if (!user.toDoList) user.toDoList = new Map();
-    if (!user.toDoList.has('To-Do')) user.toDoList.set('To-Do', []);
-    if (!user.toDoList.has('in-progress')) user.toDoList.set('in-progress', []);
-    if (!user.toDoList.has('completed')) user.toDoList.set('completed', []);
-
-    const list = user.toDoList.get('To-Do') || [];
-    list.push(task);
-    user.toDoList.set('To-Do', list);
-    await user.save();
-
-    res.status(200).json(Object.fromEntries(user.toDoList)); // ✅ return updated list
-  } catch (err) {
-    console.error(err);
-    res.status(500).json({ error: 'Failed to add task' });
-  }
+router.post('/add',async(req,res)=>{
+  if(!req.isAuthenticated())return res.status(401).json({error:'Unauthorized'});
+  if(!workspace.sameSite(req))return res.sendStatus(403);
+  try{res.json(await workspace.mutateTask(req.user._id,'add',req.body.task));}
+  catch(err){res.status(err.status||400).json({error:err.message});}
 });
 
-
-
 // Delete a single task from a section
-router.post('/deleteTask', async (req, res) => {
-  if (!req.isAuthenticated()) return res.status(401).json({ error: 'Unauthorized' });
-  const { task, section } = req.body;
-  if (!task || !section) return res.status(400).json({ error: 'Missing task or section' });
-
-  try {
-    const user = await User.findById(req.user._id);
-    if (!user) return res.status(404).json({ error: 'User not found' });
-
-    ensureToDoSections(user);
-    const list = user.toDoList.get(section) || [];
-    const idx = list.indexOf(task);
-    if (idx > -1) list.splice(idx, 1);
-    user.toDoList.set(section, list);
-
-    await user.save();
-    return res.status(200).json({ ok: true, toDoList: Object.fromEntries(user.toDoList) });
-  } catch (err) {
-    console.error('Error deleting task:', err);
-    res.status(500).json({ error: 'Failed to delete task' });
-  }
+router.post('/deleteTask',async(req,res)=>{
+  if(!req.isAuthenticated())return res.status(401).json({error:'Unauthorized'});
+  if(!workspace.sameSite(req))return res.sendStatus(403);
+  try{res.json({ok:true,toDoList:await workspace.mutateTask(req.user._id,'delete',req.body.task,req.body.section)});}
+  catch(err){res.status(err.status||400).json({error:err.message});}
+});
+router.post('/restoreBookingTasks',async(req,res)=>{
+  if(!req.isAuthenticated())return res.sendStatus(401);
+  if(!workspace.sameSite(req)||typeof req.body.token!=='string'||!req.session.bookingWorkspaceToken||req.body.token!==req.session.bookingWorkspaceToken)return res.sendStatus(403);
+  try{await workspace.restore(req.user._id,String(req.body.tripId||''));res.redirect(303,'/toDoList?trip='+encodeURIComponent(req.body.tripId));}
+  catch{res.status(400).send('This trip could not be restored. Return to My To-Do.');}
 });
 
 // Delete a single uploaded document by URL (or name)
@@ -212,7 +117,7 @@ router.post('/reset', async (req, res) => {
   if (!req.isAuthenticated()) return res.status(401).json({ error: 'Unauthorized' });
   try {
     const user = await User.findById(req.user._id);
-    user.toDoList = new Map(Object.entries(defaultChecklist));
+    user.toDoList = new Map(Object.entries(STARTER_LIST));
     await user.save();
     res.redirect('/toDoList');
   } catch (err) {
