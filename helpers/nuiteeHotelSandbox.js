@@ -62,8 +62,8 @@ function policyFor(item, details) {
 }
 
 async function fetchHotels(destination) {
-  const key = (await readFile(join(homedir(), '.petvoyage-nuitee-sandbox'), 'utf8')).trim();
-  if (!/^sand(?:box)?[_-]/i.test(key)) throw new Error('Sandbox credentials are unavailable');
+  const key = (await readFile(join(homedir(), '.petvoyage-nuitee-production'), 'utf8')).trim();
+  if (!/^prod[_-]/i.test(key)) throw new Error('Production credentials are unavailable');
   const result = await request(key, 'hotels', { cityName: destination.name, countryCode: destination.country, limit: 12 });
   if (!Array.isArray(result.data)) throw new Error('Unexpected Nuitée response');
   const hotels = [];
@@ -143,8 +143,8 @@ function validate(settings) {
 async function ratesFor(hotels, settings) {
   const children = validate(settings);
   if (!hotels.length) return new Map();
-  const key = (await readFile(join(homedir(), '.petvoyage-nuitee-sandbox'), 'utf8')).trim();
-  if (!/^sand(?:box)?[_-]/i.test(key)) throw Error('Sandbox credentials unavailable.');
+  const key = (await readFile(join(homedir(), '.petvoyage-nuitee-production'), 'utf8')).trim();
+  if (!/^prod[_-]/i.test(key)) throw Error('Production credentials unavailable.');
   const response = await fetch('https://api.liteapi.travel/v3.0/hotels/rates', {
     method:'POST', redirect:'error', signal:AbortSignal.timeout(18000),
     headers:{'X-API-Key':key,Accept:'application/json','Content-Type':'application/json'},
@@ -155,9 +155,10 @@ async function ratesFor(hotels, settings) {
       roomMapping:true,maxRatesPerHotel:10
     })
   });
-  if (!response.ok) throw Error('Sandbox room rates could not be retrieved. Try again shortly.');
+  if (!response.ok) throw Error('Live room rates could not be retrieved. Try again shortly.');
   const payload = await response.json();
-  if (!Array.isArray(payload.data)) throw Error('Sandbox returned no room rates. Try different dates.');
+  if (payload.sandbox === true) throw Error('Nuitée returned sandbox inventory for a production request.');
+  if (!Array.isArray(payload.data)) throw Error('Nuitée returned no live room offers for these dates and guests. Try different dates or contact Nuitée about production inventory access.');
   return new Map(payload.data.map(hotel=>[hotel.hotelId,(hotel.roomTypes||[]).flatMap(room=>{
     const rates=room.rates || [];
     if (rates.length !== settings.rooms) return [];
@@ -198,7 +199,7 @@ async function show(req, res) {
   }
   const amenities=[...new Set([...settings.amenities,...all.flatMap(hotel=>hotel.amenities || [])])].sort();
   const types=[...new Set([settings.type,...all.map(hotel=>hotel.type)].filter(Boolean))].sort();
-  res.render('experience/hotelsSandbox',{ title:'Hotels sandbox | PetVoyage', robots:'noindex, nofollow',
+  res.render('experience/hotelsSandbox',{ title:'Hotels production preview | PetVoyage', robots:'noindex, nofollow',
     destinations,city,onlyPets,hotels,error,hotelSettings:settings,amenities,types });
 }
 

@@ -24,7 +24,7 @@
 @media(max-width:700px){.pv-hotel-shop-body{grid-template-columns:1fr}.pv-hotel-searchbar{padding:14px;gap:12px}.pv-hotel-searchbar>label:first-child,.pv-hotel-searchbar>button{grid-column:1/-1}.pv-hotel-filter-content{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-hotel-filter-content>details,.pv-hotel-filter-content>.pv-hotel-checks,.pv-hotel-filter-content>button,.pv-hotel-filter-content>p{grid-column:1/-1}.pv-hotel-photo{height:220px}.pv-hotel-copy{padding:16px}.pv-hotel-card h3{font-size:21px}}
 </style>
 <div class="pv-wrap pv-hotel-shop">
-<p class="pv-eyebrow">PetVoyage Hotels · Sandbox preview</p>
+<p class="pv-eyebrow">PetVoyage Hotels · Admin production preview</p>
 <h1>Find your stay. Bring your best friend.</h1>
 <form id="hotel-search" action="/hotels" method="get">
 <input type="hidden" name="search" value="1">
@@ -58,12 +58,12 @@
     </details>
 
 <button type="submit" class="pv-button">Apply filters</button>
-<p class="small">Guest counts apply to each room. Sandbox prices are for testing. Confirm pet charges and property fees with the hotel.</p>
+<p class="small">Guest counts apply to each room. Live prices from Nuitée. Confirm pet charges and property fees with the hotel.</p>
 </div></details>
 <div class="pv-hotel-results-panel">
   <% if(error){ %><p class="pv-note" role="alert"><%= error %></p><% } %>
   <% if(hotels){ %>
-    <h2>Stays in <%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from a sandbox sample of up to 12. Rates cover <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
+    <h2>Stays in <%= destinations.get(city).label %></h2><p><%= hotels.length %> matching properties from up to 12 hotels checked. Rates cover <%= hotelSettings.checkin %> to <%= hotelSettings.checkout %>.</p>
     <% if(!hotels.length){ %><p>Try fewer filters or different dates.</p><% } %>
     <div class="pv-hotel-results"><% for(const hotel of hotels){ %>
       <article class="pv-hotel-card">
@@ -73,8 +73,8 @@
           <p><% if(hotel.stars){ %><%= hotel.stars %> stars · <% } %><% if(hotel.rating){ %><%= hotel.rating %>/10 guest rating<% } %></p>
           <% if(hotel.rate){ %>
             <p class="pv-hotel-price"><%= new Intl.NumberFormat('en',{style:'currency',currency:hotelSettings.currency}).format(hotel.rate.total) %></p>
-            <p>Sandbox total for the stay · <%= hotelSettings.rooms %> room(s)<br><%= hotel.rate.room %><br><%= hotel.rate.meal %> · <%= hotel.rate.refundable?'Refundable rate':'Review cancellation conditions' %></p>
-          <% }else{ %><p>No sandbox room offer returned for these dates and guests.</p><% } %>
+            <p>Total for the stay · <%= hotelSettings.rooms %> room(s)<br><%= hotel.rate.room %><br><%= hotel.rate.meal %> · <%= hotel.rate.refundable?'Refundable rate':'Review cancellation conditions' %></p>
+          <% }else{ %><p>No live room offer returned for these dates and guests.</p><% } %>
           <p><strong><%= hotel.status %></strong><br>Dogs · <%= hotel.dogs %><br>Cats · <%= hotel.cats %></p>
           <% if(hotel.policy){ %><p><%= hotel.policy %></p><% } %>
           <% if(hotel.source){ %><a href="<%= hotel.source %>" target="_blank" rel="noopener">Read the hotel’s pet policy</a><% } %>
@@ -88,7 +88,7 @@
   <% } %>
 
 <% if(!hotels && !error){ %>
-<div class="pv-hotel-empty"><img src="/images/petvoyage-two-dogs-beach.jpg" alt="Two PetVoyage dogs at the beach"><h2>A place for the whole crew</h2><p>Choose dates to see hotel photos, sandbox room offers, amenities and pet policies.</p></div>
+<div class="pv-hotel-empty"><img src="/images/petvoyage-two-dogs-beach.jpg" alt="Two PetVoyage dogs at the beach"><h2>A place for the whole crew</h2><p>Choose dates to see hotel photos, live room offers, amenities and pet policies.</p></div>
 <% } %>
 </div>
 </div>
