@@ -1,0 +1,57 @@
+{
+  "status": "published",
+  "publishedAt": "2026-11-18T21:05:05.934Z",
+  "url": "https://www.petvoyage.ai/admin/travel-workflow-test",
+  "adminOnly": true,
+  "environment": "sandbox",
+  "supplier": "PetVoyage Fictional Travel Supplier",
+  "payment": "Local simulation only; does not call Nuitée, Stripe, an airline or hotel",
+  "workflow": [
+    "Dates, demo seat, pet method, editable fictional pet fee and optional hotel/setup service",
+    "Test supplier invoice",
+    "Approved/declined fake payment",
+    "Idempotent TEST payment/invoice/booking IDs",
+    "Existing encrypted test checkout storage, trip links and My To-Do task builder",
+    "Route-specific country tasks, date windows, hotel check-in/check-out, separate pet confirmation or follow-up and TEST setup queue"
+  ],
+  "qa": {
+    "passed": true,
+    "scenarios": [
+      "cabin follow-up",
+      "checked-hold pet included",
+      "separate cargo quote"
+    ],
+    "declinedCreatesNoTrip": true,
+    "exactTotalRequired": true,
+    "duplicatePaymentAndSyncIdempotent": true,
+    "confirmationIdsReturned": true,
+    "hotelDatesAndPaperworkWindows": true,
+    "completedTaskSurvivesSync": true,
+    "mobileTaskStatusControl": true,
+    "otherTasksPreserved": true,
+    "adminOnly": true,
+    "ownerIsolation": true,
+    "csrfAndOriginChecks": true,
+    "simulatorRedirectsAwayFromProviderCheckout": true,
+    "desktopAndMobileNoOverflow": true,
+    "providerCalls": 0,
+    "notificationCalls": 0,
+    "testCases": 3,
+    "taskCount": 35,
+    "browserErrors": []
+  },
+  "qaScope": "Private loopback harness used a temporary non-login QA user; all QA user, trip, booking, payment, setup queue and task records cleaned. Browser libraries loaded; analytics/ad requests blocked. Private QA harness was not deployed.",
+  "liveVerification": {
+    "homepage": 200,
+    "anonymousGet": 302,
+    "anonymousPost": 302,
+    "adminAuthenticationRequired": true
+  },
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/sandbox-workflow-20261118-210423",
+  "limits": [
+    "Fictional fixed LAX-PVR scenario; prices, seat availability and IDs are not airline/provider responses.",
+    "This does not verify the Nuitée payment processor, supplier pet-service support or live ticket issuance.",
+    "No real bookings, charges, supplier messages or reminder notifications.",
+    "Real tasks and completed status are preserved; test trips remain separate from live groups."
+  ]
+}

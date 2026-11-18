@@ -69,6 +69,8 @@ function buildTasks(item, group, airlineRecords) {
       const leg = legs[i], guide = guideFor(leg.code, airlineRecords.get(leg.code)), when = date(leg.depart), label = (leg.from || '?') + ' → ' + (leg.to || '?') + ' · ' + guide.name;
       const links = [bookingLink, { url: guide.policy, label: 'Official pet policy' }, { url: guide.manage, label: 'Airline My Trips' }, { url: guide.contact, label: 'Official airline contact' }];
       for (const pet of species(item)) {
+        if(item.environment==='sandbox'&&item.rehearsalId&&item.sandboxWorkflow?.petConfirmed){tasks.push(descriptor(item,group,'confirmed-test-pet|'+i+'|'+pet,'Review simulated '+pet+' confirmation '+label,when,['The fictional supplier returned pet confirmation '+item.sandboxWorkflow.petReference+'. No real pet space has been reserved.','Review the trip paperwork and carrier requirements in the other test tasks. Do not contact an airline with this test ID.'],[bookingLink]));continue;}
+
         tasks.push(descriptor(item, group, 'space|' + i + '|' + pet, 'Confirm ' + pet + ' acceptance and space · ' + label, when,
           ['Before paying a passenger fare, ask the operating airline whether this ' + pet + ' can travel on this specific flight and whether space is available.', 'Confirm cabin, checked hold or separate cargo arrangements, breed restrictions, and the pet-plus-carrier weight and dimensions. Check connecting and return flights individually.', 'Keep the airline’s written reply with your trip documents.'], links));
         const steps = guide.manage ? [

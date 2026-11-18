@@ -251,6 +251,8 @@ function receiptFrom(item, value) {
 }
 
 async function reconcile(item) {
+  if(item.rehearsalId)return !!item.receipt; // Never query a supplier about fictional test IDs.
+
 
   if (item.receipt?.id) { item.receipt = receiptFrom(item, first(await provider.request(item.kind, item.environment, 'bookings/' + encodeURIComponent(item.receipt.id), null, 'GET'))); return true; }
 
@@ -313,6 +315,7 @@ async function show(req, res, next) {
 
     const item = await store.get(req.params.id, req.user._id); if (!item) return res.status(404).send('This checkout was not found. Please search again.');
 
+    if(item.rehearsalId)return res.redirect(303,'/admin/travel-workflow-test?id='+encodeURIComponent(item.rehearsalId));
     await store.touch(item.id, item.owner);
 
     let message = '';
@@ -337,6 +340,7 @@ async function mutate(req, res, next) {
 
     if (!allowed(req, saved)) return res.sendStatus(403);
 
+    if(saved.rehearsalId)return res.redirect(303,'/admin/travel-workflow-test?id='+encodeURIComponent(saved.rehearsalId));
     validateEnvironment(saved);
 
     if (!['refresh','organize'].includes(req.params.action) && !await provider.enabled(saved.kind, saved.environment)) return res.status(403).send('This booking environment is not enabled.');

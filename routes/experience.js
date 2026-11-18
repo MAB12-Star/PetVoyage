@@ -20,6 +20,9 @@ function allowedPlannerRequest(req) {
   try { return origin===new URL(process.env.PUBLIC_BASE_URL || 'https://www.petvoyage.ai').origin; }
   catch { return false; }
 }
+router.get('/admin/travel-workflow-test', require('../middleware').ensureAdmin, require('../helpers/sandboxTravelWorkflow').show);
+router.post('/admin/travel-workflow-test', require('../middleware').ensureAdmin, require('../helpers/sandboxTravelWorkflow').mutate);
+
 router.get('/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
 router.get('/travel-checkout/:id/payment-return', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
 router.post('/travel-checkout/:id/:action', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').mutate);
