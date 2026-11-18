@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-18",
+  "sourceCommitBefore": "775e51eefbf789cde15133737d0d025be407be89",
+  "store": "petsvoyage.myshopify.com verified; all 13 orders unchanged; first100 product sample only",
+  "inventory": {
+    "countryRecords": 131,
+    "airlineRecords": 143,
+    "scope": "Full record inventory, not full policy verification"
+  },
+  "boundedTravelReview": "U.S.\u2013Mexico dog/cat rules, existing Minnesota notice, Great Britain AHC return rule and GB aliases",
+  "published": [
+    {
+      "country": "Great Britain (England, Scotland, Wales)",
+      "species": [
+        "dog",
+        "cat",
+        "ferret"
+      ],
+      "scope": "Replace stale four-month GB-issued AHC return duration with qualified six-month wording",
+      "liveVerifiedSpeciesPages": 3,
+      "effectiveDate": null,
+      "officialSource": "https://www.gov.uk/government/publications/pet-travel-checks-on-pets-by-transport-carriers/pet-travel-checks-on-pets-by-transport-carriers#animal-health-certificate-ahc",
+      "rollback": "/home/ec2-user/petvoyage-rollback/gb-ahc-2026-11-18"
+    }
+  ],
+  "seo": "11 sampled pages healthy; affected3pages HTTP200/selfcanonical/indexfollow/sitemap-listed after correction. Actual Google/Bing indexing and submission unverified.",
+  "preparedOnly": [
+    "GB aliases have distinct content and need reconciliation before consolidation",
+    "Volaris policy smart-quote mojibake requires bounded normalization review"
+  ],
+  "coverageIncomplete": true,
+  "customerDataChanged": false,
+  "adSpend": 0,
+  "appDeploymentRequired": false,
+  "publicationMethod": "Atomic database correction of three requirement entries in one public regulation record; no app restart/deploy required."
+}

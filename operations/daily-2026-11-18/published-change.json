@@ -1,0 +1,64 @@
+{
+  "status": "PUBLISHED",
+  "checkedAt": "2026-11-18T17:09:36.964Z",
+  "country": "Great Britain (England, Scotland, Wales)",
+  "route": "EU or other Part 1 listed country to Great Britain, using a GB-issued AHC originally issued for EU travel",
+  "species": [
+    "dog",
+    "cat",
+    "ferret"
+  ],
+  "prior": "If returning to GB on the same Animal Health Certificate (AHC) issued in GB to travel to the EU: you can use it to re-enter GB within its validity (up to 4 months)",
+  "corrected": "Returning to Great Britain from the EU or another Part 1 listed country with an AHC issued in Great Britain for EU travel: the return period is up to six months while the certificate and rabies vaccination remain valid. Confirm the certificate expiry date with your official veterinarian and carrier.",
+  "source": "https://www.gov.uk/government/publications/pet-travel-checks-on-pets-by-transport-carriers/pet-travel-checks-on-pets-by-transport-carriers#animal-health-certificate-ahc",
+  "sourceUpdated": "2026-10-01",
+  "effectiveDate": null,
+  "uncertainty": "Official pages describe issue-date versus EU-entry-date anchors differently. No exact calculated expiry is published here; use the certificate and official veterinarian/carrier confirmation. The common six-month duration and rabies validity condition are the scoped correction.",
+  "rollback": "/home/ec2-user/petvoyage-rollback/gb-ahc-2026-11-18",
+  "sourceCommitAtPreparation": "775e51eefbf789cde15133737d0d025be407be89",
+  "scope": "Three requirement entries in one public regulation record; no customer data or other country rules changed.",
+  "liveVerification": [
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "checkedAt": "2026-11-18T17:10:28.526Z",
+      "method": "Direct public HTTPS GET and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "robots": "index, follow, max-image-preview:large",
+      "officialSourceLinked": true,
+      "sitemapListed": true,
+      "actualGoogleIndexing": "unverified; authorized URL Inspection unavailable",
+      "actualBingIndexing": "unverified; authorized URL Inspection unavailable"
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=cat",
+      "checkedAt": "2026-11-18T17:10:28.657Z",
+      "method": "Direct public HTTPS GET and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=cat",
+      "robots": "index, follow, max-image-preview:large",
+      "officialSourceLinked": true,
+      "sitemapListed": true,
+      "actualGoogleIndexing": "unverified; authorized URL Inspection unavailable",
+      "actualBingIndexing": "unverified; authorized URL Inspection unavailable"
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=ferret",
+      "checkedAt": "2026-11-18T17:10:28.733Z",
+      "method": "Direct public HTTPS GET and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=ferret",
+      "robots": "index, follow, max-image-preview:large",
+      "officialSourceLinked": true,
+      "sitemapListed": true,
+      "actualGoogleIndexing": "unverified; authorized URL Inspection unavailable",
+      "actualBingIndexing": "unverified; authorized URL Inspection unavailable"
+    }
+  ]
+}

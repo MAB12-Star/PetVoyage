@@ -1,0 +1,3592 @@
+{
+  "checkedAt": "2026-11-18T17:06:51.358Z",
+  "coverage": "Complete record inventory only; current source verification remains bounded/incomplete",
+  "countries": [
+    {
+      "id": "69003f90b55bb8ac536b27be",
+      "name": "Albania",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Birds (all birds except specified poultry: chicken, turkey, ducks, geese, quail, pigeons, pheasants, partridges raised/kept for production)",
+        "Reptiles",
+        "Amphibians",
+        "Tropical ornamental fish",
+        "Rodents & Domestic rabbits",
+        "Invertebrates (excluding bees and crustaceans)"
+      ],
+      "sourceUrls": [
+        "https://dogana.gov.al/manuali_pasagjeret.pdf",
+        "https://www.bujqesia.gov.al/wp-content/uploads/2017/12/Kerkesat_e_Shendetit_te_Kafsheve.pdf"
+      ],
+      "updatedAt": "2026-02-13T02:03:34.763Z"
+    },
+    {
+      "id": "69003fceb55bb8ac536b27db",
+      "name": "Algeria",
+      "species": [
+        "Dog & Cat",
+        "Other pets (unspecified)"
+      ],
+      "sourceUrls": [
+        "https://douane.gov.dz/spip.php?article230&var_lang=en",
+        "https://psl.madr.gov.dz/dsv/derogation-sanitaire-dimportation/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-algeria",
+        "https://douane.gov.dz/spip.php?rubrique43&var_lang=en"
+      ],
+      "updatedAt": "2026-02-13T01:56:53.759Z"
+    },
+    {
+      "id": "69004002b55bb8ac536b27ec",
+      "name": "Anguilla",
+      "species": [
+        "Dog & Cat",
+        "Birds",
+        "Pigs, Sheep & Goats",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-process-overview",
+        "https://gov.ai/document/nationalresources/Veterinary%20Health%20Certificate%20for%20Export%20of%20Dogs%20and%20Cats%20from%20the%20United%20States%20of%20America%20to%20Anguilla.pdf",
+        "https://gov.ai/document/nationalresources/Import%20permit%20Pet%20(Cat%20&%20Dog).pdf",
+        "https://www.gov.ai/service/agriculture/agriculture-pet-importexport-requirements",
+        "https://gov.ai/document/nationalresources/Import%20permit%20Pet%20%28Cat%20%26%20Dog%29.pdf",
+        "https://gov.ai/document/nationalresources/Import%20Permit-%20Livestock%20%28eg%20Birds%2C%20Pig%2C%20Sheep%2C%20Goats%29%20-%20%28other%20pets%20excluding%20Cat%20%26%20Dog%29.pdf",
+        "https://gov.ai/media/2023-10-25-065437_371409145.pdf",
+        "https://gov.ai/document/nationalresources/Auth-Form-CC-One-Time-Payment.pdf"
+      ],
+      "updatedAt": "2026-02-13T01:14:57.419Z"
+    },
+    {
+      "id": "6900404eb55bb8ac536b2807",
+      "name": "Antigua and Barbuda",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://agriculture.gov.ag/index.php/live-stock/",
+        "https://nomad.gov.ag/ui/pets.php",
+        "https://health.gov.ag/departments/dog-registration-control-authority/",
+        "https://health.gov.ag/wp-content/uploads/2020/09/The-Dogs-Registration-and-Control-Act-2006.pdf",
+        "https://health.gov.ag/wp-content/uploads/2020/09/THE-DOGS-REGISTRATION-AND-CONTROL-AMENDMENT-ACT-2012.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-antigua-barbuda"
+      ],
+      "updatedAt": "2026-02-13T00:34:48.907Z"
+    },
+    {
+      "id": "690045b3b55bb8ac536b2851",
+      "name": "Argentina",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.argentina.gob.ar/senasa/informacion-al-viajero/ingresar-o-regresar-al-pais/ingresos-con-perros-yo-gatos",
+        "https://www.argentina.gob.ar/senasa/income-dogs-andor-cats",
+        "https://www.argentina.gob.ar/servicio/solicitar-autorizacion-para-importarexportar-mascotas-no-tradicionales",
+        "https://www.argentina.gob.ar/servicio/solicitar-autorizacion-para-importar-o-exportar-animales-vivos",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-argentina",
+        "https://www.argentina.gob.ar/sites/default/files/2018/08/2-cvi_espanol_-ingles_-_importacion_caninos_y_felinos_a_la_argentina_-.pdf",
+        "https://www.argentina.gob.ar/sites/default/files/2018/08/1-res_017-2015_es_caninos_y_felinos_domesticos_ingles.pdf",
+        "https://www.argentina.gob.ar/sites/default/files/2018/08/preguntas_frecuentes_mascotas_12-2025.pdf",
+        "https://www.argentina.gob.ar/senasa/resolucion-172015",
+        "https://www.argentina.gob.ar/sites/default/files/2018/08/cvi_disponible_para_consulta_y_descarga.pdf",
+        "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-580-2014-239892/texto",
+        "https://www.argentina.gob.ar/sites/default/files/frequently_asked_questions.pdf"
+      ],
+      "updatedAt": "2026-01-28T00:00:27.344Z"
+    },
+    {
+      "id": "690045eab55bb8ac536b2854",
+      "name": "Armenia",
+      "species": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-armenia",
+        "http://diaspora.gov.am/en/pages/102/movingyourbelongings#b1557"
+      ],
+      "updatedAt": "2026-01-17T23:27:18.569Z"
+    },
+    {
+      "id": "6900462bb55bb8ac536b2858",
+      "name": "Aruba",
+      "species": [
+        "Dog & Cat",
+        "Birds (non-parrot)",
+        "Parrots",
+        "Reptiles",
+        "Iguanas",
+        "Sea Turtles",
+        "Queen Conch",
+        "Coral"
+      ],
+      "sourceUrls": [
+        "https://www.gobierno.aw/en/sanitary-measures-importing-pets",
+        "https://www.gobierno.aw/en/department-of-public-health-dvg-veterinary-services-vet?utm_source=openai",
+        "https://www.douane.aw/en/pets/",
+        "https://www.gobierno.aw/en/import?utm_source=openai",
+        "https://www.douane.aw/wp-content/uploads/2017/06/Lv-invoer-kleine-dieren.pdf",
+        "https://www.douane.aw/wp-content/uploads/2017/06/Quarantaineverordening.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-aruba",
+        "https://www.aphis.usda.gov/sites/default/files/aruba-dog-cat.pdf",
+        "https://www.douane.aw/wp-content/uploads/2017/06/Natuurbeschermingsverordening.pdf",
+        "https://www.douane.aw/wp-content/uploads/2017/06/Lv-In-en-Uitvoer.pdf",
+        "https://www.douane.aw/wp-content/uploads/2017/07/Formulier-Temporary-Import-Export.pdf"
+      ],
+      "updatedAt": "2026-02-12T23:41:01.260Z"
+    },
+    {
+      "id": "683e6c61550739a882466dc5",
+      "name": "Australia",
+      "species": [
+        "Dog & Cat",
+        "Assistance dog"
+      ],
+      "sourceUrls": [],
+      "updatedAt": "2026-02-12T23:27:57.235Z"
+    },
+    {
+      "id": "69004675b55bb8ac536b285d",
+      "name": "Austria",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Birds",
+        "Other pets"
+      ],
+      "sourceUrls": [
+        "https://vehcs.aphis.usda.gov/vehcs/faces/login_initial.jsf",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-austria"
+      ],
+      "updatedAt": "2026-02-12T23:25:26.991Z"
+    },
+    {
+      "id": "690046f5b55bb8ac536b2867",
+      "name": "Bahamas",
+      "species": [
+        "Dog & Cat",
+        "Birds",
+        "Bees"
+      ],
+      "sourceUrls": [
+        "https://www.bahamas.gov.bs/bringing-pets",
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://vehcs.aphis.usda.gov/",
+        "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/1966/1966-0059/1966-0059_2.pdf",
+        "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/1953/1953-0041/1953-0041.pdf",
+        "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/2005/2005-0092/2005-0092_1.pdf",
+        "http://www.click2clear.gov.bs/",
+        "https://www.besw.gov.bs/TFBOGA/cusLogin/login.cl",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://www.aphis.usda.gov/live-animal-export/vehcs-countries"
+      ],
+      "updatedAt": "2026-02-12T23:04:01.957Z"
+    },
+    {
+      "id": "6af8cbe89caf5f5559e9a961",
+      "name": "Bahrain",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-united-states-bahrain",
+        "https://www.aphis.usda.gov/sites/default/files/bahrain-dog-cat.pdf"
+      ],
+      "updatedAt": "2026-11-14T21:00:24.109Z"
+    },
+    {
+      "id": "6900473db55bb8ac536b286b",
+      "name": "Barbados",
+      "species": [
+        "Dogs and Cats",
+        "Birds & Pet Birds",
+        "Horses",
+        "Cattle",
+        "Sheep and Goats",
+        "Pigs",
+        "Poultry",
+        "Exotics",
+        "Rabbits and Pocket Pets"
+      ],
+      "sourceUrls": [
+        "https://agriculture.gov.bb/Departments/Veterinary-Services/Bringing-Animals-into-Barbados/",
+        "https://agriculture.gov.bb/Departments/Veterinary-Services",
+        "https://agriculture.gov.bb/Download.ashx?file=Attachments%2FAnimals+%28Diseases+and+Importation%29+Act%2C+Cap+253.pdf&name=Animals+%28Diseases+and+Importation%29+Act%2C+Cap+253.",
+        "https://agriculture.gov.bb/Download.ashx?file=Attachments%2FAnimals+%28Diseases+and+Importation+Control%29+Regulations+1961.pdf&name=Animals+%28Diseases+and+Importation+Control%29+Regulations+1961.",
+        "https://www.aphis.usda.gov/pet-travel/pet-travel-process-overview",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/frequently-asked-questions-about-traveling-your-pet",
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://agriculture.gov.bb/Departments/Veterinary-Services/Import-Permits?utm_source=openai",
+        "https://agriculture.gov.bb/Departments/Veterinary-Services/Transiting-Animals-through-Barbados",
+        "https://agriculture.gov.bb/Downloads/",
+        "https://agriculture.gov.bb/attachments/Animals%20%28Diseases%20and%20Importation%29%20Act%2C%20Cap%20253.pdf",
+        "https://agriculture.gov.bb/attachments/Animals%20%28Diseases%20and%20Importation%20Control%29%20Regulations%201961.pdf",
+        "https://agriculture.gov.bb/attachments/Amendment%20to%20Animal%20and%20Diseases%20Act_1.pdf",
+        "https://agriculture.gov.bb/Apply/ImportationOfDogsAndCats"
+      ],
+      "updatedAt": "2026-02-12T22:57:59.277Z"
+    },
+    {
+      "id": "6900477eb55bb8ac536b2871",
+      "name": "Belarus",
+      "species": [
+        "Dog & Cat",
+        "Ferret",
+        "Rabbit",
+        "Foxes, Arctic Foxes & Minks",
+        "Nutrias",
+        "Fur-bearing animals"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-belarus",
+        "https://www.aphis.usda.gov/sites/default/files/russia-dog-cat-guidance.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/russia-dog-cat_0.pdf",
+        "https://usa.mfa.gov.by/be/visit_Belarus/importation_animals/"
+      ],
+      "updatedAt": "2026-02-12T22:50:24.746Z"
+    },
+    {
+      "id": "690047c9b55bb8ac536b2876",
+      "name": "Belgium",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Pet Bird",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.fasfc.be/import-belgium/travelling-your-pet/return-belgium",
+        "https://www.fasfc.be/import-belgium/going-holiday/travelling-your-pet",
+        "https://www.fasfc.be/import-belgium/going-holiday/rabies-and-travelling-pets",
+        "https://www.fasfc.be/import-belgium/travelling-your-pet/commercial-and-non-commercial-imports",
+        "https://www.fasfc.be/sites/default/files/content/explorer/Animals/Travelling%20pets/20210112_Points%20of%20entry%20pets.pdf",
+        "https://food.ec.europa.eu/animals/movement-pets/eu-legislation/entry-union_en",
+        "https://food.ec.europa.eu/animals/movement-pets/eu-legislation/non-commercial-movement-non-eu-countries_en",
+        "https://food.ec.europa.eu/animals/movement-pets/travellers-points-entry_en",
+        "https://eur-lex.europa.eu/eli/reg/2013/576/oj/eng",
+        "https://eur-lex.europa.eu/eli/reg_impl/2013/577/oj/eng"
+      ],
+      "updatedAt": "2026-01-17T00:02:34.628Z"
+    },
+    {
+      "id": "68ff9594b55bb8ac536a9c92",
+      "name": "Belize",
+      "species": [
+        "Dog & Cat",
+        "Pet Birds (Non-poultry)",
+        "Wildlife/Exotic Pets (e.g., snakes, turtles, ferrets)"
+      ],
+      "sourceUrls": [
+        "https://forest.gov.bz/wildlife-licenses/",
+        "https://forest.gov.bz/international-conventions/",
+        "https://belaps.gov.bz/BELAPS",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-belize"
+      ],
+      "updatedAt": "2026-02-12T20:46:26.458Z"
+    },
+    {
+      "id": "690047f7b55bb8ac536b287a",
+      "name": "Bermuda",
+      "species": [
+        "Dog & Cat",
+        "Birds",
+        "Horses/ponies/equines",
+        "Fish",
+        "Marine fish",
+        "Lobsters",
+        "Seashells",
+        "Service animals",
+        "Emotional-support animals"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bermuda",
+        "https://www.gov.bm/importing-animals-bermuda",
+        "https://www.gov.bm/online-services/import-domestic-dog-or-cat",
+        "https://www.gov.bm/online-services/import-bird",
+        "https://www.gov.bm/sites/default/files/2024-06/Dogs-Cats_June2024.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/bermuda-dog-cat.pdf",
+        "https://www.gov.bm/sites/default/files/Birds.pdf"
+      ],
+      "updatedAt": "2026-02-12T19:54:35.478Z"
+    },
+    {
+      "id": "6900482fb55bb8ac536b287c",
+      "name": "Bolivia",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-bolivia",
+        "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Bolivia.html",
+        "https://www.gov.bw/business-compliance-agriculture-animal-husbandry/issuance-import-permit-live-animals-animal",
+        "https://gov.bw/animals-and-plants/animalwildlife-import-permit",
+        "https://www.senasag.gob.bo/index.php/normativas-y-resoluciones/regensa-en-linea/494-capitulo-7-1-emision-de-permisos-zoosanitarios-de-importacion",
+        "https://www.senasag.gob.bo/index.php/tramites-y-servicios/convocatorias/regensa-en-linea/496-capitulo-7-2-procedimiento-para-la-habilitacion-del-lugar-de-cuarentena-predial",
+        "https://www.senasag.gob.bo/index.php/tramites-y-servicios/convocatorias/regensa-en-linea/506-capitulo-9-1-coordinacion-multisectorial-una-salud",
+        "https://www.vuce.gob.bo/es/SENASAG_importacion_perros_gatos_requisitos",
+        "https://www.vuce.gob.bo/es/SENASAG_importacion_perros_gatos_procedimiento",
+        "https://www.vuce.gob.bo/es/SENASAG_importacion_perros_gatos_informacion",
+        "https://paititi.senasag.gob.bo/paititi/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/unknown-requirements",
+        "https://cancilleria.gob.bo/mre/2019/10/04/7509/"
+      ],
+      "updatedAt": "2026-02-12T19:46:54.510Z"
+    },
+    {
+      "id": "6900483eb55bb8ac536b287e",
+      "name": "Botswana",
+      "species": [
+        "Dog & Cat",
+        "Wildlife & Game animals & CITES-controlled species",
+        "Exotic species"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-botswana",
+        "https://www.gov.bw/business-compliance-agriculture-animal-husbandry/issuance-import-permit-live-animals-animal",
+        "https://gov.bw/animals-and-plants/animalwildlife-import-permit"
+      ],
+      "updatedAt": "2026-02-12T19:39:43.638Z"
+    },
+    {
+      "id": "683e57ad573b2fbe72a461fe",
+      "name": "Brazil",
+      "species": [
+        "Dog & Cat",
+        "Pet birds",
+        "Hedgehogs (erinaceids)",
+        "Ornamental aquatic animals",
+        "Wild animals"
+      ],
+      "sourceUrls": [
+        "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/transito-animal/arquivos-transito-internacional/PetImportHowtobringyourdogorcattoBrazilEnglish.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-brazil",
+        "https://www.gov.br/agricultura/pt-br/pagina-inicial/#",
+        "https://www.gov.br/agricultura/pt-br/internacional/english/arquivos/PETS/view",
+        "https://www.gov.br/agricultura/pt-br/internacional/english/travelers-and-pets",
+        "https://www.gov.br/agricultura/pt-br/pagina-inicial/"
+      ],
+      "updatedAt": "2026-02-12T20:00:41.266Z"
+    },
+    {
+      "id": "6900486bb55bb8ac536b287f",
+      "name": "British Virgin Islands",
+      "species": [
+        "Dog & Cat",
+        "Animals"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-british-virgin-islands",
+        "http://www.bvi.gov.vg/content/animal-import-permits",
+        "http://www.bvi.gov.vg/sites/default/files/forms/Animal%20Import%20Permit%20Application%20Form.pdf",
+        "https://www.bvi.gov.vg/sites/default/files/forms/Animal%20Import%20Permit%20Application%20Form.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/bvi-dog-cat.pdf",
+        "https://www.bvi.gov.vg/sites/default/files/Condition%20for%20importation%20of%20dogs%20and%20cats%20%28rabies-endemic%29.pdf",
+        "https://bvi.gov.vg/sites/default/files/resources/conditions_for_importation_of_dogs_and_cats_rabies_non-endemic.pdf",
+        "https://www.bvi.gov.vg/content/animal-import-permits"
+      ],
+      "updatedAt": "2026-02-12T19:31:52.095Z"
+    },
+    {
+      "id": "69004885b55bb8ac536b2883",
+      "name": "Bulgaria",
+      "species": [
+        "Dogs, Cats, and Ferrets",
+        "Birds",
+        "Other Pets"
+      ],
+      "sourceUrls": [],
+      "updatedAt": "2026-02-12T19:25:01.635Z"
+    },
+    {
+      "id": "69004899b55bb8ac536b2884",
+      "name": "Burkina Faso",
+      "species": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-burkina-faso",
+        "https://vehcs.aphis.usda.gov/"
+      ],
+      "updatedAt": "2026-02-12T17:46:29.075Z"
+    },
+    {
+      "id": "68c7581807a1d38e16c11eba",
+      "name": "Canada",
+      "species": [
+        "Dog (personal, assistance dog, commercial)",
+        "Cat (domestic, non-domestic)",
+        "Hybrid dog/cat",
+        "Ferret",
+        "Amphibians",
+        "Reptiles other than turtles/tortoises",
+        "Turtles and tortoises",
+        "Bird",
+        "Fish or aquatic pet",
+        "Fox",
+        "Horse",
+        "Pigs",
+        "Poultry",
+        "Primates",
+        "Rabbit",
+        "Raccoons",
+        "Rodents (guinea pigs, hamsters, mice, chinchillas)",
+        "Sheep and goats",
+        "Skunk",
+        "Other organisms (scorpions, spiders, butterflies, insects)"
+      ],
+      "sourceUrls": [
+        "https://inspection.canada.ca/en/importing-food-plants-animals/pets",
+        "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports",
+        "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/rabies/countries-high-risk-dog",
+        "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document",
+        "https://inspection.canada.ca/en/importing-food-plants-animals/pets/rabies-free",
+        "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/information-travellers",
+        "https://inspection.canada.ca/en/animal-health/aquatic-animals/imports",
+        "https://inspection.canada.ca/en/animal-health/terrestrial-animals/humane-transport/health-animals-regulations-part-xii"
+      ],
+      "updatedAt": "2026-11-14T17:02:25.307Z"
+    },
+    {
+      "id": "690048b6b55bb8ac536b2887",
+      "name": "Canary Islands",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Pet birds (non-poultry)",
+        "Rabbits",
+        "Reptiles & Amphibians",
+        "Rodents",
+        "Invertebrates",
+        "Ornamental fish"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/how-do-i-find-usda-accredited-veterinarian-complete-my",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-canary-islands",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-spain",
+        "https://www.mapa.gob.es/es/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/",
+        "https://www.mapa.gob.es/es/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/viajar-perros-gatos-hurones",
+        "https://www.mapa.gob.es/es/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/viajar-con-mascota-aves.aspx",
+        "https://www.mapa.gob.es/es/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/Viajar-con-mascota-otras-especies.aspx",
+        "https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-mascotas/lista-puntos-entrada-viajeros-20-10-2025.pdf"
+      ],
+      "updatedAt": "2026-02-12T17:40:52.696Z"
+    },
+    {
+      "id": "690048d2b55bb8ac536b2888",
+      "name": "Cayman Islands",
+      "species": [
+        "Dog & Cat",
+        "Captive Cage Birds",
+        "Pet Rabbits, Hamsters, Gerbils, Guinea Pigs & Chinchillas",
+        "Aquarium Fish & Other Aquatic Animal Species"
+      ],
+      "sourceUrls": [
+        "https://doa.gov.ky/wp-content/uploads/2023/01/Conditions-Governing-the-importation-of-Dogs-and-Cats-into-the-Cayman-Islands.pdf",
+        "https://vehcs.aphis.usda.gov/",
+        "https://doa.gov.ky/service/import-and-export-services/",
+        "https://doa.gov.ky/",
+        "https://www.aphis.usda.gov/aphis/pet-travel"
+      ],
+      "updatedAt": "2026-02-12T17:22:04.942Z"
+    },
+    {
+      "id": "690048f0b55bb8ac536b288a",
+      "name": "Chile",
+      "species": [
+        "Dog & Cat",
+        "Ferrets",
+        "Pet/companion birds",
+        "Rabbits/Hares",
+        "Rodents (hamsters, mice, gerbils, guinea pigs, chinchillas)",
+        "Hedgehogs",
+        "Reptiles (incl. Tortoises/Turtles)"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.aphis.usda.gov/sites/default/files/av-vehcs-tutorial-presentation.pdf",
+        "https://vehcs.aphis.usda.gov/",
+        "https://www.sag.gob.cl",
+        "https://www.sag.gob.cl/ambitos-de-accion/ingreso-de-perros-gatos-y-hurones-mascotas-animales-de-compania-tradicionales",
+        "https://www.sag.gob.cl/ambitos-de-accion/ingreso-de-aves-de-compania",
+        "https://www.sag.gob.cl/ambitos-de-accion/ingreso-de-otros-animales-mascotas-o-de-compania-no-tradicionales",
+        "https://www.sag.gob.cl/tramites/solicitud-de-autorizacion-sanitaria-para-ingresar-chile-con-perros-y-gatos-mascotas"
+      ],
+      "updatedAt": "2026-02-09T20:22:01.924Z"
+    },
+    {
+      "id": "69004908b55bb8ac536b288b",
+      "name": "China",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-china",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://vehcs.aphis.usda.gov/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/unknown-requirements",
+        "https://english.customs.gov.cn/inspection/html/animal.html",
+        "https://english.beijing.gov.cn/government/policytoolkittwo/INV_Policy_Text/202408/t20240807_3768545.html",
+        "https://english.shanghai.gov.cn/en-Individuals-DailyLife-Pets/20260813/76277aba545f43e78632b5d7b611741d.html"
+      ],
+      "updatedAt": "2026-11-14T22:27:05.867Z"
+    },
+    {
+      "id": "6900491cb55bb8ac536b288d",
+      "name": "Colombia",
+      "species": [
+        "Dog & Cat",
+        "Pet Birds",
+        "Ferrets",
+        "Rabbits, Chinchillas, Hamsters, Guinea Pigs & Gerbils"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://vehcs.aphis.usda.gov/",
+        "https://www.ica.gov.co/importacion-y-exportacion/procedimientos-importacion",
+        "https://www.ica.gov.co/importacion-y-exportacion/otros-procedimientos/requisitos-para-importar-mascotas",
+        "https://www.ica.gov.co/importacion-y-exportacion/otros-procedimientos/requisitos-para-importar-mascotas/ingreso-de-perros-y-gatos-a-colombia",
+        "https://www.ica.gov.co/importacion-y-exportacion/procedimientos-importacion/procedimiento-de-importacion-de-animales-producto/animales-de-compania-diferentes-a-perros-y-gatos",
+        "https://www.ica.gov.co/importacion-y-exportacion/otros-procedimientos/requisitos-para-importar-mascotas/guia-de-registro-de-viajero-importador-y-pago-del.aspx"
+      ],
+      "updatedAt": "2026-02-10T19:32:40.680Z"
+    },
+    {
+      "id": "6900492bb55bb8ac536b2890",
+      "name": "Congo (Brazzaville)",
+      "species": [
+        "Dog & Cat",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-republic-congo-brazzaville",
+        "https://direct.aphis.usda.gov/sites/default/files/congo-dog-cat_4.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://vehcs.aphis.usda.gov/"
+      ],
+      "updatedAt": "2026-02-12T16:53:01.886Z"
+    },
+    {
+      "id": "68e026d7f20bfa0720ace9ea",
+      "name": "Costa Rica",
+      "species": [
+        "Dogs",
+        "Cats",
+        "Rabbits",
+        "Guinea Pigs",
+        "Birds"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-costa-rica",
+        "https://www.aphis.usda.gov/sites/default/files/costa-rica-dog-cat_4.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/costa-rica-rabbit_4.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/costa-rica-guinea-pigs-hc.pdf"
+      ],
+      "updatedAt": "2026-02-12T01:57:09.298Z"
+    },
+    {
+      "id": "69004950b55bb8ac536b2893",
+      "name": "Croatia",
+      "species": [
+        "Dog & Cat & Ferret"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians/endorsement-offices",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://vehcs.aphis.usda.gov/",
+        "https://gov.hr/en/travelling-with-pets/1514"
+      ],
+      "updatedAt": "2026-02-12T01:46:56.403Z"
+    },
+    {
+      "id": "6900496fb55bb8ac536b2895",
+      "name": "Curacao",
+      "species": [
+        "Dog & Cat",
+        "Pet birds (non-poultry)"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://vehcs.aphis.usda.gov/",
+        "https://www.aphis.usda.gov/live-animal-export/vehcs-countries",
+        "https://www.curacao.com/en/questions/customs-and-immigration/what-certificates-must-i-have-before-bringing-my-pet-to-curacao"
+      ],
+      "updatedAt": "2026-02-12T00:22:22.651Z"
+    },
+    {
+      "id": "6900498cb55bb8ac536b2896",
+      "name": "Cyprus",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Birds (non-poultry)",
+        "Invertebrates (except bees, bumble bees, molluscs, crustaceans)",
+        "Ornamental aquatic animals",
+        "Amphibians",
+        "Reptiles",
+        "Rodents",
+        "Domestic rabbits"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians/endorsement-offices",
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-cyprus",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://vehcs.aphis.usda.gov/vehcs/faces/login_initial.jsf",
+        "https://www.moa.gov.cy/moa/vs/vs.nsf/5802f10d041dcd61c22576b9002c8d92/4339c3c557d2db00c22584a30039775f?OpenDocument=&print="
+      ],
+      "updatedAt": "2026-02-11T23:38:58.603Z"
+    },
+    {
+      "id": "690049a7b55bb8ac536b289a",
+      "name": "Czech Republic",
+      "species": [
+        "Dogs, Cats & Ferrets",
+        "Birds (except poultry)",
+        "Rodents (non-food)",
+        "Rabbits (non-food)",
+        "Reptiles",
+        "Amphibians",
+        "Ornamental aquatic animals (for non-commercial aquariums)",
+        "Invertebrates (except bees, bumblebees, molluscs, crustaceans)"
+      ],
+      "sourceUrls": [
+        "https://en.svscr.cz/animal-health/travelling-with-pet-animals/",
+        "https://en.svscr.cz/animal-health/travelling-with-pet-animals/iv-travelling-with-dogs-cats-and-ferrets-to-the-czech-republic-from-listed-third-countries/",
+        "https://en.svscr.cz/animal-health/travelling-with-pet-animals/v-travelling-with-dogs-cats-and-ferrets-to-the-czech-republic-from-non-listed-third-countries/",
+        "https://en.svscr.cz/animal-health/travelling-with-pet-animals/vi-requirements-for-travelling-with-other-pet-animals/",
+        "https://en.svscr.cz/animal-welfare/ponits-of-entry/",
+        "https://celnisprava.gov.cz/en/dalsi-kompetence/informace-pro-fyzicke-osoby/Pages/veterinary-goods.aspx",
+        "https://www.svscr.cz/?dl_name=obchodovani%2FTZ_-_201909_-_PKF_form.pdf",
+        "https://en.svscr.cz/?dl_name=_577_2013_IV_3_A_oprava_L351_2014_form_p.pdf",
+        "https://en.svscr.cz/animal-health/travelling-with-pet-animals/iii-travelling-with-dogs-cats-and-ferrets-to-the-czech-republic-from-the-eu-member-states/",
+        "https://en.svscr.cz/?dl_name=trade%2FRules_non-commercial_movement_pet_birds_TC_EU_EN_1.1.2022.pdf"
+      ],
+      "updatedAt": "2026-02-11T23:22:02.041Z"
+    },
+    {
+      "id": "690049c5b55bb8ac536b289b",
+      "name": "Denmark",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Birds"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians/endorsement-offices",
+        "https://www.aphis.usda.gov/pet-travel/us-to-foreign-country/cost-to-endorse",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-denmark",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://www.aphis.usda.gov/live-animal-export/export-live-animals-european-union",
+        "https://en.foedevarestyrelsen.dk/animals/import/import-from-third-countries/import-of-dogs-cats-and-ferrets",
+        "https://en.foedevarestyrelsen.dk/animals/import/import-from-third-countries/import-of-dogs-cats-and-ferrets"
+      ],
+      "updatedAt": "2026-02-11T23:09:24.872Z"
+    },
+    {
+      "id": "690049d4b55bb8ac536b289d",
+      "name": "Dominica",
+      "species": [
+        "Birds",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-dominica",
+        "/pet-travel/us-to-another-country-export/pet-travel-process-overview",
+        "/pet-travel/us-to-another-country-export/frequently-asked-questions-about-traveling-your-pet"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "690049efb55bb8ac536b289f",
+      "name": "Dominican Republic",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import",
+        "https://www.aphis.usda.gov/sites/default/files/dominican-republic-dog-cat.pdf",
+        "https://www.aphis.usda.gov/live-animal-export/vehcs-countries"
+      ],
+      "updatedAt": "2026-02-11T21:48:30.730Z"
+    },
+    {
+      "id": "69004a0eb55bb8ac536b28a1",
+      "name": "Ecuador",
+      "species": [
+        "Dogs (companion)",
+        "Cats (companion)",
+        "Ferrets (non-commercial pets)",
+        "Ornamental/pet birds (non-poultry)"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/how-do-i-find-usda-accredited-veterinarian-complete-my",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.aphis.usda.gov/pet-travel/how-do-i-find-usda-accredited-veterinarian-complete-my-animals-health-certificate"
+      ],
+      "updatedAt": "2026-02-11T21:41:20.550Z"
+    },
+    {
+      "id": "69004a21b55bb8ac536b28a3",
+      "name": "Egypt",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/how-do-i-find-usda-accredited-veterinarian-complete-my",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.aphis.usda.gov/sites/default/files/egypt-dog-cat_4.pdf",
+        "https://www.aphis.usda.gov/pet-travel/how-do-i-find-usda-accredited-veterinarian-complete-my-animals-health-certificate",
+        "https://vehcs.aphis.usda.gov/",
+        "https://www.egyptembassy.org/travel/bringing-pets"
+      ],
+      "updatedAt": "2026-02-11T21:42:13.498Z"
+    },
+    {
+      "id": "69004a37b55bb8ac536b28a4",
+      "name": "El Salvador",
+      "species": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-el-salvador",
+        "https://www.flickr.com/photos/usda-aphis/albums",
+        "https://www.woah.org/en/who-we-are/members/"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "69004a55b55bb8ac536b28a9",
+      "name": "England (Great Britain)",
+      "species": [
+        "dog",
+        "cat",
+        "ferret",
+        "bird",
+        "other"
+      ],
+      "sourceUrls": [],
+      "updatedAt": "2026-02-13T17:18:06.985Z"
+    },
+    {
+      "id": "69004a6cb55bb8ac536b28ab",
+      "name": "Estonia",
+      "species": [
+        "Dogs, Cats & Ferrets",
+        "Invertebrates (except bees and bumble bees, molluscs and crustaceans)",
+        "Tropical ornamental fish",
+        "Amphibia (e.g., frogs, newts)",
+        "Reptiles (e.g., snakes, lizards, turtles, dragon lizards, chameleons)",
+        "Rodents",
+        "Domestic rabbits",
+        "Some bird species"
+      ],
+      "sourceUrls": [
+        "https://pta.agri.ee/en/animals/travelling-pet-0",
+        "https://pta.agri.ee/en/animals/travelling-pet"
+      ],
+      "updatedAt": "2026-02-13T18:08:52.363Z"
+    },
+    {
+      "id": "6af8cbe89caf5f5559e9a960",
+      "name": "Fiji",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-united-states-fiji",
+        "https://www.baf.com.fj/quarantine-facilities-2/"
+      ],
+      "updatedAt": "2026-11-14T21:00:24.024Z"
+    },
+    {
+      "id": "69004a83b55bb8ac536b28ac",
+      "name": "Finland",
+      "species": [
+        "Dogs, Cats & Ferrets",
+        "Pet birds",
+        "Rodents, Rabbits & Hares, Reptiles, Amphibians, Invertebrates & Ornamental aquatic animals"
+      ],
+      "sourceUrls": [
+        "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/dogs-cats-and-ferrets/",
+        "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/dogs-cats-and-ferrets/non-commercial-movement/",
+        "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/dogs-cats-and-ferrets/import-of-dogs-cats-and-ferrets/",
+        "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/veterinary-border-inspection-of-animals/",
+        "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/birds/petbirds/",
+        "https://www.ruokavirasto.fi/en/themes/import-and-export/import/animals-and-animal-products/animals-and-gametes/rodents-rabbits-hares-reptiles-amphibiansinvertebrates-and-ornamental-aquatic-animals-including-fish/non-commercial-movement/",
+        "https://www.ruokavirasto.fi/en/animals/travellers/",
+        "https://www.ruokavirasto.fi/en/animals/travellers/search-engine/",
+        "https://www.ruokavirasto.fi/en/animals/animal-welfare/prohibiotin-of-importation-of-puppies-and-kittens/"
+      ],
+      "updatedAt": "2026-02-15T12:45:29.347Z"
+    },
+    {
+      "id": "685756cec35deaf004c123e9",
+      "name": "France",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Reptiles & Amphibians",
+        "Invertebrates (except bees and crustaceans)",
+        "Rodents and domestic rabbits",
+        "Ornamental fish",
+        "All species of birds except chickens, turkeys, guinea fowl, ducks, geese, quails, pigeons, pheasants, partridges, and ratites"
+      ],
+      "sourceUrls": [
+        "https://www.douane.gouv.fr/fiche/travel-coming-france-your-pet",
+        "https://agriculture.gouv.fr/ou-sont-effectues-les-controles-sps-aux-frontieres",
+        "https://www.douane.gouv.fr/fiche/voyage-venir-en-france-avec-son-animal-de-compagnie",
+        "https://agriculture.gouv.fr/telecharger/144631",
+        "https://inspection.canada.ca/en/animal-health/terrestrial-animals/exports/pets/eu-non-commercial",
+        "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-un-chien-chat-ou-furet",
+        "https://eur-lex.europa.eu/eli/reg_impl/2026/636/oj/eng"
+      ],
+      "updatedAt": "2026-11-14T22:27:06.099Z"
+    },
+    {
+      "id": "69004afdb55bb8ac536b28b4",
+      "name": "French Guyana",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Pet Birds (non-poultry)",
+        "Rodents",
+        "Domestic Rabbits",
+        "Reptiles",
+        "Amphibians",
+        "Ornamental Fish",
+        "Invertebrates (except bees and crustaceans)"
+      ],
+      "sourceUrls": [
+        "https://agriculture.gouv.fr/faq-modalites-dimportation-des-animaux-de-compagnie-en-provenance-de-pays-tiers",
+        "https://daaf.guyane.agriculture.gouv.fr/import-export-des-animaux-et-vegetaux-r50.html",
+        "https://www.douane.gouv.fr/fiche/travel-coming-france-your-pet",
+        "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france"
+      ],
+      "updatedAt": "2026-02-15T13:21:46.782Z"
+    },
+    {
+      "id": "69004b2bb55bb8ac536b28b6",
+      "name": "Georgia",
+      "species": [
+        "Dog, Cat & Ferret",
+        "invertebrates (with listed exceptions)",
+        "mollusks",
+        "crustaceans",
+        "ornamental aquatic animals",
+        "amphibians",
+        "reptiles",
+        "certain birds (excluding listed poultry/game species)",
+        "rodents (not kept for food production)",
+        "rabbits (not kept for food production)"
+      ],
+      "sourceUrls": [
+        "https://www.matsne.gov.ge/ka/document/view/4367880",
+        "https://nfa.gov.ge/Ge/ServiceAndServices",
+        "https://germany.mfa.gov.ge/veterinaruli-kontroli",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-georgia"
+      ],
+      "updatedAt": "2026-02-15T13:39:02.805Z"
+    },
+    {
+      "id": "6900bb90b55bb8ac536b311c",
+      "name": "Great Britain",
+      "species": [
+        "dog",
+        "cat",
+        "ferret",
+        "bird",
+        "other"
+      ],
+      "sourceUrls": [
+        "/pet-travel/us-to-another-country-export/how-do-i-find-usda-accredited-veterinarian-complete-my",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "683e5912b79630f0ecd137d9",
+      "name": "Great Britain (England, Scotland, Wales)",
+      "species": [
+        "dog",
+        "cat",
+        "ferret"
+      ],
+      "sourceUrls": [
+        "https://www.gov.uk/bring-pet-to-great-britain",
+        "https://www.gov.uk/bring-pet-to-great-britain/microchip",
+        "https://www.gov.uk/bring-pet-to-great-britain/rabies-vaccination-and-boosters",
+        "https://www.gov.uk/bring-pet-to-great-britain/rabies-blood-tests",
+        "https://www.gov.uk/bring-pet-to-great-britain/tapeworm-treatment-dogs",
+        "https://www.gov.uk/bring-pet-to-great-britain/which-pet-travel-document",
+        "https://www.gov.uk/bring-pet-to-great-britain/pet-passport",
+        "https://www.gov.uk/bring-pet-to-great-britain/animal-health-certificate-ahc",
+        "https://www.gov.uk/bring-pet-to-great-britain/great-britain-pet-health-certificate",
+        "https://www.gov.uk/bring-pet-to-great-britain/coming-back-to-great-britain",
+        "https://www.gov.uk/bring-pet-to-great-britain/guide-dogs",
+        "https://www.gov.uk/bring-pet-to-great-britain/travel-routes-pets",
+        "https://www.gov.uk/government/publications/pet-travel-approved-air-sea-rail-and-charter-routes-for-the-movement-of-pets",
+        "https://www.gov.uk/government/publications/pet-travel-declaration-for-the-non-commercial-movement-of-animals"
+      ],
+      "updatedAt": "2026-02-15T13:46:43.372Z"
+    },
+    {
+      "id": "6900bbadb55bb8ac536b3129",
+      "name": "Greece",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Birds",
+        "Spiders and other invertebrates (except bees and crustaceans)",
+        "Ornamental tropical fish",
+        "Amphibians",
+        "Reptiles",
+        "Rodents",
+        "Domestic rabbits"
+      ],
+      "sourceUrls": [
+        "https://minagric.gov.gr/for-citizen-2/pets/3108-metakinhseis-zoon-syn",
+        "https://minagric.gov.gr/images/stories/docs/politis/Zoa_Syntrofias/egkiklios3382_100752_170915.pdf",
+        "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-greece"
+      ],
+      "updatedAt": "2026-02-15T14:16:46.141Z"
+    },
+    {
+      "id": "6900bbc5b55bb8ac536b3141",
+      "name": "Grenada",
+      "species": [
+        "Dogs",
+        "Cats"
+      ],
+      "sourceUrls": [
+        "https://www.gov.gd/agriculture/departments/veterinary-livestock",
+        "https://www.gov.gd/agriculture/forms",
+        "https://gndembassyprc.mofa.gov.gd/importation-of-dogs-and-cats-into-grenada/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-grenada"
+      ],
+      "updatedAt": "2026-02-15T15:14:39.362Z"
+    },
+    {
+      "id": "6900bbdbb55bb8ac536b314c",
+      "name": "Guadeloupe",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Pet birds",
+        "Rodents",
+        "Rabbits (lagomorphs)",
+        "Reptiles",
+        "Amphibians",
+        "Tropical ornamental fish",
+        "Invertebrates (except bees and crustaceans)"
+      ],
+      "sourceUrls": [
+        "https://daaf.guadeloupe.agriculture.gouv.fr/conditions-sanitaires-d-arrivee-et-de-depart-des-animaux-de-compagnie-en-a1383.html",
+        "https://daaf.guadeloupe.agriculture.gouv.fr/certification-et-signature-du-veterinaire-officiel-a2035.html",
+        "https://agriculture.gouv.fr/faq-modalites-dimportation-des-animaux-de-compagnie-en-provenance-de-pays-tiers",
+        "https://agriculture.gouv.fr/telecharger/149756",
+        "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france"
+      ],
+      "updatedAt": "2026-02-15T15:23:46.020Z"
+    },
+    {
+      "id": "6900bbedb55bb8ac536b315b",
+      "name": "Guatemala",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.maga.gob.gt/sitios/visar/requisitos/",
+        "https://www.maga.gob.gt/sitios/visar/wp-content/uploads/2024/10/req-mascotas.pdf",
+        "https://www.maga.gob.gt/guatemala-integra-requisitos-para-ingreso-y-egreso-de-perros-y-gatos-como-mascotas/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-guatemala"
+      ],
+      "updatedAt": "2026-02-15T20:50:49.422Z"
+    },
+    {
+      "id": "6900bbfeb55bb8ac536b3167",
+      "name": "Guinea",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Rabbits",
+        "Rodents",
+        "Hedgehogs/Tenrecs",
+        "Reptiles",
+        "Amphibians",
+        "Certain Birds"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/unknown-requirements",
+        "https://www.aphis.usda.gov/live-animal-export/export-live-animals-guinea",
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians"
+      ],
+      "updatedAt": "2026-02-15T21:43:25.542Z"
+    },
+    {
+      "id": "6900bc1db55bb8ac536b317d",
+      "name": "Honduras",
+      "species": [
+        "Dogs",
+        "Cats"
+      ],
+      "sourceUrls": [
+        "https://sag.gob.hn/publicaciones/centro-de-documentos-sag/2024/ingreso-de-mascotas-honduras/",
+        "https://senasa.gob.hn/exportacion-de-animales-vivos/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-honduras"
+      ],
+      "updatedAt": "2026-02-15T21:53:55.908Z"
+    },
+    {
+      "id": "69002f41b55bb8ac536aaa40",
+      "name": "Hong Kong",
+      "species": [
+        "Dogs and Cats",
+        "Chinchillas",
+        "Turtles and Reptiles",
+        "Birds",
+        "Pet Rabbits",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900bc45b55bb8ac536b3199",
+      "name": "Hungary",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Pet Birds (non-poultry)",
+        "Rabbits, Rodents, Reptiles, Amphibians & Ornamental Fish"
+      ],
+      "sourceUrls": [
+        "https://portal.nebih.gov.hu/hu/web/english/-/the-non-commercial-movement-of-pet-animals",
+        "https://portal.nebih.gov.hu/-/fogsagban-tartott-madarak-szallitasanak-utaztatasanak-mozgatasanak-feltetelei",
+        "https://portal.nebih.gov.hu/nebih_wire_cikk/-/asset_publisher/2vLSLx1y5L8Y/content/kedvtelesbol-tartott-allatok-utaztatasara-vonatkozo-tajekoztato",
+        "https://portal.nebih.gov.hu/ua-pet",
+        "https://portal.nebih.gov.hu/-/nemzeti-allategeszsegugyi-importbizonyitvanyok-nem-eu-harmonizalt-allati-eredetu-termek-es-eloallat-behozatalahoz",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export"
+      ],
+      "updatedAt": "2026-02-21T14:08:09.329Z"
+    },
+    {
+      "id": "6900bc5db55bb8ac536b31aa",
+      "name": "Iceland",
+      "species": [
+        "Dogs",
+        "Cats",
+        "Certified assistance/service dogs",
+        "Pet rabbits",
+        "Guinea pigs, Hamsters, Gerbils & Degus",
+        "Pet birds (cage birds)",
+        "Ornamental fish",
+        "Aquatic animals"
+      ],
+      "sourceUrls": [
+        "https://www.mast.is/en/import-export/import-of-live-animals",
+        "https://www.mast.is/en/import-export/import-of-live-animals/frequently-asked-questions",
+        "https://island.is/reglugerdir/nr/0200-2020",
+        "https://island.is/stjornartidindi/nr/d75c2e35-523f-4023-9478-315ee6176b57",
+        "https://island.is/stjornartidindi/nr/f253fc84-68d6-467a-93bd-19901070da94",
+        "https://island.is/reglugerdir/nr/0201-2020",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-iceland"
+      ],
+      "updatedAt": "2026-02-21T14:14:51.466Z"
+    },
+    {
+      "id": "69003636b55bb8ac536aaaa0",
+      "name": "India",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://aqcsindia.gov.in/",
+        "https://aqcsindia.gov.in/Home/ImportExportPets",
+        "https://aqcsindia.gov.in/Home/ImportPetUnderBaggage",
+        "https://aqcsindia.gov.in/Home/FAQ",
+        "https://aqcsindia.gov.in/Home/Livestock",
+        "https://indialog-pga.logistics.gov.in/AQCS/Home.aspx",
+        "https://www.dahd.gov.in/division/trade",
+        "https://www.india.gov.in/category/travel-tourism/subcategory/customs-permits/details/website-of-sanitary-import-permit-system-sip",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-india"
+      ],
+      "updatedAt": "2026-02-21T14:22:20.597Z"
+    },
+    {
+      "id": "6900bc72b55bb8ac536b31b8",
+      "name": "Indonesia",
+      "species": [
+        "Dogs & Cats",
+        "Rabbits",
+        "Primates"
+      ],
+      "sourceUrls": [
+        "https://karantinaindonesia.go.id/detailberita/Prosedur-Impor-Karantina-Hewan-dan-Produknya",
+        "https://karantinaindonesia.go.id/detailberita/Prosedur-Karantina-untuk-Impor-Hewan-dan-Produknya",
+        "https://karantinaindonesia.go.id/halupt/ntt/Persyaratan-Karantina",
+        "https://karantinaindonesia.go.id/halupt/ntt/Registrasi-PTK-Online",
+        "https://karantinaindonesia.go.id/halupt/ntt/Waktu-Layanan",
+        "https://jdih.karantinaindonesia.go.id/document/82109f7a-64e8-4c46-94da-859b8c314af2/detail",
+        "https://www.peraturan.go.id/id/uu-no-21-tahun-2019",
+        "https://peraturan.go.id/id/pp-no-29-tahun-2023",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-indonesia",
+        "https://www.aphis.usda.gov/live-animal-export/export-live-animals-indonesia"
+      ],
+      "updatedAt": "2026-02-21T14:37:17.867Z"
+    },
+    {
+      "id": "6900bc89b55bb8ac536b31c6",
+      "name": "Iraq",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://moj.gov.iq/view.9329/",
+        "https://moj.gov.iq/upload/pdf/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9%20%D8%AC%D8%AF%D9%8A%D8%AF%20-%20Copy_694.pdf",
+        "https://bpa.ur.gov.iq/",
+        "https://www.aphis.usda.gov/aphis/pet-travel/by-country/pettravel-iraq",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-iraq",
+        "https://www.aphis.usda.gov/sites/default/files/iraq-dog-cat_2.pdf"
+      ],
+      "updatedAt": "2026-02-21T15:08:00.789Z"
+    },
+    {
+      "id": "6900bcaab55bb8ac536b31da",
+      "name": "Ireland",
+      "species": [
+        "Dog",
+        "Cat & Ferret",
+        "Pet Bird",
+        "Rabbit & Rodent",
+        "Reptile & Amphibian"
+      ],
+      "sourceUrls": [
+        "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/pet-travel/",
+        "https://www.pettravel.gov.ie/",
+        "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/import-and-export-of-birds/",
+        "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/advance-notice/",
+        "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/dogs-cats-and-ferrets-unaccompanied-or-commercial-movements-import-or-export/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern-0"
+      ],
+      "updatedAt": "2026-02-21T15:29:33.611Z"
+    },
+    {
+      "id": "6900bcdbb55bb8ac536b31fa",
+      "name": "Isle of Man (UK)",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Birds",
+        "Salamanders",
+        "Rodents",
+        "Rabbits",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates (except bees)",
+        "Ornamental fish"
+      ],
+      "sourceUrls": [
+        "https://www.gov.uk/bringing-pet-animals-to-great-britain/overview",
+        "https://www.gov.uk/bring-pet-to-great-britain/which-pet-travel-document",
+        "https://www.gov.uk/bring-pet-to-great-britain/great-britain-pet-health-certificate",
+        "https://www.gov.uk/guidance/sea-carriers-transport-pets-and-assistance-dogs",
+        "https://www.gov.uk/guidance/import-live-animals-and-germinal-products-to-great-britain-under-balai-rules",
+        "https://www.aphis.usda.gov/sites/default/files/gbr-dog-cat-ferret-non-comm-owner-no-tapeworm-hc_3.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/gbr-dog-cat-ferret-non-comm-owner-with-tapeworm-hc_3.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/gbr-dog-cat-ferret-comm-with-tapeworm-hc.pdf"
+      ],
+      "updatedAt": "2026-02-22T01:28:03.491Z"
+    },
+    {
+      "id": "6900bcf7b55bb8ac536b3203",
+      "name": "Israel",
+      "species": [
+        "Dog & Cat",
+        "Birds",
+        "Horses",
+        "Fish",
+        "Invertebrates",
+        "Laboratory animals",
+        "Zoo wildlife",
+        "Bees",
+        "Rabbits",
+        "Reptiles",
+        "Chinchillas"
+      ],
+      "sourceUrls": [
+        "https://www.gov.il/he/service/import_pets_cats_dogs",
+        "https://www.gov.il/ar/service/import_pets_cats_dogs",
+        "https://www.gov.il/he/service/application-veterinary-permit-import-pets-and-other-animals",
+        "https://www.gov.il/he/service/request-import-horses",
+        "https://www.iaa.gov.il/en/companies/government-offices/ministry-of-agriculture/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-israel"
+      ],
+      "updatedAt": "2026-02-22T01:34:53.343Z"
+    },
+    {
+      "id": "69003445b55bb8ac536aaa8b",
+      "name": "Italy",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Pet Birds (captive birds)",
+        "Invertebrates (excluding bees and crustaceans)",
+        "Ornamental tropical fish",
+        "Amphibians",
+        "Reptiles",
+        "Rodents & Domestic Rabbits",
+        "Other companion animals (unspecified on current page)"
+      ],
+      "sourceUrls": [
+        "https://www.salute.gov.it/new/it/tema/animali-daffezione/italia/",
+        "https://www.salute.gov.it/new/it/tema/animali-daffezione/trasporto-degli-animali-da-compagnia",
+        "https://www.aphis.usda.gov/pet-travel",
+        "https://www.salute.gov.it/new/it/tema/animali-daffezione/viaggio-verso-litalia/",
+        "https://www.trovanorme.salute.gov.it/norme/renderNormsanPdf?anno=2013&codLeg=51306&parte=1+&serie=S2",
+        "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=51307"
+      ],
+      "updatedAt": "2026-02-22T01:54:14.966Z"
+    },
+    {
+      "id": "6900bd11b55bb8ac536b3206",
+      "name": "Ivory Coast (Cote d'Ivoire)",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.ressourcesanimales.gouv.ci/direction/direction-des-services-veterinaires-dsv/",
+        "https://pwic.gouv.ci/living-animals/",
+        "https://pwic.gouv.ci/wp-content/uploads/documents/GUIDE_INTERACTIF/DOCUMENTS/API002_ANIMAUX_VIVANTS_IM_.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ivory-coast"
+      ],
+      "updatedAt": "2026-04-25T15:49:16.051Z"
+    },
+    {
+      "id": "6900bd27b55bb8ac536b320a",
+      "name": "Jamaica",
+      "species": [
+        "Dog & Cat",
+        "Service Dogs",
+        "Pet Birds"
+      ],
+      "sourceUrls": [
+        "https://new.moa.gov.jm/content/guidelines-importation-dogs-and-cats-jamaica-animals-diseases-importation-control-amendment",
+        "https://new.moa.gov.jm/content/guidelines-importing-pet-birds",
+        "https://new.moa.gov.jm/content/importing-live-animals",
+        "https://www.moatrade.gov.jm",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-jamaica"
+      ],
+      "updatedAt": "2026-04-25T15:59:21.823Z"
+    },
+    {
+      "id": "6900bd56b55bb8ac536b3222",
+      "name": "Japan",
+      "species": [
+        "Dog & Cat",
+        "Rabbits",
+        "Poultry (birds requiring AQS quarantine)",
+        "Pet birds (non-poultry)",
+        "Ferrets",
+        "Rats/Mice",
+        "Squirrels"
+      ],
+      "sourceUrls": [
+        "https://www.maff.go.jp/aqs/english/animal/dog/",
+        "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+        "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+        "https://www.maff.go.jp/aqs/english/animal/im_rabbit.html",
+        "https://www.maff.go.jp/aqs/english/animal/im_bird.html",
+        "https://www.maff.go.jp/aqs/english/qanda/qan13.html"
+      ],
+      "updatedAt": "2026-04-25T16:03:56.118Z"
+    },
+    {
+      "id": "6900bd6fb55bb8ac536b3228",
+      "name": "Kazakhstan",
+      "species": [
+        "Dog & Cat",
+        "Ferret",
+        "Rabbit",
+        "Bird"
+      ],
+      "sourceUrls": [
+        "https://www.gov.kz/memleket/entities/vetcontrol?lang=en",
+        "https://www.gov.kz/memleket/entities/moa/press/news/details/842680?lang=ru",
+        "https://www.gov.kz/situations/724/intro?lang=en",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kazakhstan"
+      ],
+      "updatedAt": "2026-04-25T20:47:35.350Z"
+    },
+    {
+      "id": "6900bd82b55bb8ac536b322d",
+      "name": "Kenya",
+      "species": [
+        "Dog & Cat",
+        "Parrots",
+        "Rabbits"
+      ],
+      "sourceUrls": [
+        "https://dvs.ecitizen.go.ke/",
+        "https://kilimo.go.ke/dvs-2/",
+        "https://infotradekenya.go.ke/menu/23?l=en",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kenya"
+      ],
+      "updatedAt": "2026-04-25T20:52:56.651Z"
+    },
+    {
+      "id": "6900bd97b55bb8ac536b3240",
+      "name": "Korea",
+      "species": [
+        "Dog & Cat",
+        "Ferrets",
+        "Rabbits",
+        "Pet birds",
+        "Guinea pigs",
+        "Hamsters"
+      ],
+      "sourceUrls": [
+        "https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8.jsp",
+        "https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_007-8_FAQ.jsp",
+        "https://www.qia.go.kr/english/html/Animal_livestock/02AnimalLivestock_006.jsp",
+        "https://www.qia.go.kr/english/html/Contact_us/Contact_us_004.jsp",
+        "https://www.mafra.go.kr/bbs/home/792/574492/artclView.do",
+        "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13800000200",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-korea"
+      ],
+      "updatedAt": "2026-04-25T21:01:13.521Z"
+    },
+    {
+      "id": "6900bdabb55bb8ac536b3246",
+      "name": "Kuwait",
+      "species": [
+        "Dog & Cat",
+        "Turtle",
+        "Birds & Falcons",
+        "CITES-listed wildlife"
+      ],
+      "sourceUrls": [
+        "https://e.gov.kw/sites/kgoarabic/Pages/Services/PAAF/importFishLicense.aspx",
+        "https://epa.gov.kw/",
+        "https://www.customs.gov.kw/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kuwait"
+      ],
+      "updatedAt": "2026-04-26T01:01:25.146Z"
+    },
+    {
+      "id": "6900bdbdb55bb8ac536b324a",
+      "name": "Kyrgyzstan",
+      "species": [
+        "Dog & Cat",
+        "Rabbits",
+        "Fur-bearing animals",
+        "Ferrets"
+      ],
+      "sourceUrls": [
+        "https://sanaripvet.gov.kg/",
+        "https://elicense.gov.kg/license/id/605",
+        "https://www.mineconom.gov.kg/ru/post/9628",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-kyrgyzstan"
+      ],
+      "updatedAt": "2026-04-26T01:22:46.898Z"
+    },
+    {
+      "id": "6900bdd2b55bb8ac536b325d",
+      "name": "Latvia",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Pet birds",
+        "Rodents",
+        "Reptiles",
+        "Amphibians"
+      ],
+      "sourceUrls": [
+        "https://www.pvd.gov.lv/en/travelling-pets",
+        "https://www.pvd.gov.lv/en/non-commercial-movement-pets-latvia-dogs-cats-and-ferrets",
+        "https://www.pvd.gov.lv/en/travelling-third-countries-latvia",
+        "https://www.pvd.gov.lv/en/import-non-commercial-pet-birds-latvia-non-eu-countries",
+        "https://www.vid.gov.lv/en/pets",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-latvia"
+      ],
+      "updatedAt": "2026-04-26T01:31:57.498Z"
+    },
+    {
+      "id": "6900e233b55bb8ac536b3a42",
+      "name": "Lithuania",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Bird"
+      ],
+      "sourceUrls": [
+        "https://vmvt.lrv.lt/en/animal-health/travelling-with-pets/",
+        "https://vmvt.lrv.lt/en/travellng-to-lithuania-with-pet-animals/",
+        "https://muitine.lrv.lt/lt/paslaugos/kitos-paslaugos/apribojimai-ir-draudimai/naminiai-gyvunai/",
+        "https://www.aphis.usda.gov/aphis/pet-travel/to-eu"
+      ],
+      "updatedAt": "2026-04-26T01:39:18.205Z"
+    },
+    {
+      "id": "6900e265b55bb8ac536b3a43",
+      "name": "Luxembourg",
+      "species": [
+        "Dogs",
+        "Cats",
+        "Ferrets",
+        "Rodents",
+        "Rabbits",
+        "Ornamental birds",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates",
+        "Ornamental fish"
+      ],
+      "sourceUrls": [
+        "https://ma.gouvernement.lu/fr/administrations/alva.html",
+        "https://www.aphis.usda.gov/pet-travel/destination-countries/luxembourg"
+      ],
+      "updatedAt": "2026-04-26T01:44:13.927Z"
+    },
+    {
+      "id": "6900e281b55bb8ac536b3a45",
+      "name": "Malaysia",
+      "species": [
+        "Dog & Cat",
+        "Pet birds",
+        "Rabbits"
+      ],
+      "sourceUrls": [
+        "https://www.dvs.gov.my/index.php/pages/view/358",
+        "https://www.dvs.gov.my/index.php/pages/view/1941?mid=312",
+        "https://www.dvs.gov.my/index.php/pages/view/344",
+        "https://www.dvs.gov.my/index.php/pages/view/4128",
+        "https://www.maqis.gov.my/index.php/haiwan-kesayangan/",
+        "https://www.maqis.gov.my/index.php/stesen-kuarantin/",
+        "https://vet.sabah.gov.my/import",
+        "https://vet.sabah.gov.my/content/import-conditions",
+        "https://dvs.sarawak.gov.my/",
+        "https://www.dvs.gov.my/index.php/announcements/view/234",
+        "https://www.dvs.gov.my/index.php/announcements/view/207"
+      ],
+      "updatedAt": "2026-04-26T01:55:47.501Z"
+    },
+    {
+      "id": "6900e2a0b55bb8ac536b3a47",
+      "name": "Mali",
+      "species": [
+        "Dog & Cat",
+        "Other Domestic Animals"
+      ],
+      "sourceUrls": [
+        "https://mpfef.gouv.ml/index.php/direction-nationale-des-services-veterinaires-dnsv/",
+        "https://www.douanes.gouv.ml/vous-arrivez-franchises",
+        "https://douanes.gouv.ml/produits-prohibes-limportation",
+        "https://douanes.gouv.ml/node/339",
+        "https://www.douanes.gouv.ml/sites/default/files/1_Liste_des_prohibitions.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mali",
+        "https://www.aphis.usda.gov/sites/default/files/mali-dog-cat.pdf"
+      ],
+      "updatedAt": "2026-04-26T02:33:56.810Z"
+    },
+    {
+      "id": "6900e2d1b55bb8ac536b3a4b",
+      "name": "Malta",
+      "species": [
+        "Dog",
+        "Cat & Ferret",
+        "Other (specify)"
+      ],
+      "sourceUrls": [
+        "https://agriculture.gov.mt/public-bodies/",
+        "https://vsd.gov.mt/en/",
+        "https://fssa.gov.mt/",
+        "https://ahwd.gov.mt/servizzi/",
+        "https://www.servizz.gov.mt/mt/Pages/Ambjent_-Ener_ija_-Biedja-u-Sajd/_arsien-tal-Annimali/Servizzi-Veterinarji/default.aspx",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern-0"
+      ],
+      "updatedAt": "2026-04-26T11:52:48.087Z"
+    },
+    {
+      "id": "6900e2fab55bb8ac536b3a4f",
+      "name": "Marshall Islands",
+      "species": [
+        "Dog & Cat",
+        "Birds",
+        "Day-old chicks/poultry",
+        "Hatching eggs",
+        "Rabbits & Domestic rodents"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-marshall-islands"
+      ],
+      "updatedAt": "2026-04-26T11:58:51.196Z"
+    },
+    {
+      "id": "6900e31eb55bb8ac536b3a5f",
+      "name": "Martinique",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Birds (non-poultry)",
+        "Rodents & Domestic rabbits",
+        "Reptiles & Amphibians & Invertebrates (excluding bees and crustaceans)",
+        "Ornamental tropical fish"
+      ],
+      "sourceUrls": [
+        "https://daaf.martinique.agriculture.gouv.fr/importation-d-animaux-et-produits-animaux-a363.html",
+        "https://daaf.martinique.agriculture.gouv.fr/voyager-avec-son-animal-de-compagnie-a195.html",
+        "https://mesdemarches.agriculture.gouv.fr/demarches/particulier/vivre-avec-un-animal-de-compagnie/article/entrer-en-france-avec-un-animal-de?id_rubrique=54",
+        "https://mesdemarches.agriculture.gouv.fr/demarches/particulier/vivre-avec-un-animal-de-compagnie/article/voyager-avec-un-animal-de-ue-vers?id_rubrique=54",
+        "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-un-chien-chat-ou-furet",
+        "https://www.douane.gouv.fr/demarche/importer-des-marchandises-soumises-reglementation-veterinaire?utm_source=openai",
+        "https://www.douane.gouv.fr/sites/default/files/2025-04/18/Information%20importation%20des%20animaux%20domestiques%20MAJ%20SEPTEMBRE%202024.pdf",
+        "https://www.martinique.gouv.fr/Politiques-publiques/Environnement-sante-publique/Protection-et-valorisation-de-l-environnement/Les-obligations-pour-les-proprietaires-de-nouveaux-animaux-de-compagnie?utm_source=openai",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-martinique"
+      ],
+      "updatedAt": "2026-04-26T12:22:44.124Z"
+    },
+    {
+      "id": "6900e33ab55bb8ac536b3a6d",
+      "name": "Mauritius",
+      "species": [
+        "Dogs",
+        "Cats",
+        "Birds (non-poultry)"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/sites/default/files/mauritius-dogs-cats.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/pet-birds-mauritius-hc.pdf"
+      ],
+      "updatedAt": "2026-04-26T12:31:21.129Z"
+    },
+    {
+      "id": "68c75b4007a1d38e16c11ebb",
+      "name": "Mexico",
+      "species": [
+        "Dog & Cat",
+        "Pet Birds (non-raptorial; e.g., canaries, budgerigars)",
+        "Reptiles",
+        "Turtles",
+        "Ferrets",
+        "Hamsters",
+        "Rodents",
+        "Rabbits"
+      ],
+      "sourceUrls": [
+        "https://www.gob.mx/senasica/documentos/si-viajas-con-tu-mascota-194177",
+        "https://www.gob.mx/senasica/documentos/programa-mascota-viajero-frecuente",
+        "https://www.gob.mx/senasica/documentos/certificado-zoosanitario-para-importacion",
+        "https://www.gob.mx/senasica/documentos/productos-para-consumo-animal-194178",
+        "https://www.gob.mx/senasica/documentos/welcome-to-mexico-386571",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+        "https://www.gob.mx/tramites/ficha/autorizacion-permiso-o-certificado-de-importacion-exportacion-oreexportacion-de-ejemplares-partes-y-derivados-de-la-vida-silvestre/SEMARNAT426"
+      ],
+      "updatedAt": "2026-10-28T15:29:08.651Z"
+    },
+    {
+      "id": "6900e352b55bb8ac536b3a7a",
+      "name": "Moldova",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Invertebrates (except bees and bumblebees)",
+        "Ornamental aquatic animals",
+        "Amphibians",
+        "Reptiles",
+        "Rodents (not intended for food)",
+        "Rabbits (not intended for food)",
+        "Companion birds (not poultry)"
+      ],
+      "sourceUrls": [
+        "https://www.ansa.gov.md/sanatatea-si-bunastarea-animalelor.html",
+        "https://customs.gov.md/ro/articles/animale-de-companie-1919-ro",
+        "https://servicii.gov.md/ro/service/022001229",
+        "https://maia.gov.md/ru/node/4202",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/china/pet-travel-us-moldova"
+      ],
+      "updatedAt": "2026-04-26T12:50:32.659Z"
+    },
+    {
+      "id": "6900e36cb55bb8ac536b3a86",
+      "name": "Montenegro",
+      "species": [
+        "Dog, Cat & Domestic Ferret",
+        "Mustelids (including domestic ferret)",
+        "Invertebrates (except bees and crustaceans)",
+        "Ornamental tropical fish",
+        "Amphibians",
+        "Reptiles",
+        "Birds (except poultry)",
+        "Mammals (rodents and rabbits)"
+      ],
+      "sourceUrls": [
+        "https://www.gov.me/ubh",
+        "https://www.gov.me/clanak/olaksice-za-nekomercijalno-kretanje-kucnih-ljubimaca-ukida-se-titar-antitijela-protiv-bjesnila",
+        "https://www.gov.me/dokumenta/fe60f593-1f14-48de-adf3-76d6b6fe48c0",
+        "https://www.gov.me/en/documents/d0d5a181-a0af-4c86-ba3a-b16e5007803d",
+        "https://www.gov.me/upravacarina/restriktivne-mjere-u-crnoj-gori",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-montenegro"
+      ],
+      "updatedAt": "2026-04-26T12:59:49.677Z"
+    },
+    {
+      "id": "6900e3adb55bb8ac536b3a9c",
+      "name": "Morocco",
+      "species": [
+        "Dog & Cat",
+        "Ferret",
+        "Rabbit"
+      ],
+      "sourceUrls": [
+        "https://www.onssa.gov.ma/controle-a-limportation-et-a-lexportation/controle-a-limportation/importation-des-animaux-vivants/chiens-et-chats/?lang=en",
+        "https://www.onssa.gov.ma/controle-a-limportation-et-a-lexportation/controle-a-limportation/importation-des-animaux-vivants/",
+        "https://www.onssa.gov.ma/transversal-regulation/import-export/?lang=en",
+        "https://www.onssa.gov.ma/sante-animale-dsa/agrements-et-autorisations/lazarets-de-quarantaine/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-morocco"
+      ],
+      "updatedAt": "2026-04-26T13:08:27.464Z"
+    },
+    {
+      "id": "6900e3c7b55bb8ac536b3aa7",
+      "name": "Mozambique",
+      "species": [
+        "Dogs",
+        "Cats",
+        "Birds",
+        "Reptiles",
+        "Primates"
+      ],
+      "sourceUrls": [
+        "https://www.agricultura.gov.mz/pecuaria/sanidade-animal/",
+        "https://www.agricultura.gov.mz/servicos-ao-cidadao/",
+        "https://www.agricultura.gov.mz/mader-determina-medida-e-interdicao-de-importacao-de-caes-de-racas-perigosas/",
+        "https://www.at.gov.mz/por/Perguntas-Frequentes2/Procedimento-de-Importacao-e-Exportacao",
+        "https://www.anac.gov.mz/turismo/turismo-cinegetico/",
+        "https://www.agricultura.gov.mz/wp-content/uploads/2018/01/Decreto_26_2009_sanidade_animal.pdf",
+        "https://www.agricultura.gov.mz/wp-content/uploads/2018/01/Pedido_Licenca_importacao_animais_vivos.doc",
+        "https://www.aphis.usda.gov/sites/default/files/mozambique-dog-cat.pdf"
+      ],
+      "updatedAt": "2026-04-26T13:19:54.921Z"
+    },
+    {
+      "id": "6900e3dbb55bb8ac536b3ab2",
+      "name": "Namibia",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://namibiatradeportal.gov.na/trade-goods/procedure-details/view_express_entity/1173",
+        "https://namibiatradeportal.gov.na/trade-goods/measure-details/view_express_entity/1665",
+        "https://mawf.gov.na/agricultural-services",
+        "https://www.meft.gov.na/services/permits-registrationscertificates-licences/173/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-namibia"
+      ],
+      "updatedAt": "2026-04-26T13:25:20.821Z"
+    },
+    {
+      "id": "6900e41db55bb8ac536b3ad1",
+      "name": "Netherlands",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Pet Bird"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.government.nl/topics/holidays-and-travels/question-and-answer/can-i-bring-a-pet-from-another-country-to-the-netherlands",
+        "https://english.nvwa.nl/topics/travelling-to-the-netherlands-with-your-dog-or-cat/travelling-from-third-countries-to-the-netherlands",
+        "https://english.nvwa.nl/topics/travelling-to-the-netherlands-with-your-dog-or-cat/travelling-from-eu-countries-to-the-netherlands-with-your-cat-or-dog",
+        "https://english.nvwa.nl/topics/animal-health/travelling-to-the-netherlands-with-your-dog-or-cat/travelling-from-third-countries-to-the-netherlands",
+        "https://english.nvwa.nl/topics/animal-health/travelling-to-the-netherlands-with-your-dog-or-cat/travelling-from-eu-countries-to-the-netherlands-with-your-cat-or-dog"
+      ],
+      "updatedAt": "2026-04-26T13:29:02.538Z"
+    },
+    {
+      "id": "6900e443b55bb8ac536b3ae0",
+      "name": "New Zealand",
+      "species": [
+        "Dog & Cat",
+        "Assistance dogs",
+        "Rabbits",
+        "Guinea pigs",
+        "Chinchillas",
+        "Live birds",
+        "Ferrets",
+        "Mice",
+        "Rats",
+        "Snakes",
+        "Reptiles",
+        "Ornamental fish",
+        "Aquatic animals",
+        "Horses",
+        "Donkeys"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-process-overview",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/frequently-asked-questions-about-traveling-your-pet",
+        "https://www.govt.nz/browse/immigration-and-visas/bringing-things-into-new-zealand/bringing-pets-into-new-zealand/",
+        "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-cats-and-dogs-to-nz/step-by-step-guide-to-bringing-cats-and-dogs-to-nz",
+        "https://www.mpi.govt.nz/bring-send-to-nz/pets-travelling-to-nz/bringing-pets-to-nz-other-than-cats-and-dogs",
+        "https://www.aphis.usda.gov/pet-travel/pet-travel-process-overview"
+      ],
+      "updatedAt": "2026-04-26T13:36:30.875Z"
+    },
+    {
+      "id": "6900e45eb55bb8ac536b3af0",
+      "name": "Nicaragua",
+      "species": [
+        "Dog & Cat",
+        "Other pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-nicaragua",
+        "https://www.aphis.usda.gov/sites/default/files/nicaragua-dog-cat.pdf"
+      ],
+      "updatedAt": "2026-04-26T13:48:25.985Z"
+    },
+    {
+      "id": "6900e47fb55bb8ac536b3afe",
+      "name": "Nigeria",
+      "species": [
+        "Dog & Cat",
+        "Pet Birds"
+      ],
+      "sourceUrls": [
+        "https://naqs.gov.ng/animal/",
+        "https://naqs.gov.ng/animal-import-requirements/",
+        "https://naqs.gov.ng/wp-content/uploads/2020/07/NAQS_SOP.pdf",
+        "https://eservices.naqs.gov.ng/",
+        "https://fmld.gov.ng/",
+        "https://nesrea.gov.ng/wp-content/uploads/2025/05/NATIONAL_ENVIRONMENTAL_PROTECTION_OF_ENDANGERED_SPECIES_IN_INTERNATIONAL_TRADE_REGULATIONS_2011.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/nigeria-dog-cat.pdf"
+      ],
+      "updatedAt": "2026-04-26T13:53:06.377Z"
+    },
+    {
+      "id": "6900e4aab55bb8ac536b3b0a",
+      "name": "North Macedonia",
+      "species": [
+        "Dog, Cat & Ferret",
+        "Birds (all species except chicken, turkey, guinea fowl, ducks, geese, quail, pigeons, pheasants, partridges, ostriches)",
+        "invertebrates (except bees and arthropods)",
+        "ornamental tropical fish",
+        "amphibians",
+        "reptiles",
+        "rodents",
+        "domestic rabbits"
+      ],
+      "sourceUrls": [
+        "https://fva.gov.mk/en/pets",
+        "https://fva.gov.mk/mk/domasni-milenici",
+        "https://www.customs.gov.mk/en-GB/pocetna/fizicki-lica/patnici/zivotni.nspx",
+        "https://fva.gov.mk/mk/pravilnik-veterinarno-zdravstvo-uvoz-tranzit-milenici-ptici",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-north-macedonia"
+      ],
+      "updatedAt": "2026-04-26T14:06:20.266Z"
+    },
+    {
+      "id": "6900e4d3b55bb8ac536b3b0c",
+      "name": "Northern Ireland",
+      "species": [
+        "Dogs, Cats & Ferrets",
+        "Birds",
+        "Rabbits & Rodents",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates (other than bees/bumble bees)",
+        "Ornamental aquatic fish"
+      ],
+      "sourceUrls": [
+        "https://www.daera-ni.gov.uk/articles/travelling-pets",
+        "https://www.daera-ni.gov.uk/articles/great-britain-northern-ireland-pet-travel-guidance",
+        "https://www.northernireland.gov.uk/publications/travelling-northern-ireland-pets-non-commercial-purposes-designated-points-entry",
+        "https://www.daera-ni.gov.uk/articles/other-animal-species-movements-great-britain-northern-ireland",
+        "https://www.daera-ni.gov.uk/publications/movement-pet-rabbits-and-rodents-third-countries",
+        "https://www.daera-ni.gov.uk/publications/form-advance-notification-importation-pet-birds",
+        "https://www.nidirect.gov.uk/articles/travelling-your-pets",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern",
+        "https://www.nidirect.gov.uk/articles/banned-breeds-dogs-northern-ireland"
+      ],
+      "updatedAt": "2026-04-26T14:14:05.342Z"
+    },
+    {
+      "id": "6900e50db55bb8ac536b3b11",
+      "name": "Norway",
+      "species": [
+        "Dog",
+        "Cat & Ferret",
+        "Caged birds",
+        "Rabbit & Rodent",
+        "Reptile & Amphibian"
+      ],
+      "sourceUrls": [
+        "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-eu-countries-to-norway",
+        "https://www.mattilsynet.no/en/animals/travelling-with-dogs-cats-and-ferrets-from-third-countries-and-territories-to-norway",
+        "https://www.mattilsynet.no/en/animals/guide-travelling-with-pets-to-norway",
+        "https://www.mattilsynet.no/en/animals/mandatory-treatment-for-echinococcosis-for-dogs-imported-to-norway",
+        "https://www.mattilsynet.no/en/animals/travelling-to-norway-with-caged-birds-rodents-and-rabbits",
+        "https://www.mattilsynet.no/en/animals/travelling-to-norway-with-exotic-animals?noJS=true",
+        "https://www.mattilsynet.no/en/animals/banned-dogs",
+        "https://www.mattilsynet.no/en/animals/traveling-with-pets-from-svalbard-to-the-norwegian-mainland",
+        "https://www.regjeringen.no/no/whats-new/travelling-with-dogs-to-norway/id3047847/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-finland-malta-ireland-including-northern-0"
+      ],
+      "updatedAt": "2026-04-26T14:19:41.329Z"
+    },
+    {
+      "id": "6900e534b55bb8ac536b3b16",
+      "name": "Pakistan",
+      "species": [
+        "Dog & Cat",
+        "Bird"
+      ],
+      "sourceUrls": [
+        "https://psw.gov.pk/aqd",
+        "https://www.tipp.gov.pk/index.php?id=14&r=searchProcedure/view1",
+        "https://www.mnfsr.gov.pk/SiteImage/Downloads/InterimFrameWorkforImportofLiveAnimals11222022.pdf",
+        "https://www.aphis.usda.gov/sites/default/files/pakistan-dog-cat-bird.pdf"
+      ],
+      "updatedAt": "2026-04-26T17:49:00.683Z"
+    },
+    {
+      "id": "6900e569b55bb8ac536b3b18",
+      "name": "Panama",
+      "species": [
+        "Dog & Cat & Ferret"
+      ],
+      "sourceUrls": [
+        "https://mida.gob.pa/direcciones/deca/introduccion-de-animales-menores-a-la-republica-de-panama/",
+        "https://mida.gob.pa/requisitos-para-la-importacion-de-perros-y-gatos/",
+        "https://www.minsa.gob.pa/contenido/tramites-y-formularios",
+        "https://www.minsa.gob.pa/tramites-y-formularios/requerimientos-para-la-introduccion-de-pequenas-especies-al-pais-y-para-mascotas-que",
+        "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-panama"
+      ],
+      "updatedAt": "2026-04-26T17:59:51.059Z"
+    },
+    {
+      "id": "6900e598b55bb8ac536b3b2c",
+      "name": "Paraguay",
+      "species": [
+        "Dog & Cat",
+        "Birds",
+        "Other species (exotic/wildlife)"
+      ],
+      "sourceUrls": [
+        "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/viajar-con-mascotas/",
+        "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/",
+        "https://senacsa.gov.py/servicios/sanidad-animal-identidad-y-trazabilidad/cuarentena/control-de-transito-de-animales/puntos-de-ingreso-y-salida-del-pais/",
+        "https://www.dnit.gov.py/web/portal-institucional/vui",
+        "https://www.aphis.usda.gov/pet-travel-us-paraguay"
+      ],
+      "updatedAt": "2026-04-26T18:09:17.407Z"
+    },
+    {
+      "id": "6900e5c6b55bb8ac536b3b3e",
+      "name": "Peru",
+      "species": [
+        "Dog",
+        "Cat",
+        "Bird & Rodent & Primate & Reptile",
+        "Rabbit"
+      ],
+      "sourceUrls": [
+        "https://www.gob.pe/institucion/midagri/noticias/1150590-midagri-lo-que-debes-saber-para-salir-o-ingresar-del-pais-con-tus-perros-y-gatos",
+        "https://www.senasa.gob.pe/senasacontigo/senasa-viajas-con-tu-mascota-conoce-cuales-son-los-requisitos-sanitarios-para-ingresar-o-salir-de-peru/",
+        "https://www.senasa.gob.pe/senasacontigo/conoce-los-requisitos-para-la-salida-e-ingreso-de-mascotas-al-pais/",
+        "https://www.senasa.gob.pe/senasacontigo/senasa-que-sucede-cuando-una-mascota-no-cuenta-con-documentacion-del-pais-de-procedencia/",
+        "https://www.senasa.gob.pe/senasa/vuce/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-peru"
+      ],
+      "updatedAt": "2026-04-26T18:37:52.377Z"
+    },
+    {
+      "id": "6900e5eab55bb8ac536b3b4e",
+      "name": "Philippines",
+      "species": [
+        "Dog & Cat"
+      ],
+      "sourceUrls": [
+        "https://www.bai.gov.ph/Stakeholders/PetImport",
+        "https://ww2.bai.gov.ph/oci-faq",
+        "https://www.bai.gov.ph/cc/2024%20bai%20citizen%27s%20charter.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-philippines"
+      ],
+      "updatedAt": "2026-04-26T23:44:33.281Z"
+    },
+    {
+      "id": "6900f29eb55bb8ac536b3c02",
+      "name": "Portugal",
+      "species": [
+        "Dogs, Cats & Ferrets",
+        "Pet birds",
+        "Other companion animals",
+        "Dangerous/potentially dangerous dog breeds"
+      ],
+      "sourceUrls": [
+        "https://www.dgav.pt/vaiviajar/conteudo/animais-de-companhia/transito-internacional/entrada-em-portugal/caes-e-gatos/",
+        "https://www.dgav.pt/vaiviajar/conteudo/conteudo-animais-de-companhia/entrar-em-portugal-a-partir-de-um-pais-fora-da-ue-inclui-o-reino-unido-exceto-a-irlanda-do-norte/caes-e-gatos/aviso-de-chegada-como-fazer/",
+        "https://www.dgav.pt/vaiviajar/conteudo/animais-de-companhia/transito-internacional/entrada-em-portugal/aves/",
+        "https://www.dgav.pt/vaiviajar/conteudo/animais-de-companhia/entrar-em-portugal-a-partir-de-um-pais-fora-da-ue-inclui-o-reino-unido-exceto-a-irlanda-do-norte/aves/aviso-de-chegada-como-fazer/",
+        "https://www.dgav.pt/vaiviajar/conteudo/animais-de-companhia/transito-internacional/entrada-em-portugal/outros-animais/",
+        "https://www.dgav.pt/vaiviajar/conteudo/conteudo-animais-de-companhia/entrar-em-portugal-a-partir-de-um-pais-fora-da-ue-inclui-o-reino-unido-exceto-a-irlanda-do-norte/outros-animais/aviso-de-chegada-como-fazer/",
+        "https://www.dgav.pt/vaiviajar/conteudo/conteudo-animais-de-companhia/na-europa/",
+        "https://www.dgav.pt/faq/conteudo/vai-viajar/",
+        "https://www.dgav.pt/animais/conteudo/animais-de-companhia/animais-perigosos-e-potencialmente-perigosos/entrada-de-caes-perigosos-e-potencialmente-perigosos-em-portugal/",
+        "https://www.gov.pt/servicos/assinar-termo-de-responsabilidade-para-a-entrada-em-portugal-de-caes-de-racas-perigosas-e-potencialmente-perigosas-provenientes-de-paises-fora-da-ue-sem-carater-comercial-e-cuja-permanencia-em-territorio-nacion",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-portugal"
+      ],
+      "updatedAt": "2026-04-26T23:57:06.829Z"
+    },
+    {
+      "id": "6900f2cfb55bb8ac536b3c03",
+      "name": "Romania",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Pet Bird",
+        "Rabbit",
+        "Rodent",
+        "Small Mammal",
+        "Reptile",
+        "Amphibian"
+      ],
+      "sourceUrls": [
+        "http://www.ansvsa.ro/",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-romania",
+        "https://www.aphis.usda.gov/live-animal-export/export-live-animals-european-union"
+      ],
+      "updatedAt": "2026-04-27T00:36:09.349Z"
+    },
+    {
+      "id": "6900f2e8b55bb8ac536b3c09",
+      "name": "Russian Federation",
+      "species": [
+        "Dog & Cat",
+        "Ferrets",
+        "Fur-bearing animals (incl. Mink, Foxes, Arctic foxes) & Rabbits",
+        "Birds",
+        "Reptiles",
+        "Amphibians",
+        "Hydrobionts"
+      ],
+      "sourceUrls": [
+        "https://old.fsvps.gov.ru/fsvps/importExport/pets/instructionImportPets.html",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-russian-federation"
+      ],
+      "updatedAt": "2026-04-27T00:53:17.356Z"
+    },
+    {
+      "id": "6900f333b55bb8ac536b3c0f",
+      "name": "Saudi Arabia",
+      "species": [
+        "Dog",
+        "Cat"
+      ],
+      "sourceUrls": [
+        "https://www.mewa.gov.sa/en/InformationCenter/DocsCenter/RulesLibrary/Docs/Pet%20import%20mechanism.pdf",
+        "https://www.mewa.gov.sa/ar/eServices/Documents/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AD%D8%AF%D8%AB/_%D8%A5%D8%B0%D9%86%20%D8%AF%D8%AE%D9%88%D9%84%20%D9%88%D8%AE%D8%B1%D9%88%D8%AC%20%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%84%D9%8A%D9%81%D8%A9%20%28%D9%83%D9%84%D8%A7%D8%A8%20%D9%82%D8%B7%D8%B7%29.pdf",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-saudi-arabia",
+        "https://www.aphis.usda.gov/sites/default/files/saudi-arabia-dog-cat.pdf",
+        "https://www.zatca.gov.sa/en/HelpCenter/FAQs/Pages/default.aspx"
+      ],
+      "updatedAt": "2026-04-27T01:14:07.342Z"
+    },
+    {
+      "id": "6900f372b55bb8ac536b3c11",
+      "name": "Scotland (Great Britain)",
+      "species": [
+        "Dog & Cat & Ferret",
+        "Birds (non-poultry pet birds)",
+        "Rabbits",
+        "Rodents",
+        "Salamanders",
+        "Fish (ornamental/aquarium)",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates (except bees)"
+      ],
+      "sourceUrls": [
+        "https://www.gov.uk/bring-pet-to-great-britain",
+        "https://www.gov.uk/bring-pet-to-great-britain/travel-routes-pets",
+        "https://www.gov.uk/government/publications/pet-travel-approved-air-sea-and-rail-carriers-and-routes",
+        "https://www.gov.uk/bringing-pet-animals-to-great-britain",
+        "https://www.gov.uk/bringing-pet-animals-to-great-britain/travelling-from-outside-eu",
+        "https://www.gov.uk/pet-travel-quarantine",
+        "https://www.gov.uk/government/publications/birds-and-poultry-live-and-products-import-information-notes/import-of-pet-birds-import-information-note-iin-pbtc2",
+        "https://www.gov.uk/government/publications/live-animals-not-pet-dogs-cats-ferrets-application-for-import-licence",
+        "https://www.gov.uk/government/publications/pet-travel-checks-on-pets-by-transport-carriers/pet-travel-checks-on-pets-by-transport-carriers",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-united-kingdom-great-britain-england-scotland"
+      ],
+      "updatedAt": "2026-04-27T01:22:30.227Z"
+    },
+    {
+      "id": "6900f399b55bb8ac536b3c15",
+      "name": "Senegal",
+      "species": [
+        "Dog & Cat",
+        "Companion Animals (unspecified)"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-senegal",
+        "https://www.aphis.usda.gov/sites/default/files/aphis7001.pdf"
+      ],
+      "updatedAt": "2026-04-27T01:28:51.468Z"
+    },
+    {
+      "id": "6900f3c0b55bb8ac536b3c18",
+      "name": "Serbia",
+      "species": [
+        "Dogs, Cats, and Ferrets",
+        "Birds",
+        "Rodents, Rabbits, Reptiles, and Amphibians",
+        "Invertebrates (except bees and crustaceans)"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-serbia",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/unknown-requirements",
+        "https://www.vet.minpolj.gov.rs/movement-of-pets/",
+        "https://www.vet.minpolj.gov.rs/medjunarodni-promet-i-sertifikacija/kretanje-kucnih-ljubimaca/",
+        "https://www.vet.minpolj.gov.rs/procedura-uvoza/",
+        "https://welcometoserbia.gov.rs/traveling-with-a-pet",
+        "https://www.mfa.gov.rs/en/citizens/travel-serbia/travel-pet",
+        "https://www.vet.minpolj.gov.rs/dokumenta/naredbe/"
+      ],
+      "updatedAt": "2026-02-01T19:58:49.711Z"
+    },
+    {
+      "id": "6900f3eeb55bb8ac536b3c1a",
+      "name": "Singapore",
+      "species": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Small Mammal"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f42ab55bb8ac536b3c1c",
+      "name": "Slovakia",
+      "species": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians/endorsement-offices",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f45eb55bb8ac536b3c20",
+      "name": "Slovenia",
+      "species": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird",
+        "Other"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-slovenia",
+        "https://vehcs.aphis.usda.gov/",
+        "/sites/default/files/av-vehcs-tutorial-presentation.pdf"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f4bdb55bb8ac536b3c25",
+      "name": "South Africa",
+      "species": [
+        "Cats",
+        "Dogs",
+        "Birds",
+        "Lagomorphs",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-process-overview",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/frequently-asked-questions-about-traveling-your-pet",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f4e2b55bb8ac536b3c2a",
+      "name": "Spain",
+      "species": [
+        "Dogs, Cats & Ferrets"
+      ],
+      "sourceUrls": [
+        "https://www.mapa.gob.es/en/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/viajar-perros-gatos-hurones",
+        "https://www.mapa.gob.es/en/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-animales-compania/faq-perros-gatos-hurones",
+        "https://www.mapa.gob.es/en/dam/jcr%3Ae35fbe22-9efd-42d4-b9b3-48c45f95d697/introenespperrosgatoshuronesdeotroseemm_2.pdf",
+        "https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/comercio-exterior-ganadero/desplazamiento-mascotas/lista-puntos-entrada-viajeros-20-10-2025.pdf"
+      ],
+      "updatedAt": "2026-01-26T23:14:59.793Z"
+    },
+    {
+      "id": "6900f4f8b55bb8ac536b3c2c",
+      "name": "Sri Lanka",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "sourceUrls": [
+        "/pet-travel/accredited-veterinarians",
+        "/pet-travel/another-country-to-us-import",
+        "/pet-travel/us-to-another-country-export/unknown-requirements"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f516b55bb8ac536b3c2d",
+      "name": "St. Kitts and Nevis",
+      "species": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-st-kitts-nevis",
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f532b55bb8ac536b3c2f",
+      "name": "St. Lucia",
+      "species": [
+        "dogs",
+        "cats",
+        "otherPets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-st-lucia",
+        "https://www.flickr.com/photos/usda-aphis/albums",
+        "https://vehcs.aphis.usda.gov/"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f556b55bb8ac536b3c30",
+      "name": "St. Maarten",
+      "species": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-st-maarten",
+        "https://www.flickr.com/photos/usda-aphis/albums",
+        "https://vehcs.aphis.usda.gov/"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f571b55bb8ac536b3c34",
+      "name": "St. Vincent and the Grenadines",
+      "species": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-st-vincent-grenadines",
+        "https://www.flickr.com/photos/usda-aphis/albums",
+        "https://vehcs.aphis.usda.gov/"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f5a4b55bb8ac536b3c38",
+      "name": "Sweden",
+      "species": [
+        "dog",
+        "cat",
+        "ferret"
+      ],
+      "sourceUrls": [
+        "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets-to-sweden",
+        "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets-to-sweden/movement-of-dogs-cats-and-ferrets-from-eu-countries-and-from-andorra-gibraltar-iceland-liechtenstein-monaco-northern-ireland-norway-san-marino-switzerland-and-the-vatican-city",
+        "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets-to-sweden/movement-of-dogs-cats-and-ferrets-from-countries-outside-the-eu-where-the-rabies-situation-is-documented-and-monitored",
+        "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets-to-sweden/movement-of-dogs-cats-and-ferrets-from-countries-outside-the-eu-where-the-rabies-situation-is-not-under-control",
+        "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets-to-sweden/travel-guide-for-dogs-and-cats"
+      ],
+      "updatedAt": "2026-01-16T23:42:00.393Z"
+    },
+    {
+      "id": "6900f5cfb55bb8ac536b3c39",
+      "name": "Switzerland",
+      "species": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians/endorsement-offices",
+        "https://www.aphis.usda.gov/pet-travel/us-to-foreign-country/cost-to-endorse",
+        "https://www.blv.admin.ch/blv/en/home/tiere/reisen-mit-heimtieren/hunde-katzen-und-frettchen.html"
+      ],
+      "updatedAt": "2026-01-17T19:20:18.757Z"
+    },
+    {
+      "id": "6900f5f5b55bb8ac536b3c3f",
+      "name": "Taiwan",
+      "species": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Reptile",
+        "Rabbit",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900f616b55bb8ac536b3c42",
+      "name": "Tanzania",
+      "species": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/how-do-i-find-usda-accredited-veterinarian-complete-my",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900ffaeb55bb8ac536b3cf6",
+      "name": "Thailand",
+      "species": [
+        "Dog",
+        "Cat",
+        "Rabbit",
+        "Rodentia",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-thailand",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6900ffe2b55bb8ac536b3cf8",
+      "name": "Trinidad and Tobago",
+      "species": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Ferret",
+        "Hamster",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-process-overview",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/frequently-asked-questions-about-traveling-your-pet",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "69010006b55bb8ac536b3cfd",
+      "name": "Turkey",
+      "species": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://vehcs.aphis.usda.gov/"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "69010027b55bb8ac536b3d0c",
+      "name": "Turks and Caicos Islands",
+      "species": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-turks-caico-islands",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6901004fb55bb8ac536b3d22",
+      "name": "Ukraine",
+      "species": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-ukraine",
+        "https://www.flickr.com/photos/usda-aphis/albums",
+        "https://vehcs.aphis.usda.gov/"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "69010075b55bb8ac536b3d26",
+      "name": "United Arab Emirates",
+      "species": [
+        "Dog",
+        "Cat",
+        "Rabbit",
+        "Bird",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.moccae.gov.ae/en/services/import-permit-pets"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "6840fd899bea16058a2f244b",
+      "name": "United States",
+      "species": [
+        "cat",
+        "dog",
+        "bird",
+        "Amphibian",
+        "Ferret",
+        "Hedgehog",
+        "Rabbit",
+        "Reptile",
+        "Rodent"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import",
+        "https://www.cdc.gov/importation/bringing-an-animal-into-the-united-states.html",
+        "https://www.nasda.org/about-nasda/state-agriculture-departments/"
+      ],
+      "updatedAt": "2026-11-10T17:06:01.089Z"
+    },
+    {
+      "id": "6901008eb55bb8ac536b3d27",
+      "name": "Uruguay",
+      "species": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/vehcs",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "690100a8b55bb8ac536b3d29",
+      "name": "Venezuela",
+      "species": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-process-overview",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/frequently-asked-questions-about-traveling-your-pet"
+      ],
+      "updatedAt": null
+    },
+    {
+      "id": "690100c3b55bb8ac536b3d2f",
+      "name": "Vietnam",
+      "species": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Other Pets"
+      ],
+      "sourceUrls": [
+        "https://www.aphis.usda.gov/pet-travel/accredited-veterinarians",
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/unknown-requirements",
+        "https://www.flickr.com/photos/usda-aphis/albums"
+      ],
+      "updatedAt": null
+    }
+  ],
+  "airlines": [
+    {
+      "id": "6773475be3fb062cac41f014",
+      "name": "ABX Air",
+      "slug": "abx-air",
+      "code": "GB",
+      "source": "",
+      "updatedAt": "2026-11-04T17:15:58.251Z"
+    },
+    {
+      "id": "6773475be3fb062cac41f009",
+      "name": "Aer Lingus",
+      "slug": "aer-lingus",
+      "code": "EI",
+      "source": "https://www.aerlingus.com/prepare/bags/travelling-with-pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef98",
+      "name": "Aerolíneas Argentinas",
+      "slug": "aerolneas-argentinas",
+      "code": "AR",
+      "source": "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929f4",
+      "name": "Aeromexico",
+      "slug": "aeromexico",
+      "code": "AM",
+      "source": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a07",
+      "name": "AeroMexico Connect",
+      "slug": "aeromexico-connect",
+      "code": "5D",
+      "source": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929fa",
+      "name": "Air Canada",
+      "slug": "air-canada",
+      "code": "AC",
+      "source": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef8c",
+      "name": "Air Canada Jazz",
+      "slug": "air-canada-jazz",
+      "code": "QK",
+      "source": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef94",
+      "name": "Air Canada Rouge",
+      "slug": "air-canada-rouge",
+      "code": "RV",
+      "source": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f00c",
+      "name": "Air China",
+      "slug": "air-china",
+      "code": "CA",
+      "source": "https://www.airchina.us/US/GB/info/assistance/pets.html",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef97",
+      "name": "Air Europa",
+      "slug": "air-europa",
+      "code": "UX",
+      "source": "https://www.aireuropa.com/us/en/aea/travel-information/passengers/pets.html",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a08",
+      "name": "Air France",
+      "slug": "air-france",
+      "code": "AF",
+      "source": "https://wwws.airfrance.us/information/passagers/voyager-avec-son-animal-chien-chat",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f013",
+      "name": "Air India",
+      "slug": "air-india",
+      "code": "AI",
+      "source": "https://www.airindia.com/in/en/travel-information/first-time-flyers/carriage-of-pets.html",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41efa1",
+      "name": "Air Serbia",
+      "slug": "air-serbia",
+      "code": "JU",
+      "source": "https://www.airserbia.com/en/info-and-help/travel-guidelines/traveling-with-your-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f003",
+      "name": "Air Tahiti Nui",
+      "slug": "air-tahiti-nui",
+      "code": "TN",
+      "source": "https://www.airtahitinui.com/en/transporting-pets-and-animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b407b45e22c001cd5c",
+      "name": "Air Transat",
+      "slug": "air-transat",
+      "code": "TS",
+      "source": "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a04",
+      "name": "Alaska Airlines",
+      "slug": "alaska-airlines",
+      "code": "AS",
+      "source": "https://www.alaskaair.com/content/travel-info/pets?srsltid=AfmBOorqHzZQRF8N9_4QishXgcyWp1L2HLJPlLOvtmbkUMYCUqqdcK2g",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef9a",
+      "name": "All Nippon Airways",
+      "slug": "all-nippon-airways",
+      "code": "NH",
+      "source": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b507b45e22c001cd5e",
+      "name": "Allegiant Air",
+      "slug": "allegiant-air",
+      "code": "G4",
+      "source": "https://www.allegiantair.com/traveling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b507b45e22c001cd5f",
+      "name": "Aloha Air Cargo",
+      "slug": "aloha-air-cargo",
+      "code": "KH",
+      "source": "https://www.alohaaircargo.com/specialized-shipping/",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929fe",
+      "name": "American Airlines",
+      "slug": "american-airlines",
+      "code": "AA",
+      "source": "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html",
+      "updatedAt": "2026-10-28T19:06:27.511Z"
+    },
+    {
+      "id": "6760c7b507b45e22c001cd60",
+      "name": "Amerijet International",
+      "slug": "amerijet-international",
+      "code": "M6",
+      "source": "https://www.amerijet.com/shipping/products/live-animals/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b507b45e22c001cd61",
+      "name": "Amtrak",
+      "slug": "amtrak",
+      "code": "2V*",
+      "source": "https://www.amtrak.com/pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f00d",
+      "name": "Asiana Airlines",
+      "slug": "asiana-airlines",
+      "code": "OZ",
+      "source": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b607b45e22c001cd63",
+      "name": "Atlas Air",
+      "slug": "atlas-air",
+      "code": "5Y",
+      "source": "https://www.atlasair.com/cargo-services/special-cargo/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f010",
+      "name": "Austrian Airlines",
+      "slug": "austrian-airlines",
+      "code": "OS",
+      "source": "https://www.austrian.com/at/en/travelling-with-animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b607b45e22c001cd64",
+      "name": "Avelo Airlines",
+      "slug": "avelo-airlines",
+      "code": "XP",
+      "source": "https://www.aveloair.com/help/traveling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b607b45e22c001cd65",
+      "name": "Aviacsa",
+      "slug": "aviacsa",
+      "code": "6A",
+      "source": "https://www.armeniaairways.am/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b607b45e22c001cd62",
+      "name": "Avianca",
+      "slug": "avianca",
+      "code": "EX",
+      "source": "https://www.avianca.com/en/information-and-help/pet-transport/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b607b45e22c001cd66",
+      "name": "Baltia Air Lines",
+      "slug": "baltia-air-lines",
+      "code": "BQ",
+      "source": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b607b45e22c001cd67",
+      "name": "Bankair",
+      "slug": "bankair",
+      "code": "B4",
+      "source": "https://flybeond.com/faqs",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b707b45e22c001cd68",
+      "name": "Big Sky Airlines",
+      "slug": "big-sky-airlines",
+      "code": "GQ",
+      "source": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bc07b45e22c001cd82",
+      "name": "Bluebird Airways",
+      "slug": "bluebird-airways",
+      "code": "BZ",
+      "source": "https://www.bluebirdair.com/TRAVEL-INFORMATION/PETS-ON-BOARD",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b707b45e22c001cd69",
+      "name": "Boston-Maine Airways",
+      "slug": "boston-maine-airways",
+      "code": "E9",
+      "source": "https://www.iberojet.com/en/passengers-guide",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b707b45e22c001cd6a",
+      "name": "Breeze Airways",
+      "slug": "breeze-airways",
+      "code": "MX",
+      "source": "https://www.flybreeze.com/support?a=Traveling-with-Pets-%28Dogs-and-Cats%29---id--qM_XO2oTRkaFa3JII8uRuQ",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929ff",
+      "name": "British Airways",
+      "slug": "british-airways",
+      "code": "BA",
+      "source": "https://www.britishairways.com/en-gb/information/special-assistance/travelling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef91",
+      "name": "Brussels Airlines",
+      "slug": "brussels-airlines",
+      "code": "SN",
+      "source": "https://www.brusselsairlines.com/us/en/special-care/pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b707b45e22c001cd6b",
+      "name": "Calm Air",
+      "slug": "calm-air",
+      "code": "MO",
+      "source": "https://www.calmair.com/before-you-fly/special-items/pet-travel",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b707b45e22c001cd6c",
+      "name": "Canadian Western Airlines",
+      "slug": "canadian-western-airlines",
+      "code": "W2",
+      "source": "https://flexflight.dk/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b807b45e22c001cd6d",
+      "name": "Cape Air",
+      "slug": "cape-air",
+      "code": "9K",
+      "source": "https://www.flycapeair.com/flying_with_us/traveling-with-pets.html",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b807b45e22c001cd6e",
+      "name": "Capital Cargo International Airlines",
+      "slug": "capital-cargo-international-airlines",
+      "code": "PT",
+      "source": "https://piedmont-airlines.com/2024/02/loveyourpetday-year-round-at-piedmont/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f005",
+      "name": "Cargolux",
+      "slug": "cargolux",
+      "code": "CV",
+      "source": "https://www.cargolux.com/products-services/cv-alive/",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef9b",
+      "name": "Cathay Pacific",
+      "slug": "cathay-pacific",
+      "code": "CX",
+      "source": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b807b45e22c001cd6f",
+      "name": "Central Mountain Air",
+      "slug": "central-mountain-air",
+      "code": "9M",
+      "source": "https://www.flycma.com/terms-conditions",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b807b45e22c001cd70",
+      "name": "Chalk's International Airlines",
+      "slug": "chalks-international-airlines",
+      "code": "OP",
+      "source": "https://flypassionair.com/pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f004",
+      "name": "China Airlines",
+      "slug": "china-airlines",
+      "code": "CI",
+      "source": "https://www.china-airlines.com/it/en/fly/prepare-for-the-fly/baggage/pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f00a",
+      "name": "China Cargo Airlines",
+      "slug": "china-cargo-airlines",
+      "code": "CK",
+      "source": "https://cargo.china-airlines.com/ccnetv2/content/services/LiveAnimals.aspx?view=tmp",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41efa3",
+      "name": "China Eastern Airlines",
+      "slug": "china-eastern-airlines",
+      "code": "MU",
+      "source": "https://us.ceair.com/newCMS/us/en/content/en_Header/headerBottom/service/Infomation/ticket/201903/t20190305_2971.html",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef9e",
+      "name": "China Southern Airlines",
+      "slug": "china-southern-airlines",
+      "code": "CZ",
+      "source": "http://www.csair.com/us/en/tourguide/luggage_service/special_baggage/pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b807b45e22c001cd71",
+      "name": "Colgan Air",
+      "slug": "colgan-air",
+      "code": "9L",
+      "source": "https://www.airtanker.co.uk/wp-content/uploads/2024/07/AS-4001-AirTanker-Ground-Handling-Manual.pdf",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f008",
+      "name": "Condor",
+      "slug": "condor",
+      "code": "DE",
+      "source": "https://www.condor.com/us/flight-preparation/baggage-and-animals/travelling-with-pets.jsp",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b907b45e22c001cd72",
+      "name": "Contour Airlines",
+      "slug": "contour-airlines",
+      "code": "LF",
+      "source": "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929f5",
+      "name": "Delta Air Lines",
+      "slug": "delta-air-lines",
+      "code": "DL",
+      "source": "https://www.delta.com/us/en/pet-travel/overview",
+      "updatedAt": "2026-11-04T16:46:47.826Z"
+    },
+    {
+      "id": "677345dae3fb062cac41ef99",
+      "name": "El Al",
+      "slug": "el-al",
+      "code": "LY",
+      "source": "https://www.elal.com/eng/baggage/pets",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef8f",
+      "name": "Emirates",
+      "slug": "emirates",
+      "code": "EK",
+      "source": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-is-the-baggage-policy-for-itineraries-departing-from-and-arriving-in-africa/",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef9f",
+      "name": "Etihad Airways",
+      "slug": "etihad-airways",
+      "code": "EY",
+      "source": "https://www.etihad.com/en-us/fly-etihad/baggage/travelling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef90",
+      "name": "Euroairlines, S.L.",
+      "slug": "euroairlines-sl",
+      "code": "Q4",
+      "source": "",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef9c",
+      "name": "EVA Air",
+      "slug": "eva-air",
+      "code": "5E",
+      "source": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b907b45e22c001cd73",
+      "name": "Executive Airlines",
+      "slug": "executive-airlines",
+      "code": "OW",
+      "source": "https://www.skywardexpress.co.ke/TRAVEL-INFORMATION/No-Pets-Policy",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f002",
+      "name": "Fiji Airways",
+      "slug": "fiji-airways",
+      "code": "FJ",
+      "source": "https://www.fijiairways.com/en-us/book/cargo-and-freight",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41effd",
+      "name": "Finnair",
+      "slug": "finnair",
+      "code": "AY",
+      "source": "https://www.finnair.com/en/pets-on-finnair-flights",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef93",
+      "name": "Flair Airlines",
+      "slug": "flair-airlines",
+      "code": "F8",
+      "source": "https://flyflair.com/pet-in-cabin",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b907b45e22c001cd75",
+      "name": "Florida West International Airways",
+      "slug": "florida-west-international-airways",
+      "code": "RF",
+      "source": "https://www.aerok.com/en/service/pet",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7b907b45e22c001cd76",
+      "name": "Forward Air International Airlines",
+      "slug": "forward-air-international-airlines",
+      "code": "BN",
+      "source": "https://www.luxwing.com/flying-pets-benefits-private-flight/",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929fb",
+      "name": "Frontier Airlines",
+      "slug": "frontier-airlines",
+      "code": "F9",
+      "source": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7ba07b45e22c001cd77",
+      "name": "Frontier Flying Service",
+      "slug": "frontier-flying-service",
+      "code": "2F",
+      "source": "https://www.voeazul.com.br/br/pt/sua-viagem/pet-na-cabine",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7ba07b45e22c001cd78",
+      "name": "Gemini Air Cargo",
+      "slug": "gemini-air-cargo",
+      "code": "GR",
+      "source": "https://www.aurigny.com/news/post/pet-friendly-flying",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef96",
+      "name": "Gol Transportes Aéreos",
+      "slug": "gol-transportes-areos",
+      "code": "G3",
+      "source": "https://www.airnewzealand.co.nz/travelling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7ba07b45e22c001cd79",
+      "name": "Grant Aviation",
+      "slug": "grant-aviation",
+      "code": "GV",
+      "source": "https://www.flygrant.com/flying-with-us/faq/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41effe",
+      "name": "Gulf Air",
+      "slug": "gulf-air",
+      "code": "GF",
+      "source": "https://www.gulfair.com/cargo",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7ba07b45e22c001cd7a",
+      "name": "Hageland Aviation Services",
+      "slug": "hageland-aviation-services",
+      "code": "H6",
+      "source": "https://euaircharter.com/en/useful-information/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7ba07b45e22c001cd7b",
+      "name": "Harbor Airlines",
+      "slug": "harbor-airlines",
+      "code": "HB",
+      "source": "https://www.greaterbay-airlines.com/hk/en_HK/manage/our-services/passengers-with-special-needs.html",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a05",
+      "name": "Hawaiian Airlines",
+      "slug": "hawaiian-airlines",
+      "code": "HA",
+      "source": "https://www.hawaiianairlines.com/our-services/special-assistance/traveling-with-animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f015",
+      "name": "Helijet",
+      "slug": "helijet",
+      "code": "JB",
+      "source": "https://airhex.com/airlines/helijet/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7ba07b45e22c001cd7c",
+      "name": "Hooters Air",
+      "slug": "hooters-air",
+      "code": "H1",
+      "source": "https://www.hahnair.com/download/en/ef3f7dc12536f9f43ee1f8e6b4404b35/553",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f012",
+      "name": "Horizon Air",
+      "slug": "horizon-air",
+      "code": "QX",
+      "source": "https://www.alaskaair.com/content/travel-info/pets?srsltid=AfmBOor_mk30L6RysmsZ5QPZlxlIrTiFxdaYOqkFKPObcLUPVPVM_11d",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a0a",
+      "name": "Iberia",
+      "slug": "iberia",
+      "code": "IB",
+      "source": "https://www.iberia.com/us/fly-with-iberia/pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41efa0",
+      "name": "Icelandair",
+      "slug": "icelandair",
+      "code": "FI",
+      "source": "https://www.icelandair.com/support/special-assistance/animal-transportation/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bb07b45e22c001cd7d",
+      "name": "Interjet",
+      "slug": "interjet",
+      "code": "4O",
+      "source": "https://airmontenegro.com/en/information-and-services/special_requirements",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a09",
+      "name": "ITA Airways",
+      "slug": "ita-airways",
+      "code": "AZ",
+      "source": "https://www.ita-airways.com/en_en/fly-ita/organize-your-trip/pets.html",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a00",
+      "name": "Japan Airlines",
+      "slug": "japan-airlines",
+      "code": "JL",
+      "source": "https://www.jal.co.jp/jp/en/inter/support/pet/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bb07b45e22c001cd7f",
+      "name": "JetBlue Airways",
+      "slug": "jetblue-airways",
+      "code": "B6",
+      "source": "https://www.jetblue.com/traveling-together/traveling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bb07b45e22c001cd80",
+      "name": "JSX (airline)",
+      "slug": "jsx-airline",
+      "code": "XE",
+      "source": "https://assets.ctfassets.net/we0wnls2rnwy/3u3gnTymRYEfJjhGNvw2nr/9825a4d30e81d54ed1e183f68af676c2/Pet_Policy__3_.pdf",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f016",
+      "name": "Kenmore Air",
+      "slug": "kenmore-air",
+      "code": "M5",
+      "source": "https://kenmoreair.com/flying-with-your-fur-baby/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41effb",
+      "name": "Kenya Airways",
+      "slug": "kenya-airways",
+      "code": "KQ",
+      "source": "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929f7",
+      "name": "KLM Royal Dutch Airlines",
+      "slug": "klm-royal-dutch-airlines",
+      "code": "KL",
+      "source": "https://www.klm.com/travel/us_en/prepare_for_travel/travel_planning/pets/index.htm",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bc07b45e22c001cd84",
+      "name": "Knighthawk Air Express",
+      "slug": "knighthawk-air-express",
+      "code": "4I",
+      "source": "https://www.airantilles.com/eng/infos-voyageurs",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929f6",
+      "name": "Korean Air",
+      "slug": "korean-air",
+      "code": "KE",
+      "source": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a0b",
+      "name": "LATAM Airlines",
+      "slug": "latam-airlines",
+      "code": "LA",
+      "source": "https://www.latamairlines.com/nz/en/help-center/faq/pets/transport/animals-allowed",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41efa2",
+      "name": "LOT Polish Airlines",
+      "slug": "lot-polish-airlines",
+      "code": "LO",
+      "source": "https://www.lot.com/us/en/journey/special-services/traveling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f00f",
+      "name": "Lufthansa",
+      "slug": "lufthansa",
+      "code": "LH",
+      "source": "https://www.lufthansa.com/be/en/travelling-with-animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bc07b45e22c001cd85",
+      "name": "Lynx Aviation",
+      "slug": "lynx-aviation",
+      "code": "L4",
+      "source": "https://www.landline.com/terms-and-conditions/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41eff9",
+      "name": "Malaysia Airlines",
+      "slug": "malaysia-airlines",
+      "code": "MH",
+      "source": "https://www.malaysiaairlines.com/us/en/home.html",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bc07b45e22c001cd86",
+      "name": "MarkAir",
+      "slug": "markair",
+      "code": "BF",
+      "source": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bd07b45e22c001cd87",
+      "name": "Nantucket Airlines",
+      "slug": "nantucket-airlines",
+      "code": "DV",
+      "source": "https://www.scat.kz/en/luggage-and-hand-luggage/transportation-of-animals/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41efff",
+      "name": "National Airlines",
+      "slug": "national-airlines",
+      "code": "N8",
+      "source": "https://www.nationalairlines.com/contract-of-carriage/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f006",
+      "name": "Nippon Cargo Airlines",
+      "slug": "nippon-cargo-airlines",
+      "code": "KZ",
+      "source": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bd07b45e22c001cd89",
+      "name": "North Coast Air Services Ltd",
+      "slug": "north-coast-air-services-ltd",
+      "code": "N/A",
+      "source": "",
+      "updatedAt": "2026-11-04T17:15:58.251Z"
+    },
+    {
+      "id": "67219a910310a8a5f2292a05",
+      "name": "North Coast Air Services Ltd",
+      "code": null,
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bd07b45e22c001cd8a",
+      "name": "Northeast Airlines",
+      "slug": "northeast-airlines",
+      "code": "NE",
+      "source": "https://www.nesmaairlines.com/pets-in-cabin",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bd07b45e22c001cd8c",
+      "name": "Northern \nPacific Airways",
+      "slug": "northern-pacific-airways",
+      "code": "7H",
+      "source": "https://np.com/faq",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bd07b45e22c001cd8b",
+      "name": "Northern Air Cargo",
+      "slug": "northern-air-cargo",
+      "code": "NC*",
+      "source": "https://www.nac.aero/specialized-shipping/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7be07b45e22c001cd8d",
+      "name": "Open Skies Consultative Commission",
+      "slug": "open-skies-consultative-commission",
+      "code": "1L",
+      "source": "https://www.citizenplane.com/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bc07b45e22c001cd83",
+      "name": "Pan African",
+      "slug": "kiwi-international-air-lines",
+      "code": "KP",
+      "source": "https://www.flyasky.com/gh/en/plan/essentials/animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7be07b45e22c001cd8e",
+      "name": "Peninsula Airways",
+      "slug": "peninsula-airways",
+      "code": "KS",
+      "source": "https://air-connect.com/en/travel-conditions",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7be07b45e22c001cd8f",
+      "name": "Porter Airlines",
+      "slug": "porter-airlines",
+      "code": "PD",
+      "source": "https://www.flyporter.com/en-ca/travel-information/baggage/pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7be07b45e22c001cd90",
+      "name": "Provincial Airlines",
+      "slug": "provincial-airlines",
+      "code": "PB",
+      "source": "https://www.palairlines.ca/en/fly-right/special-services/traveling-with-pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef92",
+      "name": "PSA Airlines",
+      "slug": "psa-airlines",
+      "code": "OH",
+      "source": "",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a06",
+      "name": "Qantas Airways",
+      "slug": "qantas-airways",
+      "code": "QF",
+      "source": "https://www.qantas.com/mx/en/travel-info/travelling-with-pets.html",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a01",
+      "name": "Qatar Airways",
+      "slug": "qatar-airways",
+      "code": "QR",
+      "source": "https://www.qatarairways.com/en/baggage/animals.html",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7be07b45e22c001cd91",
+      "name": "RegionsAir",
+      "slug": "regionsair",
+      "code": "3C",
+      "source": "https://www.airchathams.co.nz/pets-animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41eff8",
+      "name": "Royal Air Maroc",
+      "slug": "royal-air-maroc",
+      "code": "AT",
+      "source": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41effa",
+      "name": "Royal Jordanian",
+      "slug": "royal-jordanian",
+      "code": "RJ",
+      "source": "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f017",
+      "name": "SATA International",
+      "slug": "sata-international",
+      "code": "ST",
+      "source": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41effc",
+      "name": "Saudi Arabian Airlines",
+      "slug": "saudi-arabian-airlines",
+      "code": "SV",
+      "source": "https://www.saudia.com/pages/before-flying/travel-information/travelling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef8d",
+      "name": "Scandinavian Airlines",
+      "slug": "scandinavian-airlines",
+      "code": "SK",
+      "source": "https://www.flysas.com/us-en/travel-info/special-travel-needs/travel-with-animals/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bf07b45e22c001cd92",
+      "name": "Seaborne Airlines",
+      "slug": "seaborne-airlines",
+      "code": "BB",
+      "source": "https://www.seaborneairlines.com/traveling-with-pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f001",
+      "name": "Silk Way West Airlines",
+      "slug": "silk-way-west-airlines",
+      "code": "7L",
+      "source": "https://www.silkwaywest.com/products-and-services/live-animals/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bf07b45e22c001cd93",
+      "name": "Silver Airways",
+      "slug": "silver-airways",
+      "code": "3M",
+      "source": "https://www.silverairways.com/travel-information/pets-in-cabin",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef9d",
+      "name": "Singapore Airlines",
+      "slug": "singapore-airlines",
+      "code": "SQ",
+      "source": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bf07b45e22c001cd94",
+      "name": "SkyWest Airlines",
+      "slug": "skywest-airlines",
+      "code": "OO",
+      "source": "https://www.skywest.com/fly-skywest-airlines/customer-information#!traveling-with-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bf07b45e22c001cd95",
+      "name": "Southern Airways",
+      "slug": "southern-airways",
+      "code": "9X",
+      "source": "https://www.iflysouthern.com/contract-of-carriage/",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929fd",
+      "name": "Southwest Airlines",
+      "slug": "southwest-airlines",
+      "code": "WN",
+      "source": "https://support.southwest.com/helpcenter/article/pet-policy",
+      "updatedAt": "2026-10-28T19:06:27.511Z"
+    },
+    {
+      "id": "6760c7bb07b45e22c001cd7e",
+      "name": "Southwind Airline",
+      "slug": "southwind-airline",
+      "code": "2S",
+      "source": "https://www.southwindairlines.com/en/baggage/animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f000",
+      "name": "Star Peru",
+      "slug": "star-peru",
+      "code": "2I",
+      "source": "https://www.starperu.com/es/mascotas",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7c007b45e22c001cd96",
+      "name": "Sun Country Airlines",
+      "slug": "sun-country-airlines",
+      "code": "SY",
+      "source": "https://www.suncountry.com/help-center/traveling-with-kids-or-pets",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef95",
+      "name": "Sunwing Airlines",
+      "slug": "sunwing-airlines",
+      "code": "WG",
+      "source": "https://www.sunwing.ca/en/sunwing-airlines/special-assistance",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f011",
+      "name": "Swiss International Air Lines",
+      "slug": "swiss-international-air-lines",
+      "code": "LX",
+      "source": "https://www.swiss.com/us/en/prepare/special-care/animals-travelling",
+      "updatedAt": null
+    },
+    {
+      "id": "677345dae3fb062cac41ef8e",
+      "name": "TAP Portugal",
+      "slug": "tap-portugal",
+      "code": "TP",
+      "source": "https://www.flytap.com/en-us/information/traveling-with-animals",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7c007b45e22c001cd97",
+      "name": "TAR Aerolineas",
+      "slug": "tar-aerolineas",
+      "code": "YQ",
+      "source": "https://tarmexico.com/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7c007b45e22c001cd98",
+      "name": "Tol-Air Services",
+      "slug": "tol-air-services",
+      "code": "TI",
+      "source": "https://www.tailwind.com.tr/seyahat-bilgileri",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f00b",
+      "name": "Tradewind Aviation",
+      "slug": "tradewind-aviation",
+      "code": "TJ",
+      "source": "https://www.flytradewind.com/blog/aviation-private-aviation-for-pets-when-dogs-fly-tradewind/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7c007b45e22c001cd99",
+      "name": "Trans World Airlines",
+      "slug": "trans-world-airlines",
+      "code": "TW",
+      "source": "https://www.twayair.com/app/serviceInfo/contents/1070?regionCode=JP&langCode=ja-JP",
+      "updatedAt": null
+    },
+    {
+      "id": "68f8590eb55bb8ac5367a445",
+      "name": "TUI fly",
+      "slug": "tui-fly",
+      "code": "OR",
+      "source": "",
+      "updatedAt": "2025-10-23T01:40:41.987Z"
+    },
+    {
+      "id": "6773475be3fb062cac41f007",
+      "name": "Turkish Airlines",
+      "slug": "turkish-airlines",
+      "code": "TK",
+      "source": "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929fc",
+      "name": "United Airlines",
+      "slug": "united-airlines",
+      "code": "UA",
+      "source": "https://www.united.com/ual/en/us/fly/travel/animals.html",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7c107b45e22c001cd9b",
+      "name": "ValuJet Airlines",
+      "slug": "valujet-airlines",
+      "code": "J7",
+      "source": "https://www.afrijet.com/en/our-conditions-of-carriage/",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f22929f8",
+      "name": "Virgin Atlantic",
+      "slug": "virgin-atlantic",
+      "code": "VS",
+      "source": "https://help.virginatlantic.com/pk/en/policies/conditions-of-carriage/article-16.html",
+      "updatedAt": null
+    },
+    {
+      "id": "6773475be3fb062cac41f00e",
+      "name": "Virgin Australia",
+      "slug": "virgin-australia",
+      "code": "VA",
+      "source": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/",
+      "updatedAt": null
+    },
+    {
+      "id": "67219a910310a8a5f2292a02",
+      "name": "Viva Aerobus",
+      "slug": "viva-aerobus",
+      "code": "VB",
+      "source": "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/travel-with-animals",
+      "updatedAt": "2025-10-16T04:21:55.548Z"
+    },
+    {
+      "id": "67219a910310a8a5f2292a03",
+      "name": "Volaris",
+      "slug": "volaris",
+      "code": "Y4",
+      "source": "https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet/",
+      "updatedAt": "2026-11-13T17:06:11.888Z"
+    },
+    {
+      "id": "6760c7c107b45e22c001cd9d",
+      "name": "Wasaya Airways",
+      "slug": "wasaya-airways",
+      "code": "WT",
+      "source": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7c107b45e22c001cd9e",
+      "name": "WestJet",
+      "slug": "westjet",
+      "code": "WS",
+      "source": "https://www.westjet.com/en-ca/pets",
+      "updatedAt": null
+    },
+    {
+      "id": "6760c7bb07b45e22c001cd81",
+      "name": "Zambia Airlines",
+      "slug": "zambia-airlines",
+      "code": "ZN",
+      "source": "https://www.zambia-airways.com/",
+      "updatedAt": null
+    }
+  ]
+}

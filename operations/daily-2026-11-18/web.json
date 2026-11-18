@@ -1,0 +1,402 @@
+{
+  "date": "2026-11-18",
+  "checkedAtUtc": "2026-11-18T17:08:05.480068+00:00",
+  "role": "read-only website quality and regulation SEO",
+  "productionHeadProvidedByRoot": "775e51eefbf789cde15133737d0d025be407be89",
+  "baseline": "operations/REVIEW-2026-11-16.json",
+  "publicHttps": {
+    "sampledHtmlUrls": 11,
+    "allSampledStatus200": true,
+    "allSampledSelfCanonical": true,
+    "allSampledIndexFollow": true,
+    "allSampledSitemapListed": true,
+    "oneH1Each": true,
+    "sitemapStatus": 200,
+    "sitemapUrls": 755,
+    "sitemapDeltaFromNov16": 0,
+    "robotsStatus": 200,
+    "robotsAdvertisesSitemap": true,
+    "boundedCoverageOnly": true
+  },
+  "urlEvidence": [
+    {
+      "url": "https://www.petvoyage.ai/",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/",
+      "title": "PetVoyage | Plan a thoughtful journey with your pet",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 10341,
+      "h1Count": 1,
+      "structuredDataScriptCount": 1,
+      "sitemapListedExact": true,
+      "relevantSnippets": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/getCountryRegulationList",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/getCountryRegulationList",
+      "title": "Country Pet Import Rules | PetVoyage",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/getCountryRegulationList\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 13723,
+      "h1Count": 1,
+      "structuredDataScriptCount": 1,
+      "sitemapListedExact": true,
+      "relevantSnippets": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/regulations/airlineList",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/regulations/airlineList",
+      "title": "Airlines That Accept Pets | PetVoyage",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/regulations/airlineList\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 3750,
+      "h1Count": 1,
+      "structuredDataScriptCount": 1,
+      "sitemapListedExact": true,
+      "relevantSnippets": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "title": "Pet Travel Requirements for Mexico - Dog & Cat",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/country/Mexico?petType=dog-cat\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 6342,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": [
+        "YouTube Health Certificate Description: U.S. to Mexico: since August 3, 2026, dogs need a New World screwworm inspection certificate issued within 5 days by a USDA-accredited veterinarian; APHIS endorsement is unnecessary. Cats do not need this document. SENASICA inspe",
+        "VF) Ask SENASICA about frequent-traveler registration. The program does not replace the current dog screwworm documentation requirement. Return to the United States Mexico to U.S.: dogs, including returning U.S. dogs, need screwworm-freedom certification after inspecti",
+        " requirement. Return to the United States Mexico to U.S.: dogs, including returning U.S. dogs, need screwworm-freedom certification after inspection within 5 days before shipment. In Mexico an authorized clinical veterinarian may sign. CDC and destination-state require"
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "title": "Pet Travel Requirements for United States - dog",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/country/United%20States?petType=dog\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 7017,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": [
+        "in \u2190 Browse country requirements Pet travel requirements for United States Traveling from Mexico to Minnesota with a dog or cat? Minnesota requires additional veterinary and rabies documents, screwworm inspection and treatment, and at least five days of supervised quar",
+        "nts Pet travel requirements for United States Traveling from Mexico to Minnesota with a dog or cat? Minnesota requires additional veterinary and rabies documents, screwworm inspection and treatment, and at least five days of supervised quarantine after arrival. Contact",
+        "xico to Minnesota with a dog or cat? Minnesota requires additional veterinary and rabies documents, screwworm inspection and treatment, and at least five days of supervised quarantine after arrival. Contact the Minnesota Board of Animal Health before travel to confirm ",
+        "nspection and treatment, and at least five days of supervised quarantine after arrival. Contact the Minnesota Board of Animal Health before travel to confirm which documents to send and when. Minnesota Board of Animal Health requirements Pet type All pet types cat dog ",
+        "act the Minnesota Board of Animal Health before travel to confirm which documents to send and when. Minnesota Board of Animal Health requirements Pet type All pet types cat dog bird Amphibian Ferret Hedgehog Rabbit Reptile Rodent View rules Save requirements Find a vet",
+        "Vaccinations Rabies Description: Requirements depend on the dog\u2019s countries visited in the previous 6 months and vaccination location. Dogs with only low-risk or rabies-free history use the CDC Dog Import Form pathway; high-risk history requires the applicable U.S.- o",
+        "nated Dogs With High-Risk History Foreign-Vaccinated Dogs With High-Risk History Health Certificate Screwworm Certificate Description: Required for every dog. For dogs with only rabies-free or low-risk history over the previous 6 months, this is CDC\u2019s only required for",
+        "ption: Required for every dog. For dogs with only rabies-free or low-risk history over the previous 6 months, this is CDC\u2019s only required form. The receipt lasts 6 months unless travel history or departure country changes. Each dog needs its own form and receipt. For ",
+        "or low-risk history over the previous 6 months, this is CDC\u2019s only required form. The receipt lasts 6 months unless travel history or departure country changes. Each dog needs its own form and receipt. For high-risk travel history, the receipt is valid for a single en",
+        " vaccination history Description: Dogs arriving from Mexico, including returning U.S. dogs, require screwworm-freedom certification. Inspection must occur within 5 days before shipment. A Mexican clinical veterinarian trained and authorized to sign for the government v"
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "title": "Pet Travel Requirements for United States - cat",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/country/United%20States?petType=cat\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 4267,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": [
+        "in \u2190 Browse country requirements Pet travel requirements for United States Traveling from Mexico to Minnesota with a dog or cat? Minnesota requires additional veterinary and rabies documents, screwworm inspection and treatment, and at least five days of supervised quar",
+        "nts Pet travel requirements for United States Traveling from Mexico to Minnesota with a dog or cat? Minnesota requires additional veterinary and rabies documents, screwworm inspection and treatment, and at least five days of supervised quarantine after arrival. Contact",
+        "xico to Minnesota with a dog or cat? Minnesota requires additional veterinary and rabies documents, screwworm inspection and treatment, and at least five days of supervised quarantine after arrival. Contact the Minnesota Board of Animal Health before travel to confirm ",
+        "nspection and treatment, and at least five days of supervised quarantine after arrival. Contact the Minnesota Board of Animal Health before travel to confirm which documents to send and when. Minnesota Board of Animal Health requirements Pet type All pet types cat dog ",
+        "act the Minnesota Board of Animal Health before travel to confirm which documents to send and when. Minnesota Board of Animal Health requirements Pet type All pet types cat dog bird Amphibian Ferret Hedgehog Rabbit Reptile Rodent View rules Save requirements Find a vet"
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/volaris",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/airlines/volaris",
+      "title": "Volaris Pet Policy | PetVoyage",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/airlines/volaris\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 11581,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": [
+        "ns Only dogs and cats are allowed. Dogs entering or returning to the United States must be at least 6 months old under CDC rules. For other destinations, Volaris publishes different minimum ages in its travel guide and pet carriage terms. Confirm the minimum age for y",
+        "a current rabies booster to fly without waiting 30 days. Deworming treatment must be recent (within six months before return date). Health Certificate Present original and copy of an animal health certificate showing prior inspection and clinical health. Certificate mus",
+        "DOT Service Animal Air Transportation Form. Since August 3, 2026, Volaris also requires a New World screwworm inspection certificate for U.S.-origin service dogs on this route. A USDA-accredited veterinarian must sign it within five days before travel. SENASICA inspect",
+        "ion form and comply with CDC requirements. All dogs must be free from external parasites, including screwworms (Cochliomyia hominivorax). SAGARPA/SENASICA Animal Health Certificate Flights from Mexico to Central America require original and copy of the export animal he",
+        "tions: Only dogs and cats allowed. Dogs entering or returning to the United States must be at least 6 months old under CDC rules. For other destinations, Volaris publishes different minimum ages in its travel guide and pet carriage terms. Confirm the minimum age for y"
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain?petType=dog",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Great%20Britain?petType=dog",
+      "title": "Pet Travel Requirements for Great Britain - dog",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/country/Great%20Britain?petType=dog\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 3259,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/England%20(Great%20Britain)?petType=dog",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/England%20(Great%20Britain)?petType=dog",
+      "title": "Pet Travel Requirements for England (Great Britain) - dog",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/country/England%20(Great%20Britain)?petType=dog\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 2892,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "title": "Pet Travel Requirements for Great Britain (England, Scotland, Wales) - dog",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 7357,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": [
+        "te (AHC) issued in GB to travel to the EU: you can use it to re-enter GB within its validity (up to 4 months) Description: A non-commercial movement declaration is required for all pets moved under the pet travel rules. Keep a completed copy with the pet during travel"
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Scotland%20(Great%20Britain)?petType=dog-cat-ferret",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Scotland%20(Great%20Britain)?petType=dog-cat-ferret",
+      "title": "Pet Travel Requirements for Scotland (Great Britain) - Dog & Cat & Ferret",
+      "canonicalTag": "<link rel=\"canonical\" href=\"https://www.petvoyage.ai/country/Scotland%20(Great%20Britain)?petType=dog-cat-ferret\">",
+      "robotsMetaTags": [
+        "<meta name=\"robots\" content=\"index, follow, max-image-preview:large\">"
+      ],
+      "xRobotsTag": null,
+      "serverRenderedTextCharacters": 5860,
+      "h1Count": 1,
+      "structuredDataScriptCount": 2,
+      "sitemapListedExact": true,
+      "relevantSnippets": []
+    }
+  ],
+  "structuredDataAndEncoding": [
+    {
+      "url": "https://www.petvoyage.ai/",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/robots.txt",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/sitemap.xml",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/getCountryRegulationList",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/regulations/airlineList",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/volaris",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": [
+        "breed restrictions before the trip. When booking, look for the option \u00e2\u0080\u009cTravel with your pet\u00e2\u0080\u009d to select having your pet on board or che\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://www.pet"
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain?petType=dog",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/England%20(Great%20Britain)?petType=dog",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": []
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Scotland%20(Great%20Britain)?petType=dog-cat-ferret",
+      "structuredDataValid": true,
+      "structuredDataErrors": [],
+      "types": [
+        null,
+        "Article"
+      ],
+      "encodingExamples": []
+    }
+  ],
+  "indexing": {
+    "googleUrlInspection": "Unavailable: no connected Search Console/inspection tool discovered",
+    "bingUrlInspection": "Unavailable: no connected Bing Webmaster inspection tool discovered",
+    "actualGoogleIndexing": "Not verified",
+    "actualBingIndexing": "Not verified",
+    "sitemapSubmission": "Not verified",
+    "publicSearchEvidence": [
+      {
+        "url": "https://www.petvoyage.ai/airlines/volaris",
+        "method": "Generic web search result observed on 2026-11-18",
+        "meaning": "Public discoverability evidence only; engine-specific indexing not established"
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Mexico?petType=ferrets",
+        "method": "Generic web search result observed on 2026-11-18",
+        "meaning": "Public discoverability evidence only; result cache can be older than live content"
+      }
+    ],
+    "negativeSearchResults": "Not interpreted as proof of non-indexing"
+  },
+  "guidanceReviewed": [
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+      "checked": "2026-11-18",
+      "takeaway": "Inspection requires property owner/full-user access; crawl requests do not guarantee indexing."
+    },
+    {
+      "url": "https://www.bing.com/webmasters/help/url-inspection-55a30305",
+      "checked": "2026-11-18",
+      "result": "Public help application requires JavaScript; authenticated inspection unavailable."
+    }
+  ],
+  "findings": [
+    {
+      "scope": "Detailed Great Britain (England, Scotland, Wales) dog page",
+      "status": "Travel correction being handled by root; no duplicate edits",
+      "evidence": "Live SSR contains GB-issued AHC re-entry wording up to four months; root confirmed authoritative data field and travel specialist verifying correction.",
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog"
+    },
+    {
+      "scope": "GB alias SEO",
+      "status": "Proposed future reconciliation only",
+      "evidence": "Four related GB/England/Scotland records are indexable, self-canonical and sitemap-listed, but different species coverage/content means blanket redirects or canonical merging would risk removing useful material. Inventory and content reconciliation required first."
+    }
+  ],
+  "publishedChanges": [],
+  "appWrites": false,
+  "customerDataChanged": false,
+  "adSpend": 0
+}

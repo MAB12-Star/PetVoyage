@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-11-18T17:12:08.599885+00:00",
+  "perUrl": [
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "checkedAt": "2026-11-18T17:10:28.526Z",
+      "method": "Direct public HTTPS GET and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "robots": "index, follow, max-image-preview:large",
+      "officialSourceLinked": true,
+      "sitemapListed": true,
+      "actualGoogleIndexing": "unverified; authorized URL Inspection unavailable",
+      "actualBingIndexing": "unverified; authorized URL Inspection unavailable"
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=cat",
+      "checkedAt": "2026-11-18T17:10:28.657Z",
+      "method": "Direct public HTTPS GET and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=cat",
+      "robots": "index, follow, max-image-preview:large",
+      "officialSourceLinked": true,
+      "sitemapListed": true,
+      "actualGoogleIndexing": "unverified; authorized URL Inspection unavailable",
+      "actualBingIndexing": "unverified; authorized URL Inspection unavailable"
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=ferret",
+      "checkedAt": "2026-11-18T17:10:28.733Z",
+      "method": "Direct public HTTPS GET and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=ferret",
+      "robots": "index, follow, max-image-preview:large",
+      "officialSourceLinked": true,
+      "sitemapListed": true,
+      "actualGoogleIndexing": "unverified; authorized URL Inspection unavailable",
+      "actualBingIndexing": "unverified; authorized URL Inspection unavailable"
+    }
+  ],
+  "authorizedInspectionAccess": {
+    "GoogleSearchConsole": "unavailable in connected tools",
+    "BingWebmasterTools": "unavailable in connected tools"
+  },
+  "publicEngineAttempts": [
+    {
+      "engine": "Google",
+      "query": "site:www.petvoyage.ai/country/ \"Great Britain\" \"dog\"",
+      "method": "direct public search URL via web tool",
+      "result": "URL not accessible with tool; no indexing conclusion"
+    },
+    {
+      "engine": "Bing",
+      "query": "site:www.petvoyage.ai/country/ \"Great Britain\" \"dog\"",
+      "method": "direct public search URL via web tool",
+      "result": "URL not accessible with tool; no indexing conclusion"
+    }
+  ],
+  "sitemapSubmission": "not verified",
+  "actualIndexing": "unverified; HTTP accessibility, robots/canonical and sitemap inclusion do not prove indexing"
+}

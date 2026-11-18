@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-18",
+  "specialist": "travel-content",
+  "scope": "Read-only bounded primary-source review; root is sole publisher. No database/source/customer mutations or external contact.",
+  "checkedRoutes": [
+    {
+      "origin": "United States",
+      "destination": "Mexico",
+      "species": [
+        "dog"
+      ],
+      "originTransitHistory": "Domestic dogs originating in and proceeding from US; not a blanket rule for Canadian/other origin animals. Other-country/transit requirements separate.",
+      "current": "NWS inspection certificate from USDA-accredited vet within five days before Mexican entry; no APHIS endorsement. Arrival inspection remains.",
+      "effectiveDate": "2026-08-03",
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "sourceModified": "2026-10-27",
+      "status": "Existing live wording consistent in bounded sample; no new correction."
+    },
+    {
+      "origin": "United States",
+      "destination": "Mexico",
+      "species": [
+        "cat"
+      ],
+      "current": "Mexican entry does not require the dog NWS document or health certificate for these US-origin/proceeding cats; do not put cats on dog or bird forms; arrival inspection remains. Airline and other-origin requirements may differ.",
+      "effectiveDate": null,
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "status": "Existing live combined dog/cat category distinguishes the cat exemption."
+    },
+    {
+      "origin": "Mexico",
+      "destination": "United States",
+      "species": [
+        "dog"
+      ],
+      "originTransitHistory": "Includes returning US dogs; additional CDC pathway depends on six-month travel history and vaccination context; state rules additional.",
+      "current": "Screwworm freedom inspection/certification within five days before shipment. Trained and authorized Mexican clinical vet may issue the certificate.",
+      "effectiveDate": null,
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs",
+      "sourceModified": "2026-04-01",
+      "status": "Existing live dog wording consistent in bounded sample."
+    },
+    {
+      "origin": "Mexico",
+      "destination": "United States",
+      "species": [
+        "cat"
+      ],
+      "current": "APHIS Veterinary Services has no federal animal-health import requirements for domestic pet cats; CDC/other agencies and destination state rules remain separate. This does not exempt Minnesota requirements.",
+      "effectiveDate": null,
+      "sourceUrl": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/cats",
+      "sourceModified": "2025-12-24",
+      "status": "Bounded US cat page retains destination-state qualification."
+    },
+    {
+      "origin": "Mexico / NWS-endemic area",
+      "destination": "Minnesota, United States",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "current": "Current state PDF describes ICVI/rabies paperwork advance submission, screwworm certificate/treatment/photos and supervised post-arrival quarantine. Existing live notice covers additional documents, inspection/treatment, minimum five-day quarantine and Board confirmation of submission timing.",
+      "effectiveDate": null,
+      "sourceDocumentDate": "2026-05-05",
+      "sourceUrl": "https://www.bah.state.mn.us/sites/default/files/documents/Import_Requirements_for_All_Dogs_and_Cats_Imported_from_Mexico.pdf",
+      "sourceAccess": "PDF accessible; linked news page WAF-blocked through web reader. Do not infer rule withdrawal from blocked news URL.",
+      "status": "No new source change established vs Nov16 published baseline; no new publication recommended in this pass."
+    }
+  ],
+  "verifiedCorrectionCandidate": {
+    "status": "PREPARED FOR ROOT REVIEW; NOT PUBLISHED BY SPECIALIST",
+    "databaseIdFromRoot": "683e5912b79630f0ecd137d9",
+    "destination": "Great Britain (England, Scotland, Wales)",
+    "species": [
+      "dog",
+      "cat",
+      "ferret"
+    ],
+    "field": "regulationsByPetType.<species>.certifications.Pet travel document.requirements[3]",
+    "origin": "Return from EU or another Part 1 listed country using GB-issued AHC; other origins not covered by this AHC pathway",
+    "prior": "If returning to GB on the same Animal Health Certificate (AHC) issued in GB to travel to the EU: you can use it to re-enter GB within its validity (up to 4 months)",
+    "recommendedNarrowCorrection": "If returning to Great Britain from the EU or another Part 1 listed country using an Animal Health Certificate issued in Great Britain: the current return validity is up to six months, subject to the certificate remaining valid and the pet’s rabies vaccination not expiring. Check the certificate’s accepted return deadline with your vet and carrier. This is separate from the GB pet health certificate used for direct entry from Part 2 or unlisted countries.",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/pet-travel-checks-on-pets-by-transport-carriers/pet-travel-checks-on-pets-by-transport-carriers#animal-health-certificate-ahc",
+        "updated": "2026-10-01",
+        "finding": "Carrier guidance explicitly states six months from issue or rabies vaccination expiry, whichever earlier, for GB-issued AHC return from EU/Part1 countries."
+      },
+      {
+        "url": "https://www.gov.uk/taking-your-pet-abroad/getting-an-animal-health-certificate",
+        "finding": "Owner guide corroborates six months for re-entry to Great Britain and distinguishes ten-day entry into EU."
+      },
+      {
+        "url": "https://www.gov.uk/bring-pet-to-great-britain/animal-health-certificate-ahc",
+        "finding": "Owner return page corroborates six-month AHC return but describes clock from entering the EU/accepting country, unlike carrier guide issue-date clock."
+      }
+    ],
+    "effectiveDate": null,
+    "effectiveDateNote": "No exact effective date for the four-to-six-month validity change established. October1 is the carrier page update and new-template cutover, not proof of the validity change effective date.",
+    "uncertainty": "Current official sources agree on six months, but differ on clock anchoring (issue versus EU entry). Recommended narrow wording avoids publishing a falsely reconciled exact expiry; do not auto-calculate this deadline. Carrier guide separately gives vaccine-expiry limit. GB pet health certificate entry from Part2/unlisted remains ten days, not six months.",
+    "livePriorVerified": "Fresh direct HTTPS, all three detailed-alias species pages HTTP200 and stale four-month text present. Raw public HTML saved beside this report.",
+    "liveUrls": [
+      "https://www.petvoyage.ai/country/Great%20Britain%20%28England%2C%20Scotland%2C%20Wales%29?petType=dog",
+      "https://www.petvoyage.ai/country/Great%20Britain%20%28England%2C%20Scotland%2C%20Wales%29?petType=cat",
+      "https://www.petvoyage.ai/country/Great%20Britain%20%28England%2C%20Scotland%2C%20Wales%29?petType=ferret"
+    ],
+    "aliasCoverage": "Great Britain and England aliases dog/cat/ferret HTTP200, no four-month term found. Scotland requested dog/cat/ferret returns200 combined category without this term. United Kingdom and Wales (Great Britain) trial aliases return404 and were not represented as catalog records."
+  },
+  "liveEvidenceFile": "travel-live-pages.json",
+  "liveFetchCount": 22,
+  "coverage": "Bounded US/Mexico dog/cat and GB AHC alias/species review only. No airline review completed in this specialist pass; full country/airline inventory remains incomplete.",
+  "lastChecked": "2026-11-18",
+  "publishedChanges": []
+}

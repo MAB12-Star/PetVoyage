@@ -1,0 +1,55 @@
+{
+  "checkedAtUtc": "2026-11-18T17:05:09.493Z",
+  "scope": "Read-only Shopify store operations review",
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "verified": true,
+    "currency": "USD",
+    "plan": "Basic"
+  },
+  "baseline": "operations/REVIEW-2026-11-16.json: all 13 orders checked; no actionable changes",
+  "orders": {
+    "coverage": 13,
+    "hasNextPage": false,
+    "newestCreatedAt": "2026-11-07T22:04:55Z",
+    "latestUpdatedAt": "2026-11-08T20:11:04Z",
+    "financialStatusCounts": {
+      "PAID": 10,
+      "REFUNDED": 3
+    },
+    "fulfillmentStatusCounts": {
+      "REQUEST_DECLINED": 2,
+      "FULFILLMENT_NOT_REQUIRED": 3,
+      "UNFULFILLED": 4,
+      "ON_HOLD": 3,
+      "IN_PROGRESS": 1
+    },
+    "knownOwnerTestOrder": {
+      "reference": "#1013",
+      "financialStatus": "PAID",
+      "fulfillmentStatus": "REQUEST_DECLINED",
+      "updatedAt": "2026-11-08T20:11:04Z",
+      "note": "Previously documented owner test; unchanged. Shopify test flag false does not override verified prior owner-test classification."
+    },
+    "conclusion": "All 13 orders covered; no creation or update after November 8, and therefore no new order delta since November 16 baseline."
+  },
+  "products": {
+    "coverage": 100,
+    "hasNextPage": true,
+    "statusCounts": {
+      "DRAFT": 34,
+      "ACTIVE": 66
+    },
+    "activeZeroAggregateInventoryCount": 15,
+    "note": "Bounded first 100 products only. Aggregate totalInventory alone does not establish variant sellability, tracking, or supplier stock; no complete inventory or fulfillment-readiness assertion. Specific supplier and fulfillment gates remain unverified; no product publishing or paid promotion authorized."
+  },
+  "changesMade": [],
+  "customerMessagesSent": 0,
+  "spend": 0,
+  "newActionableDelta": false,
+  "coverageGaps": [
+    "Remaining product pages not reviewed",
+    "No supplier stock or fulfillment SLA confirmation obtained",
+    "No new/native storefront changes made"
+  ]
+}
