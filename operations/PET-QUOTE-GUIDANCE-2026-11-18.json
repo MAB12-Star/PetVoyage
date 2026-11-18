@@ -1,0 +1,34 @@
+{
+  "status": "published",
+  "checkedAt": "2026-11-18T20:39:37.304Z",
+  "scope": "Operating-airline quote and calculator guidance in flight checkout, all existing flight stages",
+  "changes": [
+    "Official Turkish Airlines calculator for cabin/checked hold, not separate cargo",
+    "LOT regional contact and pet-transport workflow",
+    "British Airways IAG/PetAir origin-dependent workflow",
+    "Singapore Airlines pet enquiry form",
+    "Qantas domestic/international quote instructions",
+    "Aloha and Amerijet verified phone links and cargo quote instructions",
+    "Virgin Atlantic unavailable-pet-product notice",
+    "Cargolux individual-person embargo notice",
+    "Other carriers use their stored official pet policy instructions where present; otherwise explicit unverified-contact notice and PetVoyage help link",
+    "Checklist for itinerary, species, breed, age, weights, carrier dimensions, complete charges and each-leg confirmation"
+  ],
+  "validation": {
+    "nodeSyntax": true,
+    "ejsRenderedCabinHoldCargo": true,
+    "modeSpecificCalculatorRouting": true,
+    "unsafeLinksRejected": true,
+    "unavailableServiceNotice": true,
+    "liveHomepage200": true,
+    "unauthenticatedCheckout302": true,
+    "noBookingsOrCharges": true,
+    "authenticatedBrowserVisualCheck": false
+  },
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/pet-quote-help-20261118-203832",
+  "limits": [
+    "No promise of pet acceptance or space from a quote.",
+    "Direct phone numbers are supplied only where verified; not every airline has a verified direct contact.",
+    "External links open a new tab and do not submit passenger or pet information automatically."
+  ]
+}
