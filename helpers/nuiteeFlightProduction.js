@@ -118,6 +118,12 @@ async function show(req,res,next){
  res.set('Cache-Control','private, no-store');res.set('X-Robots-Tag','noindex, nofollow');
  if(req.query.nuiteeSearch==='1'){
   try{result=await search(form);req.session.flightAirlineOptions={key:[form.from,form.to,form.depart,form.returnDate,form.environment].join('|'),choices:result.airlineChoices,at:Date.now()};
+const routeRuleCache=new Map();
+for(const journey of result.journeys){
+ const key=journey.segments.map(s=>s.from+'-'+s.to+'-'+s.depart).join('|');
+ if(!routeRuleCache.has(key))routeRuleCache.set(key,await require('./tripTimeline').rules({kind:'flight',receipt:{},environment:form.environment,flightForm:form,flightSegments:journey.segments}).catch(()=>[]));
+ journey.routeRequirements=routeRuleCache.get(key);
+}
 for(const journey of result.journeys)for(const offer of journey.offers){
  offer.selectionId=offer.offerId?await require('./productionTravelCheckout').keep(req,{
  kind:'flight',environment:form.environment,flightForm:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo,direction})=>({from,to,code,operator,key,depart,arrive,logo,direction})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',

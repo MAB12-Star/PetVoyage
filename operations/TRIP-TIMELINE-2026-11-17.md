@@ -14,3 +14,5 @@ Verified primary sources on 2026-11-17:
 Validation: JavaScript syntax; EJS compilation; isolated mocked route tests both directions, cats excluded from dog window, year boundary, receipt gating, trip filtering, chronological hotel events; calendar window start/reminder/completed exclusion/byte folding. Fictional rendered timeline at desktop 1440 and mobile 390: no horizontal overflow. No real bookings, charges, production test users or customer-data changes.
 
 Limits: no email/push delivery configured; in-app notices and user-imported calendar reminders only. Calendar import is a snapshot. No blanket claim that every country deadline is automated. Airline pet-service inventory/fees remain provider-dependent. Saved profiles currently updated by remove/re-add. Production authenticated end-to-end booking not exercised.
+
+Search fare dialog also includes readable route-country requirements and verified inspection windows; compiled and deployed in the same scoped release.
