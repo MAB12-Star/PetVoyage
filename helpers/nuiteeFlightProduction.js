@@ -39,7 +39,7 @@ function validate(form){
 }
 function policyMatch(record,pet){
  if(!record)return {name:'Policy not found',cabin:'Unknown',hold:'Unknown',cargo:'Confirm dedicated cargo service',details:[],url:''};
- const species=pet==='dog-and-cat'?['dog','cat']:[pet];
+ const species=Array.isArray(pet)?pet:pet==='dog-and-cat'?['dog','cat']:[pet];
  function supported(flag,animals){
   const list=(animals||[]).map(value=>plain(value).toLowerCase()).join(' ');
   if(String(flag).toLowerCase()!=='yes')return 'Not listed as permitted';

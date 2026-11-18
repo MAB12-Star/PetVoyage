@@ -1,4 +1,8 @@
 <% layout('layouts/boilerplate') %>
+<link rel="stylesheet" href="/css/travel-shopping.css">
+<main class="pv-profile-workspace pv-shopping">
+<%- include('../partials/savedPets',{pets,petToken,returnCheckout}) %>
+<details class="pv-profile-account"><summary>Account settings and password</summary>
 
 <div class="container mt-5">
   <div class="row justify-content-center">
@@ -157,4 +161,6 @@
 <link rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 
-<%- include('../partials/savedPets',{pets,petToken}) %>
+
+
+</details></main><script src="/js/travel-shopping.js" defer></script>

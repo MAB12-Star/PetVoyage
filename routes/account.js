@@ -11,10 +11,12 @@ router.get('/profile', ensureAuth, async (req, res) => {
   try {
     const dbUser = await User.findById(req.user._id).select('+passwordHash');
     const hasPassword = !!dbUser.passwordHash;
+    let returnCheckout='';
+    if(req.user.role==='admin'&&require('../helpers/savedPets').validId(req.query.returnCheckout)){const checkout=await require('../helpers/travelCheckoutStore').get(req.query.returnCheckout,req.user._id);if(checkout&&checkout.stage==='review'&&!checkout.receipt)returnCheckout=checkout.id;}
 
     res.render('account/profile', {
       user: dbUser,
-      hasPassword, pets:await require('../helpers/savedPets').list(req.user._id), petToken:(req.session.petProfileToken ||= require('node:crypto').randomUUID())
+      hasPassword, returnCheckout, pets:await require('../helpers/savedPets').list(req.user._id), petToken:(req.session.petProfileToken ||= require('node:crypto').randomUUID())
     });
   } catch (err) {
     console.error('Profile load error:', err);
@@ -101,8 +103,14 @@ router.post('/profile', ensureAuth, async (req, res) => {
 
 router.post('/pets',ensureAuth,async(req,res)=>{
   if(!require('../helpers/bookingWorkspace').sameSite(req)||!req.session.petProfileToken||req.body.token!==req.session.petProfileToken)return res.sendStatus(403);
-  try{await require('../helpers/savedPets').save(req.user._id,req.body);req.flash('success','Pet profile updated.');}
-  catch(error){req.flash('error',error.message);}
-  res.redirect(303,'/account/profile');
+  const service=require('../helpers/savedPets'),back=req.user.role==='admin'&&service.validId(req.body.returnCheckout)?req.body.returnCheckout:'';
+  let saved=false;
+  try{
+    const petId=await service.save(req.user._id,req.body);saved=true;
+    if(back)await service.attach(back,req.user._id,petId);
+    req.flash('success',back?'Pet saved and selected for this trip.':'Pet profile updated.');
+    return res.redirect(303,back?'/travel-checkout/'+back+'#pets-trip':'/account/profile#your-pets');
+  }catch(error){req.flash('error',saved?'Your pet profile was saved. '+error.message:error.message);}
+  res.redirect(303,'/account/profile'+(back?'?returnCheckout='+encodeURIComponent(back):'')+'#your-pets');
 });
 module.exports = router;
