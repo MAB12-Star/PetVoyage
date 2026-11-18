@@ -1759,17 +1759,114 @@
       "identityReview": null,
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/travel-with-pets"
+          "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/travel-with-pets",
+          "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/"
         ],
         "notes": [
-          "Official page returned a JavaScript shell. No numeric fee verified; not evidence that no fee exists."
+          "Official page returned a JavaScript shell. No numeric fee verified; not evidence that no fee exists.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
         ],
-        "fees": [],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 79,
+            "currency": "USD",
+            "basis": "reported_one_way_booking_quote",
+            "routeScope": "DFW→MTY only",
+            "species": [],
+            "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
+            "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+            "conditions": [
+              "Route/date-specific planning estimate; not fixedViva tariff",
+              "Do not generalize to PV ordomesticMexico",
+              "Cargo hold label means accompaniedcheckedholdservice, not freight",
+              "Holdconnectionsblockedbyexistingpublishedtariffrule; quotenotproofofpetspace",
+              "No petweight/carrierdimensions supplied",
+              "USD inferred from US-facing Dallas itinerary and dollarnotation; actualsettlementnotexplicitlyISOstated.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "priceType": "estimate",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "cabin",
+              "amount": 79,
+              "currency": "USD",
+              "basis": "reported_one_way_booking_quote",
+              "routeScope": "DFW→MTY only",
+              "species": [],
+              "evidenceType": "firsthand_booking_price_observation",
+              "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
+              "sourceUpdatedDate": "2026-05-20",
+              "travelPeriod": "lateApril2026",
+              "currencyAssumption": "USD inferred from US-facing Dallas itinerary and dollarnotation; actualsettlementnotexplicitlyISOstated.",
+              "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+              "conditions": [
+                "Route/date-specific planning estimate; not fixedViva tariff",
+                "Do not generalize to PV ordomesticMexico",
+                "Cargo hold label means accompaniedcheckedholdservice, not freight",
+                "Holdconnectionsblockedbyexistingpublishedtariffrule; quotenotproofofpetspace",
+                "No petweight/carrierdimensions supplied"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "estimate",
+            "amount": 72,
+            "currency": "USD",
+            "basis": "reported_one_way_booking_quote",
+            "routeScope": "DFW→MTY only",
+            "species": [],
+            "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
+            "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+            "conditions": [
+              "Route/date-specific planning estimate; not fixedViva tariff",
+              "Do not generalize to PV ordomesticMexico",
+              "Cargo hold label means accompaniedcheckedholdservice, not freight",
+              "Holdconnectionsblockedbyexistingpublishedtariffrule; quotenotproofofpetspace",
+              "No petweight/carrierdimensions supplied",
+              "USD inferred from US-facing Dallas itinerary and dollarnotation; actualsettlementnotexplicitlyISOstated.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "priceType": "estimate",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "hold",
+              "amount": 72,
+              "currency": "USD",
+              "basis": "reported_one_way_booking_quote",
+              "routeScope": "DFW→MTY only",
+              "species": [],
+              "evidenceType": "firsthand_booking_price_observation",
+              "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
+              "sourceUpdatedDate": "2026-05-20",
+              "travelPeriod": "lateApril2026",
+              "currencyAssumption": "USD inferred from US-facing Dallas itinerary and dollarnotation; actualsettlementnotexplicitlyISOstated.",
+              "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+              "conditions": [
+                "Route/date-specific planning estimate; not fixedViva tariff",
+                "Do not generalize to PV ordomesticMexico",
+                "Cargo hold label means accompaniedcheckedholdservice, not freight",
+                "Holdconnectionsblockedbyexistingpublishedtariffrule; quotenotproofofpetspace",
+                "No petweight/carrierdimensions supplied"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
         "reviewMethod": "official_url_attempt",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "researchBatch": "web-reddit-estimates-2026-11-18"
       }
     },
     {
@@ -9968,14 +10065,68 @@
         "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://www.icelandair.com/support/special-assistance/animal-transportation/"
+          "https://www.icelandair.com/support/special-assistance/animal-transportation/",
+          "https://www.pawsonboard.com/airlines/icelandair"
         ],
         "notes": [
-          "International hold service unavailable from1November2024. Domestic hold allowed; price not established in currentpage review."
+          "International hold service unavailable from1November2024. Domestic hold allowed; price not established in currentpage review.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
         ],
-        "fees": [],
+        "fees": [
+          {
+            "mode": "hold",
+            "priceType": "estimate",
+            "amount": 7500,
+            "currency": "ISK",
+            "basis": "per_crate_needs_confirmation",
+            "routeScope": "Iceland domestic routes only",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "sourceUrl": "https://www.pawsonboard.com/airlines/icelandair",
+            "evidenceNote": "Secondary policy lists7500ISKpercrate for domesticcheckedhold. Official current page confirms domestic holdservice and excludes internationalhold sinceNov1,2024; does not expose numerical price.",
+            "conditions": [
+              "Estimate only until airline amount verified",
+              "Not cabin or international service",
+              "Percrate versus persegment exact billing needs confirmation",
+              "Do not reuse international historical prices",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "priceType": "estimate",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "hold",
+              "amount": 7500,
+              "currency": "ISK",
+              "basis": "per_crate_needs_confirmation",
+              "routeScope": "Iceland domestic routes only",
+              "species": [
+                "dog",
+                "cat"
+              ],
+              "evidenceType": "secondary_policy_review",
+              "sourceUrl": "https://www.pawsonboard.com/airlines/icelandair",
+              "sourceClaimedCheckedDate": "2026-04-25",
+              "sourcePublishedDate": null,
+              "travelDate": null,
+              "evidenceNote": "Secondary policy lists7500ISKpercrate for domesticcheckedhold. Official current page confirms domestic holdservice and excludes internationalhold sinceNov1,2024; does not expose numerical price.",
+              "officialRestrictionSourceUrl": "https://www.icelandair.com/en-ie/support/special-assistance/animal-transportation/",
+              "conditions": [
+                "Estimate only until airline amount verified",
+                "Not cabin or international service",
+                "Percrate versus persegment exact billing needs confirmation",
+                "Do not reuse international historical prices"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
         "reviewMethod": "official_source",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "researchBatch": "web-reddit-estimates-2026-11-18"
       }
     },
     {
@@ -15140,18 +15291,69 @@
       },
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
           "https://static.aurigny.com/cms/media/Documents/Forms/PET%20DECLARATION%20FORM.pdf",
-          "https://mobile.aurigny.com/information/charges-and-fees"
+          "https://mobile.aurigny.com/information/charges-and-fees",
+          "https://www.lapaport.pet/en/airlines/aurigny-air-services-pet-policy"
         ],
         "notes": [
-          "Official declaration form establishes accompanied hold transport, combined maximum 23 kg and rigid carrier 90 × 60 × 75 cm. Official fee/help pages failed to render their tariff. No secondary amount entered."
+          "Official declaration form establishes accompanied hold transport, combined maximum 23 kg and rigid carrier 90 × 60 × 75 cm. Official fee/help pages failed to render their tariff. No secondary amount entered.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
         ],
-        "fees": [],
+        "fees": [
+          {
+            "mode": "hold",
+            "priceType": "estimate",
+            "amount": 45,
+            "currency": "GBP",
+            "basis": "per_flight",
+            "routeScope": "Eligible Aurigny hold routes only; exact route acceptance requires confirmation",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "sourceUrl": "https://www.lapaport.pet/en/airlines/aurigny-air-services-pet-policy",
+            "evidenceNote": "Secondary guide reports45GBPperflight,<=23kgcombined; official dynamicfee page returnedemptytable/servererror, so currentamountnotprimaryverified.",
+            "conditions": [
+              "No assumption allAurignyroutesacceptpets",
+              "Confirm minimum48hbooking,flightspace and route",
+              "Combinedweightlimit source must bechecked againstofficialdeclaration/currentairline",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "priceType": "estimate",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "hold",
+              "amount": 45,
+              "currency": "GBP",
+              "basis": "per_flight",
+              "routeScope": "Eligible Aurigny hold routes only; exact route acceptance requires confirmation",
+              "species": [
+                "dog",
+                "cat"
+              ],
+              "evidenceType": "secondary_policy_review",
+              "sourceUrl": "https://www.lapaport.pet/en/airlines/aurigny-air-services-pet-policy",
+              "sourceClaimedCheckedDate": "2026-08-13",
+              "sourcePublishedDate": null,
+              "travelDate": null,
+              "evidenceNote": "Secondary guide reports45GBPperflight,<=23kgcombined; official dynamicfee page returnedemptytable/servererror, so currentamountnotprimaryverified.",
+              "conditions": [
+                "No assumption allAurignyroutesacceptpets",
+                "Confirm minimum48hbooking,flightspace and route",
+                "Combinedweightlimit source must bechecked againstofficialdeclaration/currentairline"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
         "reviewMethod": "user_supplied_workbook",
-        "researchBatch": "returned-workbook-2026-11-18"
+        "researchBatch": "web-reddit-estimates-2026-11-18"
       }
     },
     {

@@ -1,0 +1,142 @@
+{
+  "checkedAt": "2026-11-18",
+  "patch": [
+    {
+      "airlineCode": "FI",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "priceType": "estimate",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "hold",
+        "amount": 7500,
+        "currency": "ISK",
+        "basis": "per_crate_needs_confirmation",
+        "routeScope": "Iceland domestic routes only",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "sourceUrl": "https://www.pawsonboard.com/airlines/icelandair",
+        "sourceClaimedCheckedDate": "2026-04-25",
+        "sourcePublishedDate": null,
+        "travelDate": null,
+        "evidenceNote": "Secondary policy lists7500ISKpercrate for domesticcheckedhold. Official current page confirms domestic holdservice and excludes internationalhold sinceNov1,2024; does not expose numerical price.",
+        "officialRestrictionSourceUrl": "https://www.icelandair.com/en-ie/support/special-assistance/animal-transportation/",
+        "conditions": [
+          "Estimate only until airline amount verified",
+          "Not cabin or international service",
+          "Percrate versus persegment exact billing needs confirmation",
+          "Do not reuse international historical prices"
+        ]
+      }
+    },
+    {
+      "airlineCode": "GR",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "priceType": "estimate",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "hold",
+        "amount": 45,
+        "currency": "GBP",
+        "basis": "per_flight",
+        "routeScope": "Eligible Aurigny hold routes only; exact route acceptance requires confirmation",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "sourceUrl": "https://www.lapaport.pet/en/airlines/aurigny-air-services-pet-policy",
+        "sourceClaimedCheckedDate": "2026-08-13",
+        "sourcePublishedDate": null,
+        "travelDate": null,
+        "evidenceNote": "Secondary guide reports45GBPperflight,<=23kgcombined; official dynamicfee page returnedemptytable/servererror, so currentamountnotprimaryverified.",
+        "conditions": [
+          "No assumption allAurignyroutesacceptpets",
+          "Confirm minimum48hbooking,flightspace and route",
+          "Combinedweightlimit source must bechecked againstofficialdeclaration/currentairline"
+        ]
+      }
+    },
+    {
+      "airlineCode": "VB",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "priceType": "estimate",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cabin",
+        "amount": 79,
+        "currency": "USD",
+        "basis": "reported_one_way_booking_quote",
+        "routeScope": "DFW→MTY only",
+        "species": [],
+        "evidenceType": "firsthand_booking_price_observation",
+        "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
+        "sourceUpdatedDate": "2026-05-20",
+        "travelPeriod": "lateApril2026",
+        "currencyAssumption": "USD inferred from US-facing Dallas itinerary and dollarnotation; actualsettlementnotexplicitlyISOstated.",
+        "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+        "conditions": [
+          "Route/date-specific planning estimate; not fixedViva tariff",
+          "Do not generalize to PV ordomesticMexico",
+          "Cargo hold label means accompaniedcheckedholdservice, not freight",
+          "Holdconnectionsblockedbyexistingpublishedtariffrule; quotenotproofofpetspace",
+          "No petweight/carrierdimensions supplied"
+        ]
+      }
+    },
+    {
+      "airlineCode": "VB",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "priceType": "estimate",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "hold",
+        "amount": 72,
+        "currency": "USD",
+        "basis": "reported_one_way_booking_quote",
+        "routeScope": "DFW→MTY only",
+        "species": [],
+        "evidenceType": "firsthand_booking_price_observation",
+        "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
+        "sourceUpdatedDate": "2026-05-20",
+        "travelPeriod": "lateApril2026",
+        "currencyAssumption": "USD inferred from US-facing Dallas itinerary and dollarnotation; actualsettlementnotexplicitlyISOstated.",
+        "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+        "conditions": [
+          "Route/date-specific planning estimate; not fixedViva tariff",
+          "Do not generalize to PV ordomesticMexico",
+          "Cargo hold label means accompaniedcheckedholdservice, not freight",
+          "Holdconnectionsblockedbyexistingpublishedtariffrule; quotenotproofofpetspace",
+          "No petweight/carrierdimensions supplied"
+        ]
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "airlineCode": "LO",
+      "status": "quote_required",
+      "finding": "Current official terms datedOctober22,2026 sayfee shownbooking/ManageMyBooking. SeatMaestro oldstatic12/50/70EURcabintable hasstale ESA-USpolicy; don'tpromoteascurrent. HistoricalfirsthandORD→WAW100USDcabin360USDhold2019 evidence existsbuttoo oldforcurrentrecommendedestimate.",
+      "sourceUrls": [
+        "https://www.lot.com/tr/en/regulations/e-service/pet-transport-terms-and-conditions",
+        "https://www.seatmaestro.com/airlines-seating-maps/lot-polish-airlines/pets/",
+        "https://www.expatarrivals.com/answer/what-process-bringing-pets-poland"
+      ]
+    }
+  ],
+  "notChanged": "No active manifest/database mutations; all estimates are separate append candidates."
+}
