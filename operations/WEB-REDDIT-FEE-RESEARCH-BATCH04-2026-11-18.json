@@ -1,0 +1,240 @@
+{
+  "checkedAt": "2026-11-18",
+  "patch": [
+    {
+      "airlineCode": "LY",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cabin",
+        "amount": 100,
+        "currency": "USD",
+        "priceType": "estimate",
+        "basis": "per_flight",
+        "routeScope": "Europe and Middle East",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.pets2fly.com/en/el-al-pet-policy-flying-dogs-and-cats/",
+        "corroboratingSourceUrls": [
+          "https://caninecabcompany.com/el-al-pet-policy/"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourcePublishedDate": "2026-04-06",
+        "evidenceNote": "Pet relocation specialist publishes explicit USD combined-weight regional fee tiers; independently corroborated by October 2026 secondary guide.",
+        "conditions": [
+          "Pet plus carrier up to 9 kg.",
+          "Secondary planning estimate; confirm current airline quote and route eligibility.",
+          "Paid at check-in after weighing according to source.",
+          "Unaccompanied cargo and pets over 100 kg require a separate cargo quote.",
+          "Domestic Eilat table from other secondary guide excluded as potentially stale."
+        ],
+        "calculationMetadata": {
+          "combinedWeightKgMinExclusive": null,
+          "combinedWeightKgMax": 9
+        }
+      }
+    },
+    {
+      "airlineCode": "LY",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "hold",
+        "amount": 200,
+        "currency": "USD",
+        "priceType": "estimate",
+        "basis": "per_flight",
+        "routeScope": "Europe and Middle East",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.pets2fly.com/en/el-al-pet-policy-flying-dogs-and-cats/",
+        "corroboratingSourceUrls": [
+          "https://caninecabcompany.com/el-al-pet-policy/"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourcePublishedDate": "2026-04-06",
+        "evidenceNote": "Pet relocation specialist publishes explicit USD combined-weight regional fee tiers; independently corroborated by October 2026 secondary guide.",
+        "conditions": [
+          "Pet plus crate over 9 kg and up to 50 kg.",
+          "Secondary planning estimate; confirm current airline quote and route eligibility.",
+          "Paid at check-in after weighing according to source.",
+          "Unaccompanied cargo and pets over 100 kg require a separate cargo quote.",
+          "Domestic Eilat table from other secondary guide excluded as potentially stale."
+        ],
+        "calculationMetadata": {
+          "combinedWeightKgMinExclusive": 9,
+          "combinedWeightKgMax": 50
+        }
+      }
+    },
+    {
+      "airlineCode": "LY",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "hold",
+        "amount": 400,
+        "currency": "USD",
+        "priceType": "estimate",
+        "basis": "per_flight",
+        "routeScope": "Europe and Middle East",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.pets2fly.com/en/el-al-pet-policy-flying-dogs-and-cats/",
+        "corroboratingSourceUrls": [
+          "https://caninecabcompany.com/el-al-pet-policy/"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourcePublishedDate": "2026-04-06",
+        "evidenceNote": "Pet relocation specialist publishes explicit USD combined-weight regional fee tiers; independently corroborated by October 2026 secondary guide.",
+        "conditions": [
+          "Pet plus crate over 50 kg and up to 100 kg.",
+          "Secondary planning estimate; confirm current airline quote and route eligibility.",
+          "Paid at check-in after weighing according to source.",
+          "Unaccompanied cargo and pets over 100 kg require a separate cargo quote.",
+          "Domestic Eilat table from other secondary guide excluded as potentially stale."
+        ],
+        "calculationMetadata": {
+          "combinedWeightKgMinExclusive": 50,
+          "combinedWeightKgMax": 100
+        }
+      }
+    },
+    {
+      "airlineCode": "LY",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cabin",
+        "amount": 150,
+        "currency": "USD",
+        "priceType": "estimate",
+        "basis": "per_flight",
+        "routeScope": "North America and Far East",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.pets2fly.com/en/el-al-pet-policy-flying-dogs-and-cats/",
+        "corroboratingSourceUrls": [
+          "https://caninecabcompany.com/el-al-pet-policy/"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourcePublishedDate": "2026-04-06",
+        "evidenceNote": "Pet relocation specialist publishes explicit USD combined-weight regional fee tiers; independently corroborated by October 2026 secondary guide.",
+        "conditions": [
+          "Pet plus carrier up to 9 kg.",
+          "Secondary planning estimate; confirm current airline quote and route eligibility.",
+          "Paid at check-in after weighing according to source.",
+          "Unaccompanied cargo and pets over 100 kg require a separate cargo quote.",
+          "Domestic Eilat table from other secondary guide excluded as potentially stale."
+        ],
+        "calculationMetadata": {
+          "combinedWeightKgMinExclusive": null,
+          "combinedWeightKgMax": 9
+        }
+      }
+    },
+    {
+      "airlineCode": "LY",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "hold",
+        "amount": 250,
+        "currency": "USD",
+        "priceType": "estimate",
+        "basis": "per_flight",
+        "routeScope": "North America and Far East",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.pets2fly.com/en/el-al-pet-policy-flying-dogs-and-cats/",
+        "corroboratingSourceUrls": [
+          "https://caninecabcompany.com/el-al-pet-policy/"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourcePublishedDate": "2026-04-06",
+        "evidenceNote": "Pet relocation specialist publishes explicit USD combined-weight regional fee tiers; independently corroborated by October 2026 secondary guide.",
+        "conditions": [
+          "Pet plus crate over 9 kg and up to 50 kg.",
+          "Secondary planning estimate; confirm current airline quote and route eligibility.",
+          "Paid at check-in after weighing according to source.",
+          "Unaccompanied cargo and pets over 100 kg require a separate cargo quote.",
+          "Domestic Eilat table from other secondary guide excluded as potentially stale."
+        ],
+        "calculationMetadata": {
+          "combinedWeightKgMinExclusive": 9,
+          "combinedWeightKgMax": 50
+        }
+      }
+    },
+    {
+      "airlineCode": "LY",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "hold",
+        "amount": 450,
+        "currency": "USD",
+        "priceType": "estimate",
+        "basis": "per_flight",
+        "routeScope": "North America and Far East",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.pets2fly.com/en/el-al-pet-policy-flying-dogs-and-cats/",
+        "corroboratingSourceUrls": [
+          "https://caninecabcompany.com/el-al-pet-policy/"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourcePublishedDate": "2026-04-06",
+        "evidenceNote": "Pet relocation specialist publishes explicit USD combined-weight regional fee tiers; independently corroborated by October 2026 secondary guide.",
+        "conditions": [
+          "Pet plus crate over 50 kg and up to 100 kg.",
+          "Secondary planning estimate; confirm current airline quote and route eligibility.",
+          "Paid at check-in after weighing according to source.",
+          "Unaccompanied cargo and pets over 100 kg require a separate cargo quote.",
+          "Domestic Eilat table from other secondary guide excluded as potentially stale."
+        ],
+        "calculationMetadata": {
+          "combinedWeightKgMinExclusive": 50,
+          "combinedWeightKgMax": 100
+        }
+      }
+    }
+  ],
+  "coverage": []
+}
