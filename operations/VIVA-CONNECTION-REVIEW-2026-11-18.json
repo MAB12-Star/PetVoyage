@@ -1,0 +1,66 @@
+{
+  "airlineCode": "VB",
+  "name": "Viva",
+  "checkedAt": "2026-11-18",
+  "verificationStatus": "partial_current_site_inaccessible",
+  "sourceDocument": {
+    "url": "https://content.vivaaerobus.com/Upload-VB/new-site/legal/international-passenger-rules-and-fares.pdf",
+    "title": "International Passenger Rules and Fares VB1 DOT945",
+    "issueDate": "2022-05-09",
+    "section": "Rule55 pet cargo-hold clause(11), printed page56 / PDFpage56",
+    "currentness": "Official hosted tariff remains publicly available today; document issue date2022. Current website pet pages require JavaScript and were not substantively verified."
+  },
+  "petItineraryRules": [
+    {
+      "mode": "hold",
+      "connections": "prohibited",
+      "scope": "Connecting flights covered by published international tariff",
+      "source": "https://content.vivaaerobus.com/Upload-VB/new-site/legal/international-passenger-rules-and-fares.pdf",
+      "effective": null,
+      "evidenceExcerpt": "On Connecting Flights, VB shall not carry pets in the cargo hold",
+      "notes": [
+        "This clause concerns accompanied checked-hold pets; do not label it a ban on cabin connections.",
+        "Do not bypass prohibition by treating each leg as independently pet eligible.",
+        "Current2026 mainterms corroboration unavailable; retain explicit source issue date and review limitation.",
+        "Escala Express is not expressly named in the reviewed tariff clause; no separate verified rule asserted."
+      ]
+    },
+    {
+      "mode": "cabin",
+      "connections": "confirmation_required",
+      "scope": "Full itinerary and each operating flight",
+      "source": "https://content.vivaaerobus.com/Upload-VB/new-site/legal/international-passenger-rules-and-fares.pdf",
+      "effective": null,
+      "notes": [
+        "Published tariff has separate cabin subsection with perflight pet capacity; no blanket cabin connection prohibition established in reviewed primary source.",
+        "Require airline confirmation of pet availability on every leg, operating-carrier acceptance, transit rules and transfer feasibility.",
+        "Confirmation_required is a conservative application workflow, not a claim that tariff explicitly bans cabin connections."
+      ]
+    },
+    {
+      "mode": "hold",
+      "connections": "confirmation_required",
+      "selfTransfer": true,
+      "scope": "Separate-ticket/self-transfer itinerary",
+      "source": "https://content.vivaaerobus.com/Upload-VB/new-site/legal/international-passenger-rules-and-fares.pdf",
+      "effective": null,
+      "notes": [
+        "Do not infer separate bookings overcome published connecting-hold restriction.",
+        "Need explicit airline acceptance, pet collection/recheck, transit entry rules and adequate transfer time.",
+        "No primary-source authorization for EscalaExpress or self-transfer workaround established."
+      ]
+    }
+  ],
+  "attemptedCurrentURLs": [
+    "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/traveling-with-pets",
+    "https://www.vivaaerobus.com/es-mx/info/preparate-para-volar/viajando-con-mascotas",
+    "https://www.vivaaerobus.com/en-us/info/terms-and-conditions",
+    "https://www.vivaaerobus.com/es-mx/info/terminos-y-condiciones"
+  ],
+  "notVerified": [
+    "Current2026 mainterms substantive content",
+    "ExplicitEscalaExpressmode-specificrule",
+    "Cabinconnectionban",
+    "Separate-ticketexception"
+  ]
+}

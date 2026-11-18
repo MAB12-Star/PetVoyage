@@ -12,6 +12,10 @@ function normalizeYesNo(v) {
 const airlineSchema = new mongoose.Schema({
   airlineCode: { type: String, required: true, unique: true },
 
+  petItineraryRules: { type: [Schema.Types.Mixed], default: undefined },
+
+  identityReview: { type: Schema.Types.Mixed, default: undefined },
+
   petFeeSchedule: { type: require('./airlinePetFees'), default: undefined },
 
   petPolicyURL: { type: String, default: "" },

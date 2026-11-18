@@ -9,18 +9,18 @@ function validate(schedule){
   if(!['verified','partial','calculator_required','quote_required','unresolved','identity_review_required','not_reviewed'].includes(schedule.status))throw Error('Invalid research status');
   if(schedule.status!=='not_reviewed'&&!schedule.checkedAt)throw Error('Checked date required');
   if(!Array.isArray(schedule.fees)||!Array.isArray(schedule.notes)||!Array.isArray(schedule.sourceUrls))throw Error('Expected arrays');
-  if(['not_reviewed','identity_review_required','unresolved'].includes(schedule.status)&&schedule.fees.some(f=>['fixed','range','from','ceiling','addon'].includes(f.priceType)))throw Error('Unverified numerical fee');
+  if(['not_reviewed','identity_review_required','unresolved'].includes(schedule.status)&&schedule.fees.some(f=>['fixed','estimate','range','from','ceiling','addon'].includes(f.priceType)))throw Error('Unverified numerical fee');
   for(const url of schedule.sourceUrls){const u=new URL(url);if(u.protocol!=='https:'||u.username||u.password)throw Error('Unsafe evidence URL');}
   for(const fee of schedule.fees){
-    if(!['cabin','hold','cargo'].includes(fee.mode)||!['fixed','range','from','ceiling','quote','calculator','addon'].includes(fee.priceType))throw Error('Invalid fee rule');
+    if(!['cabin','hold','cargo'].includes(fee.mode)||!['fixed','estimate','range','from','ceiling','quote','calculator','addon'].includes(fee.priceType))throw Error('Invalid fee rule');
     if(!schedule.sourceUrls.includes(fee.sourceUrl))throw Error('Fee source not in reviewed sources');
     if(!fee.routeScope||!fee.basis||!Array.isArray(fee.conditions))throw Error('Missing fee scope');
-    const priced=['fixed','range','from','ceiling','addon'].includes(fee.priceType);
+    const priced=['fixed','estimate','range','from','ceiling','addon'].includes(fee.priceType);
     if(priced&&!(fee.currency||fee.currencies?.length))throw Error('Missing currency');
     if(fee.currency&&!/^[A-Z]{3}$/.test(fee.currency)||fee.currencies?.some(c=>!/^[A-Z]{3}$/.test(c)))throw Error('Invalid currency');
     for(const key of ['amount','minAmount','maxAmount'])if(fee[key]!==undefined&&(!Number.isFinite(fee[key])||fee[key]<0))throw Error('Invalid amount');
     if(fee.priceType==='range'&&(!(fee.minAmount>=0)||!(fee.maxAmount>=fee.minAmount)))throw Error('Invalid range');
-    if(['fixed','from','ceiling','addon'].includes(fee.priceType)&&!(fee.amount>=0))throw Error('Missing amount');
+    if(['fixed','estimate','from','ceiling','addon'].includes(fee.priceType)&&!(fee.amount>=0))throw Error('Missing amount');
     if(!priced&&['amount','minAmount','maxAmount'].some(k=>fee[k]!==undefined))throw Error('Quote/calculator must not imply a fixed price');
   }
 }
@@ -48,7 +48,7 @@ async function main(){
     for(const row of changes){const current=await Airline.collection.findOne({_id:row._id});if(digest(current.petFeeSchedule)!==digest(row.after))throw Error('Readback mismatch '+row.name)}
   }
   const statuses={};for(const r of input.records)statuses[r.petFeeSchedule.status]=(statuses[r.petFeeSchedule.status]||0)+1;
-  console.log(JSON.stringify({mode:apply?'published':'dry-run',records:input.records.length,changes:changes.length,statuses,numericalRules:input.records.flatMap(r=>r.petFeeSchedule.fees).filter(f=>['fixed','range','from','ceiling','addon'].includes(f.priceType)).length,verifiedReadback:apply}));
+  console.log(JSON.stringify({mode:apply?'published':'dry-run',records:input.records.length,changes:changes.length,statuses,numericalRules:input.records.flatMap(r=>r.petFeeSchedule.fees).filter(f=>['fixed','estimate','range','from','ceiling','addon'].includes(f.priceType)).length,verifiedReadback:apply}));
   await mongoose.disconnect();
 }
 if(require.main===module)main().catch(async error=>{console.error(error.message);await mongoose.disconnect();process.exitCode=1});

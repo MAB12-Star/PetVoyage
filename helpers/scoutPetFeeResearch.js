@@ -33,16 +33,18 @@ function validate(data,sources,mode){
 }
 async function research(item,dependencies={}){
  if(item.kind!=='flight')throw Error('Choose a flight first.');
+ const itinerary=await (dependencies.itineraryCheck||require('./petItineraryCheck').check)(item);
+ if(itinerary.status==='restricted')return item.petFeeResearch={fingerprint:fingerprint(item),catalogVersion:2,checkedAt:new Date().toISOString(),fees:[],catalog:[],sources:itinerary.findings.map(f=>f.source).filter(Boolean),notice:'This pet transport method conflicts with a published connection restriction. Change the itinerary or method and confirm with the airline before relying on a price estimate.'};
  const key=fingerprint(item);
- if(item.petFeeResearch?.catalogVersion===1&&item.petFeeResearch?.fingerprint===key&&Date.now()-Date.parse(item.petFeeResearch.checkedAt)<6*3600000)return item.petFeeResearch;
- if((item.petFeeResearchAttempts||0)>=3)throw Error('This checkout has reached its three Scout fee checks. Review the saved findings or contact us.');
- item.petFeeResearchAttempts=(item.petFeeResearchAttempts||0)+1;
+ if(item.petFeeResearch?.catalogVersion===2&&item.petFeeResearch?.fingerprint===key&&Date.now()-Date.parse(item.petFeeResearch.checkedAt)<6*3600000)return item.petFeeResearch;
  const codes=[...new Set((item.flightSegments||[]).map(l=>l.code))].filter(c=>typeof c==='string'&&/^[A-Z0-9]{2}$/.test(c)).slice(0,6);
  const records=dependencies.records||await require('../models/airline').find({airlineCode:{$in:codes}}).select('airlineCode name petPolicyURL petFeeSchedule').lean();
  const catalog=records.filter(r=>r.petFeeSchedule?.checkedAt&&Date.now()>=Date.parse(r.petFeeSchedule.checkedAt)&&Date.now()-Date.parse(r.petFeeSchedule.checkedAt)<30*86400000&&['verified','partial','quote_required','calculator_required'].includes(r.petFeeSchedule.status)).map(r=>({code:r.airlineCode,name:r.name,status:r.petFeeSchedule.status,checkedAt:r.petFeeSchedule.checkedAt,notes:r.petFeeSchedule.notes||[],fees:(r.petFeeSchedule.fees||[]).filter(f=>f.mode===scope(item).mode)})).filter(r=>r.fees.length);
- const result={fingerprint:key,catalogVersion:1,checkedAt:new Date().toISOString(),fees:[],catalog,sources:[],notice:''};
+ const result={fingerprint:key,catalogVersion:2,checkedAt:new Date().toISOString(),fees:[],catalog,sources:[],notice:''};
 
  if(catalog.length&&codes.every(code=>catalog.some(r=>r.code===code))){result.notice='Scout found recently reviewed airline fee references in our database. Match the route and conditions; the airline confirms your exact charge and pet space.';return item.petFeeResearch=result;}
+ if((item.petFeeResearchAttempts||0)>=3)throw Error('This checkout has reached its three Scout fee checks. Review the saved findings or contact us.');
+ item.petFeeResearchAttempts=(item.petFeeResearchAttempts||0)+1;
  const sources=[];
  if(codes.includes('Y4')&&!catalog.some(r=>r.code==='Y4')){try{const tariff=await (dependencies.volarisTariffs||require('./scoutPetCosts').tariffs)();if(tariff.text)sources.push({url:tariff.source,text:tariff.text,code:'Y4'});}catch{}}
  await Promise.all(records.filter(r=>!catalog.some(c=>c.code===r.airlineCode)&&allowed(r.petPolicyURL,r.airlineCode)).slice(0,3).map(async r=>{try{sources.push(await (dependencies.sourceText||sourceText)(r.petPolicyURL,r.airlineCode));}catch{}}));

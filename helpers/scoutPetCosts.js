@@ -42,7 +42,7 @@ async function estimate(item,dependencies={}){
  const mode=['cabin','hold','cargo'].includes(item.petTravelMode)?item.petTravelMode:['cabin','hold'].includes(item.flightForm?.placement)?item.flightForm.placement:'hold';
  const base={mode,source:SOURCE,policy:POLICY,rows:[],totals:{},assumption:'Planning allowance assumes one separate pet-service charge per pet on each flight segment. The airline may price a connecting itinerary differently. These are published service ceilings, not a quote or guaranteed trip maximum.',notIncluded:true};
  const legs=item.flightSegments||[];
- if(!legs.some(l=>l.code==='Y4'))return {...base,source:'',policy:'',notice:'A verified fee lookup is not connected for these operating airlines. We will not substitute a guessed pet charge.'};
+ if(!legs.some(l=>l.code==='Y4'))return {...base,source:'',policy:'',notice:'Use Scout to check stored airline fee references and sourced estimates. A route-specific pet total still requires airline confirmation.'};
  let rates;try{rates=await (dependencies.tariffs||tariffs)();}catch{return{...base,notice:'The official Volaris fee schedule is unavailable or changed format. Ask the airline or concierge for a current quote.'};}
  base.checkedAt=rates.checkedAt;base.references={cabinUSD:rates.cabinUSD,holdUSD:rates.holdUSD,cabinMXN:rates.cabinMXN,holdMXN:rates.holdMXN};
  const pets=item.selectedPets||[];

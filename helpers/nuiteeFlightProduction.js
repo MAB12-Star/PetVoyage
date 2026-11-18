@@ -39,6 +39,7 @@ function validate(form){
 }
 function policyMatch(record,pet){
  if(!record)return {name:'Policy not found',cabin:'Unknown',hold:'Unknown',cargo:'Confirm dedicated cargo service',details:[],url:''};
+ if(record.identityReview?.status==='blocked'||record.identityReview?.policyNeedsReview||record.petFeeSchedule?.status==='identity_review_required')return {name:'Airline policy needs verification',cabin:'Unknown',hold:'Unknown',cargo:'Confirm with operating airline',details:[['Policy review','The stored airline identity or policy source needs verification. Do not rely on this record for pet acceptance.']],url:'',official:''};
  const species=Array.isArray(pet)?pet:pet==='dog-and-cat'?['dog','cat']:[pet];
  function supported(flag,animals){
   const list=(animals||[]).map(value=>plain(value).toLowerCase()).join(' ');
@@ -100,9 +101,11 @@ async function search(form){
       terms:(offer.terms?.summary||[]).map(item=>plain(item.message)),bags:(offer.baggage?.included||[]).map(item=>plain(item.description)),
       petServices:(offer.servicesAttachable?.groups||[]).filter(group=>group.category==='pet').flatMap(group=>group.services||[])
        .map(service=>({name:plain(service.name),amount:service.pricing?.display?.amount,currency:service.pricing?.display?.currency,segment:service.segmentKey}))}));
-   return {segments,offers,duration:journey.totalDuration?.minutes||null,
+   const itineraryCheck=require('./petItineraryCheck').assess({flightSegments:segments,flightForm:form,petTravelMode:form.placement==='hold'?'hold':'cabin'},records);
+   const holdCheck=require('./petItineraryCheck').assess({flightSegments:segments,flightForm:form,petTravelMode:'hold'},records);
+   return {itineraryCheck,segments,offers,duration:journey.totalDuration?.minutes||null,
     cabin:segments.length>0&&segments.every(segment=>segment.policy.cabin==='Listed for your pet type'),
-    hold:segments.length>0&&segments.every(segment=>segment.policy.hold==='Listed for your pet type'),
+    hold:holdCheck.status!=='restricted'&&segments.length>0&&segments.every(segment=>segment.policy.hold==='Listed for your pet type'),
     direct:segments.length===legs.length};
   }).filter(journey=>journey.offers.length&&journey.segments.length)
    .filter(journey=>!form.nonstop||journey.direct)

@@ -1,0 +1,772 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-18",
+  "scope": "All41 flagged records triaged;5 verified intended-carrier corrections,36 conservative quarantine proposals. Remaining historical identities not guessed. No database changes.",
+  "summary": {
+    "total": 41,
+    "verifiedCorrections": 5,
+    "quarantinePendingIdentity": 36
+  },
+  "records": [
+    {
+      "recordId": "6760c7b507b45e22c001cd61",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Amtrak",
+        "airlineCode": "2V*",
+        "petPolicyURL": "https://www.amtrak.com/pets"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Amtrak is a rail service, not a flight operating airline; move out of airline matching without deleting customer references.",
+      "officialEvidenceURLs": [
+        "https://www.amtrak.com/pets"
+      ],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b607b45e22c001cd65",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Aviacsa",
+        "airlineCode": "6A",
+        "petPolicyURL": "https://www.armeniaairways.am/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b607b45e22c001cd62",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Avianca",
+        "airlineCode": "EX",
+        "petPolicyURL": "https://www.avianca.com/en/information-and-help/pet-transport/"
+      },
+      "proposed": {
+        "name": "Avianca",
+        "airlineCode": "AV",
+        "petPolicyURL": "https://ayuda.avianca.com/hc/en-us/articles/13091527349787-Can-I-fly-with-my-pet"
+      },
+      "confidence": "verified",
+      "checkedAt": "2026-11-18",
+      "action": "correct_code_and_policy_source",
+      "reason": "Stored name and source both identify Avianca. IATA verifies AV, not EX. Correct code while retaining intended carrier; check AV collision first.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/avianca/6/",
+        "https://ayuda.avianca.com/hc/en-us/articles/13091527349787-Can-I-fly-with-my-pet"
+      ],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b607b45e22c001cd66",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Baltia Air Lines",
+        "airlineCode": "BQ",
+        "petPolicyURL": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity. Official evidence verifies current code owner Sky Alps, but does not authorize converting this legacy entity into it. Quarantine legacy record and create a separate verified modern airline if needed.",
+      "officialEvidenceURLs": [
+        "https://www.skyalps.com/images/pdfs/BQ_ADM_POLICY_v2%20002.pdf"
+      ],
+      "feeImportAllowed": false,
+      "currentCodeOwner": {
+        "name": "Sky Alps",
+        "airlineCode": "BQ",
+        "officialEvidenceURLs": [
+          "https://www.skyalps.com/images/pdfs/BQ_ADM_POLICY_v2%20002.pdf"
+        ]
+      }
+    },
+    {
+      "recordId": "6760c7b607b45e22c001cd67",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Bankair",
+        "airlineCode": "B4",
+        "petPolicyURL": "https://flybeond.com/faqs"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b707b45e22c001cd68",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Big Sky Airlines",
+        "airlineCode": "GQ",
+        "petPolicyURL": "https://www.skyexpress.gr/en/sky-experience/sky-pets"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity. Official evidence verifies current code owner Sky express, but does not authorize converting this legacy entity into it. Quarantine legacy record and create a separate verified modern airline if needed.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/?All=true%2F&page=33"
+      ],
+      "feeImportAllowed": false,
+      "currentCodeOwner": {
+        "name": "Sky express",
+        "airlineCode": "GQ",
+        "officialEvidenceURLs": [
+          "https://www.iata.org/en/about/members/airline-list/?All=true%2F&page=33"
+        ]
+      }
+    },
+    {
+      "recordId": "6760c7b707b45e22c001cd69",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Boston-Maine Airways",
+        "airlineCode": "E9",
+        "petPolicyURL": "https://www.iberojet.com/en/passengers-guide"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b707b45e22c001cd6c",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Canadian Western Airlines",
+        "airlineCode": "W2",
+        "petPolicyURL": "https://flexflight.dk/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b807b45e22c001cd6e",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Capital Cargo International Airlines",
+        "airlineCode": "PT",
+        "petPolicyURL": "https://piedmont-airlines.com/2024/02/loveyourpetday-year-round-at-piedmont/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b807b45e22c001cd70",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Chalk's International Airlines",
+        "airlineCode": "OP",
+        "petPolicyURL": "https://flypassionair.com/pets/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6773475be3fb062cac41f00a",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "China Cargo Airlines",
+        "airlineCode": "CK",
+        "petPolicyURL": "https://cargo.china-airlines.com/ccnetv2/content/services/LiveAnimals.aspx?view=tmp"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b807b45e22c001cd71",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Colgan Air",
+        "airlineCode": "9L",
+        "petPolicyURL": "https://www.airtanker.co.uk/wp-content/uploads/2024/07/AS-4001-AirTanker-Ground-Handling-Manual.pdf"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef9c",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "EVA Air",
+        "airlineCode": "5E",
+        "petPolicyURL": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/"
+      },
+      "proposed": {
+        "name": "EVA Air",
+        "airlineCode": "BR",
+        "petPolicyURL": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/"
+      },
+      "confidence": "verified",
+      "checkedAt": "2026-11-18",
+      "action": "correct_code",
+      "reason": "Stored name and source identify EVA Air. IATA verifies BR. Correct code while preserving intended airline; check BR collision first.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/eva-air/357/",
+        "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/"
+      ],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b907b45e22c001cd73",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Executive Airlines",
+        "airlineCode": "OW",
+        "petPolicyURL": "https://www.skywardexpress.co.ke/TRAVEL-INFORMATION/No-Pets-Policy"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b907b45e22c001cd75",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Florida West International Airways",
+        "airlineCode": "RF",
+        "petPolicyURL": "https://www.aerok.com/en/service/pet"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7b907b45e22c001cd76",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Forward Air International Airlines",
+        "airlineCode": "BN",
+        "petPolicyURL": "https://www.luxwing.com/flying-pets-benefits-private-flight/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7ba07b45e22c001cd77",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Frontier Flying Service",
+        "airlineCode": "2F",
+        "petPolicyURL": "https://www.voeazul.com.br/br/pt/sua-viagem/pet-na-cabine"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7ba07b45e22c001cd78",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Gemini Air Cargo",
+        "airlineCode": "GR",
+        "petPolicyURL": "https://www.aurigny.com/news/post/pet-friendly-flying"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef96",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Gol Transportes Aéreos",
+        "airlineCode": "G3",
+        "petPolicyURL": "https://www.airnewzealand.co.nz/travelling-with-pets"
+      },
+      "proposed": {
+        "name": "Gol Transportes Aéreos",
+        "airlineCode": "G3",
+        "petPolicyURL": "https://www.voegol.com.br/servicos-gol/viajando-com-animais"
+      },
+      "confidence": "verified",
+      "checkedAt": "2026-11-18",
+      "action": "replace_wrong_carrier_policy_source",
+      "reason": "GOL official passenger contract identifies G3. Stored Air New Zealand source belongs to another airline; retain GOL and replace source only.",
+      "officialEvidenceURLs": [
+        "https://static.voegol.com.br/voegol/2025-10-16/Passenger%20Air%20Transportation%20Agreement%20_%20GOL%20Airlines_OTHER.pdf",
+        "https://www.voegol.com.br/servicos-gol/viajando-com-animais"
+      ],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7ba07b45e22c001cd7a",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Hageland Aviation Services",
+        "airlineCode": "H6",
+        "petPolicyURL": "https://euaircharter.com/en/useful-information/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7ba07b45e22c001cd7b",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Harbor Airlines",
+        "airlineCode": "HB",
+        "petPolicyURL": "https://www.greaterbay-airlines.com/hk/en_HK/manage/our-services/passengers-with-special-needs.html"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7ba07b45e22c001cd7c",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Hooters Air",
+        "airlineCode": "H1",
+        "petPolicyURL": "https://www.hahnair.com/download/en/ef3f7dc12536f9f43ee1f8e6b4404b35/553"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7bb07b45e22c001cd7d",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Interjet",
+        "airlineCode": "4O",
+        "petPolicyURL": "https://airmontenegro.com/en/information-and-services/special_requirements"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity. Official evidence verifies current code owner Air Montenegro, but does not authorize converting this legacy entity into it. Quarantine legacy record and create a separate verified modern airline if needed.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/air-montenegro/589/"
+      ],
+      "feeImportAllowed": false,
+      "currentCodeOwner": {
+        "name": "Air Montenegro",
+        "airlineCode": "4O",
+        "officialEvidenceURLs": [
+          "https://www.iata.org/en/about/members/airline-list/air-montenegro/589/"
+        ]
+      }
+    },
+    {
+      "recordId": "6760c7bc07b45e22c001cd84",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Knighthawk Air Express",
+        "airlineCode": "4I",
+        "petPolicyURL": "https://www.airantilles.com/eng/infos-voyageurs"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7bc07b45e22c001cd85",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Lynx Aviation",
+        "airlineCode": "L4",
+        "petPolicyURL": "https://www.landline.com/terms-and-conditions/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7bc07b45e22c001cd86",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "MarkAir",
+        "airlineCode": "BF",
+        "petPolicyURL": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/animals"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity. Official evidence verifies current code owner French Bee, but does not authorize converting this legacy entity into it. Quarantine legacy record and create a separate verified modern airline if needed.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/french-bee/559/"
+      ],
+      "feeImportAllowed": false,
+      "currentCodeOwner": {
+        "name": "French Bee",
+        "airlineCode": "BF",
+        "officialEvidenceURLs": [
+          "https://www.iata.org/en/about/members/airline-list/french-bee/559/"
+        ]
+      }
+    },
+    {
+      "recordId": "6760c7bd07b45e22c001cd87",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Nantucket Airlines",
+        "airlineCode": "DV",
+        "petPolicyURL": "https://www.scat.kz/en/luggage-and-hand-luggage/transportation-of-animals/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity. IATA verifies current DV owner is SCAT Airlines; retain legacy entity quarantined rather than relabel it.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/scat-airlines/515/"
+      ],
+      "feeImportAllowed": false,
+      "currentCodeOwner": {
+        "name": "SCAT Airlines",
+        "airlineCode": "DV",
+        "officialEvidenceURLs": [
+          "https://www.iata.org/en/about/members/airline-list/scat-airlines/515/"
+        ]
+      }
+    },
+    {
+      "recordId": "6773475be3fb062cac41f006",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Nippon Cargo Airlines",
+        "airlineCode": "KZ",
+        "petPolicyURL": "https://www.ana.co.jp/en/us/travel-information/pet-policy/"
+      },
+      "proposed": {
+        "name": "Nippon Cargo Airlines",
+        "airlineCode": "KZ",
+        "petPolicyURL": "https://www.nca.aero/e/service/transport/nca_avi.html"
+      },
+      "confidence": "verified",
+      "checkedAt": "2026-11-18",
+      "action": "replace_wrong_carrier_policy_source",
+      "reason": "IATA and NCA company profile verify Nippon Cargo KZ. ANA passenger policy is explicitly ANA-operated only; replace with NCA live-animal cargo source. No passenger cabin policy inherited.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/nippon-cargo-airlines-/124/",
+        "https://www.nca.aero/profile/company/about/",
+        "https://www.nca.aero/e/service/transport/nca_avi.html"
+      ],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "67219a910310a8a5f2292a05",
+      "recordIdType": "string",
+      "old": {
+        "name": "North Coast Air Services Ltd",
+        "airlineCode": null,
+        "petPolicyURL": ""
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7bd07b45e22c001cd89",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "North Coast Air Services Ltd",
+        "airlineCode": "N/A",
+        "petPolicyURL": ""
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7bd07b45e22c001cd8a",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Northeast Airlines",
+        "airlineCode": "NE",
+        "petPolicyURL": "https://www.nesmaairlines.com/pets-in-cabin"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7bd07b45e22c001cd8c",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Northern \nPacific Airways",
+        "airlineCode": "7H",
+        "petPolicyURL": "https://np.com/faq"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7be07b45e22c001cd8d",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Open Skies Consultative Commission",
+        "airlineCode": "1L",
+        "petPolicyURL": "https://www.citizenplane.com/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7bc07b45e22c001cd83",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Pan African",
+        "airlineCode": "KP",
+        "petPolicyURL": "https://www.flyasky.com/gh/en/plan/essentials/animals"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity. Official evidence verifies current code owner Asky, but does not authorize converting this legacy entity into it. Quarantine legacy record and create a separate verified modern airline if needed.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/en/publications/directories/code-search/?airline.search=SN"
+      ],
+      "feeImportAllowed": false,
+      "currentCodeOwner": {
+        "name": "Asky",
+        "airlineCode": "KP",
+        "officialEvidenceURLs": [
+          "https://www.iata.org/en/publications/directories/code-search/?airline.search=SN"
+        ]
+      }
+    },
+    {
+      "recordId": "6760c7be07b45e22c001cd8e",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Peninsula Airways",
+        "airlineCode": "KS",
+        "petPolicyURL": "https://air-connect.com/en/travel-conditions"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7be07b45e22c001cd91",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "RegionsAir",
+        "airlineCode": "3C",
+        "petPolicyURL": "https://www.airchathams.co.nz/pets-animals"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6773475be3fb062cac41f017",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "SATA International",
+        "airlineCode": "ST",
+        "petPolicyURL": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets"
+      },
+      "proposed": {
+        "name": "SATA International",
+        "airlineCode": "S4",
+        "petPolicyURL": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets"
+      },
+      "confidence": "verified",
+      "checkedAt": "2026-11-18",
+      "action": "correct_code",
+      "reason": "Stored name and pet source identify SATA Internacional. Official SATA contract assigns S4; IATA confirms ST belongs to Air Thanlwin. Correct intended SATA code, not relabel to unrelated ST owner; check S4 collision.",
+      "officialEvidenceURLs": [
+        "https://cdn.azoresairlines.pt/sites/default/files/2024-12/EN_General-Conditions-of-Carriage-SATA-Group_V28_12_2024.pdf",
+        "https://www.iata.org/en/publications/directories/code-search/?airline.search=thanlwin",
+        "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets"
+      ],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef95",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Sunwing Airlines",
+        "airlineCode": "WG",
+        "petPolicyURL": "https://www.sunwing.ca/en/sunwing-airlines/special-assistance"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Official Sunwing page says flights from May29,2025 are operated by WestJet. Preserve historical WG entity, exclude from current flight matching; do not rename it to WestJet.",
+      "officialEvidenceURLs": [
+        "https://www.sunwing.ca/en/airline-information"
+      ],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7c007b45e22c001cd98",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Tol-Air Services",
+        "airlineCode": "TI",
+        "petPolicyURL": "https://www.tailwind.com.tr/seyahat-bilgileri"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7c007b45e22c001cd99",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "Trans World Airlines",
+        "airlineCode": "TW",
+        "petPolicyURL": "https://www.twayair.com/app/serviceInfo/contents/1070?regionCode=JP&langCode=ja-JP"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity.",
+      "officialEvidenceURLs": [],
+      "feeImportAllowed": false
+    },
+    {
+      "recordId": "6760c7c107b45e22c001cd9b",
+      "recordIdType": "objectId",
+      "old": {
+        "name": "ValuJet Airlines",
+        "airlineCode": "J7",
+        "petPolicyURL": "https://www.afrijet.com/en/our-conditions-of-carriage/"
+      },
+      "proposed": null,
+      "confidence": "not_resolved",
+      "checkedAt": "2026-11-18",
+      "action": "quarantine_from_active_policy_matching",
+      "reason": "Stored name/code/source identity is inconsistent or not an operating airline. Preserve historical record and references; do not relabel as the linked modern airline without establishing intended identity. Official evidence verifies current code owner Afrijet Business Service, but does not authorize converting this legacy entity into it. Quarantine legacy record and create a separate verified modern airline if needed.",
+      "officialEvidenceURLs": [
+        "https://www.iata.org/contentassets/82a24c7a736142b6bd18e20f77dcef60/ich-members.pdf"
+      ],
+      "feeImportAllowed": false,
+      "currentCodeOwner": {
+        "name": "Afrijet Business Service",
+        "airlineCode": "J7",
+        "officialEvidenceURLs": [
+          "https://www.iata.org/contentassets/82a24c7a736142b6bd18e20f77dcef60/ich-members.pdf"
+        ]
+      }
+    }
+  ]
+}

@@ -88,18 +88,96 @@
       "name": "Aeromexico",
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://www.aeromexico.com/es-mx/informacion-de-vuelos/mascotas-en-cabina",
-          "https://beta.aeromexico.com/es-mx/informacion-de-vuelos/transporte-aereo-de-mascotas"
+          "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin"
         ],
+        "reviewMethod": "user_supplied_screenshot",
+        "researchBatch": "aeromexico-owner-estimates-2026-11-18",
         "notes": [
-          "Mainpagehas2025seasonlabelandMXNfees1520/1910domestic,3655/3820internationalpersegment; beta2026serviceoverviewcostcontentimage. Numericalfeesnotapprovedpendingcurrentseason/underlyingofficialimageverification."
+          "Owner supplied a photo of Aeromexico cabin pricing. Rates are saved as planning estimates, not newly verified live quotes.",
+          "Current high-season dates remain unconfirmed. Use the higher published seasonal amount for planning. Prices apply per flight segment.",
+          "These rates cover in-cabin pets only. Checked hold and cargo require separate pricing. Pet space and eligibility require airline confirmation."
         ],
-        "fees": [],
-        "reviewMethod": "official_url_attempt",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 1520,
+            "currency": "MXN",
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic flights within Mexico",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Low season; season dates not confirmed.",
+              "Domestic screenshot states taxes included.",
+              "Airline confirmation required. Not a checkout charge or a pet-space reservation."
+            ],
+            "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+            "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 1910,
+            "currency": "MXN",
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic flights within Mexico",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "High season; season dates not confirmed.",
+              "Domestic screenshot states taxes included.",
+              "Airline confirmation required. Not a checkout charge or a pet-space reservation."
+            ],
+            "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+            "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 182,
+            "currency": "USD",
+            "basis": "per_pet_per_segment",
+            "routeScope": "International flights",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Low season; season dates not confirmed.",
+              "Screenshot lists international USD pricing; other settlement currencies require confirmation.",
+              "Airline confirmation required. Not a checkout charge or a pet-space reservation."
+            ],
+            "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+            "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 189,
+            "currency": "USD",
+            "basis": "per_pet_per_segment",
+            "routeScope": "International flights",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "High season; season dates not confirmed.",
+              "Screenshot lists international USD pricing; other settlement currencies require confirmation.",
+              "Airline confirmation required. Not a checkout charge or a pet-space reservation."
+            ],
+            "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+            "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+          }
+        ]
       }
     },
     {
@@ -2330,19 +2408,380 @@
     {
       "recordId": "6760c7b607b45e22c001cd62",
       "recordIdType": "objectId",
-      "airlineCode": "EX",
+      "airlineCode": "AV",
       "name": "Avianca",
       "petFeeSchedule": {
         "version": 1,
-        "status": "identity_review_required",
-        "sourceUrls": [],
-        "fees": [],
-        "notes": [
-          "Existing airline name/code or linked policy identity needs review before importing prices. No other carrier’s fee has been copied."
-        ],
-        "reviewMethod": "inventory_identity_audit",
+        "status": "partial",
         "checkedAt": "2026-11-18",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "sourceUrls": [
+          "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet"
+        ],
+        "notes": [
+          "Fees include tax; highseason January,November,December and July(cabin) can add up toUSD20. Published table does not explicitly resolve persegment versus perdirection billing; do not calculate itinerary total without confirmation."
+        ],
+        "fees": [
+          {
+            "mode": "cabin",
+            "amount": 80000,
+            "currency": "COP",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Within Colombia",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 45,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Within Ecuador",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 45,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Within Guatemala",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 235,
+            "currency": "CAD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "From Canada",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 200,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Between South America",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 170,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Between North America Central America Caribbean",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 220,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "To Europe",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 220,
+            "currency": "EUR",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "From Europe EUR",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "cabin",
+            "amount": 220,
+            "currency": "GBP",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "From Europe GBP",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=10kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 225000,
+            "currency": "COP",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Within Colombia",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 70,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Within Ecuador",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 70,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Within Guatemala",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 345,
+            "currency": "CAD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "From Canada",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 280,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Between South America",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 250,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "Between North America Central America Caribbean",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 290,
+            "currency": "USD",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "To Europe",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 290,
+            "currency": "EUR",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "From Europe EUR",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          },
+          {
+            "mode": "hold",
+            "amount": 290,
+            "currency": "GBP",
+            "priceType": "from",
+            "basis": "needs_confirmation",
+            "routeScope": "From Europe GBP",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Points of sale,contactcenter,travelagencies",
+              "Includes taxes",
+              "Highseason surcharge up toUSD20 may apply",
+              "Combinedpet/carrier<=70kg"
+            ],
+            "sourceUrl": "https://ayuda.avianca.com/hc/en-us/articles/13770433013659-How-much-does-it-cost-to-fly-with-my-pet",
+            "evidenceNote": "Official route-specific starting price;not a guaranteed quote."
+          }
+        ]
       }
     },
     {
@@ -3178,19 +3617,39 @@
     {
       "recordId": "677345dae3fb062cac41ef9c",
       "recordIdType": "objectId",
-      "airlineCode": "5E",
+      "airlineCode": "BR",
       "name": "EVA Air",
       "petFeeSchedule": {
         "version": 1,
-        "status": "identity_review_required",
-        "sourceUrls": [],
-        "fees": [],
-        "notes": [
-          "Existing airline name/code or linked policy identity needs review before importing prices. No other carrier’s fee has been copied."
-        ],
-        "reviewMethod": "inventory_identity_audit",
+        "status": "quote_required",
         "checkedAt": "2026-11-18",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "sourceUrls": [
+          "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/"
+        ],
+        "notes": [
+          "Re-review after correcting5E→BR. Pet checked baggage charged2/3/4 excess baggage units at combined<=23/>23–32/>32–45kg for new rules. Ticket issue/reissue and travel dates determine transitional treatment29Sep2026–31Mar2027."
+        ],
+        "fees": [
+          {
+            "mode": "hold",
+            "priceType": "quote",
+            "basis": "excess_baggage_units",
+            "routeScope": "EVA-operated eligible flights",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "New policy2units<=23kg;3units>23–32kg;4units>32–45kg combined pet/carrier",
+              "Use current route excess-baggage table",
+              "Ticket-issued/reissued date and actual travel date affect transitional policy",
+              "Dimensions<=292cm; normal maximum45kg",
+              "No oversized surcharge"
+            ],
+            "sourceUrl": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+            "evidenceNote": "Official EVA fee method and dated transition rules reviewed; no arbitrary dollar amount."
+          }
+        ]
       }
     },
     {
@@ -3819,15 +4278,104 @@
       "name": "Gol Transportes Aéreos",
       "petFeeSchedule": {
         "version": 1,
-        "status": "identity_review_required",
-        "sourceUrls": [],
-        "fees": [],
-        "notes": [
-          "Stored airline name differs from linked source brand: Air New Zealand (airnewzealand.co.nz). Do not import fees by code or source URL until airline identity is resolved."
-        ],
-        "reviewMethod": "inventory_identity_audit",
+        "status": "partial",
         "checkedAt": "2026-11-18",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "sourceUrls": [
+          "https://www.voegol.com.br/servicos-gol/viajando-com-animais"
+        ],
+        "notes": [
+          "Domestic cabin rates corroborated by page FAQ. International page sections conflict (topSouthAmericaBRL1000/1050 vs comparisonBRL800/850); do not import conflicting international figures. Dog&Cat+Espaco is suspended; no hold-price import."
+        ],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "BRL",
+            "amount": 200,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "More than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "USD",
+            "amount": 45,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "More than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "BRL",
+            "amount": 250,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Less than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "USD",
+            "amount": 50,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Less than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          }
+        ]
       }
     },
     {
@@ -7359,17 +7907,31 @@
       "name": "Nippon Cargo Airlines",
       "petFeeSchedule": {
         "version": 1,
-        "status": "identity_review_required",
+        "status": "quote_required",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://www.ana.co.jp/en/us/travel-information/pet-policy/"
+          "https://www.nca.aero/e/service/transport/nca_avi.html",
+          "https://www.nca.aero/e/service/transport/pdf/List_of_changes_to_PRIO.pdf"
         ],
-        "reviewMethod": "official_url_attempt",
         "notes": [
-          "Stored Nippon Cargo Airlines source is ANA passenger policy, explicitly limited to ANA-operated flights; do not import ANA fees."
+          "Cargo only. Official product tariff300% applicable GCR; newer change PDF says commodity-classification175% can result in up to525% carrier rate. Needs shipment quote, no fixed currency amount."
         ],
-        "fees": [],
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "fees": [
+          {
+            "mode": "cargo",
+            "priceType": "quote",
+            "basis": "shipment_quote",
+            "routeScope": "NCA accepted live-animal cargo routes",
+            "species": [],
+            "conditions": [
+              "Reservation required",
+              "Base tariff300% applicable GCR;175% commodity classification can yield525% carrier rate",
+              "Local sales office must confirm space, route, charges and conditions"
+            ],
+            "sourceUrl": "https://www.nca.aero/e/service/transport/nca_avi.html",
+            "evidenceNote": "NCA live-animal cargo tariff method directly verified; no passenger ANA fees inherited."
+          }
+        ]
       }
     },
     {
@@ -8284,19 +8846,21 @@
     {
       "recordId": "6773475be3fb062cac41f017",
       "recordIdType": "objectId",
-      "airlineCode": "ST",
+      "airlineCode": "S4",
       "name": "SATA International",
       "petFeeSchedule": {
         "version": 1,
-        "status": "identity_review_required",
-        "sourceUrls": [],
-        "fees": [],
-        "notes": [
-          "Existing airline name/code or linked policy identity needs review before importing prices. No other carrier’s fee has been copied."
-        ],
-        "reviewMethod": "inventory_identity_audit",
+        "status": "unresolved",
         "checkedAt": "2026-11-18",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "sourceUrls": [
+          "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets"
+        ],
+        "notes": [
+          "Identity corrected; current numerical pet fees still need research."
+        ],
+        "fees": [],
+        "reviewMethod": "official_source",
+        "researchBatch": "identity-corrections-2026-11-18"
       }
     },
     {
