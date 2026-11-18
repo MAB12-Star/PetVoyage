@@ -1843,18 +1843,46 @@
       "identityReview": null,
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
           "https://www.united.com/en/us/fly/travel/traveling-with-pets.html",
-          "https://www.united.com/en/us/fly/contract-of-carriage.html"
+          "https://www.nerdwallet.com/travel/learn/what-you-need-to-know-about-united-airlines-baggage-and-other-fees"
         ],
         "notes": [
-          "BothofficialpagesreadJSshell. Secondaryclaims150eachwayandconflictinglayoversurcharges notacceptedasevidence."
+          "Planning estimate: USD 150 per pet each direction, or USD 300 for a nonstop round trip.",
+          "Evidence: owner screenshot of Google AI Overview, independently corroborated by NerdWallet. United current page could not be read without JavaScript. This is not a newly verified airline quote.",
+          "Possible additional charges for long layovers (over four hours domestically or over 24 hours internationally) require airline confirmation. No connection surcharge has been assumed or added.",
+          "Confirm current settlement currency, route eligibility, pet space and the operating airline for every leg."
         ],
-        "fees": [],
-        "reviewMethod": "official_url_attempt",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 150,
+            "currency": "USD",
+            "basis": "per_pet_per_direction",
+            "routeScope": "Eligible United-operated cabin pet travel; actual route and currency need confirmation",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Estimate only: USD 150 each way per pet; USD 300 for a nonstop round trip.",
+              "Additional pets can require another passenger seat and a separate pet fee. Confirm availability and rules with United.",
+              "Long layovers may add charges. Confirm the current thresholds and surcharge; do not multiply the base fee by every connecting segment.",
+              "No pet space is reserved and no pet fee is charged by displaying this estimate."
+            ],
+            "sourceUrl": "https://www.nerdwallet.com/travel/learn/what-you-need-to-know-about-united-airlines-baggage-and-other-fees",
+            "evidenceNote": "Owner-provided Google overview screenshot, corroborated by NerdWallet on November 18, 2026. Official United page is linked for final confirmation but was not readable in this review.",
+            "provenance": {
+              "evidenceType": "Owner Google overview screenshot plus secondary-source corroboration",
+              "primarySourceVerified": false
+            }
+          }
+        ],
+        "reviewMethod": "user_supplied_screenshot",
+        "researchBatch": "united-estimate-2026-11-18"
       }
     },
     {
