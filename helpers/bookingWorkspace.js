@@ -63,6 +63,7 @@ function buildTasks(item, group, airlineRecords) {
     tasks.push(descriptor(item, group, 'hotel-arrival', 'Plan arrival, check-in and transport to ' + item.name, start, ['Compare your flight arrival with the property’s check-in arrangements. Allow for the airport-to-property journey.', 'Check the property address and how you will travel there with your pets.'], [bookingLink]));
     tasks.push(descriptor(item, group, 'hotel-checkout', 'Check out of ' + item.name, end, ['Confirm the property’s local check-out time and your onward transport or return-flight arrangements.'], [bookingLink]));
   } else {
+    if(item.conciergeRequest?.selected)tasks.push(descriptor(item,group,'concierge-pet-flight','PetVoyage pet-flight setup request',date(item.flightForm?.depart),['Your US$20 pet-flight setup request is flagged after your passenger booking is confirmed. We bill separately after confirming we can help; airline pet fees are extra.','Keep your airline reservation code available. Pet space is confirmed only when the airline accepts the pet on every relevant leg.','Review setup status in your booking and keep the separate pet confirmation.'],[bookingLink]));
     const legs = item.flightSegments || [];
     for (let i = 0; i < legs.length; i++) {
       const leg = legs[i], guide = guideFor(leg.code, airlineRecords.get(leg.code)), when = date(leg.depart), label = (leg.from || '?') + ' → ' + (leg.to || '?') + ' · ' + guide.name;

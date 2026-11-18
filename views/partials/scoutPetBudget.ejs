@@ -7,6 +7,7 @@
 <% if(estimate.rows.length){ %><details><summary>Pet and flight breakdown</summary><% for(const row of estimate.rows){ %><p><strong><%= row.pet %> · <%= row.route %></strong><br><%= row.amount===null?'Quote or eligibility review needed':money(row.amount,row.currency)+' published service ceiling' %><br><%= row.message %></p><% } %></details><% } %>
 <details><summary>How Scout calculated this budget</summary><p class="pv-small"><%= estimate.assumption %> Mixed currencies stay separate. The airline confirms the actual fee.</p></details>
 <% if(estimate.source){ %><p class="pv-small"><a href="<%= estimate.source %>" target="_blank" rel="noopener noreferrer">Official fee schedule</a><%= estimate.checkedAt?' · Checked '+estimate.checkedAt.slice(0,10):'' %></p><% } %>
+<% if(selection.conciergeRequest?.selected){ %><p><strong>Pet-flight setup service · US$20</strong><br>Requested · billed separately after acceptance.</p><% } %>
 <p><strong>Not charged in this checkout. Pet space is not confirmed.</strong></p>
 </section>
 <style>.pv-pet-budget{border-top:1px solid #bddbd9;padding-top:18px;margin-top:18px}.pv-pet-budget h3{font-size:20px}.pv-pet-budget p{line-height:1.5}.pv-pet-budget details{font-size:14px}</style>

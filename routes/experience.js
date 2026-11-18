@@ -22,6 +22,7 @@ function allowedPlannerRequest(req) {
 router.get('/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
 router.get('/travel-checkout/:id/payment-return', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
 router.post('/travel-checkout/:id/:action', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').mutate);
+router.get('/admin/pet-flight-requests', require('../middleware').ensureAdmin, require('../helpers/petFlightConcierge').admin);
 router.get('/my-bookings', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').list);
 router.get('/admin/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/adminTravelCheckout').show);
 router.get('/travel-search/:kind', require('../middleware').ensureAdmin, require('../helpers/travelLookups').handle);

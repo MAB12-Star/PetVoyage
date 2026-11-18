@@ -285,6 +285,7 @@ async function render(req, res, item, checkoutError = '') {
 
 
   const enabled = await provider.enabled(item.kind, item.environment);
+  if(item.conciergeRequest?.selected&&item.receipt)await require('./petFlightConcierge').sync(item).catch(()=>{});
 
   const returnUrl = PUBLIC + '/travel-checkout/' + item.id + '/payment-return?nonce=' + encodeURIComponent(item.returnNonce);
 
@@ -342,7 +343,15 @@ async function mutate(req, res, next) {
 
     const action = req.params.action;
 
-    if(action==='pet-travel'){
+    if(action==='pet-concierge'){
+      require('./petFlightConcierge').choose(item,req.body.concierge==='yes');
+      await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#pet-concierge');
+    }else if(action==='pet-fee-research'){
+      if(item.kind!=='flight'||!['review','extras','payment-review'].includes(item.stage)||item.receipt)throw Error('Check pet fees before passenger payment.');
+      if(['cabin','hold','cargo'].includes(req.body.petTravelMode))item.petTravelMode=req.body.petTravelMode;
+      await require('./scoutPetFeeResearch').research(item);
+      await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#pet-ticket');
+    }else if(action==='pet-travel'){
       if(item.kind!=='flight'||!['review','extras','payment-review'].includes(item.stage)||item.receipt)throw Error('Pet travel preferences can be updated before payment.');
       if(!['cabin','hold','cargo'].includes(req.body.petTravelMode))throw Error('Choose cabin, checked hold or dedicated cargo.');
       item.petTravelMode=req.body.petTravelMode;await store.save(item,true);
@@ -479,11 +488,11 @@ async function mutate(req, res, next) {
 
       item.receipt = receiptFrom(item, first(await provider.request(item.kind, item.environment, item.kind === 'flight' ? 'bookings' : 'rates/book', body)));
 
-      item.stage = 'booked'; if(!item.tripId){try{await workspace.link(item,'new',item.kind==='flight'?item.name+' · '+item.flightForm.depart:item.name+' · '+item.hotelSettings.checkin);}catch{console.error('Booking confirmed; trip linking needs retry.');}} await store.save(item); await store.recordBooking(item); await store.save(item, true);
+      item.stage = 'booked'; if(!item.tripId){try{await workspace.link(item,'new',item.kind==='flight'?item.name+' · '+item.flightForm.depart:item.name+' · '+item.hotelSettings.checkin);}catch{console.error('Booking confirmed; trip linking needs retry.');}} await store.save(item); await store.recordBooking(item); await require('./petFlightConcierge').sync(item).catch(()=>{}); await store.save(item, true);
 
     } else if (action === 'refresh') {
 
-      if (await reconcile(item)) { item.stage = 'booked'; if(!item.tripId){try{await workspace.link(item,'new',item.kind==='flight'?item.name+' · '+item.flightForm.depart:item.name+' · '+item.hotelSettings.checkin);}catch{console.error('Booking confirmed; trip linking needs retry.');}} await store.save(item); await store.recordBooking(item); }
+      if (await reconcile(item)) { item.stage = 'booked'; if(!item.tripId){try{await workspace.link(item,'new',item.kind==='flight'?item.name+' · '+item.flightForm.depart:item.name+' · '+item.hotelSettings.checkin);}catch{console.error('Booking confirmed; trip linking needs retry.');}} await store.save(item); await store.recordBooking(item); await require('./petFlightConcierge').sync(item).catch(()=>{}); }
 
       await store.save(item, true);
 

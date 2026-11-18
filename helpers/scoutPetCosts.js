@@ -23,7 +23,8 @@ async function tariffs(){
   const reader=response.body.getReader(),chunks=[];let size=0;
   while(true){const {value,done}=await reader.read();if(done)break;size+=value.length;if(size>5000000){await reader.cancel();throw Error('Official fee file exceeds the review limit.');}chunks.push(Buffer.from(value));}
   const pdf=await require('pdf-parse')(Buffer.concat(chunks));const rates=parse(pdf.text);
-  const value={...rates,source:SOURCE,checkedAt:new Date().toISOString(),policy:POLICY};cached={until:Date.now()+6*3600000,value};return value;
+  const feeSourceText=[...pdf.text.matchAll(/Pet in belly[\s\S]*?(?=Volaris is with You)/g)].map(m=>m[0].replace(/\s+/g,' ').trim()).join(' ');
+  const value={...rates,text:feeSourceText,source:SOURCE,checkedAt:new Date().toISOString(),policy:POLICY};cached={until:Date.now()+6*3600000,value};return value;
  })().finally(()=>{pending=null;});return pending;
 }
 function assess(pet,mode){
