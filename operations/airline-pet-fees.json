@@ -3137,17 +3137,70 @@
       "identityReview": null,
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://wwws.airfrance.us/information/passagers/voyager-avec-son-animal-chien-chat"
+          "https://wwws.airfrance.us/information/passagers/voyager-avec-son-animal-chien-chat",
+          "https://www.reddit.com/r/AmerExit/comments/1rj4ui0/pet_relocation_help_airfare/"
         ],
         "notes": [
-          "Official page fetch returned HTTP403. Secondary reports describe conflicting official fee tables; no numerical rate approved in this batch."
+          "Official page fetch returned HTTP403. Secondary reports describe conflicting official fee tables; no numerical rate approved in this batch.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
         ],
-        "fees": [],
+        "fees": [
+          {
+            "mode": "hold",
+            "priceType": "estimate",
+            "amount": 400,
+            "currency": "USD",
+            "basis": "reported_one_way_trip",
+            "routeScope": "IAD→Paris; reported July travel in previous year",
+            "species": [
+              "dog"
+            ],
+            "sourceUrl": "https://www.reddit.com/r/AmerExit/comments/1rj4ui0/pet_relocation_help_airfare/",
+            "evidenceNote": "Commenter reports taking shepherd fromDulles toParis in hold and paying400excessbaggage directly toAirFrance after crate-spaceconfirmation.",
+            "conditions": [
+              "Historical route-specific report; not a universal AirFrance rate",
+              "Hold only, not unaccompanied freight or cabin",
+              "No exact combinedweight orcrate dimensions provided",
+              "Newer secondary sources give varying cabin125–250EUR; those are a different product and not directly comparable",
+              "USD inferred from dollaramount and Dulles origin; not explicit ISOcurrency in source.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "mode": "hold",
+              "amount": 400,
+              "currency": "USD",
+              "priceType": "estimate",
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "sourceUrl": "https://www.reddit.com/r/AmerExit/comments/1rj4ui0/pet_relocation_help_airfare/",
+              "basis": "reported_one_way_trip",
+              "routeScope": "IAD→Paris; reported July travel in previous year",
+              "species": [
+                "dog"
+              ],
+              "evidenceType": "traveler_report",
+              "sourcePublishedDate": null,
+              "indexedDate": "2026-03-03",
+              "travelDate": "July of previous year, as described by traveler; exact year not independently verified",
+              "currencyAssumption": "USD inferred from dollaramount and Dulles origin; not explicit ISOcurrency in source.",
+              "evidenceNote": "Commenter reports taking shepherd fromDulles toParis in hold and paying400excessbaggage directly toAirFrance after crate-spaceconfirmation.",
+              "conditions": [
+                "Historical route-specific report; not a universal AirFrance rate",
+                "Hold only, not unaccompanied freight or cabin",
+                "No exact combinedweight orcrate dimensions provided",
+                "Newer secondary sources give varying cabin125–250EUR; those are a different product and not directly comparable"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
         "reviewMethod": "official_url_attempt",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "researchBatch": "web-reddit-estimates-2026-11-18"
       }
     },
     {
@@ -5120,17 +5173,76 @@
       "identityReview": null,
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://www.flybreeze.com/support?a=Traveling-with-Pets-(Dogs-and-Cats)---id--qM_XO2oTRkaFa3JII8uRuQ"
+          "https://www.flybreeze.com/support?a=Traveling-with-Pets-(Dogs-and-Cats)---id--qM_XO2oTRkaFa3JII8uRuQ",
+          "https://booptravel.com/flying/breeze",
+          "https://www.reddit.com/r/BreezeAir/comments/1pzt9jx/is_this_normal/",
+          "https://www.norfolkairport.com/wp-content/uploads/2022/03/Breeze-Airways%E2%84%A2-Announces-10-New-Cities-from-Coast-to-Coast-media-release.pdf"
         ],
         "notes": [
-          "Official page returned a JavaScript shell. No numeric fee approved."
+          "Official page returned a JavaScript shell. No numeric fee approved.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
         ],
-        "fees": [],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 75,
+            "currency": "USD",
+            "basis": "per_direction",
+            "routeScope": "US domestic",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "sourceUrl": "https://booptravel.com/flying/breeze",
+            "evidenceNote": "Secondary policy review attributes75oneway to Breeze official pet page checkedOctober21,2026. Reddit discussion corroborates75 but not firsthand payment.",
+            "conditions": [
+              "Officialcurrentpethelp page remainedJS-only; estimate only",
+              "Some secondary sites saypersegment andBreeze requirespetadditioneachflight; transferbilling unresolved",
+              "Onepet/carrier and25lbcombined constraints must be reconfirmed",
+              "USD inferred from Breeze USdomestic/dollar context.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "mode": "cabin",
+              "amount": 75,
+              "currency": "USD",
+              "priceType": "estimate",
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "sourceUrl": "https://booptravel.com/flying/breeze",
+              "basis": "per_direction",
+              "routeScope": "US domestic",
+              "species": [
+                "dog",
+                "cat"
+              ],
+              "evidenceType": "secondary_policy_review",
+              "sourcePublishedDate": null,
+              "sourceClaimedCheckedDate": "2026-10-21",
+              "travelDate": null,
+              "currencyAssumption": "USD inferred from Breeze USdomestic/dollar context.",
+              "evidenceNote": "Secondary policy review attributes75oneway to Breeze official pet page checkedOctober21,2026. Reddit discussion corroborates75 but not firsthand payment.",
+              "corroboratingSourceUrls": [
+                "https://www.reddit.com/r/BreezeAir/comments/1pzt9jx/is_this_normal/",
+                "https://www.norfolkairport.com/wp-content/uploads/2022/03/Breeze-Airways%E2%84%A2-Announces-10-New-Cities-from-Coast-to-Coast-media-release.pdf"
+              ],
+              "conditions": [
+                "Officialcurrentpethelp page remainedJS-only; estimate only",
+                "Some secondary sites saypersegment andBreeze requirespetadditioneachflight; transferbilling unresolved",
+                "Onepet/carrier and25lbcombined constraints must be reconfirmed"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
         "reviewMethod": "official_url_attempt",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "researchBatch": "web-reddit-estimates-2026-11-18"
       }
     },
     {
@@ -6664,17 +6776,68 @@
       "identityReview": null,
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://www.suncountry.com/help-center/traveling-with-kids-or-pets"
+          "https://www.suncountry.com/help-center/traveling-with-kids-or-pets",
+          "https://www.reddit.com/r/cats/comments/1ro7b0o/flying_with_kitty_out_of_pdx_in_progress/"
         ],
         "notes": [
-          "Official help page returned an empty frame. Secondary numerical fees conflict; none approved."
+          "Official help page returned an empty frame. Secondary numerical fees conflict; none approved.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
         ],
-        "fees": [],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 75,
+            "currency": "USD",
+            "basis": "needs_confirmation",
+            "routeScope": "PDX departure; destination unspecified",
+            "species": [
+              "cat"
+            ],
+            "sourceUrl": "https://www.reddit.com/r/cats/comments/1ro7b0o/flying_with_kitty_out_of_pdx_in_progress/",
+            "evidenceNote": "Author reports flying SunCountry fromPDX with cat and75charge. Vetexam200 is separate and must not be included as airline fee.",
+            "conditions": [
+              "One traveler's report, not guaranteed current tariff",
+              "Per-direction versus per-segment billing not established",
+              "Relative page stamp conflicts with indexed age; exact publication and flight dates unverified",
+              "USD inferred from US domestic SunCountry/PDX context, not explicit ISOcurrency in report.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "mode": "cabin",
+              "amount": 75,
+              "currency": "USD",
+              "priceType": "estimate",
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "sourceUrl": "https://www.reddit.com/r/cats/comments/1ro7b0o/flying_with_kitty_out_of_pdx_in_progress/",
+              "basis": "needs_confirmation",
+              "routeScope": "PDX departure; destination unspecified",
+              "species": [
+                "cat"
+              ],
+              "evidenceType": "traveler_report",
+              "sourcePublishedDate": null,
+              "indexedPeriod": "March2026",
+              "travelDate": null,
+              "currencyAssumption": "USD inferred from US domestic SunCountry/PDX context, not explicit ISOcurrency in report.",
+              "evidenceNote": "Author reports flying SunCountry fromPDX with cat and75charge. Vetexam200 is separate and must not be included as airline fee.",
+              "conditions": [
+                "One traveler's report, not guaranteed current tariff",
+                "Per-direction versus per-segment billing not established",
+                "Relative page stamp conflicts with indexed age; exact publication and flight dates unverified"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
         "reviewMethod": "official_url_attempt",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "researchBatch": "web-reddit-estimates-2026-11-18"
       }
     },
     {
@@ -10584,17 +10747,69 @@
       "identityReview": null,
       "petFeeSchedule": {
         "version": 1,
-        "status": "unresolved",
+        "status": "partial",
         "checkedAt": "2026-11-18",
         "sourceUrls": [
-          "https://www.saudia.com/pages/before-flying/travel-information/travelling-with-pets"
+          "https://www.saudia.com/pages/before-flying/travel-information/travelling-with-pets",
+          "https://dannibindubai.com/travelling-with-pets/"
         ],
         "notes": [
-          "Official page returned bot-interruption content; no fee approved."
+          "Official page returned bot-interruption content; no fee approved.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
         ],
-        "fees": [],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 520,
+            "currency": "AED",
+            "basis": "per_cat_reported_one_way_trip",
+            "routeScope": "Dubai→Jeddah",
+            "species": [
+              "cat"
+            ],
+            "sourceUrl": "https://dannibindubai.com/travelling-with-pets/",
+            "evidenceNote": "Author reports two cats onSaudiaDubai→Jeddah,1040AEDtotal/520AEDpercat;100AEDinitialpaymentplus940AEDlater, not extra1040on top.",
+            "conditions": [
+              "Observed report only; flight date unprovided",
+              "Do not generalize to Saudi departures, dogs, otherweights orroutes",
+              "Current official eligibility and fees must be confirmed before reservation",
+              "Other unsupported/general travel advice in source is not adopted",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "mode": "cabin",
+              "amount": 520,
+              "currency": "AED",
+              "priceType": "estimate",
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "sourceUrl": "https://dannibindubai.com/travelling-with-pets/",
+              "basis": "per_cat_reported_one_way_trip",
+              "routeScope": "Dubai→Jeddah",
+              "species": [
+                "cat"
+              ],
+              "evidenceType": "firsthand_travel_blog",
+              "sourcePublishedDate": "2026-03-05",
+              "sourceUpdatedDate": "2026-07-23",
+              "travelDate": null,
+              "currencyAssumption": null,
+              "evidenceNote": "Author reports two cats onSaudiaDubai→Jeddah,1040AEDtotal/520AEDpercat;100AEDinitialpaymentplus940AEDlater, not extra1040on top.",
+              "conditions": [
+                "Observed report only; flight date unprovided",
+                "Do not generalize to Saudi departures, dogs, otherweights orroutes",
+                "Current official eligibility and fees must be confirmed before reservation",
+                "Other unsupported/general travel advice in source is not adopted"
+              ],
+              "primarySourceVerified": false,
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
         "reviewMethod": "official_url_attempt",
-        "researchBatch": "pet-fee-research-2026-11-18"
+        "researchBatch": "web-reddit-estimates-2026-11-18"
       }
     },
     {

@@ -1,0 +1,202 @@
+{
+  "checkedAt": "2026-11-18",
+  "manifestRead": "D:/Samsung Recovery/$ROOT18766/PetVoyage/PetVoyage-production-restored-2026-11-08/operations/airline-pet-fees.json",
+  "patch": [
+    {
+      "airlineCode": "UA",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "mode": "cabin",
+        "amount": 150,
+        "currency": "USD",
+        "priceType": "estimate",
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "sourceUrl": "https://www.reddit.com/r/unitedairlines/comments/1tzno9n/fare_lock_and_pet_deposit/",
+        "basis": "per_direction",
+        "routeScope": "Route unspecified; one-way cat booking reported",
+        "species": [
+          "cat"
+        ],
+        "evidenceType": "traveler_report",
+        "sourcePublishedDate": null,
+        "indexedDate": "2026-06-07",
+        "travelDate": null,
+        "currencyAssumption": "USD inferred from United context and dollar notation; final settlement currency unverified.",
+        "evidenceNote": "Author reports United collected150 pet fee on a one-way farelocked cat reservation; later confirms not charged twice.",
+        "conditions": [
+          "Firsthand payment report; amount is not official tariff",
+          "Report date metadata inconsistent between search index and relative page stamp; do not present precise post date as verified",
+          "No route, cabin class or transfer details supplied"
+        ]
+      }
+    },
+    {
+      "airlineCode": "SY",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "mode": "cabin",
+        "amount": 75,
+        "currency": "USD",
+        "priceType": "estimate",
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "sourceUrl": "https://www.reddit.com/r/cats/comments/1ro7b0o/flying_with_kitty_out_of_pdx_in_progress/",
+        "basis": "needs_confirmation",
+        "routeScope": "PDX departure; destination unspecified",
+        "species": [
+          "cat"
+        ],
+        "evidenceType": "traveler_report",
+        "sourcePublishedDate": null,
+        "indexedPeriod": "March2026",
+        "travelDate": null,
+        "currencyAssumption": "USD inferred from US domestic SunCountry/PDX context, not explicit ISOcurrency in report.",
+        "evidenceNote": "Author reports flying SunCountry fromPDX with cat and75charge. Vetexam200 is separate and must not be included as airline fee.",
+        "conditions": [
+          "One traveler's report, not guaranteed current tariff",
+          "Per-direction versus per-segment billing not established",
+          "Relative page stamp conflicts with indexed age; exact publication and flight dates unverified"
+        ]
+      }
+    },
+    {
+      "airlineCode": "MX",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "mode": "cabin",
+        "amount": 75,
+        "currency": "USD",
+        "priceType": "estimate",
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "sourceUrl": "https://booptravel.com/flying/breeze",
+        "basis": "per_direction",
+        "routeScope": "US domestic",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "evidenceType": "secondary_policy_review",
+        "sourcePublishedDate": null,
+        "sourceClaimedCheckedDate": "2026-10-21",
+        "travelDate": null,
+        "currencyAssumption": "USD inferred from Breeze USdomestic/dollar context.",
+        "evidenceNote": "Secondary policy review attributes75oneway to Breeze official pet page checkedOctober21,2026. Reddit discussion corroborates75 but not firsthand payment.",
+        "corroboratingSourceUrls": [
+          "https://www.reddit.com/r/BreezeAir/comments/1pzt9jx/is_this_normal/",
+          "https://www.norfolkairport.com/wp-content/uploads/2022/03/Breeze-Airways%E2%84%A2-Announces-10-New-Cities-from-Coast-to-Coast-media-release.pdf"
+        ],
+        "conditions": [
+          "Officialcurrentpethelp page remainedJS-only; estimate only",
+          "Some secondary sites saypersegment andBreeze requirespetadditioneachflight; transferbilling unresolved",
+          "Onepet/carrier and25lbcombined constraints must be reconfirmed"
+        ]
+      }
+    },
+    {
+      "airlineCode": "AF",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "mode": "hold",
+        "amount": 400,
+        "currency": "USD",
+        "priceType": "estimate",
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "sourceUrl": "https://www.reddit.com/r/AmerExit/comments/1rj4ui0/pet_relocation_help_airfare/",
+        "basis": "reported_one_way_trip",
+        "routeScope": "IAD→Paris; reported July travel in previous year",
+        "species": [
+          "dog"
+        ],
+        "evidenceType": "traveler_report",
+        "sourcePublishedDate": null,
+        "indexedDate": "2026-03-03",
+        "travelDate": "July of previous year, as described by traveler; exact year not independently verified",
+        "currencyAssumption": "USD inferred from dollaramount and Dulles origin; not explicit ISOcurrency in source.",
+        "evidenceNote": "Commenter reports taking shepherd fromDulles toParis in hold and paying400excessbaggage directly toAirFrance after crate-spaceconfirmation.",
+        "conditions": [
+          "Historical route-specific report; not a universal AirFrance rate",
+          "Hold only, not unaccompanied freight or cabin",
+          "No exact combinedweight orcrate dimensions provided",
+          "Newer secondary sources give varying cabin125–250EUR; those are a different product and not directly comparable"
+        ]
+      }
+    },
+    {
+      "airlineCode": "SV",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "mode": "cabin",
+        "amount": 520,
+        "currency": "AED",
+        "priceType": "estimate",
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "sourceUrl": "https://dannibindubai.com/travelling-with-pets/",
+        "basis": "per_cat_reported_one_way_trip",
+        "routeScope": "Dubai→Jeddah",
+        "species": [
+          "cat"
+        ],
+        "evidenceType": "firsthand_travel_blog",
+        "sourcePublishedDate": "2026-03-05",
+        "sourceUpdatedDate": "2026-07-23",
+        "travelDate": null,
+        "currencyAssumption": null,
+        "evidenceNote": "Author reports two cats onSaudiaDubai→Jeddah,1040AEDtotal/520AEDpercat;100AEDinitialpaymentplus940AEDlater, not extra1040on top.",
+        "conditions": [
+          "Observed report only; flight date unprovided",
+          "Do not generalize to Saudi departures, dogs, otherweights orroutes",
+          "Current official eligibility and fees must be confirmed before reservation",
+          "Other unsupported/general travel advice in source is not adopted"
+        ]
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "airlineCode": "F8",
+      "outcome": "New Dec29,2025 domestic tariff accessible; currencyCADconfirmed but no numericalpetfee found. Older99CADdomestic/150internationalnotpromotedcurrent. Parentassessing."
+    },
+    {
+      "airlineCode": "LO",
+      "outcome": "October22,2026 official terms explicitly direct price to booking orManageMyBooking; no staticprice established. Quote remainsrequired.",
+      "sourceUrl": "https://www.lot.com/tr/en/regulations/e-service/pet-transport-terms-and-conditions"
+    },
+    {
+      "airlineCode": "RJ",
+      "outcome": "RecentNov11,2026reddit report has contradictory150–1000quoteswithoutconfirmedcurrency/modeorfinalcharge in accessible excerpt. Not usable numericalestimate.",
+      "sourceUrl": "https://www.reddit.com/r/TravelWithPets/comments/1xtorms/bringing_cats_from_jordan_to_the_us/"
+    },
+    {
+      "airlineCode": "MH",
+      "outcome": "Official historicaltariff200%excessbaggagemethodandrecentthirdpartyreviewfound; no route-specificcurrencyamount established."
+    }
+  ],
+  "unitedCapacityReview": {
+    "sourceUrl": "https://www.united.com/en/us/fly/travel/traveling-with-pets.html#attheairport",
+    "status": "primary_page_requires_javascript",
+    "screenshotValidation": "Cannot independently authenticate supplied screenshot against substantive current official page through web tool.",
+    "secondaryCorroboration": [
+      "https://pets.delivery/airlines/united-airlines/pet-travel/",
+      "https://www.reddit.com/r/unitedairlines/comments/1lxy0oj/flying_with_too_many_pets_in_cabin/"
+    ],
+    "findings": [
+      "Secondary sources corroborate Economy4narrowbody/6B767B777B787,3ERJ175,2CRJ450/550; premium2onselectaircraft. Do not import as verifiedcurrentofficialtable yet.",
+      "Capacity cap is never liveavailablepetspace;confirmactualoperatingaircraft,cabin,seatingrestrictions andspaceonalllegs."
+    ]
+  },
+  "remainingCoverage": "Bounded active-passenger-carrier batch only. No claim all missing carriers resolved. Cargo quote-only services and legacy identity blocks excluded from invented flat estimates."
+}
