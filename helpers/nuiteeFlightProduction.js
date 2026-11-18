@@ -37,9 +37,9 @@ function validate(form){
  if(form.infants>form.adults)throw Error('Each infant needs an accompanying adult.');
  return children.map(Number);
 }
-function policyMatch(record,pet){
+function policyMatch(record,pet,operator){
  if(!record)return {name:'Policy not found',cabin:'Unknown',hold:'Unknown',cargo:'Confirm dedicated cargo service',details:[],url:''};
- if(record.identityReview?.status==='blocked'||record.identityReview?.policyNeedsReview||record.petFeeSchedule?.status==='identity_review_required')return {name:'Airline policy needs verification',cabin:'Unknown',hold:'Unknown',cargo:'Confirm with operating airline',details:[['Policy review','The stored airline identity or policy source needs verification. Do not rely on this record for pet acceptance.']],url:'',official:''};
+ if(!require('./airlineIdentity').matchesOperatingCarrier(record,[{code:record.airlineCode,operator}])||record.identityReview?.status==='blocked'||record.identityReview?.policyNeedsReview||record.petFeeSchedule?.status==='identity_review_required')return {name:'Airline policy needs verification',cabin:'Unknown',hold:'Unknown',cargo:'Confirm with operating airline',details:[['Policy review','The stored airline identity or policy source needs verification. Do not rely on this record for pet acceptance.']],url:'',official:''};
  const species=Array.isArray(pet)?pet:pet==='dog-and-cat'?['dog','cat']:[pet];
  function supported(flag,animals){
   const list=(animals||[]).map(value=>plain(value).toLowerCase()).join(' ');
@@ -91,7 +91,7 @@ async function search(form){
     operator:segment.carrier?.operatingName||'Operating airline unavailable',code:segment.carrier?.operatingCode||'',
     marketing:segment.carrier?.marketingName||'',number:segment.flight?.operatingNumber||'',
     logo:/^https:\/\//.test(segment.carrier?.operatingLogo||'')?segment.carrier.operatingLogo:'',
-    key:segment.segmentKey,policy:policyMatch(policies.get(String(segment.carrier?.operatingCode||'').toUpperCase()),form.pet)
+    key:segment.segmentKey,policy:policyMatch(policies.get(String(segment.carrier?.operatingCode||'').toUpperCase()),form.pet,segment.carrier?.operatingName)
    }));
    const offers=(journey.offers||[]).filter(offer=>Number.isFinite(offer.pricing?.display?.total)&&offer.pricing.display.currency===form.currency)
     .filter(offer=>!form.refundable||offer.terms?.refundable===true)

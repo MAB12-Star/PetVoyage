@@ -49,7 +49,7 @@ router.post('/ask-question', async (req, res) => {
 /* ─────────────────────────────── OPTIONS ─────────────────────────────── */
 router.get('/pet-check/options', async (req, res) => {
   try {
-    const airlines = await Airline.find({}, 'name airlineCode slug').sort({ name: 1 }).lean();
+    const airlines = await Airline.find(require('../helpers/airlineIdentity').visibleFilter, 'name airlineCode slug').sort({ name: 1 }).lean();
     const countriesDocs = await CountryPetRegulation.find({}, 'destinationCountry').sort({ destinationCountry: 1 }).lean();
 
     const countries = Array.from(new Set((countriesDocs || [])

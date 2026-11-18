@@ -122,7 +122,7 @@ async function buildSitemapData(req) {
   }));
 
   // ✅ AIRLINE URLs
-  const airlines = await Airline.find({}, 'name slug updatedAt createdAt')
+  const airlines = await Airline.find(require('../helpers/airlineIdentity').visibleFilter, 'name slug updatedAt createdAt')
     .sort({ name: 1 })
     .lean();
 

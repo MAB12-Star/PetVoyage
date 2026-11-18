@@ -1,0 +1,834 @@
+{
+  "checkedAt": "2026-11-18",
+  "rows": [
+    {
+      "excelRow": 7,
+      "recordId": "6760c7b507b45e22c001cd61",
+      "recordIdType": "objectId",
+      "oldName": "Amtrak",
+      "oldCode": "2V*",
+      "proposedName": "Amtrak",
+      "proposedCode": "2V",
+      "proposedICAO": null,
+      "disposition": "Exclude: rail service",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/globalassets/iata/services/financial-services/sis/member-list/b16-ispa-attachment-f.pdf"
+      ],
+      "findings": [
+        "IATA participant list identifies Amtrak2V; rail service exclusion appropriate. Do not route rail into flight-only fees."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 8,
+      "recordId": "6760c7b607b45e22c001cd65",
+      "recordIdType": "objectId",
+      "oldName": "Aviacsa",
+      "oldCode": "6A",
+      "proposedName": "Armenia Airways",
+      "proposedCode": "6A",
+      "proposedICAO": "AMW",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.ecac-ceac.org/armenia",
+        "https://www.armeniaairways.am/travelling-with-pet"
+      ],
+      "findings": [
+        "ECAC official Armenia operator table assigns6AtoArmeniaAirways; current airline petpage confirms carrier brand. Returned UKCAAURL404, so replaced with ECAC primary proof."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 9,
+      "recordId": "6760c7b607b45e22c001cd62",
+      "recordIdType": "objectId",
+      "oldName": "Avianca",
+      "oldCode": "EX",
+      "proposedName": "Avianca",
+      "proposedCode": "AV",
+      "proposedICAO": null,
+      "disposition": "Existing correction retained",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/avianca/6/",
+        "https://ayuda.avianca.com/hc/en-us/articles/13091527349787-Can-I-fly-with-my-pet"
+      ],
+      "findings": [
+        "Prior five verified corrections retained. Current returned data agrees with previously verified primary-source evidence; do not repeat legacy mutation."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 10,
+      "recordId": "6760c7b607b45e22c001cd66",
+      "recordIdType": "objectId",
+      "oldName": "Baltia Air Lines",
+      "oldCode": "BQ",
+      "proposedName": "SkyAlps",
+      "proposedCode": "BQ",
+      "proposedICAO": "SWU",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/globalassets/iata/services/financial-services/sis/member-list/b16-ispa-attachment-f.pdf"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 11,
+      "recordId": "6760c7b607b45e22c001cd67",
+      "recordIdType": "objectId",
+      "oldName": "Bankair",
+      "oldCode": "B4",
+      "proposedName": "beOnd",
+      "proposedCode": "B4",
+      "proposedICAO": "BYD",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.munich-airport.com/_b/0000000000000027589260bb6718b5d0/flugplan.pdf"
+      ],
+      "findings": [
+        "Munich Airport official winter2026/27 schedule identifies BeOnd(B4).",
+        "BYD/country not independently corroborated in this pass; existing current identity has operational schedule caveat."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 12,
+      "recordId": "6760c7b707b45e22c001cd68",
+      "recordIdType": "objectId",
+      "oldName": "Big Sky Airlines",
+      "oldCode": "GQ",
+      "proposedName": "SKY express",
+      "proposedCode": "GQ",
+      "proposedICAO": "SEH",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/sky-express/641/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 13,
+      "recordId": "6760c7b707b45e22c001cd69",
+      "recordIdType": "objectId",
+      "oldName": "Boston-Maine Airways",
+      "oldCode": "E9",
+      "proposedName": "Iberojet (Evelop Airlines)",
+      "proposedCode": "E9",
+      "proposedICAO": "EVE",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/publications/directories/code-search/?airline.search=E9"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 14,
+      "recordId": "6760c7b707b45e22c001cd6c",
+      "recordIdType": "objectId",
+      "oldName": "Canadian Western Airlines",
+      "oldCode": "W2",
+      "proposedName": "FlexFlight",
+      "proposedCode": "W2",
+      "proposedICAO": "FXT",
+      "disposition": "Operator-specific policy required",
+      "status": "verified",
+      "sourceURLs": [
+        "https://flexflight.dk/contact-us/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 15,
+      "recordId": "6760c7b807b45e22c001cd6e",
+      "recordIdType": "objectId",
+      "oldName": "Capital Cargo International Airlines",
+      "oldCode": "PT",
+      "proposedName": "Piedmont Airlines",
+      "proposedCode": "PT",
+      "proposedICAO": "PDT",
+      "disposition": "Operator-specific policy required",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/globalassets/iata/services/financial-services/sis/member-list/b16-ispa-attachment-f.pdf"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 16,
+      "recordId": "6760c7b807b45e22c001cd70",
+      "recordIdType": "objectId",
+      "oldName": "Chalk's International Airlines",
+      "oldCode": "OP",
+      "proposedName": "PassionAir",
+      "proposedCode": "OP",
+      "proposedICAO": "DIG",
+      "disposition": "Eligible identity only",
+      "status": "uncertain",
+      "sourceURLs": [
+        "https://centreforaviation.com/data/profiles/airlines/passionair-op"
+      ],
+      "findings": [
+        "Returned workbook declaration is an instruction/proposal; current primary-source identity proof not independently completed for this row in this validation pass."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 17,
+      "recordId": "6773475be3fb062cac41f00a",
+      "recordIdType": "objectId",
+      "oldName": "China Cargo Airlines",
+      "oldCode": "CK",
+      "proposedName": "China Cargo Airlines",
+      "proposedCode": "CK",
+      "proposedICAO": "CKK",
+      "disposition": "Cargo only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/china-cargo-airlines-/297/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 18,
+      "recordId": "6760c7b807b45e22c001cd71",
+      "recordIdType": "objectId",
+      "oldName": "Colgan Air",
+      "oldCode": "9L",
+      "proposedName": "AirTanker",
+      "proposedCode": "9L",
+      "proposedICAO": "TOW",
+      "disposition": "Operator-specific policy required",
+      "status": "uncertain",
+      "sourceURLs": [
+        "https://www.seguridadaerea.gob.es/sites/default/files/Informe_de_compa%C3%B1ias_aereas.pdf"
+      ],
+      "findings": [
+        "Returned workbook declaration is an instruction/proposal; current primary-source identity proof not independently completed for this row in this validation pass."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 19,
+      "recordId": "677345dae3fb062cac41ef9c",
+      "recordIdType": "objectId",
+      "oldName": "EVA Air",
+      "oldCode": "5E",
+      "proposedName": "EVA Air",
+      "proposedCode": "BR",
+      "proposedICAO": null,
+      "disposition": "Existing correction retained",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/eva-air/357/",
+        "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/"
+      ],
+      "findings": [
+        "Prior five verified corrections retained. Current returned data agrees with previously verified primary-source evidence; do not repeat legacy mutation."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 20,
+      "recordId": "6760c7b907b45e22c001cd73",
+      "recordIdType": "objectId",
+      "oldName": "Executive Airlines",
+      "oldCode": "OW",
+      "proposedName": "Skyward Airlines",
+      "proposedCode": "OW",
+      "proposedICAO": "SEW",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.afraa.org/wp-content/uploads/2025/12/AFRAA-AR-2025_%E2%88%9A.pdf",
+        "https://skywardairlines.com/pet-carriage-policy/"
+      ],
+      "findings": [
+        "AFRAA2025official indexedreport confirmsSkywardAirlinesOW; currentcarrierpageconfirmsbrand. FullPDFtimedout; primaryindexedexcerptavailable."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 21,
+      "recordId": "6760c7b907b45e22c001cd75",
+      "recordIdType": "objectId",
+      "oldName": "Florida West International Airways",
+      "oldCode": "RF",
+      "proposedName": "Aero K Airlines",
+      "proposedCode": "RF",
+      "proposedICAO": "EOK",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.narita-airport.jp/en/flight/airline-search/eok/"
+      ],
+      "findings": [
+        "Narita officialcurrentdirectory verifiesAeroKRF/EOK andlinksits officialdomain."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 22,
+      "recordId": "6760c7b907b45e22c001cd76",
+      "recordIdType": "objectId",
+      "oldName": "Forward Air International Airlines",
+      "oldCode": "BN",
+      "proposedName": "Luxwing",
+      "proposedCode": "BN",
+      "proposedICAO": "LWG",
+      "disposition": "Eligible identity only",
+      "status": "uncertain",
+      "sourceURLs": [
+        "https://centreforaviation.com/data/profiles/airlines/luxwing-bn",
+        "https://www.maltairport.com/wp-content/uploads/files/Fortnightly_Schedule.pdf"
+      ],
+      "findings": [
+        "Returned workbook declaration is an instruction/proposal; current primary-source identity proof not independently completed for this row in this validation pass."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 23,
+      "recordId": "6760c7ba07b45e22c001cd77",
+      "recordIdType": "objectId",
+      "oldName": "Frontier Flying Service",
+      "oldCode": "2F",
+      "proposedName": "Azul Conecta",
+      "proposedCode": "2F",
+      "proposedICAO": "ACN",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/publications/directories/code-search/?airline.search=2F"
+      ],
+      "findings": [
+        "IATA confirms AzulConecta Brazil2F*.",
+        "Controlled duplicate: code alone insufficient; require Brazil/operator identity. ICAOACN needs separate corroboration."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 24,
+      "recordId": "6760c7ba07b45e22c001cd78",
+      "recordIdType": "objectId",
+      "oldName": "Gemini Air Cargo",
+      "oldCode": "GR",
+      "proposedName": "Aurigny Air Services",
+      "proposedCode": "GR",
+      "proposedICAO": "AUR",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/globalassets/iata/services/financial-services/sis/wfsim/sis_participants_with_voting_rights_2025.pdf"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 25,
+      "recordId": "677345dae3fb062cac41ef96",
+      "recordIdType": "objectId",
+      "oldName": "Gol Transportes Aéreos",
+      "oldCode": "G3",
+      "proposedName": "Gol Transportes Aéreos",
+      "proposedCode": "G3",
+      "proposedICAO": null,
+      "disposition": "Existing correction retained",
+      "status": "verified",
+      "sourceURLs": [
+        "https://static.voegol.com.br/voegol/2025-10-16/Passenger%20Air%20Transportation%20Agreement%20_%20GOL%20Airlines_OTHER.pdf",
+        "https://www.voegol.com.br/servicos-gol/viajando-com-animais"
+      ],
+      "findings": [
+        "Prior five verified corrections retained. Current returned data agrees with previously verified primary-source evidence; do not repeat legacy mutation."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 26,
+      "recordId": "6760c7ba07b45e22c001cd7a",
+      "recordIdType": "objectId",
+      "oldName": "Hageland Aviation Services",
+      "oldCode": "H6",
+      "proposedName": "European Air Charter",
+      "proposedCode": "H6",
+      "proposedICAO": "BUC",
+      "disposition": "Eligible identity only",
+      "status": "uncertain",
+      "sourceURLs": [
+        "https://centreforaviation.com/data/profiles/airlines/european-air-charter-h6",
+        "https://www.parliament.lk/uploads/documents/paperspresented/1763619761052907.pdf"
+      ],
+      "findings": [
+        "Returned workbook declaration is an instruction/proposal; current primary-source identity proof not independently completed for this row in this validation pass."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 27,
+      "recordId": "6760c7ba07b45e22c001cd7b",
+      "recordIdType": "objectId",
+      "oldName": "Harbor Airlines",
+      "oldCode": "HB",
+      "proposedName": "Greater Bay Airlines",
+      "proposedCode": "HB",
+      "proposedICAO": "HGB",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/?All=true&page=18"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 28,
+      "recordId": "6760c7ba07b45e22c001cd7c",
+      "recordIdType": "objectId",
+      "oldName": "Hooters Air",
+      "oldCode": "H1",
+      "proposedName": "Hahnair Systems",
+      "proposedCode": "H1",
+      "proposedICAO": null,
+      "disposition": "Exclude: distribution code",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.hahnair.com/fr/carrier/h1"
+      ],
+      "findings": [
+        "Official Hahnair carrier page confirms H1 distribution/consolidation service. Exclude from operating-carrier pet matching; resolve actual operator."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 29,
+      "recordId": "6760c7bb07b45e22c001cd7d",
+      "recordIdType": "objectId",
+      "oldName": "Interjet",
+      "oldCode": "4O",
+      "proposedName": "Air Montenegro",
+      "proposedCode": "4O",
+      "proposedICAO": "MNE",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/air-montenegro/589/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 30,
+      "recordId": "6760c7bc07b45e22c001cd84",
+      "recordIdType": "objectId",
+      "oldName": "Knighthawk Air Express",
+      "oldCode": "4I",
+      "proposedName": "Air Antilles",
+      "proposedCode": "4I",
+      "proposedICAO": "GUY",
+      "disposition": "Exclude: inactive carrier",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/globalassets/iata/services/financial-services/sis/member-list/b16-ispa-attachment-f.pdf",
+        "https://www.cours-appel.justice.fr/basse-terre/air-antilles-le-tribunal-rejette-les-offres-de-reprise-faute-de-garanties",
+        "https://www.legifrance.gouv.fr/eli/arrete/2026/5/13/TRAA2612211A/jo/texte"
+      ],
+      "findings": [
+        "IATA list verifies4IAirAntilles.",
+        "French court confirms liquidation and immediate cessation April27,2026; operating licencewithdrawalMay13,2026. Exclusion supported by primary legal evidence."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 31,
+      "recordId": "6760c7bc07b45e22c001cd85",
+      "recordIdType": "objectId",
+      "oldName": "Lynx Aviation",
+      "oldCode": "L4",
+      "proposedName": "The Landline Company",
+      "proposedCode": "L4",
+      "proposedICAO": null,
+      "disposition": "Exclude: ground transport",
+      "status": "verified",
+      "sourceURLs": [
+        "https://landline.com/"
+      ],
+      "findings": [
+        "Official Landline homepage describes airport shuttle/ground transport; exclusion from flight operators justified.",
+        "L4 allocation rests on specialist directory, not independently primary-verified. Do not publish L4 as verified airline code."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 32,
+      "recordId": "6760c7bc07b45e22c001cd86",
+      "recordIdType": "objectId",
+      "oldName": "MarkAir",
+      "oldCode": "BF",
+      "proposedName": "French Bee",
+      "proposedCode": "BF",
+      "proposedICAO": "FBU",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/french-bee/559/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 33,
+      "recordId": "6760c7bd07b45e22c001cd87",
+      "recordIdType": "objectId",
+      "oldName": "Nantucket Airlines",
+      "oldCode": "DV",
+      "proposedName": "SCAT Airlines",
+      "proposedCode": "DV",
+      "proposedICAO": "VSV",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/scat-airlines/515/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 34,
+      "recordId": "6773475be3fb062cac41f006",
+      "recordIdType": "objectId",
+      "oldName": "Nippon Cargo Airlines",
+      "oldCode": "KZ",
+      "proposedName": "Nippon Cargo Airlines",
+      "proposedCode": "KZ",
+      "proposedICAO": null,
+      "disposition": "Cargo only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/nippon-cargo-airlines-/124/",
+        "https://www.nca.aero/profile/company/about/",
+        "https://www.nca.aero/e/service/transport/nca_avi.html"
+      ],
+      "findings": [
+        "Prior five verified corrections retained. Current returned data agrees with previously verified primary-source evidence; do not repeat legacy mutation."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 35,
+      "recordId": "67219a910310a8a5f2292a05",
+      "recordIdType": "string",
+      "oldName": "North Coast Air Services Ltd",
+      "oldCode": "(missing)",
+      "proposedName": "North Coast Air Services Ltd",
+      "proposedCode": null,
+      "proposedICAO": null,
+      "disposition": "Exclude: missing code",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.govinfo.gov/content/pkg/FR-1980-02-11/pdf/FR-1980-02-11.pdf"
+      ],
+      "findings": [
+        "Source record has no valid flight carrier code; exclusion/quarantine safe without guessing identity.",
+        "N/A must not be matched as a code. Canadian historical identity and duplicate merge not independently established here; do not assignPNGNorthCoastAviationN9 or destructivelymerge."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 36,
+      "recordId": "6760c7bd07b45e22c001cd89",
+      "recordIdType": "objectId",
+      "oldName": "North Coast Air Services Ltd",
+      "oldCode": "N/A",
+      "proposedName": "North Coast Air Services Ltd",
+      "proposedCode": null,
+      "proposedICAO": null,
+      "disposition": "Exclude: duplicate legacy record",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.govinfo.gov/content/pkg/FR-1980-02-11/pdf/FR-1980-02-11.pdf"
+      ],
+      "findings": [
+        "Source record has no valid flight carrier code; exclusion/quarantine safe without guessing identity.",
+        "N/A must not be matched as a code. Canadian historical identity and duplicate merge not independently established here; do not assignPNGNorthCoastAviationN9 or destructivelymerge."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 37,
+      "recordId": "6760c7bd07b45e22c001cd8a",
+      "recordIdType": "objectId",
+      "oldName": "Northeast Airlines",
+      "oldCode": "NE",
+      "proposedName": "Nesma Airlines",
+      "proposedCode": "NE",
+      "proposedICAO": "NMA",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/nesma-airlines/447/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 38,
+      "recordId": "6760c7bd07b45e22c001cd8c",
+      "recordIdType": "objectId",
+      "oldName": "Northern Pacific Airways",
+      "oldCode": "7H",
+      "proposedName": "New Pacific Airlines (formerly Northern Pacific Airways)",
+      "proposedCode": "7H",
+      "proposedICAO": "RVF",
+      "disposition": "Exclude: inactive carrier",
+      "status": "verified",
+      "sourceURLs": [
+        "https://np.com/"
+      ],
+      "findings": [
+        "Current np.com owned by NewPacific explicitly describes former passengerairline. Exclude activeflightmatching.",
+        "Exact November2025 cessationdate and7H/RVFallocation not independently verified from current primary regulator source in this pass."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 39,
+      "recordId": "6760c7be07b45e22c001cd8d",
+      "recordIdType": "objectId",
+      "oldName": "Open Skies Consultative Commission",
+      "oldCode": "1L",
+      "proposedName": "CitizenPlane",
+      "proposedCode": "1L",
+      "proposedICAO": null,
+      "disposition": "Exclude: distribution code",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.citizenplane.com/products/air"
+      ],
+      "findings": [
+        "Official CitizenPlane page explicitly markets flights under1LIATAcode; distribution-service exclusion correct."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 40,
+      "recordId": "6760c7bc07b45e22c001cd83",
+      "recordIdType": "objectId",
+      "oldName": "Pan African",
+      "oldCode": "KP",
+      "proposedName": "ASKY",
+      "proposedCode": "KP",
+      "proposedICAO": "SKK",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/?search=asky"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 41,
+      "recordId": "6760c7be07b45e22c001cd8e",
+      "recordIdType": "objectId",
+      "oldName": "Peninsula Airways",
+      "oldCode": "KS",
+      "proposedName": "Aeroitalia Regional (formerly AirConnect)",
+      "proposedCode": "KS",
+      "proposedICAO": "KON",
+      "disposition": "Exclude: inactive carrier",
+      "status": "verified",
+      "sourceURLs": [
+        "https://formulare.caa.ro/organizatii/45"
+      ],
+      "findings": [
+        "Romanian CAA current organization register identifies AirConnectAOCRO-082revokedMay6,2025; exclusion supported.",
+        "Registry nowshows IATA/ICAO NA; do not assert activeKS/KONassignment. EarlierNovember2024suspension is incomplete history."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 42,
+      "recordId": "6760c7be07b45e22c001cd91",
+      "recordIdType": "objectId",
+      "oldName": "RegionsAir",
+      "oldCode": "3C",
+      "proposedName": "Air Chathams",
+      "proposedCode": "3C",
+      "proposedICAO": "CVA",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.hahnair.com/en/carrier/3c",
+        "https://www.airchathams.co.nz/pets-animals"
+      ],
+      "findings": [
+        "Hahnair official partner listing confirms Air Chathams (3C), New Zealand, current network and carrier website. ICAO CVA not independently established in that page."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 43,
+      "recordId": "6773475be3fb062cac41f017",
+      "recordIdType": "objectId",
+      "oldName": "SATA International",
+      "oldCode": "ST",
+      "proposedName": "SATA International",
+      "proposedCode": "S4",
+      "proposedICAO": null,
+      "disposition": "Existing correction retained",
+      "status": "verified",
+      "sourceURLs": [
+        "https://cdn.azoresairlines.pt/sites/default/files/2024-12/EN_General-Conditions-of-Carriage-SATA-Group_V28_12_2024.pdf",
+        "https://www.iata.org/en/publications/directories/code-search/?airline.search=thanlwin",
+        "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets"
+      ],
+      "findings": [
+        "Prior five verified corrections retained. Current returned data agrees with previously verified primary-source evidence; do not repeat legacy mutation."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 44,
+      "recordId": "677345dae3fb062cac41ef95",
+      "recordIdType": "objectId",
+      "oldName": "Sunwing Airlines",
+      "oldCode": "WG",
+      "proposedName": "Sunwing Airlines",
+      "proposedCode": "WG",
+      "proposedICAO": "SWG",
+      "disposition": "Exclude: integrated carrier",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.sunwing.ca/en/airline-information"
+      ],
+      "findings": [
+        "Official Sunwing says travel fromMay29,2025 operated byWestJet. PreserveWGhistorical identity and useWSonlywhere actualoperatingflight confirms."
+      ],
+      "collisionHandling": "Keep existing entity; validate code uniqueness and source."
+    },
+    {
+      "excelRow": 45,
+      "recordId": "6760c7c007b45e22c001cd98",
+      "recordIdType": "objectId",
+      "oldName": "Tol-Air Services",
+      "oldCode": "TI",
+      "proposedName": "Tailwind Airlines",
+      "proposedCode": "TI",
+      "proposedICAO": "TWI",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/tailwind-airlines/626/"
+      ],
+      "findings": [
+        "Current primary IATA/carrier evidence corroborates proposed name/code association. Identity approval does not establish pet acceptance, availability or fee applicability."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 46,
+      "recordId": "6760c7c007b45e22c001cd99",
+      "recordIdType": "objectId",
+      "oldName": "Trans World Airlines",
+      "oldCode": "TW",
+      "proposedName": "Trinity Airways",
+      "proposedCode": "TW",
+      "proposedICAO": "TWB",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.trinityairways.com/app/customerCenter/notice/retrieve/12581?langCode=en-US&regionCode=US",
+        "https://www.iata.org/en/about/members/airline-list/?ordering=AlphabeticalDesc&page=4&search="
+      ],
+      "findings": [
+        "Official Trinity notice confirms Tway rebrand effectiveSeptember10,2026;TW and flightnumbers unchanged.",
+        "Current modern identity is not historical TransWorldAirlines. Create modern record rather than merging historical TWA references."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    },
+    {
+      "excelRow": 47,
+      "recordId": "6760c7c107b45e22c001cd9b",
+      "recordIdType": "objectId",
+      "oldName": "ValuJet Airlines",
+      "oldCode": "J7",
+      "proposedName": "FlyGabon (Afrijet Business Service)",
+      "proposedCode": "J7",
+      "proposedICAO": "ABS",
+      "disposition": "Eligible identity only",
+      "status": "verified",
+      "sourceURLs": [
+        "https://www.iata.org/en/about/members/airline-list/flygabon/579/"
+      ],
+      "findings": [
+        "Current IATA verifies FlyGabon, legalAfrijetBusinessService,J7,ABS,Gabon."
+      ],
+      "collisionHandling": "Create separate modern carrier identity and archive legacy eligibility; preserve old record ID and historical references. Do not silently rename historical carrier."
+    }
+  ],
+  "summary": {
+    "total": 41,
+    "verified": 37,
+    "uncertain": [
+      {
+        "row": 16,
+        "code": "OP",
+        "name": "PassionAir"
+      },
+      {
+        "row": 18,
+        "code": "9L",
+        "name": "AirTanker"
+      },
+      {
+        "row": 22,
+        "code": "BN",
+        "name": "Luxwing"
+      },
+      {
+        "row": 26,
+        "code": "H6",
+        "name": "European Air Charter"
+      }
+    ]
+  }
+}

@@ -1,0 +1,738 @@
+{
+  "checkedAt": "2026-11-18",
+  "meaningOfAccepted": "Official published reference or component accepted subject to requiredCorrections; automaticTotalAllowed false where trip matching/confirmation remains incomplete.",
+  "rows": [
+    {
+      "excelRow": 152,
+      "airlineCode": "BQ",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+        "https://www.skyalps.com/en/policies/general-conditions-of-sale-and-carriage/"
+      ],
+      "reason": "Official pet page publishes EUR22perflight, nonrefundable, excludesUK; carrier-size conflict remains noted and must not be silently expanded.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 154,
+      "airlineCode": "GQ",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.skyexpress.gr/en/sky-experience/sky-pets"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 157,
+      "airlineCode": "PT",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.aa.com/pubcontent/en_US/travel-info/special-assistance/pets.html",
+        "https://www.aa.com/web/i18n/customer-service/support/optional-service-fees.html",
+        "https://piedmont-airlines.com/contact/"
+      ],
+      "reason": "AA official pet page covers American Eagle aircraft and publishes USD150perkenneleachway; actualPiedmontoperatingaircraft/space mustqualify. Connection of4hoursormore canrecharge; do not requirevoluntary wording unlessothercurrentprimaryterm.",
+      "requiredCorrections": [
+        {
+          "field": "connectionFeeThreshold",
+          "value": "4 hours or more (>=4), not >4"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 158,
+      "airlineCode": "OP",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://flypassionair.com/information/fees-charges/",
+        "https://flypassionair.com/pets/"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 168,
+      "airlineCode": "4O",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 169,
+      "airlineCode": "BF",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://us.frenchbee.com/en/fare-conditions",
+        "https://us.frenchbee.com/en/optional-services",
+        "https://us.frenchbee.com/en/organize-my-trip/before-the-flight/animals"
+      ],
+      "reason": "Official faretable confirmsEUR75/150,USD100/195,CAD115/225 cabin/hold; optionalservicesexplicitlyperflightsegment; noPapeetetransport. Keepcurrencybypointofsale.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 170,
+      "airlineCode": "DV",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total. Domestic KZT tiersverified; international bare$notaccepted asUSDwithoutconfirmation. Mustsetnonoverlappingweightbracketsfromsuccessiveupperlimits.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 172,
+      "airlineCode": "KP",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.flyasky.com/bj/en/plan/essentials/luggage",
+        "https://www.flyasky.com/cm/en/plan/essentials/animals"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 173,
+      "airlineCode": "3C",
+      "mode": "cargo",
+      "rateType": "calculator",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.airchathams.co.nz/pets-animals",
+        "https://www.airchathams.co.nz/our-air-cargo",
+        "https://www.airchathams.co.nz/air-chathams-terms-and-conditions"
+      ],
+      "reason": "Official pet page verifiespersectorfreight3/kgminimum29.99mainland,4.13/kgminimum24.99Chathamsplus100/150cratehandling; cargopageadds20%surchargeperbooking. Componentsmustnotbetreatedasallinpetfare; surchargebaseunresolved.",
+      "requiredCorrections": [
+        {
+          "field": "componentClassification",
+          "value": "freight base component; minimum is charge floor, not minimum weight"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 174,
+      "airlineCode": "TI",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.tailwind.com.tr/seyahat-bilgileri",
+        "https://tailwind.com.tr/reiseinformationen"
+      ],
+      "reason": "Official pages403onopen; currentofficialindexedsearchsnippets explicitlyconfirm cabin15EUR/hold50EUR. Acceptonlypublishedreference, billingunitunclear; not afinalroutequote.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 175,
+      "airlineCode": "TW",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG"
+      ],
+      "reason": "OfficialTRINITYPETpageconfirmsspecifiedKRWdomestic/internationalbands,<=9kg; internationalexcludes through/multicity/codeshareincludingstopovers, noholdorBusiness. Currencyappliesdeparturecountry; KRWinternationalonlyKoreaorigin.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 178,
+      "airlineCode": "GQ",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.skyexpress.gr/en/sky-experience/sky-pets"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 179,
+      "airlineCode": "GQ",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.skyexpress.gr/en/sky-experience/sky-pets"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 183,
+      "airlineCode": "4O",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 184,
+      "airlineCode": "4O",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 185,
+      "airlineCode": "4O",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 186,
+      "airlineCode": "4O",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 187,
+      "airlineCode": "4O",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 188,
+      "airlineCode": "4O",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 189,
+      "airlineCode": "4O",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 190,
+      "airlineCode": "4O",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://airmontenegro.com/en/special-requirements/"
+      ],
+      "reason": "Official table publishes all9EURonewaypricesandroutegroups; holdonlyAirMontenegrooperated, max32kg, >=48hrequest. Keep9–23/24–32kg bracketsasprinted; no guessedfractionalboundary.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 191,
+      "airlineCode": "BF",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://us.frenchbee.com/en/fare-conditions",
+        "https://us.frenchbee.com/en/optional-services",
+        "https://us.frenchbee.com/en/organize-my-trip/before-the-flight/animals"
+      ],
+      "reason": "Official faretable confirmsEUR75/150,USD100/195,CAD115/225 cabin/hold; optionalservicesexplicitlyperflightsegment; noPapeetetransport. Keepcurrencybypointofsale.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 192,
+      "airlineCode": "BF",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://us.frenchbee.com/en/fare-conditions",
+        "https://us.frenchbee.com/en/optional-services",
+        "https://us.frenchbee.com/en/organize-my-trip/before-the-flight/animals"
+      ],
+      "reason": "Official faretable confirmsEUR75/150,USD100/195,CAD115/225 cabin/hold; optionalservicesexplicitlyperflightsegment; noPapeetetransport. Keepcurrencybypointofsale.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 193,
+      "airlineCode": "BF",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://us.frenchbee.com/en/fare-conditions",
+        "https://us.frenchbee.com/en/optional-services",
+        "https://us.frenchbee.com/en/organize-my-trip/before-the-flight/animals"
+      ],
+      "reason": "Official faretable confirmsEUR75/150,USD100/195,CAD115/225 cabin/hold; optionalservicesexplicitlyperflightsegment; noPapeetetransport. Keepcurrencybypointofsale.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 194,
+      "airlineCode": "BF",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://us.frenchbee.com/en/fare-conditions",
+        "https://us.frenchbee.com/en/optional-services",
+        "https://us.frenchbee.com/en/organize-my-trip/before-the-flight/animals"
+      ],
+      "reason": "Official faretable confirmsEUR75/150,USD100/195,CAD115/225 cabin/hold; optionalservicesexplicitlyperflightsegment; noPapeetetransport. Keepcurrencybypointofsale.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 195,
+      "airlineCode": "BF",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://us.frenchbee.com/en/fare-conditions",
+        "https://us.frenchbee.com/en/optional-services",
+        "https://us.frenchbee.com/en/organize-my-trip/before-the-flight/animals"
+      ],
+      "reason": "Official faretable confirmsEUR75/150,USD100/195,CAD115/225 cabin/hold; optionalservicesexplicitlyperflightsegment; noPapeetetransport. Keepcurrencybypointofsale.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 196,
+      "airlineCode": "DV",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total. Domestic KZT tiersverified; international bare$notaccepted asUSDwithoutconfirmation. Mustsetnonoverlappingweightbracketsfromsuccessiveupperlimits.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 197,
+      "airlineCode": "DV",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total. Domestic KZT tiersverified; international bare$notaccepted asUSDwithoutconfirmation. Mustsetnonoverlappingweightbracketsfromsuccessiveupperlimits.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 198,
+      "airlineCode": "DV",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total. Domestic KZT tiersverified; international bare$notaccepted asUSDwithoutconfirmation. Mustsetnonoverlappingweightbracketsfromsuccessiveupperlimits.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 199,
+      "airlineCode": "DV",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total. Domestic KZT tiersverified; international bare$notaccepted asUSDwithoutconfirmation. Mustsetnonoverlappingweightbracketsfromsuccessiveupperlimits.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 200,
+      "airlineCode": "DV",
+      "mode": "hold",
+      "rateType": "unknown",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total. Domestic KZT tiersverified; international bare$notaccepted asUSDwithoutconfirmation. Mustsetnonoverlappingweightbracketsfromsuccessiveupperlimits.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 201,
+      "airlineCode": "KP",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.flyasky.com/bj/en/plan/essentials/luggage",
+        "https://www.flyasky.com/cm/en/plan/essentials/animals"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 202,
+      "airlineCode": "KP",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.flyasky.com/bj/en/plan/essentials/luggage",
+        "https://www.flyasky.com/cm/en/plan/essentials/animals"
+      ],
+      "reason": "Amount and relevant conditions corroborated in current official source. Billing unit not explicitly established; retain as reference and do not multiply into exact itinerary total.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 203,
+      "airlineCode": "3C",
+      "mode": "cargo",
+      "rateType": "calculator",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.airchathams.co.nz/pets-animals",
+        "https://www.airchathams.co.nz/our-air-cargo",
+        "https://www.airchathams.co.nz/air-chathams-terms-and-conditions"
+      ],
+      "reason": "Official pet page verifiespersectorfreight3/kgminimum29.99mainland,4.13/kgminimum24.99Chathamsplus100/150cratehandling; cargopageadds20%surchargeperbooking. Componentsmustnotbetreatedasallinpetfare; surchargebaseunresolved.",
+      "requiredCorrections": [
+        {
+          "field": "componentClassification",
+          "value": "freight base component; minimum is charge floor, not minimum weight"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 204,
+      "airlineCode": "3C",
+      "mode": "cargo",
+      "rateType": "addon",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.airchathams.co.nz/pets-animals",
+        "https://www.airchathams.co.nz/our-air-cargo",
+        "https://www.airchathams.co.nz/air-chathams-terms-and-conditions"
+      ],
+      "reason": "Official pet page verifiespersectorfreight3/kgminimum29.99mainland,4.13/kgminimum24.99Chathamsplus100/150cratehandling; cargopageadds20%surchargeperbooking. Componentsmustnotbetreatedasallinpetfare; surchargebaseunresolved.",
+      "requiredCorrections": [
+        {
+          "field": "componentClassification",
+          "value": "handling add-on to freight; never standalone pet price"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 205,
+      "airlineCode": "3C",
+      "mode": "cargo",
+      "rateType": "addon",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.airchathams.co.nz/pets-animals",
+        "https://www.airchathams.co.nz/our-air-cargo",
+        "https://www.airchathams.co.nz/air-chathams-terms-and-conditions"
+      ],
+      "reason": "Official pet page verifiespersectorfreight3/kgminimum29.99mainland,4.13/kgminimum24.99Chathamsplus100/150cratehandling; cargopageadds20%surchargeperbooking. Componentsmustnotbetreatedasallinpetfare; surchargebaseunresolved.",
+      "requiredCorrections": [
+        {
+          "field": "componentClassification",
+          "value": "handling add-on to freight; never standalone pet price"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 206,
+      "airlineCode": "3C",
+      "mode": "hold",
+      "rateType": "quote",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.airchathams.co.nz/pets-animals",
+        "https://www.airchathams.co.nz/our-air-cargo",
+        "https://www.airchathams.co.nz/air-chathams-terms-and-conditions"
+      ],
+      "reason": "Official pet page verifiespersectorfreight3/kgminimum29.99mainland,4.13/kgminimum24.99Chathamsplus100/150cratehandling; cargopageadds20%surchargeperbooking. Componentsmustnotbetreatedasallinpetfare; surchargebaseunresolved.",
+      "requiredCorrections": [],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 207,
+      "airlineCode": "TI",
+      "mode": "hold",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.tailwind.com.tr/seyahat-bilgileri",
+        "https://tailwind.com.tr/reiseinformationen"
+      ],
+      "reason": "Official pages403onopen; currentofficialindexedsearchsnippets explicitlyconfirm cabin15EUR/hold50EUR. Acceptonlypublishedreference, billingunitunclear; not afinalroutequote.",
+      "requiredCorrections": [
+        {
+          "field": "billingBasis",
+          "value": "needs_confirmation"
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 208,
+      "airlineCode": "TW",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG"
+      ],
+      "reason": "OfficialTRINITYPETpageconfirmsspecifiedKRWdomestic/internationalbands,<=9kg; internationalexcludes through/multicity/codeshareincludingstopovers, noholdorBusiness. Currencyappliesdeparturecountry; KRWinternationalonlyKoreaorigin.",
+      "requiredCorrections": [
+        {
+          "field": "species",
+          "value": [
+            "dog",
+            "cat"
+          ],
+          "reason": "Internationalsectiondoesnotincludebirds;domesticsectionseparate."
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 209,
+      "airlineCode": "TW",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG"
+      ],
+      "reason": "OfficialTRINITYPETpageconfirmsspecifiedKRWdomestic/internationalbands,<=9kg; internationalexcludes through/multicity/codeshareincludingstopovers, noholdorBusiness. Currencyappliesdeparturecountry; KRWinternationalonlyKoreaorigin.",
+      "requiredCorrections": [
+        {
+          "field": "species",
+          "value": [
+            "dog",
+            "cat"
+          ],
+          "reason": "Internationalsectiondoesnotincludebirds;domesticsectionseparate."
+        }
+      ],
+      "automaticTotalAllowed": false
+    },
+    {
+      "excelRow": 210,
+      "airlineCode": "TW",
+      "mode": "cabin",
+      "rateType": "fixed",
+      "status": "accepted",
+      "acceptanceScope": "Published reference amount or fee component only; not confirmed pet space or airline final quote.",
+      "sourceURLs": [
+        "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG"
+      ],
+      "reason": "OfficialTRINITYPETpageconfirmsspecifiedKRWdomestic/internationalbands,<=9kg; internationalexcludes through/multicity/codeshareincludingstopovers, noholdorBusiness. Currencyappliesdeparturecountry; KRWinternationalonlyKoreaorigin.",
+      "requiredCorrections": [
+        {
+          "field": "species",
+          "value": [
+            "dog",
+            "cat"
+          ],
+          "reason": "Internationalsectiondoesnotincludebirds;domesticsectionseparate."
+        }
+      ],
+      "automaticTotalAllowed": false
+    }
+  ]
+}

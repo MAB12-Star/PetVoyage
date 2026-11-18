@@ -9,7 +9,8 @@ const journey = require('../helpers/journeyPlanner');
 const discoverTransport = require('../helpers/transportDiscovery');
 const departureDetails = require('../helpers/departureDetails');
 let aiDay = '', aiCount = 0, inFlight = 0, researchInFlight=false;
-async function airlines() { return Airline.find({}, 'name airlineCode slug').sort({name:1}).lean(); }
+async function airlines() { return Airline.find(require('../helpers/airlineIdentity').visibleFilter, 'name airlineCode slug').sort({name:1}).lean(); }
+
 function allowedPlannerRequest(req) {
   if(req.get('sec-fetch-site')==='cross-site') return false;
   const origin=req.get('origin');

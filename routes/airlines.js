@@ -7,7 +7,7 @@ router.use(redirectOldAirlineLinks);
 // Route to fetch all airlines (names only)
 router.get('/airlines', async (req, res) => {
     try {
-        const airlines = await Airline.find({}, 'name _id slug logo'); // Fetch name, _id, and slug
+        const airlines = await Airline.find(require('../helpers/airlineIdentity').visibleFilter, 'name _id slug logo'); // Fetch name, _id, and slug
         res.json(airlines); // Return as JSON
     } catch (error) {
         console.error("Error fetching airlines:", error);
@@ -25,10 +25,20 @@ router.get('/airlines/list', (req, res) => {
 router.get('/airlines/:slug', redirectOldAirlineLinks, async (req, res) => {
   try {
     const slug = req.params.slug;
-    const airline = await Airline.findOne({ slug }).exec();
+    const airline = await Airline.findOne({ slug }).lean().exec();
 
     if (!airline) return res.status(404).send("Airline not found.");
 
+    if(airline.identityReview?.status==='archived'){
+      if(airline.identityReview.replacementSlug)return res.redirect(301,'/airlines/'+encodeURIComponent(airline.identityReview.replacementSlug));
+      res.set('X-Robots-Tag','noindex, nofollow');
+      return res.status(410).send('This historical or non-flight record is excluded from current flight policies. Browse https://www.petvoyage.ai/regulations/airlineList for current carriers.');
+    }
+    if(airline.identityReview?.policyNeedsReview||airline.identityReview?.status==='blocked'){
+      for(const field of ['body','PetPolicySummary','inCompartmentDetails','inCargoDetails','carrierCompartmentDetails','carrierCargoDetails','dangerousBreedList','brachycephalicBreedList','serviceAnimalDetails','esaDetails'])airline[field]='';
+      for(const field of ['microchip','healthCertificate','inCompartment','inCargo','dangerousBreeds','brachycephalic','serviceAnimals','esAnimals','petShipping'])airline[field]=undefined;
+      airline.ImprovedPetPolicySummary='This airline identity or full pet policy is being verified. Source-linked fee references in Scout are not confirmation that a pet can travel on a particular itinerary. Please confirm the operating airline, route and transport method.';
+    }
     const airlineName = airline.name || 'This Airline';
 
     // ✅ ALWAYS use canonical base URL (avoid http behind proxy)

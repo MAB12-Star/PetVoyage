@@ -1,0 +1,376 @@
+{
+  "preparedAt": "2026-11-18T20:03:54.581Z",
+  "mode": "published",
+  "modifiedRecords": 75,
+  "createdCurrentCarriers": 21,
+  "archivedLegacyRecords": 31,
+  "importedFeeRows": 175,
+  "heldIdentities": [
+    {
+      "row": 16,
+      "code": "OP",
+      "name": "PassionAir"
+    },
+    {
+      "row": 18,
+      "code": "9L",
+      "name": "AirTanker"
+    },
+    {
+      "row": 22,
+      "code": "BN",
+      "name": "Luxwing"
+    },
+    {
+      "row": 26,
+      "code": "H6",
+      "name": "European Air Charter"
+    }
+  ],
+  "heldFeeRows": [
+    {
+      "row": 7,
+      "code": "GB",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 8,
+      "code": "EI",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 10,
+      "code": "AR",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 18,
+      "code": "AF",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 24,
+      "code": "MX",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 34,
+      "code": "LY",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 35,
+      "code": "Q4",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 36,
+      "code": "FJ",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 37,
+      "code": "F8",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 38,
+      "code": "GV",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 43,
+      "code": "FI",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 49,
+      "code": "LO",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 50,
+      "code": "MH",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 51,
+      "code": "N8",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 54,
+      "code": "OH",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 58,
+      "code": "RJ",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 60,
+      "code": "SV",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 62,
+      "code": "3M",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 64,
+      "code": "OO",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 65,
+      "code": "2S",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 66,
+      "code": "SY",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 68,
+      "code": "YQ",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 70,
+      "code": "TJ",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 71,
+      "code": "UA",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 72,
+      "code": "VS",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 74,
+      "code": "VB",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 77,
+      "code": "ZN",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 153,
+      "code": "B4",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 155,
+      "code": "E9",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 158,
+      "code": "OP",
+      "reason": "Identity unconfirmed or service excluded"
+    },
+    {
+      "row": 160,
+      "code": "9L",
+      "reason": "Identity unconfirmed or service excluded"
+    },
+    {
+      "row": 161,
+      "code": "OW",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 162,
+      "code": "RF",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 163,
+      "code": "BN",
+      "reason": "Identity unconfirmed or service excluded"
+    },
+    {
+      "row": 164,
+      "code": "2F",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 165,
+      "code": "GR",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 166,
+      "code": "H6",
+      "reason": "Identity unconfirmed or service excluded"
+    },
+    {
+      "row": 167,
+      "code": "HB",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 176,
+      "code": "J7",
+      "reason": "No usable fee/method supplied; retain as research note"
+    },
+    {
+      "row": 180,
+      "code": "9L",
+      "reason": "Identity unconfirmed or service excluded"
+    },
+    {
+      "row": 181,
+      "code": "9L",
+      "reason": "Identity unconfirmed or service excluded"
+    },
+    {
+      "row": 182,
+      "code": "BN",
+      "reason": "Identity unconfirmed or service excluded"
+    },
+    {
+      "row": 200,
+      "code": "DV",
+      "reason": "No usable fee/method supplied; retain as research note"
+    }
+  ],
+  "created": [
+    {
+      "id": "6afe04aae123acf6ada39b4f",
+      "name": "Armenia Airways",
+      "code": "6A",
+      "slug": "armenia-airways"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b50",
+      "name": "SkyAlps",
+      "code": "BQ",
+      "slug": "skyalps"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b51",
+      "name": "beOnd",
+      "code": "B4",
+      "slug": "beond"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b52",
+      "name": "SKY express",
+      "code": "GQ",
+      "slug": "sky-express"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b53",
+      "name": "Iberojet (Evelop Airlines)",
+      "code": "E9",
+      "slug": "iberojet-evelop-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b54",
+      "name": "FlexFlight",
+      "code": "W2",
+      "slug": "flexflight"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b55",
+      "name": "Piedmont Airlines",
+      "code": "PT",
+      "slug": "piedmont-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b56",
+      "name": "Skyward Airlines",
+      "code": "OW",
+      "slug": "skyward-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b57",
+      "name": "Aero K Airlines",
+      "code": "RF",
+      "slug": "aero-k-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b58",
+      "name": "Azul Conecta",
+      "code": "2F",
+      "slug": "azul-conecta"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b59",
+      "name": "Aurigny Air Services",
+      "code": "GR",
+      "slug": "aurigny-air-services"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b5a",
+      "name": "Greater Bay Airlines",
+      "code": "HB",
+      "slug": "greater-bay-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b5b",
+      "name": "Air Montenegro",
+      "code": "4O",
+      "slug": "air-montenegro"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b5c",
+      "name": "French Bee",
+      "code": "BF",
+      "slug": "french-bee"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b5d",
+      "name": "SCAT Airlines",
+      "code": "DV",
+      "slug": "scat-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b5e",
+      "name": "Nesma Airlines",
+      "code": "NE",
+      "slug": "nesma-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b5f",
+      "name": "ASKY",
+      "code": "KP",
+      "slug": "asky"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b60",
+      "name": "Air Chathams",
+      "code": "3C",
+      "slug": "air-chathams"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b61",
+      "name": "Tailwind Airlines",
+      "code": "TI",
+      "slug": "tailwind-airlines"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b62",
+      "name": "Trinity Airways",
+      "code": "TW",
+      "slug": "trinity-airways"
+    },
+    {
+      "id": "6afe04aae123acf6ada39b63",
+      "name": "FlyGabon (Afrijet Business Service)",
+      "code": "J7",
+      "slug": "flygabon-afrijet-business-service"
+    }
+  ],
+  "verifiedReadback": true
+}

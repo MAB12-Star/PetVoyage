@@ -20,7 +20,8 @@ function validate(schedule){
     if(fee.currency&&!/^[A-Z]{3}$/.test(fee.currency)||fee.currencies?.some(c=>!/^[A-Z]{3}$/.test(c)))throw Error('Invalid currency');
     for(const key of ['amount','minAmount','maxAmount'])if(fee[key]!==undefined&&(!Number.isFinite(fee[key])||fee[key]<0))throw Error('Invalid amount');
     if(fee.priceType==='range'&&(!(fee.minAmount>=0)||!(fee.maxAmount>=fee.minAmount)))throw Error('Invalid range');
-    if(['fixed','estimate','from','ceiling','addon'].includes(fee.priceType)&&!(fee.amount>=0))throw Error('Missing amount');
+    if(['fixed','from','ceiling','addon'].includes(fee.priceType)&&!(fee.amount>=0))throw Error('Missing amount');
+    if(fee.priceType==='estimate'&&!(fee.amount>=0)&&!(fee.minAmount>=0&&fee.maxAmount>=fee.minAmount))throw Error('Estimate needs amount or valid range');
     if(!priced&&['amount','minAmount','maxAmount'].some(k=>fee[k]!==undefined))throw Error('Quote/calculator must not imply a fixed price');
   }
 }

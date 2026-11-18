@@ -11,7 +11,7 @@ router.get('/', async (req, res) => {
     const modeFields = {cabin:'inCompartment', hold:'inCargo', shipping:'petShipping', service:'serviceAnimals', esa:'esAnimals'};
     const modes = [].concat(req.query.mode || []).filter(mode => typeof mode === 'string' && Object.hasOwn(modeFields,mode));
     const breed = ['restricted','unknown','all'].includes(req.query.breed) ? req.query.breed : '';
-    const filter = {};
+    const filter = {...require('../helpers/airlineIdentity').visibleFilter};
     if (query) {
       const escaped = query.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
       const accents = {a:'[aáàäâã]',e:'[eéèëê]',i:'[iíìïî]',o:'[oóòöôõ]',u:'[uúùüû]'};
