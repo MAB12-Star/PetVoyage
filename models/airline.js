@@ -12,6 +12,8 @@ function normalizeYesNo(v) {
 const airlineSchema = new mongoose.Schema({
   airlineCode: { type: String, required: true, unique: true },
 
+  petFeeSchedule: { type: require('./airlinePetFees'), default: undefined },
+
   petPolicyURL: { type: String, default: "" },
   airlineURL: { type: String, default: "" },
 
