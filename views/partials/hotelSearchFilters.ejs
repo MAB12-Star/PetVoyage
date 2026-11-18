@@ -1,6 +1,6 @@
 <details class="pv-hotel-filters" open><summary>Filter your stay</summary><div class="pv-hotel-filter-content">
-    <label>Inventory<select name="environment"><option value="production" <%= hotelSettings.environment==='production'?'selected':'' %>>Live hotels</option><option value="sandbox" <%= hotelSettings.environment==='sandbox'?'selected':'' %>>Test hotels</option></select></label>
-    <label>Pet filter<select name="pets"><option value="allowed" <%= onlyPets?'selected':'' %>>Pets allowed</option><option value="all" <%= !onlyPets?'selected':'' %>>All hotels</option></select></label>
+    <label>Inventory<select name="environment"><option value="production" <%= hotelSettings.environment==='production'?'selected':'' %>>Live hotels</option><option value="sandbox" <%= hotelSettings.environment==='sandbox'?'selected':'' %>>Test hotels</option></select></label>
+    <label>Traveling with pets<select name="pets"><option value="allowed" <%= petFilter==='allowed'?'selected':'' %>>Pets welcome</option><option value="review" <%= petFilter==='review'?'selected':'' %>>Include unverified listings</option><option value="all" <%= petFilter==='all'?'selected':'' %>>All hotels</option></select></label>
     <label>Rooms<select name="rooms"><% for(let n=1;n<=3;n++){ %><option <%= hotelSettings.rooms===n?'selected':'' %>><%= n %></option><% } %></select></label>
     <label>Adults per room<select name="adults"><% for(let n=1;n<=6;n++){ %><option <%= hotelSettings.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
     <label>Child ages per room<input name="children" value="<%= hotelSettings.children %>" placeholder="Optional · e.g. 5, 12" maxlength="35"></label>

@@ -102,7 +102,9 @@ function hotelGuestsFrom(item, body) {
 
   if (!test && (!Array.isArray(submitted) || submitted.length !== rooms)) throw Error('Enter a primary guest for each room.');
 
-  const remarks = typeof body.petRequest === 'string' ? body.petRequest.trim().slice(0, 300) : '';
+  const remarks = require('./hotelPetPolicy').requestText(item,body);
+  item.petRequest=typeof body.petRequest==='string'?body.petRequest.trim().slice(0,300):'';
+  require('./hotelPetPolicy').validatePets(item,body);
 
   const guests = Array.from({ length: rooms }, (_, i) => ({ occupancyNumber: i + 1, firstName: test ? 'Elena' : name(submitted[i]?.firstName),
 
@@ -279,6 +281,8 @@ async function reconcile(item) {
 async function render(req, res, item, checkoutError = '') {
 
   headers(res); const test = item.environment === 'sandbox';
+  if(item.kind==='hotel'&&!item.hotelPetPolicy){try{const response=await require('./travelLookups').get(item.environment,'hotel',{hotelId:item.hotelId},180000);item.hotelPetPolicy=require('./hotelPetPolicy').interpret(response.data||{});}catch{}}
+
 
   const enabled = await provider.enabled(item.kind, item.environment);
 
@@ -356,16 +360,20 @@ async function mutate(req, res, next) {
       if(!countries.some(c=>c.code===req.body.nationality))throw Error('Choose the actual guest nationality.');
 
       const settings={...item.hotelSettings,nationality:req.body.nationality,examplePricing:false};
+      if(item.hotelSearchUrl?.startsWith('/hotels?')){const back=new URL(item.hotelSearchUrl,PUBLIC);back.searchParams.set('nationality',settings.nationality);item.hotelSearchUrl=back.pathname+back.search;}
 
-      const rates=await require('./nuiteeHotelProduction').ratesFor([{id:item.hotelId}],settings);
 
-      const match=(rates.get(item.hotelId)||[]).find(r=>r.room===item.hotelRateMatch?.room&&r.meal===item.hotelRateMatch?.meal&&r.refundable===item.hotelRateMatch?.refundable);
-
-      if(!match)throw Error('This room rate is unavailable for the guest nationality. Search again for another room.');
-
-      item.hotelSettings=settings;item.quoteIsExample=false;item.offerId=match.offerId;item.amount=match.total;item.total=match.total;item.expires=Date.now()+20*60000;
-
-      await store.save(item,true);return render(req,res,item,'Room price rechecked for the actual guest nationality. Review the total and conditions before continuing.');
+      try {
+        const rates=await require('./nuiteeHotelProduction').ratesFor([{id:item.hotelId}],settings);
+        const match=(rates.get(item.hotelId)||[]).find(r=>r.room===item.hotelRateMatch?.room&&r.meal===item.hotelRateMatch?.meal&&r.refundable===item.hotelRateMatch?.refundable);
+        if(!match)throw Error('The selected room is no longer available for these guests.');
+        item.hotelSettings=settings;item.quoteIsExample=false;item.roomUnavailable=false;item.offerId=match.offerId;item.amount=match.total;item.total=match.total;item.expires=Date.now()+20*60000;
+        await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#guest-details');
+      }catch{
+        item.hotelSettings=settings;item.roomUnavailable=true;item.quoteIsExample=true;
+        await store.save(item,true);
+        return render(req,res,item,'This room could not be confirmed for your dates and guests. No booking or charge was made. Choose another room or try new dates.');
+      }
 
     } else if (action === 'organize') {
       if (!item.receipt) throw Error('Trip organization is available after booking.');
@@ -386,6 +394,7 @@ async function mutate(req, res, next) {
 
       if (expired(item)) throw Error('This search quote expired. Start a fresh search.');
 
+      if(item.kind==='hotel'&&!item.hotelPetPolicy){try{const response=await require('./travelLookups').get(item.environment,'hotel',{hotelId:item.hotelId},180000);item.hotelPetPolicy=require('./hotelPetPolicy').interpret(response.data||{});}catch{throw Error('The hotel pet policy could not be checked. Try again before continuing.');}}
       if (req.body.detailsAccepted !== 'yes') throw Error('Confirm the traveler details before continuing.');
 
       if (item.kind === 'flight') {
@@ -396,7 +405,7 @@ async function mutate(req, res, next) {
 
         item.travelers = travelers; item.contact = contact; item.passengerCount = travelers.length;
 
-      } else { if(item.quoteIsExample)throw Error('Recheck the room price using the actual guest nationality before continuing.');Object.assign(item, hotelGuestsFrom(item, req.body)); }
+      } else { if(item.roomUnavailable)throw Error('This room is unavailable. Choose another room before continuing.');if(item.quoteIsExample)throw Error('Recheck the room price using the actual guest nationality before continuing.');Object.assign(item, hotelGuestsFrom(item, req.body)); }
 
       item.clientReference = item.clientReference || 'PV-' + item.id; item.stage = 'preparing'; await store.save(item);
 

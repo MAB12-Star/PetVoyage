@@ -48,26 +48,9 @@ async function request(key, endpoint, params) {
 
 function policyFor(item, details) {
 
-  const descriptions = Array.isArray(details.policies)
-
-    ? details.policies.filter(entry => /pet/i.test(entry?.name || entry?.policy_type || '') && typeof entry.description === 'string')
-
-      .map(entry => entry.description.trim()).filter(Boolean)
-
-    : [];
-
-  const policy = [...new Set([details.pets_allowed, ...descriptions].filter(value => typeof value === 'string' && value.trim()))].join(' · ');
-
-  const prohibited = descriptions.some(value => /^(no pets|pets not allowed)\.?$/i.test(value));
-
-  const facilities = [...new Set([...(details.hotelFacilities || []), ...(details.facilities || []).map(value => value.name)].filter(value => typeof value === 'string'))];
-
-  const amenityPets = facilities.some(value => /^pets allowed$/i.test(value));
-
-  const conflict = prohibited && (details.petsAllowed === true || amenityPets) || details.petsAllowed === false && amenityPets;
-
-  const allowed = !prohibited && (details.petsAllowed === true || amenityPets);
-
+  const interpretation=require('./hotelPetPolicy').interpret(details);
+  const {allowed,conflict,policy}=interpretation;
+  const facilities=[...new Set([...(details.hotelFacilities||[]),...(details.facilities||[]).map(v=>v.name)].filter(v=>typeof v==='string'))];
   const base = {
 
     id: item.id,
@@ -96,17 +79,13 @@ function policyFor(item, details) {
 
     policy,
 
-    dogs: prohibited && !allowed ? 'Pets prohibited in provider policy' : 'Confirm with the hotel',
-
-    cats: prohibited && !allowed ? 'Pets prohibited in provider policy' : 'Confirm with the hotel',
-
-    status: conflict ? 'Pet information conflicts; confirm with hotel' : allowed ? 'Pets allowed or accepted on request' : prohibited ? 'Pets not allowed' : 'Pet policy unverified'
+    ...interpretation
 
   };
 
   if (/^best western plus belize biltmore plaza$/i.test(item.name)) {
 
-    return { ...base, allowed: true, status: allowed ? 'Pets allowed' : 'Hotel policy differs from Nuitée',
+    return { ...base, allowed: true, conflict:false, explanation:'The hotel publishes a pet policy that takes precedence over inconsistent provider fields. Check the listed species and room limits.', status: allowed ? 'Pets allowed' : 'Hotel policy differs from Nuitée',
 
       dogs: 'Up to two in designated rooms', cats: 'Requires hotel approval before arrival',
 
@@ -226,7 +205,7 @@ function settingsFrom(query) {
 
     nationality: typeof query.nationality === 'string' ? query.nationality.toUpperCase() : '',
 
-    examplePricing: !query.nationality,exampleMarket:guestCountries.some(c=>c.code===query.exampleMarket)?query.exampleMarket:({CAD:'CA',EUR:'FR',GBP:'GB',MXN:'MX'}[query.currency]||'US'),
+    examplePricing: typeof query.nationality!=='string'||!query.nationality,exampleMarket:guestCountries.some(c=>c.code===query.exampleMarket)?query.exampleMarket:({CAD:'CA',EUR:'FR',GBP:'GB',MXN:'MX'}[query.currency]||'US'),
 
     adults: number(query.adults, 1, 6, 2),
 
@@ -326,7 +305,7 @@ async function ratesFor(hotels, settings) {
 
   if (settings.environment === 'production' && payload.sandbox === true) throw Error('Nuitée returned sandbox inventory for a production request.');
 
-  if (!Array.isArray(payload.data)) throw Error('Nuitée returned no live room offers for these dates and guests. Try different dates or contact Nuitée about production inventory access.');
+  if (!Array.isArray(payload.data)) {const error=Error('Room availability could not be checked. Try again or change dates.');error.code=payload.error?.code||'NO_RATE_DATA';throw error;}
 
   return new Map(payload.data.map(hotel=>[hotel.hotelId,(hotel.roomTypes||[]).flatMap(room=>{
 
@@ -364,11 +343,12 @@ async function show(req, res) {
 
   let destinationLabel=city?destinations.get(city).label:(typeof req.query.destination==='string'?req.query.destination.slice(0,220):''),scopeLabel='';
 
-  const onlyPets = req.query.pets !== 'all';
+  const petFilter=['allowed','review','all'].includes(req.query.pets)?req.query.pets:'allowed';
+  const onlyPets=petFilter==='allowed';
 
-  const settings=settingsFrom({...req.query,nationality:''});
+  const settings=settingsFrom(req.query);
 
-  let hotels = null, all=[], error='';
+  let hotels = null, all=[], error='',uncertainPetCount=0;
 
   res.set('Cache-Control','private, no-store');
 
@@ -398,7 +378,8 @@ async function show(req, res) {
 
 
 
-      hotels=all.filter(hotel=>(!onlyPets||hotel.allowed) &&
+      uncertainPetCount=all.filter(h=>h.conflict).length;
+      hotels=all.filter(hotel=>(petFilter==='all'||hotel.allowed||petFilter==='review'&&hotel.conflict) &&
 
         (!settings.rating || hotel.rating>=Number(settings.rating)) &&
 
@@ -410,13 +391,14 @@ async function show(req, res) {
 
         settings.amenities.every(amenity=>hotel.amenities.includes(amenity)));
 
-      let rates=new Map();try{rates=await ratesFor(hotels,settings);}catch(rateError){error=rateError.message+' Photos and property details are still available below.';}
+      let rates=new Map();try{rates=await ratesFor(hotels,settings);}catch{error='We could not verify room availability for these dates and guests. Try again or choose different dates. Unavailable offers are not shown.';}
+      hotels=hotels.filter(hotel=>(rates.get(hotel.id)||[]).length>0);
 
       hotels=await Promise.all(hotels.map(async hotel=>{
 
  const roomOptions=await Promise.all((rates.get(hotel.id)||[]).slice(0,10).map(async rate=>({...rate,selectionId:rate.offerId?await require('./productionTravelCheckout').keep(req,{
 
- kind:'hotel',environment:settings.environment,quoteIsExample:settings.examplePricing,hotelRateMatch:{room:rate.room,meal:rate.meal,refundable:rate.refundable,mappedRoomId:rate.mappedRoomId},hotelId:hotel.id,hotelSettings:settings,offerId:rate.offerId,amount:rate.total,currency:settings.currency,name:hotel.name,image:hotel.image,
+ kind:'hotel',environment:settings.environment,hotelSearchUrl:'/hotels?'+new URLSearchParams({search:'1',city,placeId,destination:destinationLabel,checkin:settings.checkin,checkout:settings.checkout,environment:settings.environment,currency:settings.currency,rooms:String(settings.rooms),adults:String(settings.adults),children:settings.children,pets:petFilter,...(settings.nationality?{nationality:settings.nationality}:{})}).toString(),hotelPetPolicy:{status:hotel.status,allowed:hotel.allowed,conflict:hotel.conflict,prohibited:hotel.prohibited,explanation:hotel.explanation,evidence:hotel.evidence,policy:hotel.policy,source:hotel.source,petLimits:hotel.petLimits,petFee:hotel.petFee},quoteIsExample:settings.examplePricing,hotelRateMatch:{room:rate.room,meal:rate.meal,refundable:rate.refundable,mappedRoomId:rate.mappedRoomId},hotelId:hotel.id,hotelSettings:settings,offerId:rate.offerId,amount:rate.total,currency:settings.currency,name:hotel.name,image:hotel.image,
 
  lines:[settings.checkin+' to '+settings.checkout,settings.rooms+' room(s), '+settings.adults+' adult(s) per room',rate.room,rate.meal,rate.refundable?'Refundable rate; confirm cancellation deadline before payment':'Review cancellation conditions before payment'],
 
@@ -444,7 +426,7 @@ async function show(req, res) {
 
   res.render('experience/productionHotels',{ title:'Hotels | PetVoyage', robots:'noindex, nofollow',
 
-    destinations,city,placeId,destinationLabel,scopeLabel,onlyPets,hotels,error,hotelSettings:settings,amenities,types,guestCountries });
+    destinations,city,placeId,destinationLabel,scopeLabel,onlyPets,petFilter,uncertainPetCount,hotels,error,hotelSettings:settings,amenities,types,guestCountries });
 
 }
 
