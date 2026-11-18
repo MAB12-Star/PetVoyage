@@ -1,0 +1,28 @@
+<style>
+.pv-hotel-shop{--hotel-ink:#103747;--hotel-teal:#176b70;color:var(--hotel-ink);padding-block:26px 60px}
+.pv-hotel-shop h1{font-size:clamp(30px,4vw,42px);margin:6px 0 12px;line-height:1.1}
+.pv-hotel-searchbar{display:grid;grid-template-columns:minmax(200px,1.5fr) 1fr 1fr auto;gap:12px;align-items:end;padding:20px;background:white;border:1px solid #c2dcd9;border-radius:18px;box-shadow:0 8px 28px #153a4310;margin:22px 0}
+.pv-hotel-shop label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.pv-hotel-shop input,.pv-hotel-shop select{min-width:0;width:100%;padding:11px;border:1px solid #87a7aa;border-radius:9px;font:inherit;color:var(--hotel-ink);background:white}
+.pv-hotel-searchbar .pv-button{min-height:48px;white-space:nowrap}
+.pv-hotel-shop-body{display:grid;grid-template-columns:255px minmax(0,1fr);gap:26px;align-items:start}
+.pv-hotel-filters{background:white;border:1px solid #c2dcd9;border-radius:16px;padding:18px;display:grid;gap:16px}
+.pv-hotel-filters>summary{font-size:21px;font-weight:750;cursor:pointer}
+.pv-hotel-filter-content{display:grid;gap:16px;padding-top:16px}
+.pv-hotel-checks{display:grid;gap:10px}.pv-hotel-checks label{display:flex;gap:9px;align-items:start;font-weight:500;line-height:1.35}.pv-hotel-checks input{width:17px;height:17px;flex-shrink:0;margin-top:2px;padding:0;accent-color:#176b70}
+.pv-hotel-filters details{border-top:1px solid #d9e7e6;padding-top:14px}.pv-hotel-filters details summary{font-weight:700;cursor:pointer}.pv-hotel-filters details>.pv-hotel-checks{max-height:350px;overflow:auto;margin-top:14px}
+.pv-hotel-results{display:grid;gap:18px}.pv-hotel-results-panel h2{font-size:27px;margin:0 0 6px}
+.pv-hotel-card{display:grid;grid-template-columns:minmax(185px,33%) minmax(0,1fr);background:#fff;border:1px solid #bdd7d6;border-radius:16px;overflow:hidden;box-shadow:0 3px 14px #153a4308}
+.pv-hotel-photo{width:100%;height:100%;min-height:310px;object-fit:cover}
+.pv-hotel-copy{padding:20px;min-width:0}.pv-hotel-copy h3{font-size:23px;line-height:1.2;margin:0 0 8px}.pv-hotel-copy>p{font-size:14px;line-height:1.45;margin:0 0 10px}.pv-hotel-copy p.pv-hotel-price{font-size:29px;line-height:1.2;font-weight:800;color:#14585f;margin:16px 0 3px}
+.pv-hotel-gallery{display:flex;overflow:auto;gap:8px;margin:12px 0}.pv-hotel-gallery img{width:160px;height:110px;object-fit:cover;border-radius:8px}
+.pv-hotel-tags{display:flex;flex-wrap:wrap;gap:6px}.pv-hotel-tags span{background:#e2f3ef;border-radius:6px;padding:3px 7px;font-size:12px}
+.pv-hotel-copy details{border-top:1px solid #e1eceb;margin-top:14px;padding-top:10px}.pv-hotel-copy details summary{cursor:pointer;font-weight:650}
+.pv-hotel-empty{background:white;border-radius:18px;padding:26px}.pv-hotel-empty img{width:100%;max-height:310px;object-fit:cover;border-radius:12px;margin-bottom:20px}
+@media(max-width:1000px){.pv-hotel-searchbar{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-hotel-shop-body{grid-template-columns:220px minmax(0,1fr)}.pv-hotel-card{grid-template-columns:1fr}.pv-hotel-photo{min-height:0;height:230px}}
+@media(max-width:700px){.pv-hotel-shop-body{grid-template-columns:1fr}.pv-hotel-searchbar{padding:14px;gap:12px}.pv-hotel-searchbar>label:first-child,.pv-hotel-searchbar>button{grid-column:1/-1}.pv-hotel-filter-content{grid-template-columns:repeat(2,minmax(0,1fr))}.pv-hotel-filter-content>details,.pv-hotel-filter-content>.pv-hotel-checks,.pv-hotel-filter-content>button,.pv-hotel-filter-content>p{grid-column:1/-1}.pv-hotel-photo{height:220px}.pv-hotel-copy{padding:16px}.pv-hotel-card h3{font-size:21px}}
+.pv-hotel-shop .pv-select-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 18px;border:1px solid #176b70;border-radius:10px;background:#176b70;color:#fff!important;font:inherit;font-weight:750;line-height:1.35;text-decoration:none;cursor:pointer;box-shadow:none;max-width:100%;text-align:center}
+.pv-hotel-shop .pv-select-button:visited{color:#fff!important}
+.pv-hotel-shop .pv-select-button:hover,.pv-hotel-shop .pv-select-button:active{background:#104e54;border-color:#104e54;color:#fff!important;text-decoration:none}
+.pv-hotel-shop .pv-select-button:focus-visible{outline:3px solid #103747;outline-offset:3px}
+</style>

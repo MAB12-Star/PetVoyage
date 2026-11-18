@@ -85,7 +85,7 @@ async function search(form){
   const policies=new Map(records.map(record=>[String(record.airlineCode).toUpperCase(),record]));
   const all=journeys.map(journey=>{
    const segments=(journey.segments||[]).map(segment=>({
-    from:segment.originCode,to:segment.destinationCode,depart:segment.departureTime,arrive:segment.arrivalTime,
+    direction:segment.direction,from:segment.originCode,to:segment.destinationCode,depart:segment.departureTime,arrive:segment.arrivalTime,
     operator:segment.carrier?.operatingName||'Operating airline unavailable',code:segment.carrier?.operatingCode||'',
     marketing:segment.carrier?.marketingName||'',number:segment.flight?.operatingNumber||'',
     logo:/^https:\/\//.test(segment.carrier?.operatingLogo||'')?segment.carrier.operatingLogo:'',
@@ -119,14 +119,14 @@ async function show(req,res,next){
   try{result=await search(form);req.session.flightAirlineOptions={key:[form.from,form.to,form.depart,form.returnDate,form.environment].join('|'),choices:result.airlineChoices,at:Date.now()};
 for(const journey of result.journeys)for(const offer of journey.offers){
  offer.selectionId=offer.offerId?await require('./productionTravelCheckout').keep(req,{
- kind:'flight',environment:form.environment,flightForm:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo})=>({from,to,code,operator,key,depart,arrive,logo})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
+ kind:'flight',environment:form.environment,flightForm:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo,direction})=>({from,to,code,operator,key,depart,arrive,logo,direction})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
  lines:[form.depart+(form.returnDate?' to '+form.returnDate:''),offer.fare||'Passenger fare',form.adults+' adult(s), '+(form.children?form.children.split(',').length:0)+' child(ren), '+form.infants+' infant(s)',...journey.segments.map(segment=>segment.from+' → '+segment.to+' · '+segment.operator),...offer.bags,...offer.terms],
  petLines:[form.pet+' · '+(form.breed||'Breed not supplied')+' · '+(form.weight||'?')+' kg including carrier · '+(form.dimensions||'Carrier dimensions not supplied'),...journey.segments.map(segment=>segment.operator+': cabin '+segment.policy.cabin+'; hold/cargo '+segment.policy.hold),'Per-leg pet space and service availability have not been confirmed.']
  }):'';
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/productionFlightSearch',{title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries});}
+ try{res.render('regulations/flightShopping',{title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};
