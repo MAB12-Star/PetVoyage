@@ -1,0 +1,634 @@
+{
+  "checkedAt": "2026-11-18",
+  "snapshotCount": 51,
+  "scope": "51 active records missing usable numerical fees at snapshot; subsequent parent imports may reduce live missing count.",
+  "completeCoveragePass": true,
+  "notClaimed": "This does not mean every carrier has a fixed fee or live pet availability. Quote-only, prohibited, inaccessible and conflicting sources remain explicitly unresolved.",
+  "rows": [
+    {
+      "recordId": "67219a910310a8a5f22929f8",
+      "airlineCode": "VS",
+      "name": "Virgin Atlantic",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Cargo quote required. Official IAD tariff fetch timed out; no safe current pet-specific numerical fare established.",
+      "sourceUrls": [
+        "https://help.virginatlantic.com/pk/en/policies/conditions-of-carriage/article-16.html",
+        "https://www.virginatlanticcargo.com/content/dam/cargo/pdf/IADtariff.pdf"
+      ]
+    },
+    {
+      "recordId": "67219a910310a8a5f22929ff",
+      "airlineCode": "BA",
+      "name": "British Airways",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Cargo specialist quote required; reviewed recent secondary material and traveler leads, no sufficiently scoped current carrier-only fee.",
+      "sourceUrls": [
+        "https://www.britishairways.com/content/information/travel-assistance/travelling-with-pets"
+      ]
+    },
+    {
+      "recordId": "67219a910310a8a5f2292a02",
+      "airlineCode": "VB",
+      "name": "Viva Aerobus",
+      "checkedAt": "2026-11-18",
+      "status": "reference_patch_prepared",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Batch02: observed DFW–MTY optional cabin79/hold72 USD prices, explicitly secondary booking observation, not purchased pet service.",
+      "sourceUrls": [
+        "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/travel-with-pets"
+      ]
+    },
+    {
+      "recordId": "67219a910310a8a5f2292a06",
+      "airlineCode": "QF",
+      "name": "Qantas Airways",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official freight FAQ prices depend on weight and crate volume; recent traveler thread did not establish a scoped numerical fee.",
+      "sourceUrls": [
+        "https://freight.qantas.com/en-au"
+      ]
+    },
+    {
+      "recordId": "6760c7b507b45e22c001cd5f",
+      "airlineCode": "KH",
+      "name": "Aloha Air Cargo",
+      "checkedAt": "2026-11-18",
+      "status": "reference_patch_prepared",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Batch03: six official live-animal BASE cargo components effective February2026, all surcharges/taxes excluded; USD contextual inference disclosed.",
+      "sourceUrls": [
+        "https://www.alohaaircargo.com/specialized-shipping/",
+        "https://www.alohaaircargo.com/wp-content/uploads/2026/03/AAC_2026-Tariff-rates-counter-signage-1.pdf"
+      ]
+    },
+    {
+      "recordId": "6760c7b507b45e22c001cd60",
+      "airlineCode": "M6",
+      "name": "Amerijet International",
+      "checkedAt": "2026-11-18",
+      "status": "reference_patch_prepared",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Batch03: firsthand approximate1850 combined TWO-dog MIA–SJU quote, crate costs excluded; not per-pet fare.",
+      "sourceUrls": [
+        "https://amerijet.com/products/live-animals-poultry/"
+      ]
+    },
+    {
+      "recordId": "6760c7b607b45e22c001cd63",
+      "airlineCode": "5Y",
+      "name": "Atlas Air",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official special-cargo and 2024 charter contract use applicable cargo/excess-baggage charges; no fixed pet fee established.",
+      "sourceUrls": [
+        "https://www.atlasair.com/cargo-services/special-cargo/"
+      ]
+    },
+    {
+      "recordId": "6760c7ba07b45e22c001cd79",
+      "airlineCode": "GV",
+      "name": "Grant Aviation",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official FAQ inaccessible; official social result supports pet carriage but no numerical fee. Current price unresolved.",
+      "sourceUrls": [
+        "https://www.flygrant.com/flying-with-us/faq/"
+      ]
+    },
+    {
+      "recordId": "6760c7bb07b45e22c001cd7e",
+      "airlineCode": "2S",
+      "name": "Southwind Airline",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Read January2026 secondary guide and official source lead; no numerical pet fare. Secondary conflicts about hold acceptance require primary confirmation.",
+      "sourceUrls": [
+        "https://www.southwindairlines.com/en/baggage/animals"
+      ]
+    },
+    {
+      "recordId": "6760c7bb07b45e22c001cd81",
+      "airlineCode": "ZN",
+      "name": "Zambia Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Only official-branded staging pet page found with excess-baggage method; deployed production policy/amount unverified.",
+      "sourceUrls": [
+        "https://www.zambia-airways.com/"
+      ]
+    },
+    {
+      "recordId": "6760c7bd07b45e22c001cd8b",
+      "airlineCode": "NC*",
+      "name": "Northern Air Cargo",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Northern Air Cargo specialized shipping requires quote; no standalone pet amount established. Not Canadian North.",
+      "sourceUrls": [
+        "https://www.nac.aero/specialized-shipping/"
+      ]
+    },
+    {
+      "recordId": "6760c7bf07b45e22c001cd93",
+      "airlineCode": "3M",
+      "name": "Silver Airways",
+      "checkedAt": "2026-11-18",
+      "status": "ceased_operations_review",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official homepage says all flight operations ceased. Flag active-carrier eligibility review; do not import historical pet fees.",
+      "sourceUrls": [
+        "https://www.silverairways.com/travel-information/pets-in-cabin",
+        "https://www.silverairways.com/"
+      ]
+    },
+    {
+      "recordId": "6760c7bf07b45e22c001cd94",
+      "airlineCode": "OO",
+      "name": "SkyWest Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Partner-specific policy/pricing. Official SkyWest2026 report describes partner fare standards; no standalone universal pet fee.",
+      "sourceUrls": [
+        "https://www.skywest.com/fly-skywest-airlines/customer-information#!traveling-with-pets"
+      ]
+    },
+    {
+      "recordId": "6760c7c007b45e22c001cd97",
+      "airlineCode": "YQ",
+      "name": "TAR Aerolineas",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Weak generic agency lead1298MXN not accepted without corroboration; airline site dynamic. Current amount unresolved.",
+      "sourceUrls": [
+        "https://tarmexico.com/"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef90",
+      "airlineCode": "Q4",
+      "name": "Euroairlines, S.L.",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official operator page has conflicting animal-transport and prohibited-live-animal wording; acceptance and price require clarification.",
+      "sourceUrls": [
+        "https://www.euroairlines.es/operadora/"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef92",
+      "airlineCode": "OH",
+      "name": "PSA Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Regional operating carrier; cannot blindly inherit American pricing without itinerary and verified applicability. No independent current numerical fee.",
+      "sourceUrls": []
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef93",
+      "airlineCode": "F8",
+      "name": "Flair Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "December29,2025 official domestic tariff reviewed; older99/150 table not promoted over newer evidence. Current applicable fare unresolved.",
+      "sourceUrls": [
+        "https://flyflair.com/pet-in-cabin"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef98",
+      "airlineCode": "AR",
+      "name": "Aerolíneas Argentinas",
+      "checkedAt": "2026-11-18",
+      "status": "reference_patch_prepared",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Batch03: two secondary Argentina domestic cabin estimates54450/45000ARS with source scope and currency inference.",
+      "sourceUrls": [
+        "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+        "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef99",
+      "airlineCode": "LY",
+      "name": "El Al",
+      "checkedAt": "2026-11-18",
+      "status": "reference_patch_prepared",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Batch04: six USD regional/combined-weight secondary estimates corroborated by pet relocation specialist; suspicious Eilat rows excluded.",
+      "sourceUrls": [
+        "https://www.elal.com/eng/baggage/pets",
+        "https://www.pets2fly.com/en/el-al-pet-policy-flying-dogs-and-cats/"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef9b",
+      "airlineCode": "CX",
+      "name": "Cathay Pacific",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Ordinary pet cargo quote required. Older Canada–HongKong370CAD report may be terminal component, not all-in transport; excluded.",
+      "sourceUrls": [
+        "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef9c",
+      "airlineCode": "BR",
+      "name": "EVA Air",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official excess-baggage unit method; September29,2026 tariff transition reviewed. Route/weight/bag-rate needed, no generic fixed total.",
+      "sourceUrls": [
+        "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41ef9d",
+      "airlineCode": "SQ",
+      "name": "Singapore Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official pet weight/piece method; additional-baggage tariff changes tickets issued on/after November16,2026. No route-specific total without input.",
+      "sourceUrls": [
+        "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41efa0",
+      "airlineCode": "FI",
+      "name": "Icelandair",
+      "checkedAt": "2026-11-18",
+      "status": "reference_patch_prepared",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Batch02: secondary7500ISK per crate Iceland domestic hold only; official international hold cessation November1,2024 verified.",
+      "sourceUrls": [
+        "https://www.icelandair.com/support/special-assistance/animal-transportation/"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41efa2",
+      "airlineCode": "LO",
+      "name": "LOT Polish Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current2026 terms use dynamic price; older static secondary tables and2019 traveler amounts too stale for recommended current estimate.",
+      "sourceUrls": [
+        "https://www.lot.com/us/en/journey/special-services/traveling-with-pets",
+        "https://www.lot.com/us/en/journey/special-services/traveling-with-pets/pet-in-cabin"
+      ]
+    },
+    {
+      "recordId": "677345dae3fb062cac41efa3",
+      "airlineCode": "MU",
+      "name": "China Eastern Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current official pet policy requires nonstop MU/FM-operated eligible flight and weight-based excess-baggage quote; no universal pet total.",
+      "sourceUrls": [
+        "https://us.ceair.com/newCMS/us/en/content/en_Header/headerBottom/service/Infomation/ticket/201903/t20190305_2971.html"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41eff9",
+      "airlineCode": "MH",
+      "name": "Malaysia Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official excess-baggage multiplier and recent shipper quote method; no adequately scoped current amount found.",
+      "sourceUrls": [
+        "https://www.malaysiaairlines.com/us/en/home.html",
+        "https://www.malaysiaairlines.com/content/dam/mh/my/en/travel-info/baggage/MAB-general-conditions-of-carriage.pdf"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41effa",
+      "airlineCode": "RJ",
+      "name": "Royal Jordanian",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current official page has regional bare-dollar pet table but ISO currency/per-leg basis unresolved. Held pending clarification; US clearance charge not pet transport fare.",
+      "sourceUrls": [
+        "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41effb",
+      "airlineCode": "KQ",
+      "name": "Kenya Airways",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official indexed optional-fees result has NBO–NYC freight components, but live page failed to expose table. Retain candidate evidence; do not present as confirmed current all-in rate.",
+      "sourceUrls": [
+        "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+        "https://www.kenya-airways.com/EN-MZ/policies/optional-fees/",
+        "https://www.kenya-airways.com/en-us/policies/optional-fees/"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41effe",
+      "airlineCode": "GF",
+      "name": "Gulf Air",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official cargo live-animal quote; no numerical fare established.",
+      "sourceUrls": [
+        "https://www.gulfair.com/cargo"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41efff",
+      "airlineCode": "N8",
+      "name": "National Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current official FAQ contradicts secondary hold150 claim; exclude hold estimate. Parent checking primary cabin50 contract; do not duplicate.",
+      "sourceUrls": [
+        "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf",
+        "https://www.nationalairlines.com/faq-2/?tab=faq3"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f001",
+      "airlineCode": "7L",
+      "name": "Silk Way West Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official live-animal cargo service is quote-based; generic cargo rates do not establish pet fare.",
+      "sourceUrls": [
+        "https://www.silkwaywest.com/products-and-services/live-animals/"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f002",
+      "airlineCode": "FJ",
+      "name": "Fiji Airways",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official cargo fetch blocked; secondary FJD2350–6000 package includes quarantine and other expenses, not airline-only fee; excluded.",
+      "sourceUrls": [
+        "https://www.fijiairways.com/en-us/book/cargo-and-freight"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f004",
+      "airlineCode": "CI",
+      "name": "China Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official announcements revise baggage tariffs for tickets issued on/after October16,2026; older fee method not blindly converted to current numeric total.",
+      "sourceUrls": [
+        "https://www.china-airlines.com/it/en/prepare-for-the-fly/information/baggage/pet-transport"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f005",
+      "airlineCode": "CV",
+      "name": "Cargolux",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official embargo: individually booked personal effects and pets until further notice; no consumer-bookable numerical estimate. Not a blanket ban on all approved animal freight.",
+      "sourceUrls": [
+        "https://www.cargolux.com/products-services/cv-alive/",
+        "https://www.cargolux.com/your-shipment-s-journey/embargoed-goods/"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f006",
+      "airlineCode": "KZ",
+      "name": "Nippon Cargo Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official special arrangement and GCR multiplier method; existing quote/calculation references retained, no invented flat fare.",
+      "sourceUrls": [
+        "https://www.nca.aero/e/service/transport/nca_avi.html",
+        "https://www.nca.aero/e/service/transport/pdf/List_of_changes_to_PRIO.pdf"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f009",
+      "airlineCode": "EI",
+      "name": "Aer Lingus",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current cargo/PetDesk workflow, Regional/Emerald sectors prohibit pets. Historical EUR160 crate fare not treated as current cargo total.",
+      "sourceUrls": [
+        "https://www.aerlingus.com/prepare/bags/travelling-with-pets/"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f00a",
+      "airlineCode": "CK",
+      "name": "China Cargo Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official special-cargo rules require approval; no numerical fee. Do not confuse China Cargo CK with China Airlines CI.",
+      "sourceUrls": [
+        "https://www.ckair.com/files/1751012603292.pdf"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f00b",
+      "airlineCode": "TJ",
+      "name": "Tradewind Aviation",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current official Caribbean guide requires purchased seat at100lb OR MORE combined pet/party threshold; variable seat fare, not free-under-threshold claim.",
+      "sourceUrls": [
+        "https://www.flytradewind.com/blog/aviation-private-aviation-for-pets-when-dogs-fly-tradewind/",
+        "https://www.flytradewind.com/caribbean-kbyg/"
+      ]
+    },
+    {
+      "recordId": "6773475be3fb062cac41f014",
+      "airlineCode": "GB",
+      "name": "ABX Air",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "No independent official consumer pet service or price established; PetVoyage own results excluded as circular evidence.",
+      "sourceUrls": []
+    },
+    {
+      "recordId": "6773475be3fb062cac41f015",
+      "airlineCode": "JB",
+      "name": "Helijet",
+      "checkedAt": "2026-11-18",
+      "status": "ordinary_pet_prohibited",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current official travel information disallows ordinary pets in cabin/hold; no pet fare, not zero-cost carriage.",
+      "sourceUrls": [
+        "https://helijet.com/scheduled-airline/travel-information/"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b4f",
+      "airlineCode": "6A",
+      "name": "Armenia Airways",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Actual Armenia Airways official page requires weight-based fee contact. Armenian Airlines and Aircompany Armenia are different carriers and excluded.",
+      "sourceUrls": [
+        "https://www.armeniaairways.am/travelling-with-pet"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b51",
+      "airlineCode": "B4",
+      "name": "beOnd",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official FAQ/travel advisory access limitations; scheduled restart/charter distinction unresolved for pet purchase. No numerical fee.",
+      "sourceUrls": [
+        "https://flybeond.com/en/faqs/",
+        "https://flybeond.com/contact/",
+        "https://flybeond.com/travel-update/"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b53",
+      "airlineCode": "E9",
+      "name": "Iberojet (Evelop Airlines)",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official Iberojet passenger-guide/special-requirements pages unreadable through current fetch; no numerical fee established.",
+      "sourceUrls": [
+        "https://www.iberojet.com/en/passenger-guide",
+        "https://www.iberojet.com/en/special-requeriments"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b54",
+      "airlineCode": "W2",
+      "name": "FlexFlight",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official FlexFlight charter conditions require written pet approval; marketing-code/operating-carrier-specific fee unresolved.",
+      "sourceUrls": [
+        "https://flexflight.dk/wp-content/uploads/2026/01/FXT_GTC_REV3_010726.pdf"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b56",
+      "airlineCode": "OW",
+      "name": "Skyward Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "ordinary_pet_prohibited",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official ordinary-pet prohibition; no numerical fare, not zero-cost carriage.",
+      "sourceUrls": [
+        "https://skywardairlines.com/pet-carriage-policy/"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b57",
+      "airlineCode": "RF",
+      "name": "Aero K Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official AeroK pet page blocked; search KRW10000 special-baggage amount not proven pet charge and excluded.",
+      "sourceUrls": [
+        "https://www.aerok.com/en/service/pet"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b58",
+      "airlineCode": "2F",
+      "name": "Azul Conecta",
+      "checkedAt": "2026-11-18",
+      "status": "ordinary_pet_prohibited",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official Azul Conecta ordinary-pet restriction; no cabin/checked pet fare, not zero-cost carriage.",
+      "sourceUrls": [
+        "https://www.voeazul.com.br/br/pt/azul-conecta.html"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b59",
+      "airlineCode": "GR",
+      "name": "Aurigny Air Services",
+      "checkedAt": "2026-11-18",
+      "status": "reference_patch_prepared",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Batch02: secondary45GBP per eligible flight hold reference; current official fee table inaccessible, no universal-route claim.",
+      "sourceUrls": [
+        "https://static.aurigny.com/cms/media/Documents/Forms/PET%20DECLARATION%20FORM.pdf",
+        "https://mobile.aurigny.com/information/charges-and-fees"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b5a",
+      "airlineCode": "HB",
+      "name": "Greater Bay Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "ordinary_pet_prohibited",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Official September2025 conditions prohibit ordinary live animals; no numerical fare, not zero-cost carriage.",
+      "sourceUrls": [
+        "https://www.greaterbay-airlines.com/content/dam/gba/hk/pdf/legal-and-policy/Conditions%20of%20Carriage%20For%20Passenger%20EN%20%28eff.%2005Sep25%29.pdf"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b5e",
+      "airlineCode": "NE",
+      "name": "Nesma Airlines",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Actual nesmaairlines.com no usable numerical fee. Russian lookalike nesma-airlines.com rejected as identity/source mismatch.",
+      "sourceUrls": [
+        "https://www.nesmaairlines.com/pets-in-cabin"
+      ]
+    },
+    {
+      "recordId": "6afe04aae123acf6ada39b63",
+      "airlineCode": "J7",
+      "name": "FlyGabon (Afrijet Business Service)",
+      "checkedAt": "2026-11-18",
+      "status": "reviewed_no_usable_current_numeric_quote",
+      "reviewMethod": "Bounded official and web/secondary/traveler search pass, with prior same-day primary evidence carried forward where noted; failed fetch does not prove absence of published fee.",
+      "finding": "Current FlyGabon source insufficient for fee; no inheritance from legacy Valujet or old Afrijet tariff.",
+      "sourceUrls": [
+        "https://www.flygabon.online/en"
+      ]
+    }
+  ]
+}

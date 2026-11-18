@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-11-18T20:33:41.100Z",
+  "status": "published",
+  "publishedFeeReferences": 23,
+  "labeledEstimates": 17,
+  "publishedBaseComponents": 6,
+  "airlines": [
+    "SY",
+    "MX",
+    "AF",
+    "SV",
+    "FI",
+    "GR",
+    "VB",
+    "AR",
+    "KH",
+    "M6",
+    "LY"
+  ],
+  "coverageSnapshotReviewed": 51,
+  "activeRecords": 129,
+  "activeWithNumericalReference": 85,
+  "activeWithoutNumericalReference": 44,
+  "validation": {
+    "databaseReadback": true,
+    "scoutCatalogReadback": true,
+    "authenticatedVisualCheckoutNotRun": true,
+    "noBookingsOrPaymentCalls": true
+  },
+  "limits": [
+    "No claim of confirmed pet space or a purchasable service.",
+    "References are shown for manual route, weight and conditions matching; no universal automatically calculated pet total.",
+    "Coverage report preserves prepared research status; this release report records actual published references.",
+    "Missing and prohibited services are not represented as zero price."
+  ],
+  "sourceCommits": [
+    "3e86c4efa33ecdcf4dbe90ee305d1d02f81b52e9",
+    "669d421",
+    "e2e5d16",
+    "d72fb93",
+    "48ce1a5"
+  ]
+}
