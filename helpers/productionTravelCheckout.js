@@ -288,7 +288,7 @@ async function render(req, res, item, checkoutError = '') {
 
   return res.render('experience/productionTravelCheckout', { title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
 
-    checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
+    airlineRequirements:item.kind==='flight'?await require('../models/airline').find({airlineCode:{$in:[...new Set((item.flightSegments||[]).map(l=>l.code))]}}).lean().then(records=>records.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.flightForm?.pet||'dog'))):[], routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
     paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,
 
@@ -338,7 +338,15 @@ async function mutate(req, res, next) {
 
     const action = req.params.action;
 
-    if(action==='reprice'){
+    if(action==='pets'){
+      if(item.stage!=='review'||item.receipt)throw Error('Choose saved pets before checkout starts.');
+      const ids=[].concat(req.body.petIds||[]).map(String),available=await require('./savedPets').list(item.owner);
+      if(ids.length>10||ids.some(id=>!available.some(p=>p._id===id)))throw Error('Choose pets from your own profile.');
+      item.selectedPets=available.filter(p=>ids.includes(p._id));
+      item.petLines=item.selectedPets.map(p=>p.name+' | '+p.species+' | '+p.breed+' | '+p.weight+' kg | Carrier '+p.carrier);
+      item.petLines.push('Saved details do not confirm acceptance, space or a pet fee. Confirm all pets with every operating airline.');
+      await store.save(item,true);return render(req,res,item);
+    }else if(action==='reprice'){
 
       if(item.kind!=='hotel'||item.stage!=='review')throw Error('Return to the hotel review before updating guest nationality.');
 
@@ -357,6 +365,7 @@ async function mutate(req, res, next) {
       await store.save(item,true);return render(req,res,item,'Room price rechecked for the actual guest nationality. Review the total and conditions before continuing.');
 
     } else if (action === 'organize') {
+      if (!item.receipt) throw Error('Trip organization is available after booking.');
 
       if (item.receipt) { try { await reconcile(item); } catch {} }
 

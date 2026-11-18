@@ -14,7 +14,7 @@ router.get('/profile', ensureAuth, async (req, res) => {
 
     res.render('account/profile', {
       user: dbUser,
-      hasPassword
+      hasPassword, pets:await require('../helpers/savedPets').list(req.user._id), petToken:(req.session.petProfileToken ||= require('node:crypto').randomUUID())
     });
   } catch (err) {
     console.error('Profile load error:', err);
@@ -98,4 +98,11 @@ router.post('/profile', ensureAuth, async (req, res) => {
   }
 });
 
+
+router.post('/pets',ensureAuth,async(req,res)=>{
+  if(!require('../helpers/bookingWorkspace').sameSite(req)||!req.session.petProfileToken||req.body.token!==req.session.petProfileToken)return res.sendStatus(403);
+  try{await require('../helpers/savedPets').save(req.user._id,req.body);req.flash('success','Pet profile updated.');}
+  catch(error){req.flash('error',error.message);}
+  res.redirect(303,'/account/profile');
+});
 module.exports = router;

@@ -1,0 +1,10 @@
+<section class="container my-4"><div class="card p-4"><h2>Your pets</h2><p>Save each pet separately, then select the pets traveling at checkout. Remove an outdated profile and add its updated details.</p>
+<% for(const pet of pets){ %><div class="border-bottom py-3"><h3><%= pet.name %></h3><p><%= pet.species %> / <%= pet.breed %> / <%= pet.weight %> kg</p><p>Carrier: <%= pet.carrier||'Not supplied' %></p><p>Recent countries: <%= pet.history||'Not supplied' %></p><form method="post" action="/account/pets"><input type="hidden" name="token" value="<%= petToken %>"><input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="<%= pet._id %>"><button class="btn btn-outline-secondary">Remove pet</button></form></div><% } %>
+<form method="post" action="/account/pets" class="mt-3"><input type="hidden" name="token" value="<%= petToken %>"><div class="row g-3">
+<div class="col-md-6"><label class="form-label">Pet name<input class="form-control" name="name" required maxlength="80"></label></div>
+<div class="col-md-6"><label class="form-label">Species<select class="form-select" name="species"><% for(const species of ['dog','cat','bird','ferret','reptile','other']){ %><option><%= species %></option><% } %></select></label></div>
+<div class="col-md-6"><label class="form-label">Breed<input class="form-control" name="breed" maxlength="120"></label></div>
+<div class="col-md-6"><label class="form-label">Pet weight (kg)<input class="form-control" type="number" name="weight" min="0.01" max="300" step="0.01" required></label></div>
+<div class="col-12"><label class="form-label">Carrier dimensions (cm) and empty weight (kg)<input class="form-control" name="carrier" maxlength="180" placeholder="Length x width x height; empty carrier weight"></label></div>
+<div class="col-12"><label class="form-label">Countries lived in or visited during the last six months<textarea class="form-control" name="history" maxlength="1200"></textarea></label></div></div><button class="btn btn-primary mt-3">Save pet</button></form>
+</div></section>

@@ -46,17 +46,17 @@ function guideFor(code, record) {
   if (String(code).toUpperCase() === 'Y4') return { name: 'Volaris', policy: 'https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet', manage: 'https://www.volaris.com/mytrips', contact: 'https://cms.volaris.com/en/travel-info/contact-us/', checked: '2026-11-17' };
   return { name: record?.name || code || 'Operating airline', policy: https(record?.petPolicyURL), manage: '', contact: https(record?.airlineURL) || https(record?.petPolicyURL), checked: '' };
 }
-function descriptor(item, group, suffix, title, due, steps, links = []) {
+function descriptor(item, group, suffix, title, due, steps, links = [], windowStart = '') {
   const id = createHash('sha256').update(item.id + '|' + suffix).digest('hex').slice(0, 24);
   if (item.environment === 'sandbox') steps = ['Test reminder only. Do not contact an airline or hotel about this fictional booking.', ...steps];
-  const html = '<span data-pv-booking-task="' + id + '" data-pv-checkout="' + escape(item.id) + '" data-pv-trip="' + escape(group._id) + '"><strong>' + escape((item.environment === 'sandbox' ? 'Test · ' : '') + group.title) + '</strong><br>' + escape(title) + (due ? '<br><small>Before / on ' + escape(due) + '</small>' : '') + '</span>' +
+  const html = '<span data-pv-booking-task="' + id + '" data-pv-checkout="' + escape(item.id) + '" data-pv-trip="' + escape(group._id) + '" data-pv-due="' + escape(due) + '" data-pv-title="' + escape(title) + '" data-pv-window="' + escape(windowStart) + '"><strong>' + escape((item.environment === 'sandbox' ? 'Test · ' : '') + group.title) + '</strong><br>' + escape(title) + (due ? '<br><small>Before / on ' + escape(due) + '</small>' : '') + '</span>' +
     '<details class="pv-booking-task-guide"><summary>What to do</summary><ol>' + steps.map(step => '<li>' + escape(step) + '</li>').join('') + '</ol>' + links.filter(l => l.url && (l.url.startsWith('/') && !l.url.startsWith('//') || https(l.url))).map(l => '<a href="' + escape(l.url) + '"' + (l.url.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(l.label) + '</a>').join(' · ') + '</details>';
   return { id, checkoutId: item.id, html };
 }
 function buildTasks(item, group, airlineRecords) {
   const bookingLink = { url: '/travel-checkout/' + item.id, label: 'Open booking / airline code' };
   if (/CANCELLED|FAILED|REJECTED/.test(item.receipt?.status || '')) return [descriptor(item, group, 'review-cancelled', 'Review this changed or cancelled booking', '', ['Check the current provider status and adjust your trip plans. Do not assume a refund or replacement booking has been completed.'], [bookingLink])];
-  const tasks = [];
+  const tasks = (item.routeTasks || []).map(rule => descriptor(item, group, rule.suffix, rule.title, rule.due, rule.steps, rule.links, rule.windowStart));
   if (item.kind === 'hotel') {
     const start = date(item.hotelSettings?.checkin), end = date(item.hotelSettings?.checkout);
     tasks.push(descriptor(item, group, 'hotel-pet', 'Confirm pets and any pet fee with ' + item.name, start, ['Tell the property the species, number and size of your pets and the room you are booking for ' + start + ' to ' + end + '.', 'Ask the property to confirm acceptance, restrictions and any additional pet charge in writing. A room booking or special-request remark alone does not confirm your pet.', 'Mark this done only after you receive the property’s confirmation.'], [bookingLink]));
@@ -124,7 +124,10 @@ async function sync(owner) {
   if (!trips.length && !mongoose.isValidObjectId(owner)) return [];
   const codes = [...new Set(trips.flatMap(g => g.items.flatMap(i => (i.flightSegments || []).map(l => l.code))).filter(Boolean))];
   const airlines = new Map((await Airline.find({ airlineCode: { $in: codes } }).select('airlineCode name petPolicyURL airlineURL').lean()).map(a => [a.airlineCode, a]));
-  const desired = new Map(trips.flatMap(g => g.items.flatMap(i => buildTasks(i, { _id: g.id, title: g.title, environment: g.environment }, airlines))).map(t => [t.id, t]));
+  for (const trip of trips) for (const item of trip.items) {
+    item.routeTasks = item.receipt ? await require('./tripTimeline').rules(item) : [];
+  }
+  const desired = new Map(trips.flatMap(g => g.items.filter(i => i.receipt).flatMap(i => buildTasks(i, { _id: g.id, title: g.title, environment: g.environment }, airlines))).map(t => [t.id, t]));
   if (desired.size > 500) throw Error('This workspace has too many booking reminders. Link fewer active bookings before syncing.');
   const dismissed = new Set((await dismissals().find({ owner: String(owner) }).project({ taskId: 1 }).toArray()).map(d => d.taskId));
   await updateLists(owner, before => {

@@ -43,11 +43,22 @@ router.get('/', async (req,res) => {
         try{bookingTrips=await workspace.sync(req.user._id);}catch{workspaceWarning='Your existing tasks are available. Connected travel dates could not refresh; try again shortly.';}
         user=await User.findById(req.user._id);
         const toDoList=Object.fromEntries(['To-Do','in-progress','completed'].map(section=>[section,user.toDoList.get(section)||[]]));
-        return res.render('regulations/toDoList',{toDoList,isAuthenticated:true,user,bookingTrips,workspaceWarning,bookingWorkspaceToken:token,selectedBookingTrip:typeof req.query.trip==='string'?req.query.trip:''});
+        return res.render('regulations/toDoList',{toDoList,travelTimeline:require('../helpers/tripTimeline').events(bookingTrips,toDoList,typeof req.query.trip==='string'?req.query.trip:''),isAuthenticated:true,user,bookingTrips,workspaceWarning,bookingWorkspaceToken:token,selectedBookingTrip:typeof req.query.trip==='string'?req.query.trip:''});
       }
     }catch{console.error('Task workspace could not load.');}
   }
   return res.render('regulations/toDoList',{toDoList:STARTER_LIST,isAuthenticated:false,user:null,bookingTrips,workspaceWarning,bookingWorkspaceToken:'',selectedBookingTrip:''});
+});
+
+
+router.get('/calendar.ics',async(req,res,next)=>{
+  if(!req.isAuthenticated())return res.redirect('/login');
+  try{
+    const trips=await workspace.sync(req.user._id),user=await User.findById(req.user._id).select('toDoList').lean();
+    const entries=require('../helpers/tripTimeline').events(trips,user?.toDoList||{},typeof req.query.trip==='string'?req.query.trip:'');
+    res.set({'Cache-Control':'private, no-store','X-Robots-Tag':'noindex, nofollow','Content-Type':'text/calendar; charset=utf-8','Content-Disposition':'attachment; filename="petvoyage-trip.ics"'});
+    res.send(require('../helpers/tripCalendar')(entries));
+  }catch(error){next(error);}
 });
 
 // POST route to update the to-do list

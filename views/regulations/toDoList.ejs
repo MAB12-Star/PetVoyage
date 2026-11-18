@@ -7,6 +7,8 @@
   <%- include('../partials/bookingTripDates',{bookingTrips:typeof bookingTrips!=='undefined'?bookingTrips:[],bookingWorkspaceToken:typeof bookingWorkspaceToken!=='undefined'?bookingWorkspaceToken:''}) %>
   <% if(typeof workspaceWarning!=='undefined'&&workspaceWarning){ %><p class="alert alert-warning" role="status"><%= workspaceWarning %></p><% } %>
   <% if(typeof bookingTrips!=='undefined'&&bookingTrips.length){ %><div class="pv-trip-filter mb-3"><label>Show booking tasks for <select id="pv-trip-filter" data-selected="<%= selectedBookingTrip||'' %>"><option value="">All trips</option><% for(const trip of bookingTrips){ %><option value="<%= trip.id %>"><%= trip.environment==='sandbox'?'Test · ':'' %><%= trip.title %></option><% } %></select></label><p class="small">Your general tasks remain visible. Completing a task records your own progress; it does not create an airline pet reservation.</p></div><% } %>
+  <%- include('../partials/tripTimeline',{travelTimeline:typeof travelTimeline!=='undefined'?travelTimeline:[]}) %>
+  <div id="pv-task-board"></div>
   <p id="todo-feedback" role="status" aria-live="polite"></p>
   <% if (isAuthenticated) { %>
     <div class="alert alert-info mt-2" role="alert">

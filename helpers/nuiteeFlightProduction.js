@@ -54,6 +54,7 @@ function policyMatch(record,pet){
    ['Cabin policy',record.inCompartmentDetails],['Cabin carrier',record.carrierCompartmentDetails],
    ['Hold / cargo policy',record.inCargoDetails],['Hold / cargo carrier',record.carrierCargoDetails],
    ['Breed restrictions',record.dangerousBreedList],['Short-nosed breeds',record.brachycephalicBreedList],
+   ['Health certificate',record.healthCertificate],['Vaccinations',record.healthVaccinations],['Identification',record.microchip],
    ['Policy summary',record.ImprovedPetPolicySummary||record.PetPolicySummary]
   ].map(([label,value])=>[label,plain(value)]).filter(([,value])=>value)
  };

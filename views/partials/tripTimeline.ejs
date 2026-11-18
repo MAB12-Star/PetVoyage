@@ -1,0 +1,23 @@
+<% if(travelTimeline.length){ const today=new Date().toISOString().slice(0,10);const urgent=travelTimeline.filter(e=>e.status&&e.status!=='completed'&&(e.deadline||e.date)<=today); %>
+<section class="pv-travel-timeline" aria-labelledby="pv-timeline-title">
+<h2 id="pv-timeline-title">Your travel timeline</h2>
+<p>Flights, stays and pet preparation in date order. Flight times follow the booking; check airport time zones. Paperwork windows need your veterinarian’s confirmation.</p>
+<% if(urgent.length){ %><p role="status"><strong><%= urgent.length %> open task(s) due today or earlier.</strong> Review their status below.</p><% } %>
+<p>These reminders appear in My To-Do. Email and push reminders are not enabled.</p><p><a href="/toDoList/calendar.ics">Add trips to your calendar</a> for calendar reminders. Imported events are a snapshot; download again after changing your trip.</p>
+<ol>
+<% for(const event of travelTimeline){ %>
+<li>
+<time datetime="<%= event.date %>"><%= event.date %></time>
+<div><small><%= event.trip %> · <%= event.type %><%= event.test?' · Test booking':'' %></small>
+<h3><%= event.title %></h3>
+<% if(event.time){ %><p><%= event.time %></p><% } %>
+<% if(event.windowStart){ %><p><strong>Valid window: <%= event.windowStart %> – <%= event.deadline||event.date %></strong></p><% } %>
+<% if(event.status){ %><p>Status: <%= event.status %></p><details><summary>Requirements and sources</summary><%- event.html %></details><% }else{ %><a href="<%= event.url %>">View booking and confirmation</a><% } %>
+</div></li>
+<% } %>
+</ol>
+</section>
+<style>
+.pv-travel-timeline{border:1px solid #bfd8d6;border-radius:18px;background:white;padding:clamp(16px,3vw,28px);margin:24px 0;color:#19353f}.pv-travel-timeline ol{list-style:none;padding:0}.pv-travel-timeline>ol>li{display:grid;grid-template-columns:115px minmax(0,1fr);gap:16px;border-top:1px solid #dbe7e5;padding:18px 0}.pv-travel-timeline time{font-weight:700;color:#285e63}.pv-travel-timeline h3{font-size:1.1rem;margin:6px 0}.pv-travel-timeline details{overflow-wrap:anywhere}.pv-travel-timeline details ol{list-style:decimal;padding-left:22px}@media(max-width:540px){.pv-travel-timeline>ol>li{grid-template-columns:1fr;gap:6px}}
+</style>
+<% } %>
