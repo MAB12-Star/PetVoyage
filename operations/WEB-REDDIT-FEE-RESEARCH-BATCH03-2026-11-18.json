@@ -1,0 +1,361 @@
+{
+  "checkedAt": "2026-11-18",
+  "patch": [
+    {
+      "airlineCode": "AR",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cabin",
+        "amount": 54450,
+        "currency": "ARS",
+        "currencyAssumption": "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+        "priceType": "estimate",
+        "basis": "per_segment",
+        "routeScope": "Argentina domestic, except Tierra del Fuego",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourceUpdatedDate": "2026-10-19",
+        "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+        "conditions": [
+          "Secondary estimate, not live airline quote.",
+          "Combined pet and carrier maximum 9 kg according to source.",
+          "Confirm route eligibility and current fee before purchase."
+        ]
+      }
+    },
+    {
+      "airlineCode": "AR",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cabin",
+        "amount": 45000,
+        "currency": "ARS",
+        "currencyAssumption": "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+        "priceType": "estimate",
+        "basis": "per_segment",
+        "routeScope": "Argentina domestic to/from Tierra del Fuego",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+        "evidenceType": "secondary_policy_review",
+        "primarySourceVerified": false,
+        "sourceUpdatedDate": "2026-10-19",
+        "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+        "conditions": [
+          "Secondary estimate, not live airline quote.",
+          "Combined pet and carrier maximum 9 kg according to source.",
+          "Confirm route eligibility and current fee before purchase."
+        ]
+      }
+    },
+    {
+      "airlineCode": "KH",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cargo",
+        "amount": 60,
+        "currency": "USD",
+        "currencyAssumption": "Tariff uses dollar sign for US Hawaii interisland service; ISO USD not explicitly printed in amount table.",
+        "priceType": "addon",
+        "basis": "base_charge_per_kennel",
+        "routeScope": "Hawaii interisland only",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.alohaaircargo.com/wp-content/uploads/2026/03/AAC_2026-Tariff-rates-counter-signage-1.pdf",
+        "evidenceType": "official_source",
+        "primarySourceVerified": true,
+        "effectiveFrom": "2026-02-01",
+        "effectiveTo": "2027-01-31",
+        "evidenceNote": "Official 2026 Loveable Pet live-animal base tariff: Vari Kennel #100, 21x15x15 inches.",
+        "conditions": [
+          "Base live-animal tariff only, not all-in pet fare.",
+          "Fuel and terminal charges based on actual weight are additional; taxes additional.",
+          "Reserve at least 24 hours before shipping.",
+          "Airline quote and acceptance required; rates subject to change."
+        ],
+        "calculationMetadata": {
+          "component": "live_animal_base",
+          "kennelModel": "100",
+          "dimensionsInches": "21x15x15",
+          "excluded": [
+            "fuel_surcharge",
+            "terminal_service_charge",
+            "taxes"
+          ]
+        }
+      }
+    },
+    {
+      "airlineCode": "KH",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cargo",
+        "amount": 65,
+        "currency": "USD",
+        "currencyAssumption": "Tariff uses dollar sign for US Hawaii interisland service; ISO USD not explicitly printed in amount table.",
+        "priceType": "addon",
+        "basis": "base_charge_per_kennel",
+        "routeScope": "Hawaii interisland only",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.alohaaircargo.com/wp-content/uploads/2026/03/AAC_2026-Tariff-rates-counter-signage-1.pdf",
+        "evidenceType": "official_source",
+        "primarySourceVerified": true,
+        "effectiveFrom": "2026-02-01",
+        "effectiveTo": "2027-01-31",
+        "evidenceNote": "Official 2026 Loveable Pet live-animal base tariff: Vari Kennel #200, 27x20x19 inches.",
+        "conditions": [
+          "Base live-animal tariff only, not all-in pet fare.",
+          "Fuel and terminal charges based on actual weight are additional; taxes additional.",
+          "Reserve at least 24 hours before shipping.",
+          "Airline quote and acceptance required; rates subject to change."
+        ],
+        "calculationMetadata": {
+          "component": "live_animal_base",
+          "kennelModel": "200",
+          "dimensionsInches": "27x20x19",
+          "excluded": [
+            "fuel_surcharge",
+            "terminal_service_charge",
+            "taxes"
+          ]
+        }
+      }
+    },
+    {
+      "airlineCode": "KH",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cargo",
+        "amount": 105,
+        "currency": "USD",
+        "currencyAssumption": "Tariff uses dollar sign for US Hawaii interisland service; ISO USD not explicitly printed in amount table.",
+        "priceType": "addon",
+        "basis": "base_charge_per_kennel",
+        "routeScope": "Hawaii interisland only",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.alohaaircargo.com/wp-content/uploads/2026/03/AAC_2026-Tariff-rates-counter-signage-1.pdf",
+        "evidenceType": "official_source",
+        "primarySourceVerified": true,
+        "effectiveFrom": "2026-02-01",
+        "effectiveTo": "2027-01-31",
+        "evidenceNote": "Official 2026 Loveable Pet live-animal base tariff: Vari Kennel #300, 32x22x23 inches.",
+        "conditions": [
+          "Base live-animal tariff only, not all-in pet fare.",
+          "Fuel and terminal charges based on actual weight are additional; taxes additional.",
+          "Reserve at least 24 hours before shipping.",
+          "Airline quote and acceptance required; rates subject to change."
+        ],
+        "calculationMetadata": {
+          "component": "live_animal_base",
+          "kennelModel": "300",
+          "dimensionsInches": "32x22x23",
+          "excluded": [
+            "fuel_surcharge",
+            "terminal_service_charge",
+            "taxes"
+          ]
+        }
+      }
+    },
+    {
+      "airlineCode": "KH",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cargo",
+        "amount": 142,
+        "currency": "USD",
+        "currencyAssumption": "Tariff uses dollar sign for US Hawaii interisland service; ISO USD not explicitly printed in amount table.",
+        "priceType": "addon",
+        "basis": "base_charge_per_kennel",
+        "routeScope": "Hawaii interisland only",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.alohaaircargo.com/wp-content/uploads/2026/03/AAC_2026-Tariff-rates-counter-signage-1.pdf",
+        "evidenceType": "official_source",
+        "primarySourceVerified": true,
+        "effectiveFrom": "2026-02-01",
+        "effectiveTo": "2027-01-31",
+        "evidenceNote": "Official 2026 Loveable Pet live-animal base tariff: Vari Kennel #400, 36x24x26 inches.",
+        "conditions": [
+          "Base live-animal tariff only, not all-in pet fare.",
+          "Fuel and terminal charges based on actual weight are additional; taxes additional.",
+          "Reserve at least 24 hours before shipping.",
+          "Airline quote and acceptance required; rates subject to change."
+        ],
+        "calculationMetadata": {
+          "component": "live_animal_base",
+          "kennelModel": "400",
+          "dimensionsInches": "36x24x26",
+          "excluded": [
+            "fuel_surcharge",
+            "terminal_service_charge",
+            "taxes"
+          ]
+        }
+      }
+    },
+    {
+      "airlineCode": "KH",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cargo",
+        "amount": 201,
+        "currency": "USD",
+        "currencyAssumption": "Tariff uses dollar sign for US Hawaii interisland service; ISO USD not explicitly printed in amount table.",
+        "priceType": "addon",
+        "basis": "base_charge_per_kennel",
+        "routeScope": "Hawaii interisland only",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.alohaaircargo.com/wp-content/uploads/2026/03/AAC_2026-Tariff-rates-counter-signage-1.pdf",
+        "evidenceType": "official_source",
+        "primarySourceVerified": true,
+        "effectiveFrom": "2026-02-01",
+        "effectiveTo": "2027-01-31",
+        "evidenceNote": "Official 2026 Loveable Pet live-animal base tariff: Vari Kennel #500, 40x27x30 inches.",
+        "conditions": [
+          "Base live-animal tariff only, not all-in pet fare.",
+          "Fuel and terminal charges based on actual weight are additional; taxes additional.",
+          "Reserve at least 24 hours before shipping.",
+          "Airline quote and acceptance required; rates subject to change."
+        ],
+        "calculationMetadata": {
+          "component": "live_animal_base",
+          "kennelModel": "500",
+          "dimensionsInches": "40x27x30",
+          "excluded": [
+            "fuel_surcharge",
+            "terminal_service_charge",
+            "taxes"
+          ]
+        }
+      }
+    },
+    {
+      "airlineCode": "KH",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cargo",
+        "amount": 325,
+        "currency": "USD",
+        "currencyAssumption": "Tariff uses dollar sign for US Hawaii interisland service; ISO USD not explicitly printed in amount table.",
+        "priceType": "addon",
+        "basis": "base_charge_per_kennel",
+        "routeScope": "Hawaii interisland only",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "sourceUrl": "https://www.alohaaircargo.com/wp-content/uploads/2026/03/AAC_2026-Tariff-rates-counter-signage-1.pdf",
+        "evidenceType": "official_source",
+        "primarySourceVerified": true,
+        "effectiveFrom": "2026-02-01",
+        "effectiveTo": "2027-01-31",
+        "evidenceNote": "Official 2026 Loveable Pet live-animal base tariff: Vari Kennel #700, 48x32x35 inches.",
+        "conditions": [
+          "Base live-animal tariff only, not all-in pet fare.",
+          "Fuel and terminal charges based on actual weight are additional; taxes additional.",
+          "Reserve at least 24 hours before shipping.",
+          "Airline quote and acceptance required; rates subject to change."
+        ],
+        "calculationMetadata": {
+          "component": "live_animal_base",
+          "kennelModel": "700",
+          "dimensionsInches": "48x32x35",
+          "excluded": [
+            "fuel_surcharge",
+            "terminal_service_charge",
+            "taxes"
+          ]
+        }
+      }
+    },
+    {
+      "airlineCode": "M6",
+      "operation": "append_planning_estimate",
+      "preserveExistingFees": true,
+      "estimate": {
+        "checkedAt": "2026-11-18",
+        "bookingEnabled": false,
+        "confirmationRequired": true,
+        "mode": "cargo",
+        "amount": 1850,
+        "currency": "USD",
+        "currencyAssumption": "USD inferred from US domestic Miami to Puerto Rico quote context.",
+        "priceType": "estimate",
+        "basis": "reported_combined_quote_for_two_dogs",
+        "routeScope": "Miami (MIA) to San Juan (SJU)",
+        "species": [
+          "dog"
+        ],
+        "sourceUrl": "https://www.reddit.com/r/PuertoRicoTravel/comments/1ueh7r9/moving_to_puerto_rico_with_a_50_lbs_dog/",
+        "evidenceType": "traveler_report",
+        "primarySourceVerified": false,
+        "sourcePublishedDate": null,
+        "evidenceNote": "Traveler reported a direct Amerijet quote around $1,850 combined for a 45 lb bulldog and 85 lb Rottweiler on MIA–SJU.",
+        "conditions": [
+          "Combined quote for TWO dogs, never a per-pet price.",
+          "Special CR82 crates cost about $2,000 additional combined and are excluded.",
+          "Reported prospective quote, not evidence of completed shipment.",
+          "Exact post date unverified; search indexed July 16, 2026.",
+          "Individual weights and crates affect price; obtain a new quote."
+        ]
+      }
+    }
+  ],
+  "coverage": [],
+  "notes": [
+    "Per-record append only; preserve existing source data. Dollar currency assumptions are explicitly recorded."
+  ]
+}
