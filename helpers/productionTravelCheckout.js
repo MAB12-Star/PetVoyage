@@ -288,7 +288,7 @@ async function render(req, res, item, checkoutError = '') {
 
   return res.render('experience/productionTravelCheckout', { title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
 
-    airlineRequirements:item.kind==='flight'?await require('../models/airline').find({airlineCode:{$in:[...new Set((item.flightSegments||[]).map(l=>l.code))]}}).lean().then(records=>records.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog'))):[], routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
+    petCostEstimate:await require('./scoutPetCosts').estimate(item), airlineRequirements:item.kind==='flight'?await require('../models/airline').find({airlineCode:{$in:[...new Set((item.flightSegments||[]).map(l=>l.code))]}}).lean().then(records=>records.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog'))):[], routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
     paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,
 
@@ -338,7 +338,12 @@ async function mutate(req, res, next) {
 
     const action = req.params.action;
 
-    if(action==='pets'){
+    if(action==='pet-travel'){
+      if(item.kind!=='flight'||!['review','extras','payment-review'].includes(item.stage)||item.receipt)throw Error('Pet travel preferences can be updated before payment.');
+      if(!['cabin','hold','cargo'].includes(req.body.petTravelMode))throw Error('Choose cabin, checked hold or dedicated cargo.');
+      item.petTravelMode=req.body.petTravelMode;await store.save(item,true);
+      return res.redirect(303,'/travel-checkout/'+item.id+'#pet-ticket');
+    }else if(action==='pets'){
       if(item.stage!=='review'||item.receipt)throw Error('Choose saved pets before checkout starts.');
       const ids=[].concat(req.body.petIds||[]).map(String),available=await require('./savedPets').list(item.owner);
       if(ids.length>10||ids.some(id=>!available.some(p=>p._id===id)))throw Error('Choose pets from your own profile.');

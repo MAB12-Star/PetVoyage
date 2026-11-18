@@ -70,4 +70,4 @@ function events(trips,toDoList,selected=''){
   }
   return out.filter(e=>e.date).sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||'')||a.title.localeCompare(b.title));
 }
-module.exports={rules,events,day,shift,countryName};
+module.exports={rules,events,day,shift,countryName,airport};
