@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-19",
+  "status": "PUBLISHED",
+  "postId": 434543762,
+  "publicationDate": {
+    "dateTime": "2026-11-19T09:47:00",
+    "timezone": "America/Los_Angeles"
+  },
+  "networks": [
+    "facebook",
+    "instagram"
+  ],
+  "type": "STORY",
+  "autoPublish": true,
+  "draft": false,
+  "adSpend": 0,
+  "asset": "https://www.petvoyage.ai/images/marketing/pet-policy-update-story-dogs-2026-11-19.png",
+  "localAsset": "pet-policy-update-story-dogs-2026-11-19.png",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8007163&openWithPostUuid=-4312472443974105052",
+  "linkSticker": "Not included: native Instagram manual publishing required. Visible PetVoyage.ai address in graphic; no clickable sticker claimed.",
+  "generation": {
+    "mode": "built-in image_gen",
+    "prompt": "Edit first Story graphic: replace entire generated airport/dog/cat image panel with the owner's supplied 5-Photo-5.jpg two-dogs-at-beach photograph. Preserve exact dog identity, faces, markings and expressions; tan dog left, white/brindle right. Keep original beach setting and verified text. True9:16 composition, generous story-safe margins. No fake clickable link sticker. All unchanged copy and source facts as prior prompt."
+  },
+  "sources": [
+    "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+    "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+    "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/",
+    "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/"
+  ],
+  "providers": [
+    {
+      "network": "facebook",
+      "id": "1815492006786442",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/122153148081140285/posts/1815492006786442",
+      "detailedStatus": "Published"
+    },
+    {
+      "network": "instagram",
+      "id": "https://www.instagram.com/stories/petvoyage_travel/4034001288711599791",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/stories/petvoyage_travel/4034001288711599791",
+      "detailedStatus": "Published"
+    }
+  ],
+  "media": [
+    "https://static.metricool.com/planner/202611/8007163-file-3617971993671756051.png"
+  ],
+  "supersededVersion": "Original stock-animal version paused as draft before publication and replaced within the same UUID; only owner's dogs version published.",
+  "ownerPreference": "Use the owner's actual dogs' photos for PetVoyage marketing."
+}
