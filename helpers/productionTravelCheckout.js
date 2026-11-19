@@ -364,6 +364,7 @@ async function mutate(req, res, next) {
     }else if(action==='pet-travel'){
       if(item.kind!=='flight'||!['review','extras','payment-review'].includes(item.stage)||item.receipt)throw Error('Pet travel preferences can be updated before payment.');
       if(!['cabin','hold','cargo'].includes(req.body.petTravelMode))throw Error('Choose cabin, checked hold or dedicated cargo.');
+      if(item.petTravelMode!==req.body.petTravelMode)delete item.petFeeResearch;
       item.petTravelMode=req.body.petTravelMode;await store.save(item,true);
       return res.redirect(303,'/travel-checkout/'+item.id+'#pet-ticket');
     }else if(action==='pets'){

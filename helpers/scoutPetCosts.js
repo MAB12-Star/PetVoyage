@@ -50,7 +50,7 @@ async function estimate(item,dependencies={}){
  base.checkedAt=rates.checkedAt;base.references={cabinUSD:rates.cabinUSD,holdUSD:rates.holdUSD,cabinMXN:rates.cabinMXN,holdMXN:rates.holdMXN};
  const pets=item.selectedPets||[];
  if(!pets.length)return{...base,notice:'Select your saved pets to calculate a route planning allowance. Published international service ceilings are shown below.'};
- if(mode==='cargo')return{...base,notice:'Dedicated cargo requires a separate quote. Checked hold travels as checked baggage; it is not the same service as cargo.'};
+ if(mode==='cargo')return{...base,rows:pets.flatMap(pet=>legs.map(leg=>({pet:pet.name,route:leg.from+' - '+leg.to,airline:leg.operator||leg.code,currency:'',amount:null,message:'Separate cargo quote required; not included in the trip estimate.'}))),notice:'Dedicated cargo requires a separate quote. The full trip cost is not yet available.'};
  const geography=new Map(),timeline=require('./tripTimeline');
  for(const iata of [...new Set(legs.flatMap(l=>[l.from,l.to]))])geography.set(iata,timeline.countryName(await (dependencies.airport||timeline.airport)(iata,item.environment)));
  for(const pet of pets)for(const leg of legs){
