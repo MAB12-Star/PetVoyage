@@ -565,7 +565,7 @@ router.get('/' + mexicoVideoStory + '/go/:action', (req, res) => {
   const day = new Date().toISOString().slice(0, 10);
   const source = mexicoVideoSource(req.query.source);
   const key = [day, source, action].join(':');
-  if (req.method === 'GET' && !/prefetch|preview/i.test(req.get('Sec-Purpose') || req.get('Purpose') || '')) {
+  if (req.method === 'GET' && require('../helpers/visitAnalytics').shouldTrack(req) && !/prefetch|preview/i.test(req.get('Sec-Purpose') || req.get('Purpose') || '')) {
     Story.db.collection('mexico_video_click_totals').updateOne(
       { _id: key }, { $inc: { clicks: 1 }, $setOnInsert: { day, source, action } }, { upsert: true }
     ).catch(error => console.error('Mexico video click counter:', error.name));

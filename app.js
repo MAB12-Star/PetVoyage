@@ -162,6 +162,7 @@ app.use((req, res, next) => {
 
   res.locals.storeSelections = require('./content/storeSelections.json');
   res.locals.user = req.user || null;                 // <— use this in partials
+  res.locals.excludeVisitAnalytics = !require('./helpers/visitAnalytics').shouldTrack(req);
   res.locals.currentUser = res.locals.user;           // (kept for your existing templates)
   res.locals.isAuthenticated = !!isAuthFn;            // <— also use in partials
   res.locals.success = req.flash('success');

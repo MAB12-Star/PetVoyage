@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "checkedAt": "2026-11-19T03:59:20.283Z",
+  "scope": "Signed-in admin visits excluded from Metricool footer tracking and Mexico blog / Scout hotel redirect counters",
+  "lookupStatus": "Public IP lookup blocked by automatic approval review; explicit ipify.org permission requested and pending. No public IP identified or added to a denylist.",
+  "historicalCounts": "Preserved; aggregate counters cannot identify which past events were internal.",
+  "validation": {
+    "adminFooterOmitsMetricool": true,
+    "publicFooterPreservesMetricool": true,
+    "sharedCounterExclusion": true,
+    "nodeSyntax": true,
+    "livePublic200": true,
+    "livePublicTrackerPreserved": true
+  },
+  "limits": [
+    "Applies while signed in as admin. Logged-out or other-device visits need their own exclusion.",
+    "Does not change Google Ads or social-network analytics filters."
+  ],
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/admin-analytics-filter-20261119-035820"
+}

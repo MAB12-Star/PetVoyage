@@ -45,7 +45,7 @@ router.get('/plan/hotels', (req, res) => {
   affiliate.searchParams.set('u', search.href);
 
   res.set('Cache-Control', 'no-store');
-  if (req.method === 'GET' && !/prefetch|preview/i.test(req.get('Sec-Purpose') || req.get('Purpose') || '')) {
+  if (req.method === 'GET' && require('../helpers/visitAnalytics').shouldTrack(req) && !/prefetch|preview/i.test(req.get('Sec-Purpose') || req.get('Purpose') || '')) {
     const day = new Date().toISOString().slice(0, 10);
     Story.db.collection('mexico_video_click_totals').updateOne(
       { _id: day + ':scout:hotels' },
