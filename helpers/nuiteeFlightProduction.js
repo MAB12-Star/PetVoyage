@@ -49,12 +49,13 @@ function policyMatch(record,pet,operator){
  }
  return {
   feeReferences,name:record.name,url:'/airlines/'+encodeURIComponent(record.slug),official:/^https:\/\//.test(record.petPolicyURL||'')?record.petPolicyURL:'',
-  cabin:supported(record.inCompartment,record.inCompartmentAnimals),
+  cabin:require('./petServiceEligibility').label(record,'cabin',supported(record.inCompartment,record.inCompartmentAnimals)),
   hold:require('./petServiceEligibility').label(record,'hold',supported(record.inCargo,record.inCargoAnimals)),
   cargo:require('./petServiceEligibility').label(record,'cargo',record.petShipping==='yes'?'Pet shipping is listed; confirm separately':'Confirm dedicated cargo service'),
-  eligibilityNotes:['cabin','hold','cargo'].flatMap(mode=>require('./petServiceEligibility').restrictions(record,mode)),
+  eligibilityNotes:['cabin','hold','cargo'].flatMap(mode=>require('./petServiceEligibility').conditions(record,mode)),
   details:[
    ['Cabin policy',record.inCompartmentDetails],['Cabin carrier',record.carrierCompartmentDetails],
+   ['Permitted cabin species',(record.inCompartmentAnimals||[]).join(', ')||'Not specified; confirm with the airline'],['Permitted checked-hold species',(record.inCargoAnimals||[]).join(', ')||'Not specified or ordinary-traveler service not listed'],
    ['Hold / cargo policy',record.inCargoDetails],['Hold / cargo carrier',record.carrierCargoDetails],
    ['Breed restrictions',record.dangerousBreedList],['Short-nosed breeds',record.brachycephalicBreedList],
    ['Health certificate',record.healthCertificate],['Vaccinations',record.healthVaccinations],['Identification',record.microchip],

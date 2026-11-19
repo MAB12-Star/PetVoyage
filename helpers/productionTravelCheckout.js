@@ -299,7 +299,7 @@ async function render(req, res, item, checkoutError = '') {
   return res.render('experience/productionTravelCheckout', { title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
 
     petItineraryCheck:item.kind==='flight'?await require('./petItineraryCheck').check(item):null,
-    petQuoteGuidance:require('./petQuoteGuidance').build(item),
+    petQuoteGuidance:require('./petQuoteGuidance').build(item,airlineRecords),
     feeCatalog, petCostEstimate:await require('./scoutPetCosts').estimate(item,{records:airlineRecords}), airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
     paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,

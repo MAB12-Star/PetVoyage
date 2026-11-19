@@ -37,7 +37,7 @@ function assess(item,records=[]){
      }
     }
    }
-   if(level)findings.push({level,code:record.airlineCode,mode,source:rule.source||'',sourceDate:rule.sourceDate||'',text:reason||'Confirm the operating airline’s itinerary restrictions.',limitation:rule.reviewLimitation||''});
+   if(level)findings.push({level,ordinaryPetsProhibited:!!rule.ordinaryPetsProhibited,code:record.airlineCode,mode,source:rule.source||'',sourceDate:rule.sourceDate||'',text:reason||'Confirm the operating airline’s itinerary restrictions.',limitation:rule.reviewLimitation||''});
   }
  }
  if(connected.length&&!findings.length)findings.push({level:'confirmation_required',text:'Pet acceptance must be checked for the complete connection, every operating airline, transfer arrangements and transit entry requirements. A per-airline pet listing alone does not confirm this itinerary.',source:'',code:''});

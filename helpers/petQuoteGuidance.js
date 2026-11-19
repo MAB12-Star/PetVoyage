@@ -13,7 +13,7 @@ const CONTACTS={
  CV:{url:'https://www.cargolux.com/your-shipment-s-journey/embargoed-goods/',label:'Check Cargolux individual pet-booking restrictions',instructions:'Cargolux lists an embargo on pets booked by an individual person. Review the current restrictions and ask an approved freight professional about eligibility before requesting a shipping quote.'}
 };
 function safe(url){try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password&&(!u.port||u.port==='443')?u.href:'';}catch{return '';}}
-function build(item){
+function build(item,records=[]){
  if(item.kind!=='flight')return [];
  const mode=item.petTravelMode||(['cabin','hold','cargo'].includes(item.flightForm?.placement)?item.flightForm.placement:'hold');
  const groups=new Map();
@@ -24,12 +24,13 @@ function build(item){
  }
  return [...groups.values()].map(group=>{
   const entry=CONTACTS[group.code],specific=entry&&(!entry.modes||entry.modes.includes(mode))?entry:null;
-  const official=safe(group.policy?.official),local=typeof group.policy?.url==='string'&&/^\/airlines\/[a-z0-9%-]+$/i.test(group.policy.url)?group.policy.url:'';
+  const record=records.find(r=>String(r.airlineCode||'').toUpperCase()===group.code),notes=require('./petServiceEligibility').conditions(record,mode),blocked=require('./petServiceEligibility').restrictions(record,mode);
+  const official=safe(group.policy?.official)||safe(record?.petPolicyURL),local=typeof group.policy?.url==='string'&&/^\/airlines\/[a-z0-9%-]+$/i.test(group.policy.url)?group.policy.url:'';
   const url=safe(specific?.url)||official||local||'/contactUs?service=pet-reservation';
   return {code:group.code,name:group.name,legs:group.legs,mode,url,label:specific?.label||(official?'Open airline pet instructions':local?'Review airline details and contact instructions':'Ask PetVoyage to find the correct pet-booking contact'),
-   instructions:specific?.instructions||(mode==='cargo'?'Ask the operating airline to direct you to its live-animal cargo office or approved pet shipper. Request a written route-specific quote, including crate, handling, transfer and destination charges.':'Use the airline pet instructions to reach its reservations team or regional contact page. Ask whether your pet can travel on each flight, how to add it to the booking and what the complete fee will be.'),
+   eligibilityNotes:notes,instructions:blocked.length?blocked.map(n=>n.message).join(' '):(specific?.instructions||(mode==='cargo'?'Ask the operating airline to direct you to its live-animal cargo office or approved pet shipper. Request a written route-specific quote, including crate, handling, transfer and destination charges.':'Use the airline pet instructions to reach its reservations team or regional contact page. Ask whether your pet can travel on each flight, how to add it to the booking and what the complete fee will be.')),
    phone:specific?.phone||'',phoneLabel:specific?.phoneLabel||'',source:safe(specific?.source)||safe(specific?.url)||official,
-   checkedAt:specific?(specific.checkedAt||checkedAt):'',unavailable:!!specific?.unavailable,contactUnverified:!specific&&!official};
+   checkedAt:specific?(specific.checkedAt||checkedAt):'',unavailable:!!specific?.unavailable||blocked.length>0,contactUnverified:!specific&&!official};
  });
 }
 module.exports={build,safe,CONTACTS};

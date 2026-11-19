@@ -15,7 +15,7 @@
 <% for(const guide of petQuoteGuidance){ %><div class="pv-pet-quote-carrier">
 <h5><%= guide.name %> · <%= guide.legs.join(' · ') %></h5>
 <p><strong><%= guide.unavailable?'Pet service currently unavailable':guide.mode==='cargo'?'Separate live-animal cargo enquiry':guide.mode==='cabin'?'Cabin pet price and space':'Checked-hold pet price and space' %></strong></p>
-<p><%= guide.instructions %></p>
+<p><%= guide.instructions %></p><% for(const note of guide.eligibilityNotes||[]){ %><p><strong>Airline restriction</strong><br><%= note.message %><%= note.scope?' '+note.scope:'' %></p><% if(note.source){ %><p><a href="<%= note.source %>" target="_blank" rel="noopener noreferrer">Official restriction</a></p><% } %><% } %>
 <p><a class="pv-pay-button pv-pet-outline" href="<%= guide.url %>" target="_blank" rel="noopener noreferrer"><%= guide.label %> ↗</a></p>
 <% if(guide.phone){ %><p><a href="tel:<%= guide.phone %>">Call <%= guide.phoneLabel %></a></p><% } %>
 <% if(guide.contactUnverified){ %><p class="pv-small">A direct pet-booking contact has not been verified here. Use the airline’s official regional contact service or ask our team to locate it.</p><% } %>
