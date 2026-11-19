@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-19",
+  "sourceCommitBefore": "7e59dcb33c9c8b31d23003251edd3b937fd26bcf",
+  "productionWorkingTreeBefore": "clean",
+  "process": "app online; legacy duplicate stopped",
+  "inventory": {
+    "countryRecords": 131,
+    "airlineRecords": 164,
+    "coverageIncomplete": true
+  },
+  "store": "petsvoyage.myshopify.com verified; all13orders unchanged;50of122products sampled",
+  "storeProposal": "Dogcollar8415069208748 has kennel-cover description; supplier specs and price require review. Store unchanged; purple catcollar campaign is a different product.",
+  "published": [
+    "ANA ordinary-pet cabin flag corrected; seasonal short-nosed breed restriction corrected",
+    "Singapore Airlines ordinary-pet cabin flag corrected; raw summary permit validity30to90days",
+    "Singapore dog/cat licensing and import permit90dayvalidity corrected; Changi recognizedagent requirement added effective2026-04-01"
+  ],
+  "liveVerification": "All4affected pages HTTP200, correctedSSR present, oldcheckedtext absent,selfcanonical,sitemap-listed",
+  "actualIndexing": "Google/Bing actualindexing andsubmissionunverified; no authorizedinspection access; limitedpublicchecks recordedperURL",
+  "preparedOnly": [
+    "JAL requires domestic/international scopedrepresentation; no blanket cabin exclusion published",
+    "Japan certificateform scope followup",
+    "Known GB alias reconciliation and Volaris mojibake unchanged"
+  ],
+  "customerDataChanged": false,
+  "spend": 0,
+  "appDeploymentRequired": false,
+  "publicationMethod": "Scoped database compare-and-set; source unchanged; rollback saved"
+}

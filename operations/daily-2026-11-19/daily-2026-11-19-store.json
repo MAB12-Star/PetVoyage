@@ -1,0 +1,86 @@
+{
+  "checkedAtUtc": "2026-11-19T17:04:54.486Z",
+  "scope": "Read-only Shopify operations review",
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "verified": true,
+    "currency": "USD",
+    "plan": "Basic"
+  },
+  "baseline": "operations/daily-2026-11-18/store.json",
+  "orders": {
+    "covered": 13,
+    "totalCount": 13,
+    "newestCreatedAt": "2026-11-07T22:04:55Z",
+    "financialStatusCounts": {
+      "PAID": 10,
+      "REFUNDED": 3
+    },
+    "fulfillmentStatusCounts": {
+      "REQUEST_DECLINED": 2,
+      "FULFILLMENT_NOT_REQUIRED": 3,
+      "UNFULFILLED": 4,
+      "ON_HOLD": 3,
+      "IN_PROGRESS": 1
+    },
+    "knownOwnerTestOrder": {
+      "reference": "#1013",
+      "financialStatus": "PAID",
+      "fulfillmentStatus": "REQUEST_DECLINED",
+      "note": "Previously documented owner test; unchanged status. No customer or fulfillment mutations."
+    },
+    "conclusion": "All 13 orders reviewed. Creation and aggregate financial/fulfillment status match Nov18 baseline. list_orders omits updatedAt, so no assertion about other field updates."
+  },
+  "products": {
+    "covered": 50,
+    "totalCount": 122,
+    "hasNextPage": true,
+    "statusCounts": {
+      "ACTIVE": 30,
+      "DRAFT": 20
+    },
+    "activeZeroAggregateInventoryCount": 3,
+    "updatedAfterPriorReview": [
+      {
+        "title": "Ultra Soft Dog Crate Pad with Star Print",
+        "handle": "ultra-soft-dog-crate-pad-with-star-print",
+        "updatedAt": "2026-11-19T13:54:18Z",
+        "status": "ACTIVE",
+        "totalInventory": 10
+      },
+      {
+        "title": "Foldable Travel Cat Toilet Litter Box",
+        "handle": "foldable-travel-cat-toilet-litter-box",
+        "updatedAt": "2026-11-19T07:50:46Z",
+        "status": "ACTIVE",
+        "totalInventory": 50
+      }
+    ],
+    "note": "First50 sorted UPDATED_AT descending. No automatic pagination. Update timestamps do not prove content/price/stock changed; no field-level prior snapshot. Aggregate inventory is not supplier stock or fulfillment readiness."
+  },
+  "findings": [
+    {
+      "type": "verified_live_catalog_mismatch",
+      "product": "Reflective Soft Neoprene Padded Dog Collar",
+      "productId": "gid://shopify/Product/8415069208748",
+      "url": "https://petsvoyage.myshopify.com/products/reflective-soft-neoprene-padded-dog-collar",
+      "status": "ACTIVE",
+      "priceUSD": "154.47",
+      "totalInventory": 0,
+      "issue": "Title/images are dog collar; complete description and specifications describe a Universal Heavy-Duty Kennel Cover, including wire crate fit, mesh windows and roll-up shades.",
+      "firstDetectedByThisReview": true,
+      "knownUpdatedAt": "2026-11-13T07:22:07Z",
+      "newChangeToday": false,
+      "preparedProposal": "Do not promote this SKU until supplier/title/SKU match and collar specifications are verified. Replace entire kennel-cover description with verified collar copy and review price. Owner review required; no store publishing performed."
+    }
+  ],
+  "newActionableDelta": true,
+  "changesMade": [],
+  "customerMessagesSent": 0,
+  "spend": 0,
+  "coverageGaps": [
+    "Remaining72 products not reviewed",
+    "Variant sellability and full inventory tracking not verified",
+    "Supplier availability and fulfillment readiness not confirmed"
+  ]
+}

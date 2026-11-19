@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-19",
+  "checkedAtUtc": "2026-11-19T17:04:49.873206+00:00",
+  "role": "read-only website quality and SEO",
+  "baseline": "operations/daily-2026-11-18/web.json",
+  "sitemapUrlCount": 742,
+  "urlEvidence": [
+    {
+      "url": "https://www.petvoyage.ai/",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/",
+      "title": "PetVoyage | Plan a thoughtful journey with your pet",
+      "canonical": "https://www.petvoyage.ai/",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 1,
+      "structuredDataErrors": [],
+      "sitemapListed": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/robots.txt",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/robots.txt",
+      "title": null,
+      "canonical": null,
+      "robots": [],
+      "xRobotsTag": null,
+      "h1Count": 0,
+      "structuredDataScripts": 0,
+      "structuredDataErrors": [],
+      "sitemapListed": false,
+      "contents": "User-agent: *\nDisallow: /admin/\nDisallow: /account/\nDisallow: /auth/\nDisallow: /dashboard\nDisallow: /favorites/\n\nSitemap: https://www.petvoyage.ai/sitemap.xml\n\n"
+    },
+    {
+      "url": "https://www.petvoyage.ai/sitemap.xml",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/sitemap.xml",
+      "title": null,
+      "canonical": null,
+      "robots": [],
+      "xRobotsTag": null,
+      "h1Count": 0,
+      "structuredDataScripts": 0,
+      "structuredDataErrors": [],
+      "sitemapListed": false
+    },
+    {
+      "url": "https://www.petvoyage.ai/getCountryRegulationList",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/getCountryRegulationList",
+      "title": "Country Pet Import Rules | PetVoyage",
+      "canonical": "https://www.petvoyage.ai/getCountryRegulationList",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 1,
+      "structuredDataErrors": [],
+      "sitemapListed": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/regulations/airlineList",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/regulations/airlineList",
+      "title": "Airlines That Accept Pets | PetVoyage",
+      "canonical": "https://www.petvoyage.ai/regulations/airlineList",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 1,
+      "structuredDataErrors": [],
+      "sitemapListed": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "title": "Pet Travel Requirements for Mexico - Dog & Cat",
+      "canonical": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 2,
+      "structuredDataErrors": [],
+      "sitemapListed": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "title": "Pet Travel Requirements for United States - dog",
+      "canonical": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 2,
+      "structuredDataErrors": [],
+      "sitemapListed": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "title": "Pet Travel Requirements for United States - cat",
+      "canonical": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 2,
+      "structuredDataErrors": [],
+      "sitemapListed": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/volaris",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/airlines/volaris",
+      "title": "Volaris Pet Policy | PetVoyage",
+      "canonical": "https://www.petvoyage.ai/airlines/volaris",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 2,
+      "structuredDataErrors": [],
+      "sitemapListed": true,
+      "mojibakePresent": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "title": "Pet Travel Requirements for Great Britain (England, Scotland, Wales) - dog",
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=dog",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 2,
+      "structuredDataErrors": [],
+      "sitemapListed": true,
+      "sixMonthTextPresent": true,
+      "fourMonthTextPresent": false
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=cat",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=cat",
+      "title": "Pet Travel Requirements for Great Britain (England, Scotland, Wales) - cat",
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=cat",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 2,
+      "structuredDataErrors": [],
+      "sitemapListed": true,
+      "sixMonthTextPresent": true,
+      "fourMonthTextPresent": false
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=ferret",
+      "status": 200,
+      "finalUrl": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=ferret",
+      "title": "Pet Travel Requirements for Great Britain (England, Scotland, Wales) - ferret",
+      "canonical": "https://www.petvoyage.ai/country/Great%20Britain%20(England%2C%20Scotland%2C%20Wales)?petType=ferret",
+      "robots": [
+        "index, follow, max-image-preview:large"
+      ],
+      "xRobotsTag": null,
+      "h1Count": 1,
+      "structuredDataScripts": 2,
+      "structuredDataErrors": [],
+      "sitemapListed": true,
+      "sixMonthTextPresent": true,
+      "fourMonthTextPresent": false
+    }
+  ],
+  "actualIndexing": {
+    "Google": "Unverified: no authorized Search Console URL Inspection tool available",
+    "Bing": "Unverified: no authorized Bing Webmaster URL Inspection tool available",
+    "sitemapSubmission": "Unverified",
+    "negativePublicSearchResults": "Not proof of non-indexing"
+  },
+  "publishedChanges": [],
+  "sourceEdits": false,
+  "customerDataChanged": false
+}

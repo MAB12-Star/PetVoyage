@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-19",
+  "status": "PREPARED_NOT_PUBLISHED",
+  "countryModel": "./models/countryPetRegulationList",
+  "additionalCandidates": [
+    {
+      "record": "Singapore",
+      "_id": "6900f3eeb55bb8ac536b3c1a",
+      "field": "regulationsByPetType.Dog.certifications.Changi arrival clearance and Cat equivalent",
+      "source": "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/",
+      "effectiveDate": "2026-04-01",
+      "value": {
+        "description": "<p>For personal pets arriving through Singapore Changi Airport, appoint an AVS-recognised pet agent before arrival to handle import clearance at CAPQ. This requirement took effect on 1 April 2026.</p>",
+        "requirements": [
+          "Give the agent the import licence, original veterinary health certificate, vaccination records and rabies serology report, plus captain’s declaration when applicable. Manifested cargo also needs the air waybill.",
+          "Check CAPQ opening hours before booking; pets arriving outside opening hours are held until the next working day."
+        ]
+      },
+      "scope": "Changi air arrival, both accompanied/excessbaggage andmanifestedcargo; notTuascrossing"
+    },
+    {
+      "record": "ANA",
+      "field": "carrierCargoDetails",
+      "source": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "prior": "Short-headed dog breeds (e.g., Bulldog, French Bulldog, Boxer, Pug, etc.) are not accepted on international flights year-round.",
+      "corrected": "From May 1 through October 31 each year, ANA does not accept its listed short-nosed dog breeds. Check the current breed list and flight conditions before booking.",
+      "effectiveDate": null
+    },
+    {
+      "record": "Singapore Airlines",
+      "field": "PetPolicySummary",
+      "source": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+      "prior": "Import license/Transshipment license, valid for 30 days",
+      "corrected": "Import license/Transshipment license, valid for 90 days",
+      "effectiveDate": null
+    }
+  ],
+  "JAL": {
+    "status": "HOLD FOR SCOPED REPRESENTATION",
+    "reason": "Cabin cats/dogs/birds/mammals need correction, but domesticJapan currentlyallows certain turtles/aquaticanimals/insects. BlanketNo incorrect.",
+    "sources": [
+      "https://www.jal.co.jp/jp/en/dom/support/pet/",
+      "https://www.jal.co.jp/jp/en/inter/support/pet/"
+    ]
+  },
+  "Japan": {
+    "reviewScope": "Corebaselineonly, notfullcertificationaudit",
+    "preparedGap": "Record says FormA/C regardlessorigin. Currentprimaryrecommendedforms areACnondesignated andABdesignated. FutureboundedcertificatecheckshouldreconcilepriorgenericFormA/Candexplicitdesignatedresidencecriteria; notincludedinrootcurrentpublicationbatch."
+  }
+}

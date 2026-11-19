@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-19",
+  "status": "PREPARED_NOT_PUBLISHED",
+  "readOnly": true,
+  "inventory": {
+    "countryRecords": 131,
+    "airlineRecords": 164,
+    "fullInventoryIsNotFullVerification": true
+  },
+  "airlines": [
+    {
+      "_id": "677345dae3fb062cac41ef9a",
+      "code": "NH",
+      "source": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "effectiveDate": null,
+      "scope": "Ordinary pets on ANA-operated scheduled flights; assistance dogs separate",
+      "patch": {
+        "inCompartment": "no",
+        "inCompartmentAnimals": [],
+        "inCompartmentDetails": "<p>Ordinary pets are not accepted in the passenger cabin on ANA-operated flights. Eligible pets travel as checked baggage in the hold; unaccompanied cargo is a separate service. Assistance dogs follow separate rules. Confirm the operating airline on codeshares.</p>",
+        "carrierCompartmentDetails": "<p>There is no ordinary in-cabin pet carrier service on ANA-operated flights. Assistance-dog arrangements are separate; the pet checked-baggage carrier rules apply to hold travel.</p>"
+      },
+      "prior": {
+        "inCompartment": "Yes",
+        "inCompartmentAnimals": [
+          "Mammals",
+          "Birds"
+        ],
+        "carrierCompartmentDetails": "Falsely says pets on same flight are carry-on baggage"
+      }
+    },
+    {
+      "_id": "677345dae3fb062cac41ef9d",
+      "code": "SQ",
+      "source": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+      "corroboratingSource": "https://www.singaporeair.com/en_UK/es/faq/sia-scoot-codeshare-flights/",
+      "effectiveDate": null,
+      "scope": "Ordinary pets; assistance dogs separate; operating carrier and route restrictions remain",
+      "patch": {
+        "inCompartment": "no",
+        "inCompartmentAnimals": [],
+        "inCompartmentDetails": "<p>Ordinary pets are not accepted in the passenger cabin on Singapore Airlines flights. Eligible dogs and cats may travel as checked baggage, subject to breed, aircraft, route and space restrictions. Assistance dogs follow separate rules.</p>",
+        "carrierCompartmentDetails": "<p>There is no ordinary in-cabin pet carrier service. Assistance dogs follow separate acceptance and documentation requirements.</p>"
+      },
+      "prior": {
+        "inCompartment": "Yes",
+        "inCompartmentAnimals": [
+          "Dogs",
+          "Cats"
+        ]
+      }
+    }
+  ],
+  "country": {
+    "_id": "6900f3eeb55bb8ac536b3c1a",
+    "destinationCountry": "Singapore",
+    "source": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/",
+    "sourceUpdated": "2026-10-19",
+    "effectiveDate": null,
+    "scope": "Dog/cat licence and import licence requirements; all origin categories with risk/history qualification",
+    "patch": {
+      "regulationsByPetType.Dog.certifications.Import License": {
+        "description": "<p>Obtain a Singapore dog or cat licence through the Pet Animal Licensing System (PALS) before applying for an import licence through GoBusiness. The import licence must be obtained before arrival and is valid for 90 days from its issue date.</p>",
+        "requirements": [
+          "Select the current AVS veterinary conditions for the exporting country or region and the pet’s residence and transit history; vaccination, testing and quarantine requirements differ.",
+          "Arrange any required quarantine approval or reservation before applying for the import licence.",
+          "Book the border inspection at least 5 days before arrival and bring the import licence to airline check-in."
+        ]
+      },
+      "regulationsByPetType.Cat.certifications.Import License": {
+        "description": "<p>Obtain a Singapore dog or cat licence through the Pet Animal Licensing System (PALS) before applying for an import licence through GoBusiness. The import licence must be obtained before arrival and is valid for 90 days from its issue date.</p>",
+        "requirements": [
+          "Select the current AVS veterinary conditions for the exporting country or region and the pet’s residence and transit history; vaccination, testing and quarantine requirements differ.",
+          "Arrange any required quarantine approval or reservation before applying for the import licence.",
+          "Book the border inspection at least 5 days before arrival and bring the import licence to airline check-in."
+        ]
+      }
+    },
+    "prior": {
+      "Dog": "AVA/dog licence; both licences must be submitted30days beforearrival",
+      "Cat": "AVA/dog licence forcat; import application30daysbeforearrival"
+    }
+  },
+  "pending": {
+    "JAL": "Official scheduled pet page supports checked/cargo arrangement; checking explicit cabin exclusion before recommending patch.",
+    "SingaporeAgent": "ANA states mandatoryAVSagent Changi fromApr1 2026, government verification pending."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-19",
+  "method": "Available connected-tool discovery plus direct public HTTPS, sitemap inspection and limited public web search",
+  "authorizedInspection": {
+    "GoogleSearchConsole": "unavailable",
+    "BingWebmasterTools": "unavailable"
+  },
+  "actualGoogleIndexing": "unverified",
+  "actualBingIndexing": "unverified",
+  "sitemapSubmission": "unverified",
+  "publicDiscoverability": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/volaris",
+      "method": "generic web search",
+      "result": "Found search result, crawled four days ago; engine-specific indexing not established"
+    },
+    {
+      "url": "https://www.petvoyage.ai/",
+      "method": "generic web search",
+      "result": "Found search result, crawled today; engine-specific indexing not established"
+    },
+    {
+      "url": "https://www.petvoyage.ai/fr/",
+      "method": "generic web search",
+      "result": "Found search result, crawled four days ago; engine-specific indexing not established"
+    },
+    {
+      "url": "https://www.petvoyage.ai/es/",
+      "method": "generic web search",
+      "result": "Found search result, crawled four days ago; engine-specific indexing not established"
+    }
+  ],
+  "engineSpecificAttempts": [
+    {
+      "engine": "Google",
+      "query": "site:www.petvoyage.ai/airlines/volaris",
+      "result": "Direct public search URL inaccessible with web tool; no indexing conclusion"
+    },
+    {
+      "engine": "Bing",
+      "query": "site:www.petvoyage.ai/airlines/volaris",
+      "result": "Direct public search URL inaccessible with web tool; no indexing conclusion"
+    }
+  ],
+  "guidanceReviewed": [
+    {
+      "url": "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+      "checked": "2026-11-19",
+      "takeaway": "URL Inspection requires authorized Search Console access. Crawl requests and sitemap inclusion do not guarantee indexing."
+    },
+    {
+      "url": "https://www.bing.com/webmasters/help/url-inspection-55a30305",
+      "checked": "2026-11-19",
+      "result": "Public application requires JavaScript; authenticated inspection unavailable."
+    }
+  ],
+  "knownPreparedOnly": [
+    {
+      "finding": "Volaris policy quotation-mark mojibake persists",
+      "newDelta": false,
+      "status": "Known Nov18 issue; no source edits by this read-only specialist"
+    },
+    {
+      "finding": "GB aliases need content reconciliation before SEO consolidation",
+      "newDelta": false,
+      "status": "No broad redirects/canonicals proposed without preserving distinct species content"
+    }
+  ],
+  "sitemapDelta": "742 URLs today vs755 Nov18. Current source applies identityReview archived/blocked filter; full Nov10 baseline comparison shows34legacy/non-airline removals,21modern-airline additions,6other additions. No sampled country pages lost.",
+  "publishedChanges": [],
+  "sourceEdits": false,
+  "customerDataChanged": false
+}

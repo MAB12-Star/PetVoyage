@@ -1,0 +1,90 @@
+{
+  "recoveryDate": "2026-11-09",
+  "status": "recovery_incomplete",
+  "originalStateRecovered": false,
+  "historyVerified": false,
+  "notes": "Historical coverage, metrics, approvals and campaign progress are unknown. Consult recovered evidence; do not assume completion.",
+  "latestReview": {
+    "date": "2026-11-10",
+    "productionCommit": "a2d8967a97d37b2c7455654a53cb9d4a8209ddcf",
+    "productionGitMatchesGithub": true,
+    "productionWorkingTreeClean": true,
+    "processStatus": "online",
+    "store": "petsvoyage.myshopify.com",
+    "storeCoverage": "10 most recent of 13 orders; no new actionable delta; known owner test #1013 retained on hold",
+    "sitemapUrls": 749,
+    "websiteChecks": "7 endpoints HTTP 200; limited public crawlability checks passed",
+    "actualIndexing": "Not verified; Search Console/Bing URL Inspection unavailable",
+    "travelCoverage": "Bounded U.S.\u2013Mexico dog/cat policy review; broader inventory incomplete",
+    "publishedChanges": [
+      {
+        "record": "United States / cat / Health Certificate",
+        "status": "PUBLISHED",
+        "change": "Qualify APHIS federal baseline and distinguish state/territory health certificate requirements",
+        "sourceCheckedDate": "2026-11-10",
+        "effectiveDate": null,
+        "liveHttpStatus": 200,
+        "rollback": "/home/ec2-user/petvoyage-rollback/us-cat-certification-2026-11-10"
+      }
+    ],
+    "customerDataChanged": false,
+    "adSpend": 0,
+    "evidenceDirectory": "operations/daily-2026-11-10"
+  },
+  "review20261111": {
+    "date": "2026-11-11",
+    "productionCommit": "a2d8967a97d37b2c7455654a53cb9d4a8209ddcf",
+    "store": "petsvoyage.myshopify.com",
+    "storeCoverage": "10 of 13 orders sampled, no new actionable changes",
+    "travelCoverage": "Volaris bounded review, two corrections published, broader coverage incomplete",
+    "publishedEvidence": "daily-2026-11-11/VOLARIS-POLICY-PUBLISHED-2026-11-11.json",
+    "indexingChecks": [
+      "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "https://www.petvoyage.ai/blog/how-my-trip-from-mexico-to-the-usa-went-sideways-with-two-dogs-and-a-cat"
+    ],
+    "indexingEvidence": "Public HTTPS and sitemap checks: both HTTP 200, self-canonical, index/follow, sitemap-listed. Public search inconclusive. Google/Bing URL Inspection unavailable. Actual indexing and sitemap submission unverified."
+  },
+  "review20261118": {
+    "date": "2026-11-18",
+    "productionCommit": "e9a888824cd7ba8dfff2a98c4e2385ff727aa477",
+    "store": "petsvoyage.myshopify.com; all13 orders unchanged; bounded100 product sample",
+    "inventoryCountryRecords": 131,
+    "inventoryAirlineRecords": 143,
+    "coverageIncomplete": true,
+    "published": "Great Britain detailed alias: dog/cat/ferret GB-issued AHC return duration four to qualified six months; all3live pages verified",
+    "effectiveDate": null,
+    "evidence": "daily-2026-11-18/review.json",
+    "actualIndexing": "Google/Bing unverified; inspection unavailable and publicengineURLs inaccessible",
+    "localSourceSynchronized": true
+  },
+  "review20261119": {
+    "date": "2026-11-19",
+    "sourceCommitBefore": "7e59dcb33c9c8b31d23003251edd3b937fd26bcf",
+    "productionWorkingTreeBefore": "clean",
+    "process": "app online; legacy duplicate stopped",
+    "inventory": {
+      "countryRecords": 131,
+      "airlineRecords": 164,
+      "coverageIncomplete": true
+    },
+    "store": "petsvoyage.myshopify.com verified; all13orders unchanged;50of122products sampled",
+    "storeProposal": "Dogcollar8415069208748 has kennel-cover description; supplier specs and price require review. Store unchanged; purple catcollar campaign is a different product.",
+    "published": [
+      "ANA ordinary-pet cabin flag corrected; seasonal short-nosed breed restriction corrected",
+      "Singapore Airlines ordinary-pet cabin flag corrected; raw summary permit validity30to90days",
+      "Singapore dog/cat licensing and import permit90dayvalidity corrected; Changi recognizedagent requirement added effective2026-04-01"
+    ],
+    "liveVerification": "All4affected pages HTTP200, correctedSSR present, oldcheckedtext absent,selfcanonical,sitemap-listed",
+    "actualIndexing": "Google/Bing actualindexing andsubmissionunverified; no authorizedinspection access; limitedpublicchecks recordedperURL",
+    "preparedOnly": [
+      "JAL requires domestic/international scopedrepresentation; no blanket cabin exclusion published",
+      "Japan certificateform scope followup",
+      "Known GB alias reconciliation and Volaris mojibake unchanged"
+    ],
+    "customerDataChanged": false,
+    "spend": 0,
+    "appDeploymentRequired": false,
+    "publicationMethod": "Scoped database compare-and-set; source unchanged; rollback saved",
+    "evidence": "daily-2026-11-19/review.json"
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "checkedAt": "2026-11-19T17:09:05.080Z",
+  "status": "PUBLISHED",
+  "rollback": "/home/ec2-user/petvoyage-rollback/asia-pet-policy-2026-11-19",
+  "sourceCommit": "7e59dcb33c9c8b31d23003251edd3b937fd26bcf",
+  "changes": [
+    {
+      "id": "677345dae3fb062cac41ef9a",
+      "code": "NH",
+      "slug": "all-nippon-airways",
+      "source": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "scope": "Ordinary pets on ANA-operated scheduled flights; assistance dogs separate",
+      "effectiveDate": null,
+      "patch": {
+        "inCompartment": "no",
+        "inCompartmentAnimals": [],
+        "inCompartmentDetails": "<p>Ordinary pets are not accepted in the passenger cabin on ANA-operated flights. Eligible pets travel as checked baggage in the hold; unaccompanied cargo is a separate service. Assistance dogs follow separate rules. Confirm the operating airline on codeshares.</p>",
+        "carrierCompartmentDetails": "<p>There is no ordinary in-cabin pet carrier service on ANA-operated flights. Assistance-dog arrangements are separate; the pet checked-baggage carrier rules apply to hold travel.</p>",
+        "petPolicyURL": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+        "carrierCargoDetails": "<section class=\"container my-4\">\n<h2 class=\"mb-3\">Checked/Cargo Pet Transport Rules</h2>\n<ul>\n  <li>Pets transported as cargo must be healthy; recently born puppies are not accepted.</li>\n  <li>From May 1 through October 31 each year, ANA does not accept its listed short-nosed dog breeds. Check the current breed list and flight conditions before booking.</li>\n  <li>Containers must comply with IATA Live Animals Regulations, Chapter 8, and provide ample space for the animal to stand, sit, lie down, and turn around.</li>\n  <li>Container requirements include:</li>\n</ul>\n<table class=\"table table-sm\">\n<thead><tr><th>Requirement</th><th>Description</th></tr></thead>\n<tbody>\n<tr><td>Material</td><td>Resistant to deformation and damage, withstand animal weight</td></tr>\n<tr><td>Ventilation</td><td>Openings in at least three directions with fine mesh netting</td></tr>\n<tr><td>Security</td><td>Locks or functions to prevent accidental opening</td></tr>\n<tr><td>Interior</td><td>No projections causing injury, clean, water absorbents to prevent leakage</td></tr>\n<tr><td>Structure</td><td>Prevent escape and damage to other animals</td></tr>\n<tr><td>Handles</td><td>Attached as required</td></tr>\n</tbody>\n</table>\n<ul>\n  <li>Animals are transported in aircraft cargo compartments; temperature and pressure conditions may vary and affect pets.</li>\n  <li>Advance arrangements for quarantine, delivery, and documentation are required.</li>\n  <li>Customers must find available air cargo agents at departure points for cargo transport.</li>\n</ul>\n<p class=\"alert alert-warning\">ANA is not liable for injury or death of pets during transport due to health conditions or environmental factors.</p>\n</section>"
+      },
+      "prior": {
+        "inCompartment": "Yes",
+        "inCompartmentAnimals": [
+          "Mammals",
+          "Birds"
+        ],
+        "inCompartmentDetails": null,
+        "carrierCompartmentDetails": "<section class=\"container my-4\">\n<h2 class=\"mb-3\">In-Cabin Pet Carrier Rules</h2>\n<p>Pets traveling on the same flight as their owners are checked in as carry-on baggage.</p>\n<p>Passengers wishing to bring a pet cage on board should check the carry-on baggage size and rules for international flights.</p>\n<p>Service dogs must lie on the cabin floor; large dogs may require purchase of an adjacent seat if they intrude into adjacent space or aisle.</p>\n</section>",
+        "petPolicyURL": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+        "carrierCargoDetails": "<section class=\"container my-4\">\n<h2 class=\"mb-3\">Checked/Cargo Pet Transport Rules</h2>\n<ul>\n  <li>Pets transported as cargo must be healthy; recently born puppies are not accepted.</li>\n  <li>Short-headed dog breeds (e.g., Bulldog, French Bulldog, Boxer, Pug, etc.) are not accepted on international flights year-round.</li>\n  <li>Containers must comply with IATA Live Animals Regulations, Chapter 8, and provide ample space for the animal to stand, sit, lie down, and turn around.</li>\n  <li>Container requirements include:</li>\n</ul>\n<table class=\"table table-sm\">\n<thead><tr><th>Requirement</th><th>Description</th></tr></thead>\n<tbody>\n<tr><td>Material</td><td>Resistant to deformation and damage, withstand animal weight</td></tr>\n<tr><td>Ventilation</td><td>Openings in at least three directions with fine mesh netting</td></tr>\n<tr><td>Security</td><td>Locks or functions to prevent accidental opening</td></tr>\n<tr><td>Interior</td><td>No projections causing injury, clean, water absorbents to prevent leakage</td></tr>\n<tr><td>Structure</td><td>Prevent escape and damage to other animals</td></tr>\n<tr><td>Handles</td><td>Attached as required</td></tr>\n</tbody>\n</table>\n<ul>\n  <li>Animals are transported in aircraft cargo compartments; temperature and pressure conditions may vary and affect pets.</li>\n  <li>Advance arrangements for quarantine, delivery, and documentation are required.</li>\n  <li>Customers must find available air cargo agents at departure points for cargo transport.</li>\n</ul>\n<p class=\"alert alert-warning\">ANA is not liable for injury or death of pets during transport due to health conditions or environmental factors.</p>\n</section>"
+      }
+    },
+    {
+      "id": "677345dae3fb062cac41ef9d",
+      "code": "SQ",
+      "slug": "singapore-airlines",
+      "source": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+      "scope": "Ordinary pets; assistance dogs separate; operating carrier and route restrictions remain",
+      "effectiveDate": null,
+      "patch": {
+        "inCompartment": "no",
+        "inCompartmentAnimals": [],
+        "inCompartmentDetails": "<p>Ordinary pets are not accepted in the passenger cabin on Singapore Airlines flights. Eligible dogs and cats may travel as checked baggage, subject to breed, aircraft, route and space restrictions. Assistance dogs follow separate rules.</p>",
+        "carrierCompartmentDetails": "<p>There is no ordinary in-cabin pet carrier service. Assistance dogs follow separate acceptance and documentation requirements.</p>",
+        "petPolicyURL": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+        "PetPolicySummary": "Travelling with pets\nWe welcome your pet on board our flights*, whether they are travelling as checked baggage or in cargo. You\u2019ll also need to prepare all necessary accompanying documents to ensure a smooth journey for both you and your four-legged friend.\n\nIf you are travelling with an assistance dog, please refer here.\n\n*Please note:\n\nWe only permit the carriage of cats and dogs. Please ensure that your cat or dog does not belong to a prohibited breed.\nWe are unable to carry pregnant pets.\nAs there is no temperature control in the cargo hold, we are unable to accept your pet on all our Boeing 737-operated flights. If you are unsure of the type of aircraft that you will be travelling on, please refer to the Flight Schedule page.\nDue to operational constraints, we are unable to accept your pets on Flight SQ21 departing from Newark to Singapore and SQ23 departing from New York to Singapore. You may travel with your pet from New York to Singapore on SQ25.\n\nChecked baggage\nYour pet can travel with you on the same flight as checked baggage, as long as it's at least three months old. We're happy to accommodate most domesticated cats and most dog breeds. Depending on your departure, destination, or transit country, other restrictions may also apply.\n\nDue to Occupational Health and Safety rules, if the combined weight of your pet(s) and its container exceeds 32kg, please make arrangements for your pet(s) to travel via cargo instead.\n\nCargo\nTo arrange for your pet to travel in the air-conditioned comfort and security of our cargo, contact your local Singapore Airlines CargoExternal Link office before your flight.\n\nGetting your pet ready for travel\nTo help prepare for your travel, we encourage you to go through the Self-checklist for Travelling with Pets as Checked Baggage before proceeding to the airport.\n\nBefore your travel\nContact Singapore Airlines at least two weeks before your departure. We will need the following information on your pet:\n\nType / breed / species\nGender\nName\nAge\nColour\nWeight of pet\nWeight of container\nDimensions of container (length x breadth x height)\n\nDo note that every country has its own set of requirements when it comes to travelling with animals. We encourage you to always check your departure, transit, and arriving country's local requirements and restrictions.\n\nWe'll need the following documents if your pet is travelling out of Singapore:\n\nExport license\nIndemnity form\nA veterinary health certificate\nRabies vaccination letter\nTransshipment license (if any)\nPet's passport (if any)\n\nWe'll need the following documents if your pet is travelling to or transiting in Singapore:\n\nImport license/Transshipment license, valid for 90 days\nIndemnity form\nA veterinary health certificate\nVaccination records with dog's or cat's microchip number indicated\n\nRemember to bring all these documents along when you check in at the airport.\n\nPreparing for your travel\nPets can get anxious in unfamiliar surroundings, but there are steps that can be taken to help them relax.\n\nWe recommend you do the following:\n\nA few weeks before departure, acclimatize your pet to the container it will be traveling in. Periodically place your pet within the container and keep it closed for about 2 hours, before giving it a treat.\nPlace a familiar blanket and absorbent material on the container floor.\nOn the day of departure, provide your pet a light meal and a little water 2 hours before placing it in the container.\nWalk your pet before proceeding to the airport.\nAlways remove your pet\u2019s leash before placing it in the container.\nDo not administer any forms of sedatives or tranquilizers to your pet before the flight.\n\nRestrictions\nDog breeds\nWe're unable to accept the following dog breeds (including crossbreed and any other brachycephalic breeds dogs) for carriage on SQ flights, whether as cargo or as checked baggage.\n\nAkita\nBoerboel\nBoston Terrier\nBoxer\nBrussels Griffon (Petit Brabancon)\nBull Dogs, including American, French, and English Bull Dogs\nChow Chow\nDogo Argentino\nFila Brasileiro\nJapanese Chin (Chin, Japanese Spaniels, Japanese Pug)\nLhasa Apso\nMastiffs, including Neapolitan, and Dogue de Bordeaux\nPerro De Presa Canario\nPit Bull (American Pit Bull Terriers, American Staffordshire Terrier, American Bull Dog, and Staffordshire Bull Terrier)\nPugs, including Carlino, Chinese, Mopshond, Mops Hund, and Pekingese\nShar-Pei\nShih Tzu\nBrachycephalic Spaniel, including Cavalier King Charles Spaniel, English Toy Spaniel (King Charles Spaniel), and Tibetan Spaniels\nTosa\n\nCat breeds\nWe're unable to accept the following cat breeds (including crossbreed and any other brachycephalic breeds cats) for carriage on SQ flights, whether as cargo or as checked baggage.\n\nBritish Shorthair\nBurmese\nExotic Shorthair\nHimalayan\nPersian\nScottish Fold\n\nDestinations\nFor destination specific regulations and documents required for pet travel, refer to IATA Travel CentreExternal Link.\nDue to specific destination restrictions, we're unable to transport your pet into or out of the destinations below as checked baggage. For assistance on transporting your pet as cargo, get in touch with your local Singapore Airlines Cargo officeExternal Link.\n\nInto/Out of Australia\nInto/Out of Brunei\nInto/Out of Denpasar, Bali\nInto/Out of Houston\nInto/Out of London Gatwick Airport\nInto/Out of Manchester\nInto/Out of New Zealand\nInto/Out of South Africa\nInto Dubai\nInto Hong Kong SAR\nInto London Heathrow Airport\n\nPet container requirements\nThe design and construction of your pet's container must conform to IATA standardsExternal Link. The maximum height of the container depends on the aircraft in which your pet will be travelling: 70cm on A350 aircraft, 60cm on A380 aircraft, 101cm on B777 aircraft and 111cm on B787 aircraft.\n\nFor a safe and comfortable journey for your pet, the container must:\n\nBe of the right size. The container should have enough space for your pet to turn about normally while standing, for it to stand and sit erect, and lie in a natural position.\nBe well ventilated. The container must have adequate ventilation on at least three of its sides, with the majority of the ventilation on the upper part of the container.\nCome with food and water containers. Either fixed inside the container or accessible for replenishment from outside the container.\nBe properly secured. To prevent your pet from escaping.\n\nThe minimum dimensions (in length, width, and height) of the container are based on the size of your pet, where:\n\nLength = A + \u00bd B\nWidth = C x2\nHeight = D\n\nA = length of your pet from the tip its nose to the base/root of its tail\nB = height from the ground to its elbow joint\nC = width across its shoulders or its widest point, whichever is greater\nD = height of your pet in its natural standing position, from the top of its head or ear tip to the floor, whichever is higher\n\nIf more than one pet is travelling with you, they must be housed in separate containers. Puppies or kittens from the same litter may occupy the same container if they're three to six months of age, and weigh less than 14kg each. A maximum of two puppies or kittens are allowed in each container.\n\nVisit IATAExternal Link for more details.\n\nAt the airport\nCheck-in\nWe recommend that you check in at least two hours before your scheduled flight departure. If you are departing out of the United States, please check in at least three hours before your departure for security screening.\n\nPets should be checked in at the same check-in counter as yourself. Please present the documents required upon check-in, as well as the signed indemnity form.\n\nBefore boarding\nAfter check-in, you may proceed to the boarding gate as per normal. Your pet will be stored in the baggage storage and transported to the aircraft just before departure, to minimize exposure to weather and temperature.\n\nInside the aircraft\nChecked-in pets will be placed in the bulk cargo hold, which is temperature controlled. Please note that temperature conditions may vary between cargo and passenger cabins. During the flight, your pet will have access to food and water bowls that are fixed inside the container, which can only be replenished while the flight is on the ground.\n\nOn arrival\nDifferent airports have different conditions of quarantine, and locations where they present the pet for collection. Check with the arrival staff at your destination airport for more details.\n\nConnections, transshipments, and transits\nInterline carriage\nIf you're connecting to another airline, you must comply with the airline's rules and regulations for pet travel. Get in touch with the airline for more details. Note that we do not accept pets from other airlines on all our flights.\n\nImport, export and transshipment of pets into, out of or through India\nIf you're importing, exporting or transshipping pets into, out of or via India, please obtain the information on the required certificates and licenses from the Animal Quarantine & Certification Services (AQCS)External Link.\n\nImport, export and transshipment of pets into, out of or through Singapore\nIf you're importing, exporting or transshipping pets into, out of or via Singapore, apply for the relevant Animal & Veterinary Service (AVS) licensesExternal Link. Transshipment, import permit of export permit fees will be payable to the AVS.\n\nTransiting in Singapore\nIf you're transiting through Singapore, with a duration of more than six hours, your pets will be safely transferred to our Ground Handling Agent, SATS. Your pets will be placed in a comfortable and air-conditioned area, with water provided. There will be no feeding or walking of pets during this period as SATS staff are not trained to do so.\n\nImport and transshipment of pets into the United States\nIf you're importing or transshipping dogs into the United States, please complete the US Dog Import Declaration FormExternal Link.\n\nCharges\nIf you\u2019re travelling with a pet, your pet and its container are not counted as part of your free checked baggage allowance. They are considered additional baggage and will incur additional baggage fees. Pre-paid and discounted rates will not be available for your pet\u2019s carriage.\n\nFor all flights, except those to and from the USA\nYour charges will be charged separately, according to the total weight of your pet and its container.\n\nFor flights to and from the USA\nAccording to the piece concept, your pet and its container will be considered as two additional pieces of baggage, and they will be charged separately.\n\nIf your pet is transiting or being transshipped in Singapore, additional fees may apply."
+      },
+      "prior": {
+        "inCompartment": "Yes",
+        "inCompartmentAnimals": [
+          "Dogs",
+          "Cats"
+        ],
+        "inCompartmentDetails": null,
+        "carrierCompartmentDetails": null,
+        "petPolicyURL": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+        "PetPolicySummary": "Travelling with pets\nWe welcome your pet on board our flights*, whether they are travelling as checked baggage or in cargo. You\u2019ll also need to prepare all necessary accompanying documents to ensure a smooth journey for both you and your four-legged friend.\n\nIf you are travelling with an assistance dog, please refer here.\n\n*Please note:\n\nWe only permit the carriage of cats and dogs. Please ensure that your cat or dog does not belong to a prohibited breed.\nWe are unable to carry pregnant pets.\nAs there is no temperature control in the cargo hold, we are unable to accept your pet on all our Boeing 737-operated flights. If you are unsure of the type of aircraft that you will be travelling on, please refer to the Flight Schedule page.\nDue to operational constraints, we are unable to accept your pets on Flight SQ21 departing from Newark to Singapore and SQ23 departing from New York to Singapore. You may travel with your pet from New York to Singapore on SQ25.\n\nChecked baggage\nYour pet can travel with you on the same flight as checked baggage, as long as it's at least three months old. We're happy to accommodate most domesticated cats and most dog breeds. Depending on your departure, destination, or transit country, other restrictions may also apply.\n\nDue to Occupational Health and Safety rules, if the combined weight of your pet(s) and its container exceeds 32kg, please make arrangements for your pet(s) to travel via cargo instead.\n\nCargo\nTo arrange for your pet to travel in the air-conditioned comfort and security of our cargo, contact your local Singapore Airlines CargoExternal Link office before your flight.\n\nGetting your pet ready for travel\nTo help prepare for your travel, we encourage you to go through the Self-checklist for Travelling with Pets as Checked Baggage before proceeding to the airport.\n\nBefore your travel\nContact Singapore Airlines at least two weeks before your departure. We will need the following information on your pet:\n\nType / breed / species\nGender\nName\nAge\nColour\nWeight of pet\nWeight of container\nDimensions of container (length x breadth x height)\n\nDo note that every country has its own set of requirements when it comes to travelling with animals. We encourage you to always check your departure, transit, and arriving country's local requirements and restrictions.\n\nWe'll need the following documents if your pet is travelling out of Singapore:\n\nExport license\nIndemnity form\nA veterinary health certificate\nRabies vaccination letter\nTransshipment license (if any)\nPet's passport (if any)\n\nWe'll need the following documents if your pet is travelling to or transiting in Singapore:\n\nImport license/Transshipment license, valid for 30 days\nIndemnity form\nA veterinary health certificate\nVaccination records with dog's or cat's microchip number indicated\n\nRemember to bring all these documents along when you check in at the airport.\n\nPreparing for your travel\nPets can get anxious in unfamiliar surroundings, but there are steps that can be taken to help them relax.\n\nWe recommend you do the following:\n\nA few weeks before departure, acclimatize your pet to the container it will be traveling in. Periodically place your pet within the container and keep it closed for about 2 hours, before giving it a treat.\nPlace a familiar blanket and absorbent material on the container floor.\nOn the day of departure, provide your pet a light meal and a little water 2 hours before placing it in the container.\nWalk your pet before proceeding to the airport.\nAlways remove your pet\u2019s leash before placing it in the container.\nDo not administer any forms of sedatives or tranquilizers to your pet before the flight.\n\nRestrictions\nDog breeds\nWe're unable to accept the following dog breeds (including crossbreed and any other brachycephalic breeds dogs) for carriage on SQ flights, whether as cargo or as checked baggage.\n\nAkita\nBoerboel\nBoston Terrier\nBoxer\nBrussels Griffon (Petit Brabancon)\nBull Dogs, including American, French, and English Bull Dogs\nChow Chow\nDogo Argentino\nFila Brasileiro\nJapanese Chin (Chin, Japanese Spaniels, Japanese Pug)\nLhasa Apso\nMastiffs, including Neapolitan, and Dogue de Bordeaux\nPerro De Presa Canario\nPit Bull (American Pit Bull Terriers, American Staffordshire Terrier, American Bull Dog, and Staffordshire Bull Terrier)\nPugs, including Carlino, Chinese, Mopshond, Mops Hund, and Pekingese\nShar-Pei\nShih Tzu\nBrachycephalic Spaniel, including Cavalier King Charles Spaniel, English Toy Spaniel (King Charles Spaniel), and Tibetan Spaniels\nTosa\n\nCat breeds\nWe're unable to accept the following cat breeds (including crossbreed and any other brachycephalic breeds cats) for carriage on SQ flights, whether as cargo or as checked baggage.\n\nBritish Shorthair\nBurmese\nExotic Shorthair\nHimalayan\nPersian\nScottish Fold\n\nDestinations\nFor destination specific regulations and documents required for pet travel, refer to IATA Travel CentreExternal Link.\nDue to specific destination restrictions, we're unable to transport your pet into or out of the destinations below as checked baggage. For assistance on transporting your pet as cargo, get in touch with your local Singapore Airlines Cargo officeExternal Link.\n\nInto/Out of Australia\nInto/Out of Brunei\nInto/Out of Denpasar, Bali\nInto/Out of Houston\nInto/Out of London Gatwick Airport\nInto/Out of Manchester\nInto/Out of New Zealand\nInto/Out of South Africa\nInto Dubai\nInto Hong Kong SAR\nInto London Heathrow Airport\n\nPet container requirements\nThe design and construction of your pet's container must conform to IATA standardsExternal Link. The maximum height of the container depends on the aircraft in which your pet will be travelling: 70cm on A350 aircraft, 60cm on A380 aircraft, 101cm on B777 aircraft and 111cm on B787 aircraft.\n\nFor a safe and comfortable journey for your pet, the container must:\n\nBe of the right size. The container should have enough space for your pet to turn about normally while standing, for it to stand and sit erect, and lie in a natural position.\nBe well ventilated. The container must have adequate ventilation on at least three of its sides, with the majority of the ventilation on the upper part of the container.\nCome with food and water containers. Either fixed inside the container or accessible for replenishment from outside the container.\nBe properly secured. To prevent your pet from escaping.\n\nThe minimum dimensions (in length, width, and height) of the container are based on the size of your pet, where:\n\nLength = A + \u00bd B\nWidth = C x2\nHeight = D\n\nA = length of your pet from the tip its nose to the base/root of its tail\nB = height from the ground to its elbow joint\nC = width across its shoulders or its widest point, whichever is greater\nD = height of your pet in its natural standing position, from the top of its head or ear tip to the floor, whichever is higher\n\nIf more than one pet is travelling with you, they must be housed in separate containers. Puppies or kittens from the same litter may occupy the same container if they're three to six months of age, and weigh less than 14kg each. A maximum of two puppies or kittens are allowed in each container.\n\nVisit IATAExternal Link for more details.\n\nAt the airport\nCheck-in\nWe recommend that you check in at least two hours before your scheduled flight departure. If you are departing out of the United States, please check in at least three hours before your departure for security screening.\n\nPets should be checked in at the same check-in counter as yourself. Please present the documents required upon check-in, as well as the signed indemnity form.\n\nBefore boarding\nAfter check-in, you may proceed to the boarding gate as per normal. Your pet will be stored in the baggage storage and transported to the aircraft just before departure, to minimize exposure to weather and temperature.\n\nInside the aircraft\nChecked-in pets will be placed in the bulk cargo hold, which is temperature controlled. Please note that temperature conditions may vary between cargo and passenger cabins. During the flight, your pet will have access to food and water bowls that are fixed inside the container, which can only be replenished while the flight is on the ground.\n\nOn arrival\nDifferent airports have different conditions of quarantine, and locations where they present the pet for collection. Check with the arrival staff at your destination airport for more details.\n\nConnections, transshipments, and transits\nInterline carriage\nIf you're connecting to another airline, you must comply with the airline's rules and regulations for pet travel. Get in touch with the airline for more details. Note that we do not accept pets from other airlines on all our flights.\n\nImport, export and transshipment of pets into, out of or through India\nIf you're importing, exporting or transshipping pets into, out of or via India, please obtain the information on the required certificates and licenses from the Animal Quarantine & Certification Services (AQCS)External Link.\n\nImport, export and transshipment of pets into, out of or through Singapore\nIf you're importing, exporting or transshipping pets into, out of or via Singapore, apply for the relevant Animal & Veterinary Service (AVS) licensesExternal Link. Transshipment, import permit of export permit fees will be payable to the AVS.\n\nTransiting in Singapore\nIf you're transiting through Singapore, with a duration of more than six hours, your pets will be safely transferred to our Ground Handling Agent, SATS. Your pets will be placed in a comfortable and air-conditioned area, with water provided. There will be no feeding or walking of pets during this period as SATS staff are not trained to do so.\n\nImport and transshipment of pets into the United States\nIf you're importing or transshipping dogs into the United States, please complete the US Dog Import Declaration FormExternal Link.\n\nCharges\nIf you\u2019re travelling with a pet, your pet and its container are not counted as part of your free checked baggage allowance. They are considered additional baggage and will incur additional baggage fees. Pre-paid and discounted rates will not be available for your pet\u2019s carriage.\n\nFor all flights, except those to and from the USA\nYour charges will be charged separately, according to the total weight of your pet and its container.\n\nFor flights to and from the USA\nAccording to the piece concept, your pet and its container will be considered as two additional pieces of baggage, and they will be charged separately.\n\nIf your pet is transiting or being transshipped in Singapore, additional fees may apply."
+      }
+    },
+    {
+      "id": "6900f3eeb55bb8ac536b3c1a",
+      "country": "Singapore",
+      "source": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/",
+      "additionalSource": "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/",
+      "agentEffectiveDate": "2026-04-01",
+      "patch": {
+        "regulationsByPetType.Dog.certifications.Import License": {
+          "description": "<p>Obtain a Singapore dog or cat licence through the Pet Animal Licensing System (PALS) before applying for an import licence through GoBusiness. The import licence must be obtained before arrival and is valid for 90 days from its issue date.</p><p><a href=\"https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/\">Official AVS dog and cat import steps</a></p>",
+          "requirements": [
+            "Select the current AVS veterinary conditions for the exporting country or region and the pet\u2019s residence and transit history; vaccination, testing and quarantine requirements differ.",
+            "Arrange any required quarantine approval or reservation before applying for the import licence.",
+            "Book the border inspection at least 5 days before arrival and bring the import licence to airline check-in."
+          ]
+        },
+        "regulationsByPetType.Cat.certifications.Import License": {
+          "description": "<p>Obtain a Singapore dog or cat licence through the Pet Animal Licensing System (PALS) before applying for an import licence through GoBusiness. The import licence must be obtained before arrival and is valid for 90 days from its issue date.</p><p><a href=\"https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/\">Official AVS dog and cat import steps</a></p>",
+          "requirements": [
+            "Select the current AVS veterinary conditions for the exporting country or region and the pet\u2019s residence and transit history; vaccination, testing and quarantine requirements differ.",
+            "Arrange any required quarantine approval or reservation before applying for the import licence.",
+            "Book the border inspection at least 5 days before arrival and bring the import licence to airline check-in."
+          ]
+        },
+        "regulationsByPetType.Dog.certifications.Changi arrival clearance": {
+          "description": "<p>For personal pets arriving through Singapore Changi Airport, appoint an AVS-recognised pet agent before arrival to handle import clearance at CAPQ. This requirement took effect on 1 April 2026. It applies to accompanied or excess-baggage pets and manifested cargo; other entry ports have separate procedures.</p><p><a href=\"https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/\">Official Changi arrival clearance requirements</a></p>",
+          "requirements": [
+            "Give the agent the import licence, original veterinary health certificate, vaccination records and rabies serology report, plus the captain\u2019s declaration when applicable. Manifested cargo also needs the air waybill.",
+            "Check CAPQ opening hours before booking; animals arriving outside opening hours are held until the next working day."
+          ]
+        },
+        "regulationsByPetType.Cat.certifications.Changi arrival clearance": {
+          "description": "<p>For personal pets arriving through Singapore Changi Airport, appoint an AVS-recognised pet agent before arrival to handle import clearance at CAPQ. This requirement took effect on 1 April 2026. It applies to accompanied or excess-baggage pets and manifested cargo; other entry ports have separate procedures.</p><p><a href=\"https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/\">Official Changi arrival clearance requirements</a></p>",
+          "requirements": [
+            "Give the agent the import licence, original veterinary health certificate, vaccination records and rabies serology report, plus the captain\u2019s declaration when applicable. Manifested cargo also needs the air waybill.",
+            "Check CAPQ opening hours before booking; animals arriving outside opening hours are held until the next working day."
+          ]
+        }
+      },
+      "prior": {
+        "regulationsByPetType.Dog.certifications.Import License": {
+          "description": "<p>Each pet must be accompanied by a valid import license and dog license issued by the veterinary authority (AVA) in Singapore.</p>",
+          "requirements": [
+            "Apply for a dog license prior to applying for the import license",
+            "Both licenses must be submitted thirty (30) days prior to arrival"
+          ]
+        },
+        "regulationsByPetType.Cat.certifications.Import License": {
+          "description": "<p>Each pet must be accompanied by a valid import license and dog license issued by the veterinary authority (AVA) in Singapore.</p>",
+          "requirements": [
+            "Obtain an import license by submitting an application thirty (30) days prior to arrival"
+          ]
+        },
+        "regulationsByPetType.Dog.certifications.Changi arrival clearance": null,
+        "regulationsByPetType.Cat.certifications.Changi arrival clearance": null
+      }
+    }
+  ],
+  "liveVerification": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+      "checkedAt": "2026-11-19T17:10:40.629589+00:00",
+      "method": "Direct public HTTPS and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "sitemapListed": true,
+      "canonical": [
+        "https://www.petvoyage.ai/airlines/all-nippon-airways"
+      ],
+      "actualGoogleIndexing": "unverified; URL Inspection unavailable",
+      "actualBingIndexing": "unverified; URL Inspection unavailable",
+      "publicIndexingChecks": [
+        {
+          "engine": "Google",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/airlines/all-nippon-airways",
+          "checkedAt": "2026-11-19T17:11:24.985669+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": true,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        },
+        {
+          "engine": "Bing",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/airlines/all-nippon-airways",
+          "checkedAt": "2026-11-19T17:11:25.074212+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": true,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        }
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/singapore-airlines",
+      "checkedAt": "2026-11-19T17:10:40.686462+00:00",
+      "method": "Direct public HTTPS and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "sitemapListed": true,
+      "canonical": [
+        "https://www.petvoyage.ai/airlines/singapore-airlines"
+      ],
+      "actualGoogleIndexing": "unverified; URL Inspection unavailable",
+      "actualBingIndexing": "unverified; URL Inspection unavailable",
+      "publicIndexingChecks": [
+        {
+          "engine": "Google",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/airlines/singapore-airlines",
+          "checkedAt": "2026-11-19T17:11:25.225893+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": true,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        },
+        {
+          "engine": "Bing",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/airlines/singapore-airlines",
+          "checkedAt": "2026-11-19T17:11:25.310787+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": true,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        }
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Singapore?petType=dog",
+      "checkedAt": "2026-11-19T17:10:40.759970+00:00",
+      "method": "Direct public HTTPS and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "sitemapListed": true,
+      "canonical": [
+        "https://www.petvoyage.ai/country/Singapore?petType=dog"
+      ],
+      "actualGoogleIndexing": "unverified; URL Inspection unavailable",
+      "actualBingIndexing": "unverified; URL Inspection unavailable",
+      "publicIndexingChecks": [
+        {
+          "engine": "Google",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/country/Singapore",
+          "checkedAt": "2026-11-19T17:11:25.445853+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": false,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        },
+        {
+          "engine": "Bing",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/country/Singapore",
+          "checkedAt": "2026-11-19T17:11:25.546813+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": false,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        }
+      ]
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Singapore?petType=cat",
+      "checkedAt": "2026-11-19T17:10:40.849233+00:00",
+      "method": "Direct public HTTPS and server-rendered HTML inspection",
+      "status": 200,
+      "correctedTextPresent": true,
+      "priorTextAbsent": true,
+      "sitemapListed": true,
+      "canonical": [
+        "https://www.petvoyage.ai/country/Singapore?petType=cat"
+      ],
+      "actualGoogleIndexing": "unverified; URL Inspection unavailable",
+      "actualBingIndexing": "unverified; URL Inspection unavailable",
+      "publicIndexingChecks": [
+        {
+          "engine": "Google",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/country/Singapore",
+          "checkedAt": "2026-11-19T17:11:25.705773+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": false,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        },
+        {
+          "engine": "Bing",
+          "method": "Limited public site-search request; not authorized URL Inspection",
+          "query": "site:https://www.petvoyage.ai/country/Singapore",
+          "checkedAt": "2026-11-19T17:11:25.784071+00:00",
+          "conclusion": "Actual indexing unverified",
+          "httpStatus": 200,
+          "exactURLStringPresent": false,
+          "limitation": "Public response is not authoritative URL Inspection; query echo or missing results cannot establish indexing status."
+        }
+      ]
+    }
+  ],
+  "coverageIncomplete": true,
+  "publicationMethod": "Scoped compare-and-set database corrections; no app restart needed"
+}

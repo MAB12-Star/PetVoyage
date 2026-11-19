@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-19",
+  "specialist": "travel-content",
+  "status": "read-only specialist review; root sole publisher",
+  "inventory": {
+    "countryRecords": 131,
+    "airlineRecords": 164,
+    "priorAirlineRecordCount143IsStale": true,
+    "coverageIncomplete": true,
+    "note": "Counts only; no complete policy audit implied."
+  },
+  "priorityRoutes": [
+    {
+      "origin": "United States",
+      "destination": "Mexico",
+      "species": [
+        "dog"
+      ],
+      "originTransitHistory": "Domestic dogs originating in and proceeding from United States; other origins/transit require separate checks",
+      "effectiveDate": "2026-08-03",
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "sourceModified": "2026-10-27",
+      "current": "USDA-accredited veterinary NWS inspection certificate within five days; no APHIS endorsement; arrival inspection.",
+      "deployedComparison": "Existing Dog & Cat category distinguishes dogs and cat exemption; no new correction."
+    },
+    {
+      "origin": "United States",
+      "destination": "Mexico",
+      "species": [
+        "cat"
+      ],
+      "effectiveDate": null,
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "current": "Cat NWS/health certificate exemption remains; arrival inspection; do not add cats to dog/bird forms.",
+      "deployedComparison": "Consistent bounded sample."
+    },
+    {
+      "origin": "Mexico",
+      "destination": "United States",
+      "species": [
+        "dog"
+      ],
+      "originTransitHistory": "Includes returning US dogs; CDC pathway also depends on prior six-month countries and vaccination context",
+      "effectiveDate": null,
+      "source": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs",
+      "sourceModified": "2026-04-01",
+      "current": "Screwworm inspection within five days before shipment and certification; authorized Mexican clinical vet permitted.",
+      "deployedComparison": "Consistent bounded sample."
+    },
+    {
+      "origin": "Mexico",
+      "destination": "United States",
+      "species": [
+        "cat"
+      ],
+      "effectiveDate": null,
+      "source": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/cats",
+      "sourceModified": "2025-12-24",
+      "current": "APHIS federal no-animal-health-requirement baseline; other federal/state/territory requirements remain.",
+      "deployedComparison": "Destination-state qualification retained."
+    }
+  ],
+  "additionalBatch": [
+    {
+      "destination": "Japan",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "sources": [
+        "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+        "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html"
+      ],
+      "scope": "Bounded dog/cat baseline only. Designated/non-designated origin distinction; 40-day advance notification and non-designated rabies preparation/180-day wait.",
+      "comparison": "Existing record retains these baseline distinctions. Not full certificate/titer/port/other-species audit. No change prepared in this pass."
+    },
+    {
+      "destination": "Singapore",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "source": "https://avs.nparks.gov.sg/pets/importing-exporting-a-pet/import/dogs-and-cats/",
+      "sourceModified": "2026-10-19",
+      "effectiveDate": null,
+      "prior": "OldAVA wording; dogs and cats both require doglicense; blanket30day importapplication lead time.",
+      "correction": "Species-appropriate dog/cat licence before import licence; importlicence90-dayvalidity and obtainbeforearrival; risk/history requirements remain separate.",
+      "candidateFile": "daily-2026-11-19-travel-candidates.json",
+      "publication": "Prepared; root handles actual mutation and live verification."
+    },
+    {
+      "destination": "Singapore via Changi",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "origin": "All origins; personal pets",
+      "source": "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/",
+      "sourceModified": "2026-10-19",
+      "effectiveDate": "2026-04-01",
+      "prior": "Agent importclearance obligation absent.",
+      "correction": "Appoint AVS-recognised pet agent before arrival for CAPQ personalpet clearance, both accompanied/excessbaggage and manifestedcargo; openinghours maydelaypickup. Not generalized to land entry.",
+      "publication": "Prepared recommendation to root."
+    }
+  ],
+  "airlineBatch": [
+    {
+      "code": "NH",
+      "name": "All Nippon Airways",
+      "source": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "effectiveDate": null,
+      "prior": "Ordinary pets marked cabinYes; falsecarryoncarrierprose",
+      "correction": "CabinNo andordinarypetlistempty; checkedhold separatefromunaccompaniedcargo; assistance dogs separate.",
+      "additionalVerified": "Stored carrierCargoDetails incorrectly says year-round short-nose restriction; current officialpage May1–Oct31 seasonalembargo.",
+      "publication": "Prepared candidate with root."
+    },
+    {
+      "code": "SQ",
+      "name": "Singapore Airlines",
+      "source": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+      "effectiveDate": null,
+      "prior": "CabinYes dogs/cats; rawsummary30-dayimport/transshipmentlicencevalidity",
+      "correction": "Ordinarypets cabinNo; assistance dogs separate; narrowrawsummarylicence90days supported bycurrentprimarypage.",
+      "publication": "Prepared candidate with root."
+    },
+    {
+      "code": "JL",
+      "name": "Japan Airlines",
+      "sources": [
+        "https://www.jal.co.jp/jp/en/inter/support/pet/",
+        "https://www.jal.co.jp/jp/en/dom/support/pet/"
+      ],
+      "status": "HOLD pending scoped representation",
+      "finding": "CurrentDB cabinYes dogs/cats/birds/mammals is wrong for these species. However JAL domestic page allows specific turtles/aquatic animals/insects cabin exceptions; blanket cabinNo would be overbroad. Domestic/international and species scope needed.",
+      "publication": "No blanketpatch recommended."
+    }
+  ],
+  "sourcesBlocked": [
+    {
+      "url": "https://www.gob.mx/senasica/documentos/requirements-and-procedures-for-traveling-to-mexico-with-your-pet",
+      "status": "403 direct webreader; indexed officialexcerpt accessible",
+      "consequence": "Not evidence of rulewithdrawal; APHIS primary direct pages corroboratepriorityrules."
+    }
+  ],
+  "customerDataChanged": false,
+  "bookingsOrCharges": 0,
+  "externalMessagesSent": 0
+}
