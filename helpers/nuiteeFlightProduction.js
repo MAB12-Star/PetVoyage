@@ -50,8 +50,9 @@ function policyMatch(record,pet,operator){
  return {
   feeReferences,name:record.name,url:'/airlines/'+encodeURIComponent(record.slug),official:/^https:\/\//.test(record.petPolicyURL||'')?record.petPolicyURL:'',
   cabin:supported(record.inCompartment,record.inCompartmentAnimals),
-  hold:supported(record.inCargo,record.inCargoAnimals),
-  cargo:record.petShipping==='yes'?'Pet shipping is listed; confirm separately':'Confirm dedicated cargo service',
+  hold:require('./petServiceEligibility').label(record,'hold',supported(record.inCargo,record.inCargoAnimals)),
+  cargo:require('./petServiceEligibility').label(record,'cargo',record.petShipping==='yes'?'Pet shipping is listed; confirm separately':'Confirm dedicated cargo service'),
+  eligibilityNotes:['cabin','hold','cargo'].flatMap(mode=>require('./petServiceEligibility').restrictions(record,mode)),
   details:[
    ['Cabin policy',record.inCompartmentDetails],['Cabin carrier',record.carrierCompartmentDetails],
    ['Hold / cargo policy',record.inCargoDetails],['Hold / cargo carrier',record.carrierCargoDetails],

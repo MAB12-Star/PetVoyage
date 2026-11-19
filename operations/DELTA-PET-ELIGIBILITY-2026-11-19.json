@@ -1,0 +1,239 @@
+{
+  "date": "2026-11-19",
+  "status": "PUBLISHED_AND_LIVE_VERIFIED",
+  "airline": "Delta Air Lines",
+  "code": "DL",
+  "effectiveDate": null,
+  "cargoDuration": "Until further notice",
+  "sources": [
+    "https://www.delta.com/us/en/special-circumstances/military-travel/pets",
+    "https://www.delta.com/us/en/pet-travel/shipping-your-pet"
+  ],
+  "rollback": "/home/ec2-user/petvoyage-rollback/delta-eligibility-20261119182148",
+  "prior": {
+    "inCargo": "yes",
+    "inCargoAnimals": [
+      "Dogs",
+      "Cats",
+      "Birds"
+    ],
+    "petShipping": "yes",
+    "inCargoDetails": "",
+    "carrierCargoDetails": "<section class=\"container my-4\">\n  <h2 class=\"mb-3\">In Cargo Carrier Details</h2>\n  <p>When transporting household pets or commercially shipping puppies and kittens via cargo, pet owners and shippers must comply with Delta Cargo\u2019s Live Animal Policies and Requirements. Bookings must be made 1-14 days prior to departure.</p>\n\n  <h3>Regulatory & Delta Cargo Requirements</h3>\n  <ul>\n    <li><strong>Minimum Age:</strong>\n      <ul>\n        <li>Cats and dogs: at least 12 weeks old for domestic travel, 15 weeks old for international travel.</li>\n        <li>Dogs entering the U.S.: at least 6 months old.</li>\n        <li>Other warm-blooded pets: must be weaned, fledged (birds), and self-feeding for at least 5 consecutive days.</li>\n      </ul>\n    </li>\n    <li><em>Weaned:</em> Mammals taking solid food without nursing; birds self-feeding without supplemental feeding.</li>\n    <li><em>Fledged:</em> Birds developed enough feathers to fly.</li>\n  </ul>\n\n  <h3>Temperature Policy</h3>\n  <ul>\n    <li>Forecasted temperatures must be between 20-80\u00b0F while the pet is in Delta\u2019s care on the ground (origin, transfer, destination).</li>\n    <li>An Acclimation Statement is required if the lowest forecasted temperature is between 20-45\u00b0F.</li>\n  </ul>\n\n  <h3>Crate Requirements</h3>\n  <ul>\n    <li>Crates must comply with IATA Compliant Travel Crate Requirements and Delta's Crate Requirements.</li>\n    <li>Crate size must allow the pet to sit, stand, and turn around without touching sides or top.</li>\n    <li>Crate size must follow Aircraft Compatibility guidelines; some aircraft have size limits or restrictions.</li>\n    <li>Only certain items are allowed inside or on the pet; prohibited items must be removed before shipment acceptance.</li>\n    <li>Absorbent bedding must be inside the crate.</li>\n    <li>Water and food containers must be attached to the inside of the crate door.</li>\n    <li>Two dogs or cats allowed per crate only if:\n      <ul>\n        <li>Both animals are 12 weeks to 6 months old.</li>\n        <li>Each weighs less than 20 lbs.</li>\n        <li>The crate is large enough for both animals.</li>\n      </ul>\n    </li>\n    <li>Acclimate your pet to confinement in the crate prior to shipping; this may take weeks.</li>\n  </ul>\n\n  <h3>Documentation</h3>\n  <ul>\n    <li>Air waybill from booking confirmation including common name, quantity of animals per container, and 24-hour emergency contact number.</li>\n    <li>Domestic Health Certificate issued by a USDA-accredited veterinarian within 10 days of travel.</li>\n    <li>Electronic certificates of veterinary inspection with digital signatures required for most US states; APHIS 7001 form accepted for Hawaii travel.</li>\n    <li>International Health Certificate issued by a USDA-accredited veterinarian and endorsed by APHIS Veterinary Services within 10 days of travel, or by an active-duty military veterinarian within 10 days (no APHIS endorsement required).</li>\n    <li>Certificate of Acclimation may be required if forecasted temperature is between 20\u00b0F (-7\u00b0C) and 45\u00b0F (7\u00b0C) during transport; must be signed by a USDA-accredited veterinarian stating the lowest temperature limit.</li>\n    <li>Import Permit required for dogs entering the US from CDC high-risk rabies countries.</li>\n    <li>If the animal is in the 3rd trimester of pregnancy, a letter from a licensed veterinarian stating the pet is safe to travel is required.</li>\n  </ul>\n\n  <h3>Check-in and Timing</h3>\n  <ul>\n    <li>Acceptance cut-off time: 2.5 hours prior to departure for domestic travel, 4 hours prior for international travel.</li>\n    <li>All live animal shipment information must be entered before the acceptance cut-off time.</li>\n    <li>Late arrivals may require rebooking.</li>\n    <li>Drop-off times:\n      <ul>\n        <li>Domestic: maximum 6 hours and minimum 4 hours prior to departure.</li>\n        <li>International: 6 hours prior to departure.</li>\n      </ul>\n    </li>\n    <li>Animals may not remain overnight at the station awaiting early flights.</li>\n    <li>Recovery time after arrival:\n      <ul>\n        <li>Domestic flights: 2 hours.</li>\n        <li>International flights: 4 hours.</li>\n      </ul>\n    </li>\n  </ul>\n</section>",
+    "ImprovedPetPolicySummary": "<h3>Delta Airline Pet Policy Summary</h3>  <ul> <li>Small dogs, cats, and household birds can travel in the cabin for a one-way fee.</li> <li>Pets must fit in a soft-sided ventilated pet kennel that goes underneath the seat directly in front of you.</li> <li>Pets must be at least 8 weeks old for domestic travel.</li> <li>For international travel, dogs must be 6 months old, and cats must be 16 weeks old.</li> <li>Pets traveling to the European Union must be at least 15 weeks old.</li> <li>Only one pet per kennel is allowed, with a few exceptions.</li> <li>Pets in kennels will count as your one carry-on item.</li> <li>Seats with carry-on pets can't be in bulkhead seats, emergency exit rows, no-stowage seats, or certain rows on specific aircraft.</li> <li>Pets must meet the requirements and be booked through Delta Reservations.</li> <li>Kennels must meet certain size and ventilation requirements.</li> <li>Pets must stay in their kennel while in the airport and onboard the aircraft.</li> <li>Check-in with your pet at the Special Service Counter and pay the required pet fee.</li> <li>Pets are not allowed in the cabin on flights to or from certain destinations, including Australia, Barbados, Brazil/Colombia, Dubai, Hawaii, Hong Kong, Iceland, Jamaica, New Zealand, Ireland, South Africa, the UK, and the UAE.</li> <li>Household birds are only permitted on domestic U.S. flights excluding flights to Hawaii, U.S. Virgin Islands, Puerto Rico, and Guam.</li> <li>Dogs entering the U.S. must be healthy, microchipped, at least 6 months old, and have a completed CDC Dog Import Form. Additional documentation may be required depending on the dog's rabies vaccination status and recent travel history.</li> </ul><!-- petvoyage-delta-nws-20261104 --><h3>New World screwworm documentation for dogs</h3><p><strong>U.S. to Mexico:</strong> Effective August 3, 2026, Delta checks the USDA-accredited veterinarian's NWS inspection certificate at check-in. It must be issued within 5 days before arrival in Mexico. See <a href=\"https://www.delta.com/us/en/pet-travel/overview\">Delta's current pet policy</a> and <a href=\"https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico\">APHIS U.S.-to-Mexico guidance</a>.</p><p><strong>To the United States from affected countries:</strong> Delta requires NWS documentation issued within 5 days before arrival. APHIS specifies inspection within 5 days before shipment and certification that the dog is free of screwworm, or was quarantined and treated until free before departure. This includes U.S. dogs returning from Mexico. For Mexico departures, a clinical veterinarian trained and authorized to sign for the government veterinarian may issue the certification. See <a href=\"https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs\">APHIS certificate and inspection details</a>. Airline arrival timing and government inspection timing both need to be met; CDC and other applicable entry rules remain additional requirements.</p>",
+    "PetPolicySummary": "Pet Travel on Delta Embark on a journey with your favorite furry companion. Depending on their size, some pets can travel as your carry-on.  Note:  Failure to comply with all pet policies and keep your pet in the kennel at all times while in the airport and onboard the aircraft may result in losing the ability to travel with your pet on future flights.  Need to travel with your service animal? Explore our guidelines and requirements for trained service animals.     In-page Links Carry-On Pets, Go to footer note Booking Your Pet, Go to footer note Carry-On Kennel Requirements, Go to footer note Checking In With Your Pet, Go to footer note Carry-On Pet Fees, Go to footer note Carry-On Pet Exceptions, Go to footer note Military Pet Travel Find information on how to transport your pet as an active U.S Military or U.S. State Department Foreign Service Officer with transfer orders. International Pet Travel Additional requirements apply when your pet is traveling internationally. Ensure a safe and seamless experience for your pet when they are traveling internationally or with a Delta partner airline. Carry-On Pets Small dogs, cats and household birds can travel in the cabin for a one-way fee that is collected at check-in. The pet must be able to fit in a soft-sided ventilated pet kennel that will go underneath the seat directly in front of you.  Please review the following requirements to ensure a safe and healthy flight with a small pet traveling as a carry-on:  Your pet must be at least 8 weeks old for domestic travel. Your pet dog must be 6 months old if traveling to the U.S. from another country and a pet cat must be at least 16 weeks old. Your pet must be at least 15 weeks old when traveling to the European Union. 1 pet is permitted per kennel with the following exceptions: 1 female cat or dog may travel with her un-weaned litter if the litter is between 8 weeks and 6 months of age. There is no limit on the number of animals in the litter as long as they can fit safely in the kennel. 2 pets of the same breed and size between the ages of 8 weeks and 6 months may be allowed to travel in 1 kennel, as long as they are small enough to fit into a single kennel and are compatible. If the pets are allowed to travel in 1 kennel, they will be charged as 1 pet. Pets in kennels will count as your 1 carry-on item. In addition to the kennel, you are permitted to bring 1 personal item on board the aircraft.  Seating With Your Pet Customers with carry-on pets may not select seats in the following areas:  Bulkhead seats An emergency exit row Seats designated as \u00e2\u0080\u009cno stowage\u00e2\u0080\u009d Flat-bed or Delta One seats Rows 46-51 on the A330-200 aircraft Rows 54-59 on the A330 -300 aircraft Center seats on the B757-200 aircraft Booking Your Pet To ensure the comfort of all customers, we have a first-come, first-serve policy for pets in the cabin, with a limit on the total number allowed on each flight. If your pet meets the above requirements and you have a reservation, please contact Delta Reservations as soon as possible to book your pet. We also ask that you have your pet\u00e2\u0080\u0099s kennel dimensions (length, width and height) available when you call.        For flights operated by our partner airlines, please verify their specific policies regarding in-cabin animal transport. Carry-On Kennel Requirements Be sure to check the aircraft dimensions of your flight to ensure your pet\u00e2\u0080\u0099s kennel will fit underneath the seat directly in front of you.  Your pet and kennel must also adhere to the following requirements:  Your pet must be small enough to fit comfortably in a kennel with the ability to move around without touching or sticking out from the sides. The kennel must fit underneath the seat directly in front of you. The soft-sided kennel must be leak-proof and have ventilation openings on 3 sides for domestic travel and 4 sides for international travel. The maximum carry-on kennel dimensions are determined by the aircraft dimensions of your flight, as the under-seat space varies by aircraft. Delta recommends a soft-sided kennel with maximum dimensions of 18\u00e2\u0080\u009d x 11\u00e2\u0080\u009d x 11\u00e2\u0080\u009d since this fits most aircraft types. Your pet must remain inside the kennel with the door secured while in a Delta boarding area, during boarding and deplaning, while in a Delta Sky Club\u00c2\u00ae and while on board the aircraft. Checking In With Your Pet When you arrive at the airport, you will need to visit the Special Service Counter to check-in with your pet. At check-in, a Delta agent will ensure your pet and kennel meet the necessary requirements for your trip and collect the required pet fee. Remember to allow extra time at check-in for us to ensure your pet is ready for take-off.  Once you are checked in and have your cabin pet tag, you are ready to go through the security checkpoint where you are required to remove your pet from their kennel.  After the security checkpoint, your pet must remain in their kennel while at the airport, unless they are in a designated relief area.  Delta Sky Club\u00c2\u00ae Pets Keep in mind that if you visit a Delta Sky Club with your pet, our policies are the same as the aircraft. For the comfort and safety of everyone, your pet must stay in its kennel. One of our representatives can assist you with locating a pet relief area, which is available to customers with pets and trained service animals at most airports. Carry-On Pet Fees CAD amount will be charged to exit Canada, while EUR amount will be charged to exit Europe. These fees are established by the contract of carriage in effect at the time of ticket issuance.  Carry-On Pet Exceptions For any travel to or from the following destinations \u00e2\u0080\u0094 with the exception of service animals \u00e2\u0080\u0094 pets must travel as cargo and are not permitted in the cabin:  Australia Barbados Brazil/Colombia Pet travel is not allowed for pets originating in Brazil/Colombia Dubai Hawaii Pet travel is not allowed on flights to Hawaii Hong Kong Iceland Jamaica   New Zealand Republic of Ireland South Africa United Kingdom United Arab Emirates Household birds are only permitted on domestic U.S. flights excluding flights to Hawaii, U.S. Virgin Islands, Puerto Rico and Guam. Review based on your destination or connecting flights.  The CDC has specific documentation requirements that apply to all dogs, including trained service animals, that are traveling to the United States.  Dogs entering the U.S. must appear healthy, be microchipped and be at least 6 months of age. All dogs must be accompanied by a receipt of a completed CDC Dog Import Form. Additional documentation that may be required will depend on where the dogs rabies vaccinations were administered and if, within the past 6 months, the dog has been in a high-risk country for rabies or a low-risk or rabies-free country.",
+    "petItineraryRules": null,
+    "petFeeSchedule": {
+      "version": 1,
+      "status": "partial",
+      "checkedAt": "2026-11-18",
+      "sourceUrls": [
+        "https://www.delta.com/us/en/pet-travel/overview"
+      ],
+      "notes": [
+        "Cabin prohibited to/from Australia, Barbados, HongKong, Iceland, Jamaica, NewZealand, SouthAfrica, UK,UAE; also origin Brazil/Colombia/DominicanRepublic and traveltoHawaii restrictions; do not quote allinternational routes."
+      ],
+      "fees": [
+        {
+          "mode": "cabin",
+          "amount": 150,
+          "currencies": [
+            "USD",
+            "CAD"
+          ],
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "US/Canada/PuertoRico/USVirginIslands",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Tickets issued on/after2025-04-08; before that95. Canada departures charged CAD."
+          ],
+          "sourceUrl": "https://www.delta.com/us/en/pet-travel/overview",
+          "evidenceNote": "Official source reviewed on 18 November 2026; published amount, range or quotation method recorded without currency conversion."
+        },
+        {
+          "mode": "cabin",
+          "amount": 200,
+          "currencies": [
+            "USD",
+            "CAD",
+            "EUR"
+          ],
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "International permitted routes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "CAD exiting Canada; EUR exiting Europe. Brazil old75 before2025-04-08 vs200USD later, but current origin restrictions prevent blanket eligibility."
+          ],
+          "sourceUrl": "https://www.delta.com/us/en/pet-travel/overview",
+          "evidenceNote": "Official source reviewed on 18 November 2026; published amount, range or quotation method recorded without currency conversion."
+        }
+      ],
+      "reviewMethod": "official_source",
+      "researchBatch": "pet-fee-research-2026-11-18"
+    }
+  },
+  "corrected": {
+    "inCargo": "no",
+    "inCargoAnimals": [],
+    "petShipping": "no",
+    "inCargoDetails": "<p><strong>Unavailable for ordinary travelers. Checked pets are limited to eligible active U.S. military and State Department Foreign Service Officers and their eligible family members with active transfer orders. Confirm qualification with Delta before booking.</strong></p><p>Unavailable for ordinary travelers. Until further notice, Delta restricts pet cargo shipments to eligible active U.S. military or State Department Foreign Service personnel with active permanent-change-of-station orders. Separate exceptions may apply to service dogs that cannot be accommodated in the cabin.</p><p>For eligible checked pets: no single Delta-operated flight over 12 hours and no itinerary with more than one connection; aircraft, breed, crate, weather and destination restrictions also apply. Eligible cargo requires a separate booking and quote and is not guaranteed on the passenger\u2019s flight.</p><p><a href=\"https://www.delta.com/us/en/special-circumstances/military-travel/pets\">Delta checked-pet rules and fees</a> \u00b7 <a href=\"https://www.delta.com/us/en/pet-travel/shipping-your-pet\">Delta Cargo eligibility and booking rules</a></p>",
+    "carrierCargoDetails": "<p><strong>Unavailable for ordinary travelers. Checked pets are limited to eligible active U.S. military and State Department Foreign Service Officers and their eligible family members with active transfer orders. Confirm qualification with Delta before booking.</strong></p><p>Unavailable for ordinary travelers. Until further notice, Delta restricts pet cargo shipments to eligible active U.S. military or State Department Foreign Service personnel with active permanent-change-of-station orders. Separate exceptions may apply to service dogs that cannot be accommodated in the cabin.</p><p>For eligible checked pets: no single Delta-operated flight over 12 hours and no itinerary with more than one connection; aircraft, breed, crate, weather and destination restrictions also apply. Eligible cargo requires a separate booking and quote and is not guaranteed on the passenger\u2019s flight.</p><p><a href=\"https://www.delta.com/us/en/special-circumstances/military-travel/pets\">Delta checked-pet rules and fees</a> \u00b7 <a href=\"https://www.delta.com/us/en/pet-travel/shipping-your-pet\">Delta Cargo eligibility and booking rules</a></p>",
+    "ImprovedPetPolicySummary": "<h2>Delta pet travel eligibility</h2><p>Eligible small dogs and cats may travel in the passenger cabin on permitted routes, subject to kennel fit, age, documentation and pet-space limits; household birds are limited to qualifying domestic U.S. travel. Trained service animals follow separate rules.</p><p><strong>Unavailable for ordinary travelers. Checked pets are limited to eligible active U.S. military and State Department Foreign Service Officers and their eligible family members with active transfer orders. Confirm qualification with Delta before booking.</strong></p><p>Unavailable for ordinary travelers. Until further notice, Delta restricts pet cargo shipments to eligible active U.S. military or State Department Foreign Service personnel with active permanent-change-of-station orders. Separate exceptions may apply to service dogs that cannot be accommodated in the cabin.</p><p>The restricted checked-pet service generally costs US$200 per check-in, with C$200 charged departing Canada and EUR200 departing Europe. Stopovers may add charges. This is not a cargo price and does not make the service available to ordinary travelers.</p><p><a href=\"https://www.delta.com/us/en/special-circumstances/military-travel/pets\">Official checked-pet eligibility and fees</a> \u00b7 <a href=\"https://www.delta.com/us/en/pet-travel/shipping-your-pet\">Official cargo restrictions</a></p>",
+    "PetPolicySummary": "<h2>Delta pet travel eligibility</h2><p>Eligible small dogs and cats may travel in the passenger cabin on permitted routes, subject to kennel fit, age, documentation and pet-space limits; household birds are limited to qualifying domestic U.S. travel. Trained service animals follow separate rules.</p><p><strong>Unavailable for ordinary travelers. Checked pets are limited to eligible active U.S. military and State Department Foreign Service Officers and their eligible family members with active transfer orders. Confirm qualification with Delta before booking.</strong></p><p>Unavailable for ordinary travelers. Until further notice, Delta restricts pet cargo shipments to eligible active U.S. military or State Department Foreign Service personnel with active permanent-change-of-station orders. Separate exceptions may apply to service dogs that cannot be accommodated in the cabin.</p><p>The restricted checked-pet service generally costs US$200 per check-in, with C$200 charged departing Canada and EUR200 departing Europe. Stopovers may add charges. This is not a cargo price and does not make the service available to ordinary travelers.</p><p><a href=\"https://www.delta.com/us/en/special-circumstances/military-travel/pets\">Official checked-pet eligibility and fees</a> \u00b7 <a href=\"https://www.delta.com/us/en/pet-travel/shipping-your-pet\">Official cargo restrictions</a></p>",
+    "petItineraryRules": [
+      {
+        "id": "delta-hold-eligibility",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Unavailable for ordinary travelers. Checked pets are limited to eligible active U.S. military and State Department Foreign Service Officers and their eligible family members with active transfer orders. Confirm qualification with Delta before booking.",
+        "exception": "Eligible military/FSO families with active transfer orders only; no eligibility assumed by PetVoyage.",
+        "source": "https://www.delta.com/us/en/special-circumstances/military-travel/pets",
+        "checkedAt": "2026-11-19"
+      },
+      {
+        "id": "delta-cargo-eligibility",
+        "mode": "cargo",
+        "ordinaryPetsProhibited": true,
+        "message": "Unavailable for ordinary travelers. Until further notice, Delta restricts pet cargo shipments to eligible active U.S. military or State Department Foreign Service personnel with active permanent-change-of-station orders. Separate exceptions may apply to service dogs that cannot be accommodated in the cabin.",
+        "exception": "Eligible active transfer/PCS orders or separate service-dog exception confirmed by Delta.",
+        "source": "https://www.delta.com/us/en/pet-travel/shipping-your-pet",
+        "checkedAt": "2026-11-19"
+      }
+    ],
+    "petFeeSchedule": {
+      "version": 1,
+      "status": "partial",
+      "checkedAt": "2026-11-19",
+      "sourceUrls": [
+        "https://www.delta.com/us/en/pet-travel/overview",
+        "https://www.delta.com/us/en/special-circumstances/military-travel/pets",
+        "https://www.delta.com/us/en/pet-travel/shipping-your-pet"
+      ],
+      "notes": [
+        "Cabin prohibited to/from Australia, Barbados, HongKong, Iceland, Jamaica, NewZealand, SouthAfrica, UK,UAE; also origin Brazil/Colombia/DominicanRepublic and traveltoHawaii restrictions; do not quote allinternational routes.",
+        "Checked hold and cargo unavailable to ordinary travelers. Restricted checked-pet exception fee must not enter ordinary-traveler totals. Verified19November2026."
+      ],
+      "fees": [
+        {
+          "mode": "cabin",
+          "amount": 150,
+          "currencies": [
+            "USD",
+            "CAD"
+          ],
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "US/Canada/PuertoRico/USVirginIslands",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Tickets issued on/after2025-04-08; before that95. Canada departures charged CAD."
+          ],
+          "sourceUrl": "https://www.delta.com/us/en/pet-travel/overview",
+          "evidenceNote": "Official source reviewed on 18 November 2026; published amount, range or quotation method recorded without currency conversion."
+        },
+        {
+          "mode": "cabin",
+          "amount": 200,
+          "currencies": [
+            "USD",
+            "CAD",
+            "EUR"
+          ],
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "International permitted routes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "CAD exiting Canada; EUR exiting Europe. Brazil old75 before2025-04-08 vs200USD later, but current origin restrictions prevent blanket eligibility."
+          ],
+          "sourceUrl": "https://www.delta.com/us/en/pet-travel/overview",
+          "evidenceNote": "Official source reviewed on 18 November 2026; published amount, range or quotation method recorded without currency conversion."
+        },
+        {
+          "mode": "hold",
+          "priceType": "fixed",
+          "amount": 200,
+          "currencies": [
+            "USD",
+            "CAD",
+            "EUR"
+          ],
+          "basis": "per_checkin_stopover_may_add_charges",
+          "routeScope": "Restricted military/FSO checked-pet service only; not an ordinary-traveler fare",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Unavailable for ordinary travelers. Checked pets are limited to eligible active U.S. military and State Department Foreign Service Officers and their eligible family members with active transfer orders. Confirm qualification with Delta before booking.",
+            "USD for U.S. departure; CAD departing Canada and EUR departing Europe. Fee is assessed each time the animal is checked in; stopovers can add charges.",
+            "Maximum one connection, no individual Delta-operated flight longer than12hours; aircraft, weather, breed and destination restrictions apply.",
+            "This is not a separate-cargo quote."
+          ],
+          "sourceUrl": "https://www.delta.com/us/en/special-circumstances/military-travel/pets",
+          "evidenceNote": "Official Delta eligibility and fee table reviewed19November2026.",
+          "provenance": {
+            "eligibilityNote": "Only eligible military/Foreign Service travelers with active transfer orders. Unavailable for ordinary travelers.",
+            "primarySourceVerified": true,
+            "checkedAt": "2026-11-19"
+          }
+        },
+        {
+          "mode": "cargo",
+          "priceType": "quote",
+          "basis": "individual_quote",
+          "routeScope": "Restricted military/FSO shipments and separately confirmed service-dog exceptions only",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Unavailable for ordinary travelers. Until further notice, Delta restricts pet cargo shipments to eligible active U.S. military or State Department Foreign Service personnel with active permanent-change-of-station orders. Separate exceptions may apply to service dogs that cannot be accommodated in the cabin.",
+            "Contact Delta Cargo at +1 800 352 2746 for eligibility confirmation and a separate shipment quote."
+          ],
+          "sourceUrl": "https://www.delta.com/us/en/pet-travel/shipping-your-pet",
+          "provenance": {
+            "eligibilityNote": "Unavailable for ordinary travelers; confirm any eligible exception with Delta Cargo.",
+            "primarySourceVerified": true,
+            "checkedAt": "2026-11-19"
+          }
+        }
+      ],
+      "reviewMethod": "official_source",
+      "researchBatch": "pet-fee-research-2026-11-18"
+    }
+  },
+  "liveVerification": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/delta-air-lines",
+      "checkedAt": "2026-11-19T18:24:41.359073+00:00",
+      "httpStatus": 200,
+      "correctedRestrictionsPresent": true,
+      "priorUnqualifiedCargoInstructionsAbsent": true
+    }
+  ],
+  "scope": "Ordinary travelers; eligible exceptions explicitly retained, no eligibility auto-assumed",
+  "noBookingsOrCharges": true,
+  "tests": [
+    "Actual DL database and policy EJS",
+    "Hold/cargo no ordinary-traveler total",
+    "Exception fees explicitly labeled",
+    "Cabin USD200 unaffected",
+    "Quote guidance contact anddate",
+    "No booking or payment changes"
+  ]
+}
