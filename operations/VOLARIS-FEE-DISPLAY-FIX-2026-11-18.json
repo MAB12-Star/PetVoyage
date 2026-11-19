@@ -1,0 +1,49 @@
+{
+  "status": "published",
+  "publishedAt": "2026-11-19T04:18:10.697Z",
+  "problem": "Saved airline fee schedules were disconnected from search policy display and initial checkout. A provider-service absence was labeled as no quoted fee. Volaris planning budget also depended on live PDF extraction despite a reviewed database tariff.",
+  "changes": [
+    "Shared fee-reference catalog used by policy panels, initial checkout and Scout research",
+    "Show saved fees immediately without Scout click or linked pet profile",
+    "Use reviewed Volaris database ceilings before refreshing live PDF",
+    "Label provider pet-service purchase availability separately from stored price estimates",
+    "Normalize operating-airline codes; preserve identity blocks and distinct cargo quotes",
+    "Do not change passenger amounts or add unconfirmed pet estimates to payment"
+  ],
+  "qa": {
+    "passed": true,
+    "source": "Actual production Volaris Y4 database schedule, read-only",
+    "savedReferenceEntries": 5,
+    "firstOpenCheckoutShowsSavedFees": true,
+    "searchPolicyPanelShowsSavedFees": true,
+    "providerPetServiceMissingButEstimateVisible": true,
+    "noPetProfileStillShowsReferences": true,
+    "offlinePdfDoesNotHideSavedPrices": true,
+    "cabinRoundTripAllowanceUSD": 384,
+    "holdRoundTripAllowanceUSD": 380,
+    "domesticCabinRoundTripAllowanceMXN": 3800,
+    "dedicatedCargoNotInvented": true,
+    "blockedIdentityExcluded": true,
+    "lowercaseCodeMatched": true,
+    "passengerPaymentUnchangedUSD": 450,
+    "providerOrAICalls": 0,
+    "bookingsOrCharges": 0,
+    "searchAdapterWithNoPetAncillary": true,
+    "desktopAndMobileNoOverflow": true,
+    "sourceLinksVisible": true,
+    "authenticatedLiveBrowserNotUsed": true
+  },
+  "verification": {
+    "homepage200": true,
+    "anonymousFlightSearch302": true,
+    "nodeSyntax": true,
+    "ejsRender": true
+  },
+  "dataMutation": "No airline fee data, customer records, bookings or payments changed.",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/volaris-fee-display-20261119-041803",
+  "limits": [
+    "Published ceilings and estimates remain separate from exact quotes and pet-space confirmation.",
+    "Volaris trip allowances retain the explicit one-charge-per-pet-per-segment planning assumption; airline billing basis may differ.",
+    "Other carriers show saved mode/route references, not a universally calculated trip total."
+  ]
+}

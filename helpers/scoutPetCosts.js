@@ -42,8 +42,11 @@ async function estimate(item,dependencies={}){
  const mode=['cabin','hold','cargo'].includes(item.petTravelMode)?item.petTravelMode:['cabin','hold'].includes(item.flightForm?.placement)?item.flightForm.placement:'hold';
  const base={mode,source:SOURCE,policy:POLICY,rows:[],totals:{},assumption:'Planning allowance assumes one separate pet-service charge per pet on each flight segment. The airline may price a connecting itinerary differently. These are published service ceilings, not a quote or guaranteed trip maximum.',notIncluded:true};
  const legs=item.flightSegments||[];
- if(!legs.some(l=>l.code==='Y4'))return {...base,source:'',policy:'',notice:'Use Scout to check stored airline fee references and sourced estimates. A route-specific pet total still requires airline confirmation.'};
- let rates;try{rates=await (dependencies.tariffs||tariffs)();}catch{return{...base,notice:'The official Volaris fee schedule is unavailable or changed format. Ask the airline or concierge for a current quote.'};}
+ if(!legs.some(l=>require('./airlineFeeReferences').code(l.code)==='Y4'))return {...base,source:'',policy:'',notice:'Use Scout to check stored airline fee references and sourced estimates. A route-specific pet total still requires airline confirmation.'};
+ let records=dependencies.records;
+ if(!records&&!dependencies.tariffs){try{records=await require('../models/airline').find({airlineCode:'Y4'}).select('airlineCode name petFeeSchedule identityReview').lean();}catch{records=[];}}
+ let rates=require('./airlineFeeReferences').volarisRates(item,records||[]);
+ if(!rates){try{rates=await (dependencies.tariffs||tariffs)();}catch{return{...base,notice:'The current Volaris tariff could not be refreshed. Review the saved fee references and confirm the exact route price with the airline.'};}}
  base.checkedAt=rates.checkedAt;base.references={cabinUSD:rates.cabinUSD,holdUSD:rates.holdUSD,cabinMXN:rates.cabinMXN,holdMXN:rates.holdMXN};
  const pets=item.selectedPets||[];
  if(!pets.length)return{...base,notice:'Select your saved pets to calculate a route planning allowance. Published international service ceilings are shown below.'};
@@ -54,7 +57,7 @@ async function estimate(item,dependencies={}){
   const status=assess(pet,mode),origin=geography.get(leg.from),destination=geography.get(leg.to);
   const currency=origin==='Mexico'&&destination==='Mexico'?'MXN':new Set([origin,destination]).size===2&&[origin,destination].every(c=>['United States','Mexico'].includes(c))?'USD':'';
   const row={pet:pet.name,route:leg.from+' - '+leg.to,airline:leg.operator||leg.code,currency,amount:null,message:status.message};
-  if(leg.code!=='Y4')row.message='This operating airline needs its own verified fee quote.';
+  if(require('./airlineFeeReferences').code(leg.code)!=='Y4')row.message='This operating airline needs its own verified fee quote.';
   else if(!currency)row.message='The fee for this route has not been verified.';
   else if(status.blocked)row.message=status.message;
   else{row.amount=rates[mode+currency];base.totals[currency]=(base.totals[currency]||0)+row.amount;}

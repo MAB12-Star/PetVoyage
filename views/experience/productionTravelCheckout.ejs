@@ -71,6 +71,7 @@
 </form><% } %></div>
 <% }else if(selection.stage==='extras'){ %>
 <div class="pv-checkout-card"><h2>2. <%= flight?'Seats, bags & pets':'Room and cancellation conditions' %></h2>
+<% if(flight&&!(selection.services||[]).some(s=>s.category==='pet')){ %><p class="pv-checkout-note">This provider did not offer a pet service to purchase with this fare. Saved pet-fee estimates are shown separately; arrange and confirm the pet service with the airline.</p><% } %>
 <% if(expired){ %><p>This quote has expired. Do not pay the old quote. Start a fresh search.</p><% }else{ %>
 <% if(flight){ %><%- include('../partials/petTicketGuide',{selection,root,csrf,petCostEstimate}) %><% } %>
 <form method="post" action="<%= root %>/extras"><input type="hidden" name="csrf" value="<%= csrf %>"><input type="hidden" name="acceptedAmount" value="<%= selection.total %>">
@@ -80,7 +81,7 @@
 <% for(const category of ['baggage','pet']){const matches=services.map((service,index)=>({service,index})).filter(x=>x.service.category===category&&(x.service.passengerIndex===undefined||x.service.passengerIndex===p)); %>
 <% if(category!=='pet'||matches.length&&test){ %><details><summary><%= category==='pet'?'Provider pet service':'Extra baggage' %></summary>
 <% if(category==='pet'&&!test){ %><p>Purchasable pet-ticket support has not been confirmed for this provider. A general airline policy does not reserve space. Confirm directly with the operating airline before buying a passenger ticket.</p>
-<% }else if(!matches.length){ %><p><%= category==='pet'?'The provider returned no pet service for this fare. Pet charges are not included.':'No extra baggage was returned for this fare.' %></p>
+<% }else if(!matches.length){ %><p><%= category==='pet'?'This provider did not offer a pet service to purchase with this fare. Saved pet-fee estimates are shown separately; the pet service must be arranged with the airline.':'No extra baggage was returned for this fare.' %></p>
 <% }else{ for(const {service,index} of matches){ %><label class="pv-check"><input type="checkbox" name="choice" value="<%= index %>:<%= p %>"><span><%= service.name %> · <%= money(service.pricing.display.amount,selection.currency) %><br><%= selection.segmentLabels?.[service.segmentKey]||'Confirm leg coverage' %></span></label><% }} %></details><% } %><% } %>
 </fieldset><% } %>
 <label class="pv-check"><input type="checkbox" name="passengerOnly" value="yes"><span>Buy the <strong>passenger ticket only</strong> if no pet service is selected. I will arrange and confirm the pet separately.</span></label>
@@ -120,7 +121,7 @@
 </section><aside><div class="pv-checkout-card"><h2><%= selection.roomUnavailable?'Room unavailable':selection.quoteIsExample?'Example total':test?'Test total':'Booking total' %></h2><% if(!selection.roomUnavailable){ %><p class="pv-checkout-price"><%= money(selection.total??selection.verified?.amount??selection.amount,selection.currency) %></p><% } %>
 <% if(!selection.roomUnavailable){ %><div class="pv-total-line"><span><%= flight?'Passenger fare':'Room total for the stay' %></span><strong><%= money(selection.verified?.amount??selection.amount,selection.currency) %></strong></div><% } %>
 <% for(const line of selection.selectedLines||[]){ %><div class="pv-total-line"><span><%= line.name %> · passenger <%= line.passengerIndex+1 %></span><strong><%= money(line.amount,selection.currency) %></strong></div><% } %>
-<% if(!(selection.selectedLines||[]).some(s=>s.category==='pet')){ %><p><strong>Pet fee · Not quoted or included</strong></p><% } %>
+<% if(!(selection.selectedLines||[]).some(s=>s.category==='pet')){ %><p><strong>Pet service · Not included in this payment</strong></p><% } %>
 <% if(selection.verified?.changed){ %><p>The fare changed since search. The provider’s updated fare is shown.</p><% } %>
 <p class="pv-checkout-note"><%= test?'Test environment. No real booking or charge.':flight?'Only the confirmed passenger total is payable here. Pet arrangements are separate.':selection.quoteIsExample?'Confirm guest nationality above to check the final room price. Your selected pets will be sent as a request when booking.':'Room payment covers the confirmed room rate. Your pets are included as a request; hotel approval and any pet fee are separate.' %></p>
 <% if(flight){ %><%- include('../partials/scoutPetBudget',{selection,petCostEstimate,money}) %><hr><details><summary>Flight itinerary</summary><% for(const leg of selection.flightSegments||[]){ %><p><strong><%= leg.from %> → <%= leg.to %></strong><br><%= leg.operator %><br><%= String(leg.depart).replace('T',' ') %></p><% } %></details><% }else{ %><hr><p><strong>Check-in</strong> · <%= selection.hotelSettings.checkin %><br><strong>Check-out</strong> · <%= selection.hotelSettings.checkout %></p><% } %></div></aside></div></main><script src="/js/flight-seat-map.js" defer></script><script src="/js/travel-shopping.js" defer></script>

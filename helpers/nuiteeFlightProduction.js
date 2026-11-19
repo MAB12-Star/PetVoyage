@@ -39,7 +39,8 @@ function validate(form){
 }
 function policyMatch(record,pet,operator){
  if(!record)return {name:'Policy not found',cabin:'Unknown',hold:'Unknown',cargo:'Confirm dedicated cargo service',details:[],url:''};
- if(!require('./airlineIdentity').matchesOperatingCarrier(record,[{code:record.airlineCode,operator}])||record.identityReview?.status==='blocked'||record.identityReview?.policyNeedsReview||record.petFeeSchedule?.status==='identity_review_required')return {name:'Airline policy needs verification',cabin:'Unknown',hold:'Unknown',cargo:'Confirm with operating airline',details:[['Policy review','The stored airline identity or policy source needs verification. Do not rely on this record for pet acceptance.']],url:'',official:''};
+ const feeReferences=require('./airlineFeeReferences').catalog({flightSegments:[{code:record.airlineCode,operator}]},[record],true);
+ if(!require('./airlineIdentity').matchesOperatingCarrier(record,[{code:record.airlineCode,operator}])||record.identityReview?.status==='blocked'||record.identityReview?.policyNeedsReview||record.petFeeSchedule?.status==='identity_review_required')return {name:'Airline policy needs verification',cabin:'Unknown',hold:'Unknown',cargo:'Confirm with operating airline',details:[['Policy review','The stored airline identity or policy source needs verification. Do not rely on this record for pet acceptance.']],url:'',official:'',feeReferences};
  const species=Array.isArray(pet)?pet:pet==='dog-and-cat'?['dog','cat']:[pet];
  function supported(flag,animals){
   const list=(animals||[]).map(value=>plain(value).toLowerCase()).join(' ');
@@ -47,7 +48,7 @@ function policyMatch(record,pet,operator){
   return species.every(animal=>list.includes(animal))?'Listed for your pet type':'Species needs confirmation';
  }
  return {
-  name:record.name,url:'/airlines/'+encodeURIComponent(record.slug),official:/^https:\/\//.test(record.petPolicyURL||'')?record.petPolicyURL:'',
+  feeReferences,name:record.name,url:'/airlines/'+encodeURIComponent(record.slug),official:/^https:\/\//.test(record.petPolicyURL||'')?record.petPolicyURL:'',
   cabin:supported(record.inCompartment,record.inCompartmentAnimals),
   hold:supported(record.inCargo,record.inCargoAnimals),
   cargo:record.petShipping==='yes'?'Pet shipping is listed; confirm separately':'Confirm dedicated cargo service',
@@ -88,7 +89,7 @@ async function search(form){
   const all=journeys.map(journey=>{
    const segments=(journey.segments||[]).map(segment=>({
     direction:segment.direction,from:segment.originCode,to:segment.destinationCode,depart:segment.departureTime,arrive:segment.arrivalTime,
-    operator:segment.carrier?.operatingName||'Operating airline unavailable',code:segment.carrier?.operatingCode||'',
+    operator:segment.carrier?.operatingName||'Operating airline unavailable',code:String(segment.carrier?.operatingCode||'').trim().toUpperCase(),
     marketing:segment.carrier?.marketingName||'',number:segment.flight?.operatingNumber||'',
     logo:/^https:\/\//.test(segment.carrier?.operatingLogo||'')?segment.carrier.operatingLogo:'',
     key:segment.segmentKey,policy:policyMatch(policies.get(String(segment.carrier?.operatingCode||'').toUpperCase()),form.pet,segment.carrier?.operatingName)
