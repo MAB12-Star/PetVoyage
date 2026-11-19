@@ -35,9 +35,10 @@
   },
   "verification": {
     "homepage200": true,
-    "anonymousFlightSearch302": true,
     "nodeSyntax": true,
-    "ejsRender": true
+    "ejsRender": true,
+    "publicFlightLanding200": true,
+    "unauthenticatedCheckout302": true
   },
   "dataMutation": "No airline fee data, customer records, bookings or payments changed.",
   "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/volaris-fee-display-20261119-041803",
