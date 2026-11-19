@@ -42,7 +42,7 @@ async function estimate(item,dependencies={}){
  const mode=['cabin','hold','cargo'].includes(item.petTravelMode)?item.petTravelMode:['cabin','hold'].includes(item.flightForm?.placement)?item.flightForm.placement:'hold';
  const base={mode,source:SOURCE,policy:POLICY,rows:[],totals:{},assumption:'Planning allowance assumes one separate pet-service charge per pet on each flight segment. The airline may price a connecting itinerary differently. These are published service ceilings, not a quote or guaranteed trip maximum.',notIncluded:true};
  const legs=item.flightSegments||[];
- if(!legs.some(l=>require('./airlineFeeReferences').code(l.code)==='Y4'))return {...base,source:'',policy:'',notice:'Use Scout to check stored airline fee references and sourced estimates. A route-specific pet total still requires airline confirmation.'};
+ if(legs.some(l=>require('./airlineFeeReferences').code(l.code)!=='Y4')||!legs.length)return require('./allAirlinePetBudget').estimate(item,{...dependencies,volaris:estimate});
  let records=dependencies.records;
  if(!records&&!dependencies.tariffs){try{records=await require('../models/airline').find({airlineCode:'Y4'}).select('airlineCode name petFeeSchedule identityReview').lean();}catch{records=[];}}
  let rates=require('./airlineFeeReferences').volarisRates(item,records||[]);
@@ -65,4 +65,5 @@ async function estimate(item,dependencies={}){
  }
  return base;
 }
-module.exports={parse,tariffs,assess,estimate};
+async function integratedEstimate(item,dependencies={}){if(item.kind!=='flight')return null;return require('./allAirlinePetBudget').estimate(item,{...dependencies,volaris:estimate});}
+module.exports={parse,tariffs,assess,estimate:integratedEstimate};
