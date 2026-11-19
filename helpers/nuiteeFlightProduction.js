@@ -128,6 +128,7 @@ for(const journey of result.journeys){
  if(!routeRuleCache.has(key))routeRuleCache.set(key,await require('./tripTimeline').rules({kind:'flight',receipt:{},environment:form.environment,flightForm:form,flightSegments:journey.segments}).catch(()=>[]));
  journey.routeRequirements=routeRuleCache.get(key);
 }
+if(req.query.nearby==='1')result.nearby=await require('./flightNearbyDates').compare(form,result,search);
 for(const journey of result.journeys)for(const offer of journey.offers){
  offer.selectionId=offer.offerId?await require('./productionTravelCheckout').keep(req,{
  kind:'flight',environment:form.environment,flightForm:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo,direction})=>({from,to,code,operator,key,depart,arrive,logo,direction})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',

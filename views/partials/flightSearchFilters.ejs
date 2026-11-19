@@ -14,7 +14,7 @@
 <p class="small">Breed, weight and carrier details stay alongside the airline policies for review. Automated airline acceptance checks are pending.</p>
 <label>Operating airline (optional)<input type="hidden" name="airline" value="<%= form.airline %>"><input name="airlineText" value="<%= form.airlineText || form.airline %>" data-travel-lookup="airlines" data-value-field="airline" placeholder="Any airline · type a name"></label>
 <label>Maximum passenger total<input type="number" min="1" name="maxPrice" value="<%= form.maxPrice %>"></label>
-<label class="pv-flight-check"><input type="checkbox" name="nonstop" value="1" <%= form.nonstop?'checked':'' %>> Nonstop only</label>
+
 <label class="pv-flight-check"><input type="checkbox" name="refundable" value="1" <%= form.refundable?'checked':'' %>> Refundable fares</label>
 <button type="submit" class="pv-button">Apply filters</button>
 </div></details>
