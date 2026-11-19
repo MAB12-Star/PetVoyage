@@ -1,8 +1,8 @@
 {
   "status": "published",
   "checkedAt": "2026-11-19T03:59:20.283Z",
-  "scope": "Signed-in admin visits excluded from Metricool footer tracking and Mexico blog / Scout hotel redirect counters",
-  "lookupStatus": "Public IP lookup blocked by automatic approval review; explicit ipify.org permission requested and pending. No public IP identified or added to a denylist.",
+  "scope": "Signed-in admin visits and the verified owner computer network excluded from Metricool footer tracking and Mexico blog / Scout hotel redirect counters",
+  "lookupStatus": "Owner explicitly approved ipify.org lookup. Public IPv4 identified and stored only in the private owner-only server exclusion file; no raw IP committed to source.",
   "historicalCounts": "Preserved; aggregate counters cannot identify which past events were internal.",
   "validation": {
     "adminFooterOmitsMetricool": true,
@@ -10,11 +10,19 @@
     "sharedCounterExclusion": true,
     "nodeSyntax": true,
     "livePublic200": true,
-    "livePublicTrackerPreserved": true
+    "livePublicTrackerPreserved": true,
+    "ownerNetworkLivePublicPage200": true,
+    "ownerNetworkMetricoolTrackerAbsent": true,
+    "otherVisitorTrackerPreserved": true,
+    "trustedLocalNginxOnly": true,
+    "spoofedForwardedHeadersRejected": true
   },
   "limits": [
-    "Applies while signed in as admin. Logged-out or other-device visits need their own exclusion.",
+    "Applies to admin sessions and the saved current public IPv4. Mobile data, VPNs, other networks or a changed IP need separate exclusion.",
+    "Future tracking only. Historical aggregate counts remain unchanged.",
     "Does not change Google Ads or social-network analytics filters."
   ],
-  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/admin-analytics-filter-20261119-035820"
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/admin-analytics-filter-20261119-035820",
+  "updatedAt": "2026-11-19T04:02:23.713Z",
+  "ownerIpRollbackDirectory": "/home/ec2-user/petvoyage-rollback/owner-ip-analytics-20261119-040134"
 }
