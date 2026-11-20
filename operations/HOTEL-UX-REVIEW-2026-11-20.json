@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-20",
+  "sources": [
+    "https://www.expedia.com/Hotels",
+    "https://www.booking.com/content/how_we_work.html"
+  ],
+  "bookingBlocker": "New hotel selections initialized amount, not total. Same-market quote prepare returned without assigning total; start handler compared acceptedAmount to undefined and repeatedly reported a price change.",
+  "fix": "Initialize total on new hotel selections; normalize review total from saved amount for legacy selections before price acceptance comparison. Real price changes still require review.",
+  "uxChanges": [
+    "Compact room/guest/currency control",
+    "Move sorting above results",
+    "Group admin market settings",
+    "Collapse mobile filters",
+    "Keep selected hotel and dates visible; collapse long property photo details",
+    "Shorter pet fee summary with full details available",
+    "Preserve hotel search URL from checkout",
+    "Remove obsolete nationality/reprice instructions"
+  ],
+  "validation": [
+    "Actual checkout mutate handlers advance a new selection with missing total through room conditions to final-total review using one mocked provider prebook; no reservation/payment calls",
+    "Legacy missing or stale total normalized on same-market review",
+    "Changed rates still require review; provider errors preserve selected quote",
+    "Search renders no results, empty results and populated results; occupancy fields submitted once",
+    "Checkout review, conditions and final-total templates render",
+    "Browser fixtures at 1440px and 390px: occupancy updates, invalid checkout date, room dialog and Escape, preserved back-search dates, no duplicate primary guest input, no horizontal overflow",
+    "Pet-fee and checkout regressions passed"
+  ],
+  "bookingOrPaymentPerformed": false,
+  "backup": "/home/ec2-user/petvoyage-rollback/hotel-ux-20261120143542",
+  "status": "published",
+  "limitations": [
+    "No signed-in live-provider reservation or payment executed",
+    "Admin-only live booking access preserved"
+  ]
+}

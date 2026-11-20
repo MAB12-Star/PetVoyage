@@ -1,6 +1,7 @@
 const assert=require('assert/strict'),fs=require('fs'),ejs=require('ejs'),quote=require('../helpers/hotelCheckoutQuote');
 const item=()=>({hotelId:'fixture',amount:100,total:100,quoteIsExample:true,hotelSettings:{exampleMarket:'US'},hotelRateMatch:{room:'Room Name',meal:'Breakfast',refundable:true,mappedRoomId:12},offerId:'original'});
 (async()=>{let i=item(),calls=0;await quote.prepare(i,'US',async()=>{calls++;});assert.equal(calls,0);assert.equal(i.offerId,'original');assert(!i.quoteIsExample);
+i=item();delete i.total;await quote.prepare(i,'US',async()=>{throw Error('Same market should not refetch');});assert.equal(i.total,100);i.total=99;await quote.prepare(i,'US');assert.equal(i.total,100);
 i=item();let r=await quote.prepare(i,'CA',async()=>new Map([['fixture',[{room:'Different display name',meal:'Breakfast',refundable:true,mappedRoomId:12,total:110,offerId:'new'}]]]));assert(r.changed);assert.equal(i.total,110);
 i=item();await assert.rejects(()=>quote.prepare(i,'CA',async()=>{throw Error('offline');}),/could not be checked/);assert.equal(i.amount,100);assert(!i.roomUnavailable);assert.equal(i.offerId,'original');
 i=item();i.roomUnavailable=true;await quote.prepare(i,'US',async()=>new Map([['fixture',[{room:'Room Name',meal:'Breakfast',refundable:true,mappedRoomId:12,total:100,offerId:'fresh'}]]]));assert(!i.roomUnavailable);
