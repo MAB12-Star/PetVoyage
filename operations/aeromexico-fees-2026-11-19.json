@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "status": "partial",
+  "checkedAt": "2026-11-19",
+  "sourceUrls": [
+    "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+    "https://alpha.aeromexico.com/es-us/informacion-de-vuelos/documenta-tu-mascota"
+  ],
+  "notes": [
+    "Owner supplied a photo of Aeromexico cabin pricing. Rates are saved as planning estimates, not newly verified live quotes.",
+    "Current high-season dates remain unconfirmed. Use the higher published seasonal amount for planning. Prices apply per flight segment.",
+    "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required.",
+    "Checked-hold seasonal ranges added November 19, 2026 from the official Aeromexico indexed page. International taxes excluded. Separate cargo remains quote-dependent. Current seasonal calendar not verified."
+  ],
+  "fees": [
+    {
+      "mode": "cabin",
+      "priceType": "estimate",
+      "basis": "per_pet_per_segment",
+      "routeScope": "Domestic flights within Mexico",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "conditions": [
+        "Low season; season dates not confirmed.",
+        "Domestic screenshot states taxes included.",
+        "Airline confirmation required. Not a checkout charge or a pet-space reservation.",
+        "Season: Low season",
+        "Planning estimate only. Applicability, currency assumptions, current price and pet space require airline confirmation.",
+        "Estimate basis: Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+      ],
+      "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+      "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026.",
+      "provenance": {
+        "workbook": "PetVoyage-airline-fee-research-final.xlsx",
+        "sheet": "Fee entry",
+        "row": 11,
+        "evidenceType": "Owner screenshot"
+      },
+      "amount": 1520,
+      "currency": "MXN"
+    },
+    {
+      "mode": "cabin",
+      "priceType": "estimate",
+      "basis": "per_pet_per_segment",
+      "routeScope": "Domestic flights within Mexico",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "conditions": [
+        "High season; season dates not confirmed.",
+        "Domestic screenshot states taxes included.",
+        "Airline confirmation required. Not a checkout charge or a pet-space reservation.",
+        "Season: High season",
+        "Planning estimate only. Applicability, currency assumptions, current price and pet space require airline confirmation.",
+        "Estimate basis: Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+      ],
+      "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+      "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026.",
+      "provenance": {
+        "workbook": "PetVoyage-airline-fee-research-final.xlsx",
+        "sheet": "Fee entry",
+        "row": 12,
+        "evidenceType": "Owner screenshot"
+      },
+      "amount": 1910,
+      "currency": "MXN"
+    },
+    {
+      "mode": "cabin",
+      "priceType": "estimate",
+      "basis": "per_pet_per_segment",
+      "routeScope": "International flights",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "conditions": [
+        "Low season; season dates not confirmed.",
+        "Screenshot lists international USD pricing; other settlement currencies require confirmation.",
+        "Airline confirmation required. Not a checkout charge or a pet-space reservation.",
+        "Season: Low season",
+        "Planning estimate only. Applicability, currency assumptions, current price and pet space require airline confirmation.",
+        "Estimate basis: Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+      ],
+      "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+      "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026.",
+      "provenance": {
+        "workbook": "PetVoyage-airline-fee-research-final.xlsx",
+        "sheet": "Fee entry",
+        "row": 13,
+        "evidenceType": "Owner screenshot"
+      },
+      "amount": 182,
+      "currency": "USD"
+    },
+    {
+      "mode": "cabin",
+      "priceType": "estimate",
+      "basis": "per_pet_per_segment",
+      "routeScope": "International flights",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "conditions": [
+        "High season; season dates not confirmed.",
+        "Screenshot lists international USD pricing; other settlement currencies require confirmation.",
+        "Airline confirmation required. Not a checkout charge or a pet-space reservation.",
+        "Season: High season",
+        "Planning estimate only. Applicability, currency assumptions, current price and pet space require airline confirmation.",
+        "Estimate basis: Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026."
+      ],
+      "sourceUrl": "https://www.aeromexico.com/en-us/travel-information/pets-in-cabin",
+      "evidenceNote": "Owner-provided screenshot of official Aeromexico cabin fee page, received November 18, 2026.",
+      "provenance": {
+        "workbook": "PetVoyage-airline-fee-research-final.xlsx",
+        "sheet": "Fee entry",
+        "row": 14,
+        "evidenceType": "Owner screenshot"
+      },
+      "amount": 189,
+      "currency": "USD"
+    },
+    {
+      "mode": "hold",
+      "priceType": "range",
+      "basis": "per_pet_per_segment",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "sourceUrl": "https://alpha.aeromexico.com/es-us/informacion-de-vuelos/documenta-tu-mascota",
+      "evidenceNote": "Aeromexico official checked-pet page indexed text reviewed November 19, 2026; page application body is not readable through the web fetch. Retained as a published planning range, not a live quote.",
+      "provenance": {
+        "evidenceType": "official_indexed_page",
+        "checkedAt": "2026-11-19"
+      },
+      "conditions": [
+        "Low/high seasonal range; current season dates not confirmed.",
+        "Checked baggage on the same passenger flight, not separate cargo.",
+        "Pet and carrier combined maximum 45 kg; aircraft, kennel dimensions, breed, weather, route and space require confirmation.",
+        "Planning estimate only; airline pet fees are paid separately. Effective date not published.",
+        "Domestic published fee includes taxes."
+      ],
+      "minAmount": 1800,
+      "maxAmount": 2195,
+      "currency": "MXN",
+      "routeScope": "Domestic flights within Mexico"
+    },
+    {
+      "mode": "hold",
+      "priceType": "range",
+      "basis": "per_pet_per_segment",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "sourceUrl": "https://alpha.aeromexico.com/es-us/informacion-de-vuelos/documenta-tu-mascota",
+      "evidenceNote": "Aeromexico official checked-pet page indexed text reviewed November 19, 2026; page application body is not readable through the web fetch. Retained as a published planning range, not a live quote.",
+      "provenance": {
+        "evidenceType": "official_indexed_page",
+        "checkedAt": "2026-11-19"
+      },
+      "conditions": [
+        "Low/high seasonal range; current season dates not confirmed.",
+        "Checked baggage on the same passenger flight, not separate cargo.",
+        "Pet and carrier combined maximum 45 kg; aircraft, kennel dimensions, breed, weather, route and space require confirmation.",
+        "Planning estimate only; airline pet fees are paid separately. Effective date not published.",
+        "International published fee excludes taxes; estimate is before tax."
+      ],
+      "minAmount": 283,
+      "maxAmount": 290,
+      "currency": "USD",
+      "routeScope": "International flights"
+    }
+  ],
+  "reviewMethod": "user_supplied_workbook",
+  "researchBatch": "returned-workbook-2026-11-18"
+}
