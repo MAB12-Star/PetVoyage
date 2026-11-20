@@ -22,6 +22,7 @@ router.get('/', async (req, res) => {
     if (breed === 'restricted') filter.dangerousBreeds = /^yes$/i;
     if (breed === 'unknown') filter.dangerousBreeds = {$not:/^yes$/i};
     if (breed === 'all') filter._id = {$exists:false};
+    const airlineNames = (await Airline.distinct('name', require('../helpers/airlineIdentity').visibleFilter)).filter(Boolean).sort((a,b)=>a.localeCompare(b));
     const totalAirlines = await Airline.countDocuments(filter);
     const totalPages = Math.max(1, Math.ceil(totalAirlines / perPage));
     const currentPage = Math.min(requestedPage,totalPages);
@@ -47,7 +48,7 @@ router.get('/', async (req, res) => {
     // console.log('pageAds length:', pageAds.length); // debug if you want
 
     res.render('regulations/airlineList', {
-      airlines,
+      airlines, airlineNames,
       pageAds,
       currentPage,
       totalPages,

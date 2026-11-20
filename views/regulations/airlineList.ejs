@@ -4,7 +4,7 @@
   <p>Find your operating airline’s rules for flying with a pet.</p>
   <form class="pv-directory-lookup" method="get">
     <div class="pv-directory-fields">
-      <label>Airline name<input name="q" type="search" value="<%= query %>" placeholder="e.g. Air Canada" class="form-control"></label>
+      <label>Airline name<input name="q" type="search" list="pv-airline-options" autocomplete="off" value="<%= query %>" placeholder="Type or choose an airline" class="form-control"><datalist id="pv-airline-options"><% for(const name of airlineNames){ %><option value="<%= name %>"></option><% } %></datalist></label>
       <label>Breed policy<select name="breed" class="form-select">
         <% for (const [value,label] of [['','All breed policies'],['all','All breeds explicitly allowed'],['restricted','Breed restrictions stated'],['unknown','Needs confirmation']]) { %>
           <option value="<%= value %>" <%= breed===value?'selected':'' %>><%= label %></option>
