@@ -135,3 +135,6 @@ body.pv-site { background: linear-gradient(155deg, #e8f7f4, #f7fcfb 450px, #fff)
 .pv-itinerary-editor .pv-planner .pv-fields{grid-template-columns:minmax(0,1fr)}
 .pv-itinerary-editor .pv-planner-basics>label:last-child{grid-column:auto}
 .pv-itinerary-editor .pv-planner select{width:100%;min-width:0}
+
+/* Keep both dogs fully visible on narrow screens. */
+@media(max-width:700px){.pv-brand-photo img{height:auto;object-fit:contain}.pv-brand-photo figcaption{position:static;padding:8px 12px;font-size:13px;border-radius:0}}
