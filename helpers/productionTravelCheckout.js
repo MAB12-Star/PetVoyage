@@ -177,6 +177,7 @@ function applyPrebook(item, data) {
       refundable: rate.cancellationPolicies?.refundableTag === 'RFN', cancellation: rate.cancellationPolicies?.cancelPolicyInfos || [], fees: rate.retailRate?.taxesAndFees || [] })));
 
     item.termsAndConditions = plain(typeof data.termsAndConditions === 'string' ? data.termsAndConditions : data.termsAndConditions?.description);
+    item.hotelPetFeeSummary=require('./hotelPetFees').summary(item);
 
     const numbers = [...new Set(item.hotelTerms.map(room => Number(room.occupancyNumber)).filter(n => Number.isInteger(n) && n > 0))];
 
@@ -306,6 +307,7 @@ async function render(req, res, item, checkoutError = '') {
     petQuoteGuidance:require('./petQuoteGuidance').build(item,airlineRecords),
     feeCatalog, petCostEstimate, airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)).map(policy=>({...policy,feeReferences:feeCatalog.filter(c=>c.name===policy.name)})), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
+    hotelPetFeeSummary:item.kind==='hotel'?require('./hotelPetFees').summary(item):null,
     paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,
 
       targetElement: '#pv-payment', returnUrl, options: { business: { name: test ? 'PetVoyage TEST' : 'PetVoyage' } }, appearance: { theme: 'flat' }, submitButton: { text: test ? 'Pay test amount' : 'Pay ' + money(item.total, item.currency) } }) : null,

@@ -21,12 +21,12 @@ function interpret(details={}){
  if(/^Sheraton Redding Hotel at the Sundial Bridge$/i.test(details.name||'')&&/820.*Sundial Bridge/i.test(details.address||'')){
   return {allowed:true,conflict:false,providerConflict:conflict,policy:'Dogs: up to two per room, maximum 80 lb per dog. Non-refundable pet fee: USD 75 per room, per stay. Cat acceptance is not specified by this policy.',evidence:[...evidence,'The official Marriott property page confirms dogs are welcome under the limits below (checked November 17, 2026).'],explanation:'The hotel publishes a dog policy. We use that verified property policy in place of the inconsistent provider flag. A specific pet room and any cat request still need hotel confirmation.',status:'Dogs welcome · verified hotel policy',dogs:'Up to 2 per room; maximum 80 lb each; USD 75 per room per stay',cats:'Not specified in the official dog policy; ask the hotel',source:'https://www.marriott.com/en-us/hotels/rddsi-sheraton-redding-hotel-at-the-sundial-bridge/overview/',checkedAt:'2026-11-17',petLimits:{species:'dog',maxKg:80*0.45359237,maxPerRoom:2},petFee:{amount:75,currency:'USD',basis:'per room per stay',payAtHotel:true}};
  }
- return {allowed,conflict,prohibited:negative&&!positive,policy:text,evidence,explanation,status:conflict?'Pet policy needs verification':allowed?'Pets welcome · check limits':negative?'Pets not allowed':'Pet policy unavailable',dogs:negative&&!conflict?'Not permitted under supplied policy':'Size, number and fees not supplied',cats:negative&&!conflict?'Not permitted under supplied policy':'Acceptance and fees not supplied'};
+ return {petFee:require('./hotelPetFees').fromDetails(details),allowed,conflict,prohibited:negative&&!positive,policy:text,evidence,explanation,status:conflict?'Pet policy needs verification':allowed?'Pets welcome · check limits':negative?'Pets not allowed':'Pet policy unavailable',dogs:negative&&!conflict?'Not permitted under supplied policy':'Size, number and fees not supplied',cats:negative&&!conflict?'Not permitted under supplied policy':'Acceptance and fees not supplied'};
 }
 function requestText(item,body={}){
  const profiles=(item.selectedPets||[]).map(p=>p.name+' ('+p.species+', '+p.weight+' kg)');
  const extra=typeof body.petRequest==='string'?body.petRequest.trim().slice(0,300):'';
- return [profiles.length?'Traveling with '+profiles.join('; '):'',extra].filter(Boolean).join('. ').slice(0,300);
+ return [profiles.length?'Traveling with '+profiles.join('; '):'',profiles.length?'Please confirm pet acceptance, any pet fee and payment arrangements.':'',extra].filter(Boolean).join('. ').slice(0,300);
 }
 function validatePets(item,body={}){
  const pets=item.selectedPets||[],policy=item.hotelPetPolicy||{},limits=policy.petLimits;
