@@ -23,6 +23,9 @@ function allowedPlannerRequest(req) {
 router.get('/admin/travel-workflow-test', require('../middleware').ensureAdmin, require('../helpers/sandboxTravelWorkflow').show);
 router.post('/admin/travel-workflow-test', require('../middleware').ensureAdmin, require('../helpers/sandboxTravelWorkflow').mutate);
 
+const cancellationManagement = require('../helpers/bookingCancellation').create();
+router.get('/travel-checkout/:id/cancellation', require('../middleware').ensureAdmin, cancellationManagement.handle);
+router.post('/travel-checkout/:id/cancellation', require('../middleware').ensureAdmin, cancellationManagement.handle);
 router.get('/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
 router.get('/travel-checkout/:id/payment-return', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
 router.post('/travel-checkout/:id/:action', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').mutate);

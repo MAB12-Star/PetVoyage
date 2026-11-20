@@ -27,7 +27,7 @@ async function request(kind, environment, endpoint, body, method = 'POST') {
   try {
     for (let attempt = 0; attempt < 3; attempt++) {
       response = await fetch(url, { method, redirect: 'manual', signal: AbortSignal.timeout(endpoint.includes('book') ? 120000 : 30000), headers,
-        ...(method === 'GET' ? {} : { body: JSON.stringify(body) }) });
+        ...(method === 'GET' || body === null ? {} : { body: JSON.stringify(body) }) });
       if (![301, 302, 307, 308].includes(response.status)) break;
       if (method !== 'GET' && ![307, 308].includes(response.status)) throw Error('Unexpected booking redirect');
       const next = new URL(response.headers.get('location'), url);

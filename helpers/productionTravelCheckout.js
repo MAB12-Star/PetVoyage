@@ -221,6 +221,7 @@ function receiptFrom(item, value) {
   item.bookingReceivedAt ||= new Date().toISOString();
 
   const booking = value?.booking || value;
+  require('./bookingCancellation').observe(item, booking);
 
   if (typeof booking?.bookingId !== 'string' || !booking.status) throw Error('The provider has not returned a booking result yet.');
   if(item.kind==='flight'&&/^(CONFIRMED|TICKETED|ISSUED)$/i.test(booking.status))item.ticketConfirmedAt ||= /^(CONFIRMED|TICKETED|ISSUED)$/i.test(item.receipt?.status||'')?item.bookingReceivedAt:new Date().toISOString();

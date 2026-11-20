@@ -1,0 +1,40 @@
+{
+  "scope": "Owner-requested flight/hotel cancellation management; existing admin gate retained",
+  "status": "published",
+  "realRefunds": 0,
+  "validation": [
+    "Mocked handler security, ownership, consent, quote expiry, deadline rollover, fresh quote comparison, concurrency, duplicate/pending/uncertain states",
+    "390px and 1440px browser fixtures: review/pending/unavailable, no overflow, consent required",
+    "Real provider sandbox hotel booking/retrieval/cancellation confirmed CANCELLED_WITH_CHARGES",
+    "Actual sandbox hotel NRFN with null fee policies correctly routes to support",
+    "Real sandbox flight remained PENDING_CONFIRMATION; cancellation quote code 59099/cancel 56099. App blocks unconfirmed bookings; successful flight cancellation not yet verified end to end."
+  ],
+  "sources": [
+    "https://docs.nuitee.com/reference/get_flights-bookings-bookingid-cancellations",
+    "https://docs.nuitee.com/reference/post_flights-bookings-bookingid-cancellations",
+    "https://docs.nuitee.com/reference/put_bookings-bookingid",
+    "https://docs.nuitee.com/docs/canceling-a-booking",
+    "https://docs.nuitee.com/docs/flights-support-billing-model"
+  ],
+  "behavior": [
+    "No automatic cancellation from GET or trip deletion",
+    "Short-lived quote and explicit whole-booking consent; fresh server-side requote before mutation",
+    "Hotel free-cancellation deadlines distinct from cancellation availability; unknown amount or timezone goes to support",
+    "Flight cancellation pending remains pending; uncertain outcome never automatically retries",
+    "Final provider cancellation updates stored receipt and existing trip/task sync",
+    "Contact PetVoyage and airline/hotel guidance for expired or unsupported online options",
+    "Provider servicing fees disclosed; no refund-arrival promise"
+  ],
+  "liveBookings": 0,
+  "realCharges": 0,
+  "limits": [
+    "Existing admin-only checkout maintained",
+    "No live customer cancellation performed",
+    "Flight successful provider cancellation and payment refund settlement remain unverified",
+    "Hotel unsupported/missing policy details intentionally use support fallback"
+  ],
+  "date": "2026-11-20",
+  "publishedAt": "2026-11-20T23:25:46.964643+00:00",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/cancellation-20261120-232441",
+  "deployment": "Warm candidate, nginx switch, app restart, nginx restored to port3000; public checkout gate retained"
+}
