@@ -12,7 +12,7 @@ function scopeScore(fee,origin,destination,leg,code){
   return /international/i.test(scope)?(regional.includes(o)&&regional.includes(d)?0:80):(regional.includes(o)&&regional.includes(d)?90:0);
  }
  if(/wholly.*hawaii/i.test(scope))return ['HNL','OGG','LIH','KOA','ITO','MKK','LNY'].includes(leg.from)&&['HNL','OGG','LIH','KOA','ITO','MKK','LNY'].includes(leg.to)?100:0;
- if(/international/i.test(scope)&&!/domestic|national/i.test(scope))return origin!==destination?60:0;
+ if(/international/i.test(scope)&&!/\b(?:domestic|national)\b/i.test(scope))return origin!==destination?60:0;
  if(/domestic|national|within/i.test(scope)&&origin===destination&&(s.includes(o)||/all domestic/i.test(scope)))return 80;
  if(o&&d&&s.includes(o)&&s.includes(d))return 80;
  if(/Europe/i.test(scope)&&europe.has(origin)&&europe.has(destination))return 50;
@@ -74,6 +74,7 @@ async function estimate(item,dependencies={}){
   }).filter(x=>x.score&&x.values&&x.currency&&x.billing&&x.values.every(n=>n>=0&&Number.isFinite(n))&&(!x.fee.effectiveFrom||String(leg.depart).slice(0,10)>=x.fee.effectiveFrom)&&(!x.fee.effectiveUntil||String(leg.depart).slice(0,10)<=x.fee.effectiveUntil))
   .sort((a,b)=>b.score-a.score||(b.currency===item.currency)-(a.currency===item.currency)||b.values[1]-a.values[1]);
   const chosen=options[0];
+  if(chosen&&(chosen.fee.conditions||[]).some(c=>/season.*not confirmed|season dates.*unconfirmed/i.test(c))){const seasonal=options.filter(o=>o.score===chosen.score&&o.currency===chosen.currency&&o.billing===chosen.billing&&(o.fee.conditions||[]).some(c=>/season/i.test(c)));if(seasonal.length>1){chosen.values=[Math.min(...seasonal.map(o=>o.values[0])),Math.max(...seasonal.map(o=>o.values[1]))];chosen.fee={...chosen.fee,priceType:'range',conditions:[...new Set(seasonal.flatMap(o=>o.fee.conditions||[])),'Range covers saved seasonal prices; applicable season dates still need airline confirmation.']};}}
   if(chosen){
    const key=[pi,leg.code,chosen.billing,chosen.billing==='segment'?leg.index:chosen.billing==='direction'?leg.direction:'trip'].join('|');
    row.currency=chosen.currency;row.source=chosen.fee.sourceUrl;row.checkedAt=saved.checkedAt;row.basis=chosen.fee.basis;row.conditions=chosen.fee.conditions||[];row.priceType=chosen.fee.priceType;

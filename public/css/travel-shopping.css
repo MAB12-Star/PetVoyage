@@ -4,3 +4,5 @@
 @media(prefers-reduced-motion:reduce){.pv-shop-spinner,.pv-shop-loaderbar:before{animation:none}}
 
 [data-reviews]{max-height:400px;overflow:auto;margin-top:12px}.pv-property-section details{margin-top:15px}.pv-shop-button:disabled{opacity:.6}
+
+.pv-shop-loading{box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:100%;min-height:100dvh}.pv-shop-loading>div{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;width:min(560px,100%);text-align:center;margin:0 auto}.pv-shop-loading .pv-shop-spinner,.pv-shop-loading .pv-shop-loaderbar{flex-shrink:0;margin:0 auto}.pv-shop-loading p{margin:0;max-width:100%}

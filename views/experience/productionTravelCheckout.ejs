@@ -73,7 +73,7 @@
 <div class="pv-checkout-card"><h2>2. <%= flight?'Seats, bags & pets':'Room and cancellation conditions' %></h2>
 <% if(flight&&!(selection.services||[]).some(s=>s.category==='pet')){ %><p class="pv-checkout-note">This provider did not offer a pet service to purchase with this fare. Saved pet-fee estimates are shown separately; arrange and confirm the pet service with the airline.</p><% } %>
 <% if(expired){ %><p>This quote has expired. Do not pay the old quote. Start a fresh search.</p><% }else{ %>
-<% if(flight){ %><%- include('../partials/petTicketGuide',{selection,root,csrf,petCostEstimate}) %><% } %>
+<% if(flight&&selection.conciergeRequest?.selected){ %><p role="status">Pet-flight setup requested. US$20 service fee billed separately after we confirm we can help. Airline pet fees are extra.</p><% } %>
 <form method="post" action="<%= root %>/extras"><input type="hidden" name="csrf" value="<%= csrf %>"><input type="hidden" name="acceptedAmount" value="<%= selection.total %>">
 <% if(flight){ const services=selection.services||[];const segments=[...new Set(services.filter(s=>s.category==='seat').map(s=>s.segmentKey))]; %>
 <% for(let p=0;p<selection.passengerCount;p++){ %><fieldset><legend>Passenger <%= p+1 %></legend>
@@ -98,7 +98,7 @@
 <label class="pv-check"><input type="checkbox" name="petAcknowledged" value="yes" required>Pet charges and acceptance require separate confirmation unless explicitly included.</label>
 <button class="pv-pay-button" type="submit">Review the final total →</button></form><% } %></div>
 <% }else if(selection.stage==='payment-review'){ %>
-<% if(flight){ %><%- include('../partials/petTicketGuide',{selection,root,csrf,petCostEstimate}) %><% } %>
+<% if(flight&&selection.conciergeRequest?.selected){ %><p role="status">Pet-flight setup requested. US$20 service fee billed separately after we confirm we can help. Airline pet fees are extra.</p><% } %>
 <div class="pv-checkout-card"><h2>3. Final provider total</h2><p class="pv-checkout-price"><%= money(selection.total,selection.currency) %></p><p>Review this total before opening secure payment. Unquoted pet fees and property-paid charges are excluded.</p>
 <% if(expired){ %><p>This quote expired. Do not pay the old quote.</p><% }else{ %>
 <form method="post" action="<%= root %>/pay"><input type="hidden" name="csrf" value="<%= csrf %>"><input type="hidden" name="acceptedAmount" value="<%= selection.total %>"><input type="hidden" name="paymentVersion" value="<%= selection.paymentVersion %>">

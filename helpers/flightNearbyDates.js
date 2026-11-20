@@ -3,7 +3,7 @@ function link(form){
  const query=new URLSearchParams({nuiteeSearch:'1'});
  for(const [key,value] of Object.entries(form)){
   if(typeof value==='boolean'){if(value)query.set(key,'1');}
-  else if(value!==undefined&&value!==null&&String(value)!=='')query.set(key,String(value));
+  else if(typeof value!=='object'&&value!==undefined&&value!==null&&String(value)!=='')query.set(key,String(value));
  }
  return '/flights/searchFlights?'+query.toString();
 }
@@ -22,4 +22,5 @@ async function compare(form,current,search){
  }
  return rows;
 }
-module.exports={compare,shift,link};
+function tiles(form,current){const prices=(current.journeys||[]).flatMap(j=>j.offers.map(o=>o.amount)).filter(Number.isFinite);return [-1,0,1].map(offset=>{const next={...form,depart:shift(form.depart,offset),returnDate:form.returnDate?shift(form.returnDate,offset):''};return {depart:next.depart,returnDate:next.returnDate,selected:offset===0,past:next.depart<new Date().toISOString().slice(0,10),amount:offset===0&&prices.length?Math.min(...prices):null,href:link(next)};});}
+module.exports={compare,shift,link,tiles};

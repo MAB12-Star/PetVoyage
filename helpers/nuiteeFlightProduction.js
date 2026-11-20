@@ -7,7 +7,7 @@ let activeSearches=0;
 const plain=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim();
 function fields(query){
  const text=(name,length=80)=>typeof query[name]==='string'?query[name].trim().slice(0,length):'';
- return {
+ const form={
   from:(text('from',3)||text('departureAirport',3)).toUpperCase(),
   to:(text('to',3)||text('destinationAirport',3)).toUpperCase(),
   depart:text('depart',10)||text('departureDate',10),returnDate:text('returnDate',10),
@@ -23,6 +23,7 @@ function fields(query){
   placement:['any','cabin','hold'].includes(text('placement'))?text('placement'):'any',
   fromText:text('fromText',220),toText:text('toText',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
  };
+ return require('./flightTripTypes').read(form,query);
 }
 function validate(form){
  const validDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value;
@@ -35,6 +36,7 @@ function validate(form){
  const children=form.children?form.children.split(',').map(value=>value.trim()):[];
  if(children.length>6||children.some(value=>!/^\d+$/.test(value)||Number(value)<2||Number(value)>11))throw Error('Enter child ages from 2 to 11, separated by commas.');
  if(form.infants>form.adults)throw Error('Each infant needs an accompanying adult.');
+ require('./flightTripTypes').validate(form);
  return children.map(Number);
 }
 function policyMatch(record,pet,operator){
@@ -71,8 +73,7 @@ async function search(form){
   const production=form.environment==='production';
   const key=(await readFile(join(homedir(),production?'.petvoyage-nuitee-production':'.petvoyage-nuitee-sandbox'),'utf8')).trim();
   if(!(production?/^prod[_-]/:/^sand(?:box)?[_-]/).test(key))throw Error('The selected environment is unavailable.');
-  const legs=[{origin:form.from,destination:form.to,date:form.depart,direction:'OUTBOUND'}];
-  if(form.returnDate)legs.push({origin:form.to,destination:form.from,date:form.returnDate,direction:'INBOUND'});
+  const legs=require('./flightTripTypes').legs(form);
   const response=await fetch('https://api.liteapi.travel/v3.0/flights/rates',{
    method:'POST',redirect:'error',signal:AbortSignal.timeout(25000),
    headers:{'X-API-Key':key,'Content-Type':'application/json',Accept:'application/json'},
@@ -96,6 +97,7 @@ async function search(form){
     logo:/^https:\/\//.test(segment.carrier?.operatingLogo||'')?segment.carrier.operatingLogo:'',
     key:segment.segmentKey,policy:policyMatch(policies.get(String(segment.carrier?.operatingCode||'').toUpperCase()),form.pet,segment.carrier?.operatingName)
    }));
+   require('./flightTripTypes').markSegments(segments,form);
    const offers=(journey.offers||[]).filter(offer=>Number.isFinite(offer.pricing?.display?.total)&&offer.pricing.display.currency===form.currency)
     .filter(offer=>!form.refundable||offer.terms?.refundable===true)
     .filter(offer=>!form.maxPrice||Number(offer.pricing.display.total)<=Number(form.maxPrice))
@@ -130,7 +132,7 @@ for(const journey of result.journeys){
  if(!routeRuleCache.has(key))routeRuleCache.set(key,await require('./tripTimeline').rules({kind:'flight',receipt:{},environment:form.environment,flightForm:form,flightSegments:journey.segments}).catch(()=>[]));
  journey.routeRequirements=routeRuleCache.get(key);
 }
-if(req.query.nearby==='1')result.nearby=await require('./flightNearbyDates').compare(form,result,search);
+// Nearby fares load through a bounded, cached admin endpoint after the main results.
 for(const journey of result.journeys)for(const offer of journey.offers){
  offer.selectionId=offer.offerId?await require('./productionTravelCheckout').keep(req,{
  kind:'flight',environment:form.environment,flightForm:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo,direction})=>({from,to,code,operator,key,depart,arrive,logo,direction})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
@@ -140,7 +142,7 @@ for(const journey of result.journeys)for(const offer of journey.offers){
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/flightShopping',{title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries});}
+ try{res.render('regulations/flightShopping',{title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result):[]});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};

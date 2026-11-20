@@ -406,7 +406,7 @@ async function mutate(req, res, next) {
 
       try { await workspace.sync(item.owner); } catch { return render(req,res,item,'Trip linked. Task sync is pending; open My To-Do again to retry without making another payment.'); }
 
-      return res.redirect(303, '/toDoList' + (item.tripId ? '?trip=' + encodeURIComponent(item.tripId) : ''));
+      return res.redirect(303, '/travel-checkout/' + item.id + '#trip-workspace');
 
     } else if (action === 'start') {
 

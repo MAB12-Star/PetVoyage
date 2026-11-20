@@ -1,0 +1,22 @@
+/* Search controls and price-date strip share PetVoyage's existing fonts and teal palette. */
+.pv-flight-toolbar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:22px 0 12px}
+.pv-trip-tabs{display:flex;gap:4px;align-items:center;border:1px solid #bdd6d2;border-radius:32px;background:#fff;padding:5px;margin:0;min-width:0}
+.pv-trip-tabs label{position:relative;display:block!important;margin:0}
+.pv-trip-tabs input{position:absolute;width:1px!important;height:1px!important;padding:0!important;opacity:0}
+.pv-trip-tabs span{display:block;border-radius:24px;padding:10px 20px;font-weight:700;cursor:pointer;white-space:nowrap}
+.pv-trip-tabs input:checked+span{background:#d9eee5;color:#134e51}
+.pv-trip-tabs input:focus-visible+span{outline:3px solid #176b70;outline-offset:2px}
+.pv-flight-toolbar .pv-flight-check{display:flex;gap:10px;margin:0;white-space:nowrap}
+.pv-flight-toolbar input[type=checkbox]{width:20px;height:20px;accent-color:#176b70}
+.pv-flight-search{margin-top:0}.pv-multicity-leg{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;align-items:end;padding:16px;border:1px solid #c5dcd9;border-radius:14px;background:#fff;margin:12px 0}
+.pv-date-strip{background:#eef6f4;border:1px solid #c5dcd9;border-radius:16px;padding:18px;margin:0 0 22px}
+.pv-date-strip h2{font-size:21px;margin:0 0 8px}
+.pv-date-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.pv-date-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:110px;border:1px solid #c6dbd6;border-radius:14px;background:#fff;padding:14px 8px;text-decoration:none;color:#17333f;line-height:1.35;text-align:center;overflow-wrap:anywhere}
+.pv-date-tile[aria-current=date]{background:#176b70;color:#fff}.pv-date-tile strong{font-size:23px}.pv-date-tile span{font-size:13px}.pv-date-tile:hover{outline:2px solid #176b70}.pv-date-tile small{font-size:12px}
+.pv-date-status{font-size:13px;color:#526b73}
+.pv-shop-loading{box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:100%;min-height:100dvh}
+.pv-shop-loading>div{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;width:min(560px,100%);text-align:center;margin:0 auto}
+.pv-shop-loading .pv-shop-spinner{flex-shrink:0;margin:0 auto}.pv-shop-loading .pv-shop-loaderbar{flex-shrink:0;margin:0 auto}.pv-shop-loading p{margin:0;max-width:100%}
+@media(max-width:700px){.pv-flight-toolbar{gap:12px}.pv-trip-tabs{width:100%;justify-content:space-between}.pv-trip-tabs span{padding:10px 13px}.pv-multicity-leg{grid-template-columns:1fr 1fr}.pv-multicity-leg label:last-of-type{grid-column:1/-1}.pv-date-strip{padding:12px}.pv-date-tiles{gap:7px}.pv-date-tile{padding:12px 5px}.pv-date-tile strong{font-size:19px}.pv-date-tile span{font-size:12px}}
+
