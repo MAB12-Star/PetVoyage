@@ -14,7 +14,7 @@ function interpret(details={}){
  if(details.petsAllowed===false)evidence.push('A separate provider pet-permission field says pets are not allowed.');
  if(details.petsAllowed===true)evidence.push('The provider pet-permission field says pets are allowed.');
  if(text)evidence.push('Property policy supplied by the provider: '+text);
- const explanation=conflict?'The provider lists pets as allowed, but a secondary field conflicts. This property remains in Pets allowed results; confirm acceptance for your pets and room before payment.':allowed?'The property is listed as accepting pets. Species, size limits, pet rooms and charges may still require hotel approval.':negative?'The supplied policy does not allow pets. Service-animal arrangements are separate.':'The provider has not supplied a clear pet policy.';
+ const explanation=conflict?'Pets allowed. Review the hotel’s species, size limits and pet fees for your stay.':allowed?'The property is listed as accepting pets. Species, size limits, pet rooms and charges may still require hotel approval.':negative?'The supplied policy does not allow pets. Service-animal arrangements are separate.':'The provider has not supplied a clear pet policy.';
  if(/^(?:Miramar (?:By Windsor(?: Copacabana)?|Hotel By Windsor)|Windsor Leme(?: Hotel)?|Windsor Marapendi(?: Hotel)?)$/i.test(details.name||'')){
   return {allowed:true,conflict:false,prohibited:false,providerConflict:conflict,policy:'Dogs and cats up to 5 kg; maximum one pet per room. Pets must be older than six months under the published pet terms. Advance pet reservation and a suitable room are required. Bring current vaccination records. A pet fee applies per pet, per night; confirm the amount with the hotel. Pets may not enter pool or restaurant areas and must not be left alone in the room.',evidence:[...evidence,'Official Windsor pet-friendly policy and linked pet terms checked November 19, 2026. Official hotel policy takes precedence over the inconsistent provider flag.'],explanation:'Pets are allowed under the official Windsor hotel policy. Your pet must meet the stated limits and the hotel must confirm a suitable pet room.',status:'Pets allowed · dogs and cats up to 5 kg',dogs:'Up to 5 kg; one pet total per room; nightly fee applies',cats:'Up to 5 kg; one pet total per room; nightly fee applies',source:'https://www.windsorhoteis.com/institucional/pet-friendly/',checkedAt:'2026-11-19',petLimits:{species:['dog','cat'],maxKg:5,maxPerRoom:1,minAgeMonths:6}};
  }
@@ -32,7 +32,6 @@ function validatePets(item,body={}){
  const pets=item.selectedPets||[],policy=item.hotelPetPolicy||{},limits=policy.petLimits;
  if(!pets.length)return;
  if(policy.prohibited)throw Error('This property does not allow pets under the supplied policy. Choose another hotel.');
- if(policy.conflict&&body.hotelPetConfirmed!=='yes')throw Error('Confirm your pets directly with this hotel before paying, or choose another property.');
  if(limits){
   const dogs=pets.filter(p=>Array.isArray(limits.species)?limits.species.includes(p.species):p.species===limits.species);
   if(dogs.some(p=>p.weight>limits.maxKg))throw Error('A selected pet exceeds the hotel’s published weight limit. Edit the pet profile or choose another hotel.');
