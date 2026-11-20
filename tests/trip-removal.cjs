@@ -1,0 +1,6 @@
+const assert=require('assert/strict'),fs=require('fs'),ejs=require('ejs'),workspace=require('../helpers/bookingWorkspace');
+const task=id=>'<span data-pv-booking-task="fixture" data-pv-trip="'+id+'">Fixture</span>';
+const before={'To-Do':['Personal task',task('remove'),task('keep')],'in-progress':[task('remove'),task('keep')],completed:[task('remove'),'Completed personal task']};
+const after=workspace.withoutTripTasks(before,'remove');assert.deepEqual(after['To-Do'],['Personal task',task('keep')]);assert.deepEqual(after['in-progress'],[task('keep')]);assert.deepEqual(after.completed,['Completed personal task']);assert.equal(before.completed.length,2);
+const file='views/partials/bookingTripDates.ejs';const html=ejs.render(fs.readFileSync(file,'utf8'),{bookingTrips:[{id:'trip',title:'Fixture',items:[]}],bookingWorkspaceToken:'fixture-token'},{filename:process.cwd()+'/'+file});assert(html.includes('/toDoList/removeTrip'));assert(html.includes('Remove trip and its tasks'));assert(html.includes('fixture-token'));assert(html.includes('does not cancel airline or hotel reservations'));
+console.log('PASS: all three task sections cleaned; other trips and personal tasks preserved; removal form token and cancellation distinction');

@@ -28,6 +28,12 @@ const STARTER_LIST = {
 // GET To-Do List Page
 // routes/toDoList.js
 // routes/toDoList.js
+router.post('/removeTrip',require('../middleware').ensureAuth,async(req,res)=>{
+ if(!workspace.sameSite(req)||!req.session.bookingWorkspaceToken||req.body.token!==req.session.bookingWorkspaceToken)return res.sendStatus(403);
+ try{await workspace.removeTrip(req.user._id,req.body.tripId);req.flash('success','Trip and its associated tasks removed. Airline and hotel reservations were not cancelled.');}
+ catch(error){req.flash('error',error.message||'Trip could not be removed. Please retry.');}
+ return res.redirect(303,'/toDoList');
+});
 router.get('/carrier-options',require('../middleware').ensureAuth,require('../helpers/tripTaskOptions').products);
 router.get('/vet-maps.js',require('../middleware').ensureAuth,require('../helpers/tripTaskOptions').maps);
 router.get('/', async (req,res) => {

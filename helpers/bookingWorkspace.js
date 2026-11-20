@@ -15,7 +15,7 @@ const date = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}/.test(val
 const lists = user => Object.fromEntries(SECTIONS.map(s => [s, [...((user.toDoList?.get ? user.toDoList.get(s) : user.toDoList?.[s]) || [])]]));
 function sameSite(req) { const origin = req.get('origin'); return req.get('sec-fetch-site') !== 'cross-site' && (!origin || origin === 'https://www.petvoyage.ai'); }
 async function choices(owner) {
-  const existing = await groups().find({ owner: String(owner) }).sort({ updatedAt: -1 }).limit(100).toArray();
+  const existing = await groups().find({ owner: String(owner), removedAt:{$exists:false} }).sort({ updatedAt: -1 }).limit(100).toArray();
   const user = mongoose.isValidObjectId(owner) ? await User.findById(owner).select('researchPlans').lean() : null;
   return { groups: existing.map(g => ({ id: g._id, title: (g.environment === 'sandbox' ? 'Test · ' : '') + g.title })), plans: (user?.researchPlans || []).filter(p => !p.deletedAt).map(p => ({ id: String(p._id), title: [p.origin, p.destinationCity || p.destination].filter(Boolean).join(' → ') || 'Saved Scout plan' })) };
 }
@@ -35,7 +35,7 @@ async function link(item, selection, title) {
     await groups().updateOne({ _id: id, owner }, { $setOnInsert: { owner, environment: item.environment, title: [plan.origin, plan.destinationCity || plan.destination].filter(Boolean).join(' → ') || 'Saved Scout trip', planId, checkoutIds: [], createdAt: new Date() }, $set: { updatedAt: new Date() } }, { upsert: true });
     group = await groups().findOne({ _id: id, owner });
   } else if (typeof selection === 'string' && selection.startsWith('group:')) { group = await groups().findOne({ _id: selection.slice(6), owner }); }
-  if (!group) throw Error('Choose one of your trips, or create a new trip.');
+  if (!group||group.removedAt) throw Error('Choose an active trip, or create a new trip.');
   if (group.environment && group.environment !== item.environment) throw Error('Keep test bookings in a separate trip from live bookings.');
   if (item.tripId && item.tripId !== group._id) await groups().updateOne({ _id: item.tripId, owner }, { $pull: { checkoutIds: item.id }, $set: { updatedAt: new Date() } });
   await groups().updateOne({ _id: group._id, owner }, { $addToSet: { checkoutIds: item.id }, $set: { updatedAt: new Date() } });
@@ -111,7 +111,7 @@ function nightGaps(items) {
   return gaps;
 }
 async function workspace(owner) {
-  const records = await groups().find({ owner: String(owner) }).sort({ updatedAt: -1 }).limit(100).toArray();
+  const records = await groups().find({ owner: String(owner), removedAt:{$exists:false} }).sort({ updatedAt: -1 }).limit(100).toArray();
   const output = [];
   for (const group of records) {
     const items = (await Promise.all((group.checkoutIds || []).slice(0, 100).map(id => checkoutStore.get(id, owner)))).filter(item => item && item.tripId === group._id);
@@ -141,10 +141,13 @@ async function sync(owner) {
   const desired = new Map(trips.flatMap(g => g.items.filter(i => i.receipt).flatMap(i => buildTasks(i, { _id: g.id, title: g.title, environment: g.environment }, airlines))).map(t => [t.id, t]));
   if (desired.size > 500) throw Error('This workspace has too many booking reminders. Link fewer active bookings before syncing.');
   const dismissed = new Set((await dismissals().find({ owner: String(owner) }).project({ taskId: 1 }).toArray()).map(d => d.taskId));
-  await updateLists(owner, before => {
+  await updateLists(owner, async before => {
+    const removed=new Set((await groups().find({owner:String(owner),removedAt:{$exists:true}}).project({_id:1}).toArray()).map(g=>g._id));
+    const tripOf=text=>typeof text==='string'?text.match(/data-pv-trip="([^"]+)"/)?.[1]:null;
     const next = Object.fromEntries(SECTIONS.map(s => [s, []])), seen = new Set();
     if (desired.size && SECTIONS.every(section => before[section].length === 0)) next['To-Do'].push(...defaults['To-Do']);
     for (const section of ['completed', 'in-progress', 'To-Do']) for (const text of before[section]) {
+      if(removed.has(tripOf(text)))continue;
       const id = taskId(text);
       if (!id) { next[section].push(text); continue; }
       if (seen.has(id) || dismissed.has(id)) continue; seen.add(id);
@@ -152,7 +155,7 @@ async function sync(owner) {
       const wanted = desired.get(id);
       next[section].push(wanted ? wanted.html : text.includes('data-pv-archived') ? text : '<small data-pv-archived="true">Previous trip details — review this older reminder.</small><br>' + text);
     }
-    for (const task of desired.values()) if (!seen.has(task.id) && !dismissed.has(task.id)) next['To-Do'].push(task.html);
+    for (const task of desired.values()) if (!seen.has(task.id) && !dismissed.has(task.id) && !removed.has(tripOf(task.html))) next['To-Do'].push(task.html);
     return next;
   });
   return trips;
@@ -173,9 +176,19 @@ async function mutateTask(owner, action, supplied, from, to) {
   });
   return { ...result, _canonicalTask: canonical };
 }
+
+function withoutTripTasks(before,tripId){return Object.fromEntries(SECTIONS.map(section=>[section,(before[section]||[]).filter(text=>!(typeof text==='string'&&text.match(/data-pv-trip="([^"]+)"/)?.[1]===tripId))]));}
+async function removeTrip(owner,tripId){
+ if(typeof tripId!=='string'||!tripId||tripId.length>160)throw Error('Choose a trip to remove.');
+ const group=await groups().findOne({_id:tripId,owner:String(owner)});if(!group)throw Error('Trip not found in your account.');
+ await groups().updateOne({_id:tripId,owner:String(owner)},{$set:{removedAt:new Date(),updatedAt:new Date()}});
+ await updateLists(owner,before=>withoutTripTasks(before,tripId));
+ return true;
+}
+
 async function restore(owner, tripId) {
-  const group = await groups().findOne({ _id: tripId, owner: String(owner) }); if (!group) throw Error('Trip not found.');
+  const group = await groups().findOne({ _id: tripId, owner: String(owner) }); if (!group||group.removedAt) throw Error('Active trip not found.');
   await dismissals().deleteMany({ owner: String(owner), checkoutId: { $in: group.checkoutIds || [] } });
   return sync(owner);
 }
-module.exports = { choices, link, sync, workspace, mutateTask, restore, sameSite, taskId, buildTasks, nightGaps };
+module.exports = { removeTrip, withoutTripTasks, choices, link, sync, workspace, mutateTask, restore, sameSite, taskId, buildTasks, nightGaps };
