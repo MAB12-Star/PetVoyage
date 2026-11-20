@@ -12,14 +12,15 @@
   </details>
   <div id="journey-status" class="pv-scout-status" role="status" aria-live="polite" aria-busy="true"><span class="pv-ai-spinner" aria-hidden="true"></span><div><strong>Scout is putting your itinerary together</strong><p>Bringing destination requirements, airline guidance and preparation into one plan.</p></div></div>
   <div id="journey-result" hidden aria-busy="true"></div>
-  <div id="scout-hotels"><%- include('../partials/scoutBookingSearch',{kind:'hotels',plan}) %></div>
+  <div id="scout-hotels"><%- include('../partials/scoutBookingSearch',{kind:'hotels',plan,destinationIdeas:requireIdeas}) %></div>
   <p class="pv-fine-print">AI organises the available policy information; it does not grant entry or confirm a booking. Official sources and any missing details are included with your plan.</p>
   <% if(plan.airlineId){ %>
   <details open id="journey-flight-comparison" class="pv-itinerary-card pv-flight-sidebar">
     <summary>Compare other airlines</summary>
   <% } %>
   <div id="journey-flight-options" class="pv-journey-flights" data-country-url="<%= /^\/country\/[^?#]+\?petType=[a-z0-9-]+$/.test(plan.countryUrl || '') ? plan.countryUrl : '/getCountryRegulationList' %>">
-  <%- include('../partials/scoutBookingSearch',{kind:'flights',plan}) %>
+  <section class="pv-destination-airlines"><h2>Airlines & destinations in <%= plan.destination %></h2><p>Explore published airline routes first. Add a city and travel dates to compare current provider fares.</p><% if(plan.destination==='Brazil'&&!plan.destinationCity&&!plan.destinationAirport){ %><div class="pv-discovery-grid"><% for(const [name,code,description,source] of [['LATAM Airlines','LA','Explore São Paulo, Rio de Janeiro and other Brazilian destinations.','https://www.latamairlines.com/us/en/destinations/brazil'],['Copa Airlines','CM','Explore Brazil through Copa’s published destination network. Connections and operating carriers depend on your route.','https://www.copaair.com/en/flights-to-brazil']]){ %><article class="pv-itinerary-card"><p class="pv-eyebrow"><%= name %></p><h3>Discover Brazil</h3><p><%= description %></p><p>Published destination service; no flight from your airport, date-specific fare or pet space is confirmed.</p><a class="pv-button" href="#edit-journey">Choose a city & dates ↓</a><p><a href="<%= source %>" target="_blank" rel="noopener noreferrer">Official destination network</a> · Checked November 19, 2026</p></article><% } %></div><% } %><% if(typeof transportDiscovery!=='undefined'&&transportDiscovery){ %><%- include('../partials/transportDiscovery',{discovery:transportDiscovery}) %><% } %><%- include('../partials/airlineResearch',{researchScope:plan,autoSearchId:typeof autoSearchId!=='undefined'?autoSearchId:null}) %></section>
+  <%- include('../partials/scoutBookingSearch',{kind:'flights',plan,destinationIdeas:requireIdeas}) %>
   </div>
   <% if(plan.airlineId){ %></details><% } %>
   <script id="journey-input" type="application/json"><%- JSON.stringify({plan,saved:savedJourney || null,signedIn:!!currentUser}).replace(/</g,'\\u003c') %></script>

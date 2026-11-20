@@ -119,7 +119,7 @@ router.get('/plan', async (req,res,next) => { try {
     Story.find({}).select('title slug summary photos authorName country createdAt').sort({createdAt:-1}).limit(3).lean()
       .catch(error => { console.warn('Planner stories unavailable', error.name); return []; })
   ]);
-  res.render('experience/plan',{ pageLanguage, translatePlanner, countries:rows, airlines:plannerAirlines, plannerStories, plan, savedJourney, transportDiscovery: plan ? discoverTransport(plan) : null, validationError: departureDetails.check(req.query).error, autoSearchId: plan ? require('../helpers/flightSearchIntent').match(req,plan) : null, title:'Your AI pet travel itinerary | PetVoyage', robots:'noindex, follow' });
+  res.render('experience/plan',{ pageLanguage, translatePlanner, countries:rows, airlines:plannerAirlines, plannerStories, plan, savedJourney, requireIdeas:plan?require('../helpers/scoutDestinationIdeas').ideas(plan):[], transportDiscovery: plan ? discoverTransport(plan) : null, validationError: departureDetails.check(req.query).error, autoSearchId: plan ? require('../helpers/flightSearchIntent').match(req,plan) : null, title:'Your AI pet travel itinerary | PetVoyage', robots:'noindex, follow' });
 } catch(e) { next(e); } });
 router.post('/ai/journey', async (req,res) => {
   res.set('Cache-Control','no-store');

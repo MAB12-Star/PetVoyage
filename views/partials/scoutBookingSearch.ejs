@@ -1,8 +1,9 @@
 <% const admin=currentUser?.role==='admin';const flight=kind==='flights'; %>
 <section class="pv-scout-booking" data-scout-booking="<%= kind %>">
-<h2><%= flight?'Compare flights for your trip':'Pet-friendly stays for your trip' %></h2>
+<h2><%= flight?'Check your dates & compare fares':'Explore pet-friendly stays in '+(plan.destinationCity||plan.destination) %></h2>
 <p><%= flight?'Compare passenger fares and operating-airline pet policies, then continue to booking.':'Search PetVoyage hotels with Pets allowed selected. Review dog and cat policies before choosing a room.' %></p>
-<% if(admin){ %>
+<% if(!flight&&typeof destinationIdeas!=='undefined'&&destinationIdeas.length){ %><div class="pv-stay-destinations"><% for(const place of destinationIdeas){ %><article class="pv-scout-offer"><p class="pv-eyebrow"><%= plan.destination %></p><h3><%= place.city %></h3><p>Explore stays with pet policies, photos and room options. Add stay dates for current availability and prices.</p><a class="pv-button" href="<%= place.url %>#scout-hotels">Explore stays in <%= place.city %> →</a></article><% } %></div><% } %>
+<% if(admin){ %><details class="pv-scout-search-details"><summary><%= flight?'Add dates or refine your flight search':'Add stay dates & find rooms' %></summary>
 <form class="pv-scout-search" data-scout-search="<%= kind %>">
 <label>Search mode<select name="environment"><option value="production">Production · admin preview</option><option value="sandbox">Sandbox · test inventory</option></select></label>
 <% if(flight){ %>
@@ -24,6 +25,7 @@
 <label>Currency<select name="currency"><% for(const c of ['USD','CAD','EUR','GBP','MXN']){ %><option><%= c %></option><% } %></select></label>
 <button type="submit" class="pv-button pv-scout-wide"><%= flight?'Search & compare flights':'Search pet-friendly hotels' %> →</button>
 </form>
+</details>
 <p><a data-scout-full href="<%= flight?'/flights/searchFlights':'/hotels' %>">Open full <%= kind %> search & filters →</a></p>
 <p data-scout-status role="status" aria-live="polite">Add the missing details above to see provider results.</p>
 <div data-scout-results></div>
@@ -32,3 +34,5 @@
 <% } %>
 </section>
 <style>.pv-scout-booking{padding:20px;border:1px solid #bddbd9;border-radius:16px;background:white;margin:20px 0;min-width:0}.pv-scout-search{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pv-scout-search label{display:grid;gap:6px;font-weight:650;min-width:0}.pv-scout-search input:not([type=checkbox]),.pv-scout-search select{width:100%;min-width:0;box-sizing:border-box;padding:12px;border:1px solid #8daeb0;border-radius:8px;font:inherit;background:white;color:inherit}.pv-scout-wide{grid-column:1/-1}.pv-scout-search .pv-scout-direct{display:flex;gap:8px;align-items:center}.pv-scout-offer{border-top:1px solid #c7ddda;padding:20px 0;overflow-wrap:anywhere}.pv-scout-offer>img{max-width:100%;height:auto;border-radius:12px}.pv-scout-fare{padding:14px 0;border-top:1px solid #c7ddda}.pv-scout-booking .pv-button{white-space:normal;max-width:100%;box-sizing:border-box}.pv-scout-booking[aria-busy=true] [data-scout-status]{font-weight:700}@media(max-width:600px){.pv-scout-search{grid-template-columns:1fr}.pv-scout-booking{padding:16px}}</style>
+
+<style>.pv-scout-search-details>summary{cursor:pointer;font-weight:700;color:#316c70;padding:14px 0}.pv-stay-destinations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}@media(max-width:600px){.pv-stay-destinations{grid-template-columns:1fr}}</style>
