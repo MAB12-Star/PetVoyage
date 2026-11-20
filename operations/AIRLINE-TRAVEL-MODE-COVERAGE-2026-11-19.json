@@ -1,0 +1,1485 @@
+{
+  "date": "2026-11-19",
+  "records": 164,
+  "dedicatedCargoContacts": 19,
+  "remainingCargoContactGaps": 131,
+  "validation": "All records: guidance and catalog mode isolation. All carrier codes: actual estimator with isolated three-price fixtures. Missing cargo prices never inherit checked fees. Existing real AM and checked-fee regressions run separately.",
+  "coverage": [
+    {
+      "code": "AM",
+      "name": "Aeromexico",
+      "cargoLink": "https://amcargo.aeromexico.com/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 2,
+      "identityStatus": "active"
+    },
+    {
+      "code": "DL",
+      "name": "Delta Air Lines",
+      "cargoLink": "https://www.delta.com/us/en/pet-travel/shipping-your-pet",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "KE",
+      "name": "Korean Air",
+      "cargoLink": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 26,
+      "identityStatus": "active"
+    },
+    {
+      "code": "KL",
+      "name": "KLM Royal Dutch Airlines",
+      "cargoLink": "https://www.afklcargo.com/mycargo/network/LIVE",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "VS",
+      "name": "Virgin Atlantic",
+      "cargoLink": "https://www.virginatlanticcargo.com/gb/en/book/pets2.html",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AC",
+      "name": "Air Canada",
+      "cargoLink": "https://www.aircanada.com/cargo/all-products/ac-animals",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 2,
+      "identityStatus": "active"
+    },
+    {
+      "code": "F9",
+      "name": "Frontier Airlines",
+      "cargoLink": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "UA",
+      "name": "United Airlines",
+      "cargoLink": "https://www.united.com/ual/en/us/fly/travel/animals.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "WN",
+      "name": "Southwest Airlines",
+      "cargoLink": "https://support.southwest.com/helpcenter/article/pet-policy",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AA",
+      "name": "American Airlines",
+      "cargoLink": "https://www.aacargo.com/AACargo/ua/forms/pet",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "BA",
+      "name": "British Airways",
+      "cargoLink": "https://www.iagcargo.com/en/products/pets/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "JL",
+      "name": "Japan Airlines",
+      "cargoLink": "https://www.jal.co.jp/jp/en/inter/support/pet/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 6,
+      "identityStatus": "active"
+    },
+    {
+      "code": "QR",
+      "name": "Qatar Airways",
+      "cargoLink": "https://www.qatarairways.com/en/baggage/animals.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 4,
+      "identityStatus": "active"
+    },
+    {
+      "code": "VB",
+      "name": "Viva Aerobus",
+      "cargoLink": "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/travel-with-animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AS",
+      "name": "Alaska Airlines",
+      "cargoLink": "https://www.alaskacargo.com/petconnect/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "HA",
+      "name": "Hawaiian Airlines",
+      "cargoLink": "https://www.alaskacargo.com/petconnect/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "QF",
+      "name": "Qantas Airways",
+      "cargoLink": "https://freight.qantas.com/en-au/pets/pet-travel-faqs",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "5D",
+      "name": "AeroMexico Connect",
+      "cargoLink": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AF",
+      "name": "Air France",
+      "cargoLink": "https://www.afklcargo.com/mycargo/network/LIVE",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AZ",
+      "name": "ITA Airways",
+      "cargoLink": "https://www.ita-airways.com/en_en/fly-ita/organize-your-trip/pets.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 6,
+      "identityStatus": "active"
+    },
+    {
+      "code": "IB",
+      "name": "Iberia",
+      "cargoLink": "https://www.iagcargo.com/en/products/pets/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 3,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LA",
+      "name": "LATAM Airlines",
+      "cargoLink": "https://www.latamairlines.com/nz/en/help-center/faq/pets/transport/animals-allowed",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 7,
+      "identityStatus": "active"
+    },
+    {
+      "code": "Y4",
+      "name": "Volaris",
+      "cargoLink": "https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 2,
+      "identityStatus": "active"
+    },
+    {
+      "code": "TS",
+      "name": "Air Transat",
+      "cargoLink": "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 12,
+      "identityStatus": "active"
+    },
+    {
+      "code": "G4",
+      "name": "Allegiant Air",
+      "cargoLink": "https://www.allegiantair.com/traveling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "KH",
+      "name": "Aloha Air Cargo",
+      "cargoLink": "https://www.alohaaircargo.com/specialized-shipping/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "M6",
+      "name": "Amerijet International",
+      "cargoLink": "https://amerijet.com/get-a-quote/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "2V*",
+      "name": "Amtrak",
+      "cargoLink": "https://www.amtrak.com/pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "AV",
+      "name": "Avianca",
+      "cargoLink": "https://ayuda.avianca.com/hc/en-us/articles/13091527349787-Can-I-fly-with-my-pet",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "5Y",
+      "name": "Atlas Air",
+      "cargoLink": "https://www.atlasair.com/cargo-services/special-cargo/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "XP",
+      "name": "Avelo Airlines",
+      "cargoLink": "https://www.aveloair.com/help/traveling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LEGACY:6A:6760c7b607b45e22c001cd65",
+      "name": "Aviacsa",
+      "cargoLink": "https://www.armeniaairways.am/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:BQ:6760c7b607b45e22c001cd66",
+      "name": "Baltia Air Lines",
+      "cargoLink": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:B4:6760c7b607b45e22c001cd67",
+      "name": "Bankair",
+      "cargoLink": "https://flybeond.com/faqs",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:GQ:6760c7b707b45e22c001cd68",
+      "name": "Big Sky Airlines",
+      "cargoLink": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:E9:6760c7b707b45e22c001cd69",
+      "name": "Boston-Maine Airways",
+      "cargoLink": "https://www.iberojet.com/en/passengers-guide",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "MX",
+      "name": "Breeze Airways",
+      "cargoLink": "https://www.flybreeze.com/support?a=Traveling-with-Pets-%28Dogs-and-Cats%29---id--qM_XO2oTRkaFa3JII8uRuQ",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "MO",
+      "name": "Calm Air",
+      "cargoLink": "https://www.calmair.com/before-you-fly/special-items/pet-travel",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 2,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LEGACY:W2:6760c7b707b45e22c001cd6c",
+      "name": "Canadian Western Airlines",
+      "cargoLink": "https://flexflight.dk/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "9K",
+      "name": "Cape Air",
+      "cargoLink": "https://www.flycapeair.com/flying_with_us/traveling-with-pets.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LEGACY:PT:6760c7b807b45e22c001cd6e",
+      "name": "Capital Cargo International Airlines",
+      "cargoLink": "https://piedmont-airlines.com/2024/02/loveyourpetday-year-round-at-piedmont/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "9M",
+      "name": "Central Mountain Air",
+      "cargoLink": "https://www.flycma.com/terms-conditions",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "OP",
+      "name": "Chalk's International Airlines",
+      "cargoLink": "https://flypassionair.com/pets/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "blocked"
+    },
+    {
+      "code": "9L",
+      "name": "Colgan Air",
+      "cargoLink": "https://www.airtanker.co.uk/wp-content/uploads/2024/07/AS-4001-AirTanker-Ground-Handling-Manual.pdf",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "blocked"
+    },
+    {
+      "code": "LF",
+      "name": "Contour Airlines",
+      "cargoLink": "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LEGACY:OW:6760c7b907b45e22c001cd73",
+      "name": "Executive Airlines",
+      "cargoLink": "https://www.skywardexpress.co.ke/TRAVEL-INFORMATION/No-Pets-Policy",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:RF:6760c7b907b45e22c001cd75",
+      "name": "Florida West International Airways",
+      "cargoLink": "https://www.aerok.com/en/service/pet",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "BN",
+      "name": "Forward Air International Airlines",
+      "cargoLink": "https://www.luxwing.com/flying-pets-benefits-private-flight/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "blocked"
+    },
+    {
+      "code": "LEGACY:2F:6760c7ba07b45e22c001cd77",
+      "name": "Frontier Flying Service",
+      "cargoLink": "https://www.voeazul.com.br/br/pt/sua-viagem/pet-na-cabine",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:GR:6760c7ba07b45e22c001cd78",
+      "name": "Gemini Air Cargo",
+      "cargoLink": "https://www.aurigny.com/news/post/pet-friendly-flying",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "GV",
+      "name": "Grant Aviation",
+      "cargoLink": "https://www.flygrant.com/flying-with-us/faq/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "H6",
+      "name": "Hageland Aviation Services",
+      "cargoLink": "https://euaircharter.com/en/useful-information/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "blocked"
+    },
+    {
+      "code": "LEGACY:HB:6760c7ba07b45e22c001cd7b",
+      "name": "Harbor Airlines",
+      "cargoLink": "https://www.greaterbay-airlines.com/hk/en_HK/manage/our-services/passengers-with-special-needs.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "H1",
+      "name": "Hooters Air",
+      "cargoLink": "https://www.hahnair.com/download/en/ef3f7dc12536f9f43ee1f8e6b4404b35/553",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:4O:6760c7bb07b45e22c001cd7d",
+      "name": "Interjet",
+      "cargoLink": "https://airmontenegro.com/en/information-and-services/special_requirements",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "2S",
+      "name": "Southwind Airline",
+      "cargoLink": "https://www.southwindairlines.com/en/baggage/animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "B6",
+      "name": "JetBlue Airways",
+      "cargoLink": "https://www.jetblue.com/traveling-together/traveling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "XE",
+      "name": "JSX (airline)",
+      "cargoLink": "https://assets.ctfassets.net/we0wnls2rnwy/3u3gnTymRYEfJjhGNvw2nr/9825a4d30e81d54ed1e183f68af676c2/Pet_Policy__3_.pdf",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "ZN",
+      "name": "Zambia Airlines",
+      "cargoLink": "https://www.zambia-airways.com/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "BZ",
+      "name": "Bluebird Airways",
+      "cargoLink": "https://www.bluebirdair.com/TRAVEL-INFORMATION/PETS-ON-BOARD",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LEGACY:KP:6760c7bc07b45e22c001cd83",
+      "name": "Pan African",
+      "cargoLink": "https://www.flyasky.com/gh/en/plan/essentials/animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "4I",
+      "name": "Knighthawk Air Express",
+      "cargoLink": "https://www.airantilles.com/eng/infos-voyageurs",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "L4",
+      "name": "Lynx Aviation",
+      "cargoLink": "https://www.landline.com/terms-and-conditions/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:BF:6760c7bc07b45e22c001cd86",
+      "name": "MarkAir",
+      "cargoLink": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:DV:6760c7bd07b45e22c001cd87",
+      "name": "Nantucket Airlines",
+      "cargoLink": "https://www.scat.kz/en/luggage-and-hand-luggage/transportation-of-animals/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "N/A",
+      "name": "North Coast Air Services Ltd",
+      "cargoLink": "/contactUs?service=pet-reservation",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:NE:6760c7bd07b45e22c001cd8a",
+      "name": "Northeast Airlines",
+      "cargoLink": "https://www.nesmaairlines.com/pets-in-cabin",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "NC*",
+      "name": "Northern Air Cargo",
+      "cargoLink": "https://www.nac.aero/specialized-shipping/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "7H",
+      "name": "Northern \nPacific Airways",
+      "cargoLink": "https://np.com/faq",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "1L",
+      "name": "Open Skies Consultative Commission",
+      "cargoLink": "https://www.citizenplane.com/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "KS",
+      "name": "Peninsula Airways",
+      "cargoLink": "https://air-connect.com/en/travel-conditions",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "PD",
+      "name": "Porter Airlines",
+      "cargoLink": "https://www.flyporter.com/en-ca/travel-information/baggage/pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "PB",
+      "name": "Provincial Airlines",
+      "cargoLink": "https://www.palairlines.ca/en/fly-right/special-services/traveling-with-pets/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LEGACY:3C:6760c7be07b45e22c001cd91",
+      "name": "RegionsAir",
+      "cargoLink": "https://www.airchathams.co.nz/pets-animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "BB",
+      "name": "Seaborne Airlines",
+      "cargoLink": "https://www.seaborneairlines.com/traveling-with-pets/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "3M",
+      "name": "Silver Airways",
+      "cargoLink": "https://www.silverairways.com/travel-information/pets-in-cabin",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "OO",
+      "name": "SkyWest Airlines",
+      "cargoLink": "https://www.skywest.com/fly-skywest-airlines/customer-information#!traveling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "9X",
+      "name": "Southern Airways",
+      "cargoLink": "https://www.iflysouthern.com/contract-of-carriage/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "SY",
+      "name": "Sun Country Airlines",
+      "cargoLink": "https://www.suncountry.com/help-center/traveling-with-kids-or-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "YQ",
+      "name": "TAR Aerolineas",
+      "cargoLink": "https://tarmexico.com/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LEGACY:TI:6760c7c007b45e22c001cd98",
+      "name": "Tol-Air Services",
+      "cargoLink": "https://www.tailwind.com.tr/seyahat-bilgileri",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:TW:6760c7c007b45e22c001cd99",
+      "name": "Trans World Airlines",
+      "cargoLink": "https://www.twayair.com/app/serviceInfo/contents/1070?regionCode=JP&langCode=ja-JP",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "LEGACY:J7:6760c7c107b45e22c001cd9b",
+      "name": "ValuJet Airlines",
+      "cargoLink": "https://www.afrijet.com/en/our-conditions-of-carriage/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "WT",
+      "name": "Wasaya Airways",
+      "cargoLink": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "WS",
+      "name": "WestJet",
+      "cargoLink": "https://www.westjet.com/en-ca/flights/fees",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 3,
+      "identityStatus": "active"
+    },
+    {
+      "code": "EK",
+      "name": "Emirates",
+      "cargoLink": "https://www.skycargo.com/products/live/pets/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 6,
+      "identityStatus": "active"
+    },
+    {
+      "code": "F8",
+      "name": "Flair Airlines",
+      "cargoLink": "https://flyflair.com/pet-in-cabin",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "UX",
+      "name": "Air Europa",
+      "cargoLink": "https://www.aireuropa.com/us/en/aea/travel-information/passengers/pets.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 4,
+      "identityStatus": "active"
+    },
+    {
+      "code": "RV",
+      "name": "Air Canada Rouge",
+      "cargoLink": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 2,
+      "identityStatus": "active"
+    },
+    {
+      "code": "WG",
+      "name": "Sunwing Airlines",
+      "cargoLink": "https://www.sunwing.ca/en/sunwing-airlines/special-assistance",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "BR",
+      "name": "EVA Air",
+      "cargoLink": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "TP",
+      "name": "TAP Portugal",
+      "cargoLink": "https://www.flytap.com/en-us/information/traveling-with-animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 3,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LO",
+      "name": "LOT Polish Airlines",
+      "cargoLink": "https://www.lot.com/us/en/journey/special-services/traveling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "SN",
+      "name": "Brussels Airlines",
+      "cargoLink": "https://www.brusselsairlines.com/us/en/special-care/pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 4,
+      "identityStatus": "active"
+    },
+    {
+      "code": "G3",
+      "name": "Gol Transportes Aéreos",
+      "cargoLink": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "AR",
+      "name": "Aerolíneas Argentinas",
+      "cargoLink": "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 63,
+      "identityStatus": "active"
+    },
+    {
+      "code": "SK",
+      "name": "Scandinavian Airlines",
+      "cargoLink": "https://www.flysas.com/us-en/travel-info/special-travel-needs/travel-with-animals/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 20,
+      "identityStatus": "active"
+    },
+    {
+      "code": "OH",
+      "name": "PSA Airlines",
+      "cargoLink": "/contactUs?service=pet-reservation",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "MU",
+      "name": "China Eastern Airlines",
+      "cargoLink": "https://us.ceair.com/newCMS/us/en/content/en_Header/headerBottom/service/Infomation/ticket/201903/t20190305_2971.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "CX",
+      "name": "Cathay Pacific",
+      "cargoLink": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "JU",
+      "name": "Air Serbia",
+      "cargoLink": "https://www.airserbia.com/en/info-and-help/travel-guidelines/traveling-with-your-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "NH",
+      "name": "All Nippon Airways",
+      "cargoLink": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 10,
+      "identityStatus": "active"
+    },
+    {
+      "code": "SQ",
+      "name": "Singapore Airlines",
+      "cargoLink": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "QK",
+      "name": "Air Canada Jazz",
+      "cargoLink": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 2,
+      "identityStatus": "active"
+    },
+    {
+      "code": "Q4",
+      "name": "Euroairlines, S.L.",
+      "cargoLink": "/contactUs?service=pet-reservation",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LY",
+      "name": "El Al",
+      "cargoLink": "https://www.elal.com/eng/baggage/pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 4,
+      "identityStatus": "active"
+    },
+    {
+      "code": "CZ",
+      "name": "China Southern Airlines",
+      "cargoLink": "/contactUs?service=pet-reservation",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 9,
+      "identityStatus": "active"
+    },
+    {
+      "code": "EY",
+      "name": "Etihad Airways",
+      "cargoLink": "https://www.etihad.com/en-us/fly-etihad/baggage/travelling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "FI",
+      "name": "Icelandair",
+      "cargoLink": "https://www.icelandair.com/support/special-assistance/animal-transportation/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AT",
+      "name": "Royal Air Maroc",
+      "cargoLink": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 21,
+      "identityStatus": "active"
+    },
+    {
+      "code": "MH",
+      "name": "Malaysia Airlines",
+      "cargoLink": "https://www.malaysiaairlines.com/us/en/home.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji Airways",
+      "cargoLink": "https://www.fijiairways.com/en-us/book/cargo-and-freight",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "7L",
+      "name": "Silk Way West Airlines",
+      "cargoLink": "https://www.silkwaywest.com/products-and-services/live-animals/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "KQ",
+      "name": "Kenya Airways",
+      "cargoLink": "https://www.kenya-airways.com/EN-MZ/policies/optional-fees/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AY",
+      "name": "Finnair",
+      "cargoLink": "https://www.finnair.com/en/pets-on-finnair-flights",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 4,
+      "identityStatus": "active"
+    },
+    {
+      "code": "GF",
+      "name": "Gulf Air",
+      "cargoLink": "https://www.gulfair.com/cargo",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "N8",
+      "name": "National Airlines",
+      "cargoLink": "https://www.nationalairlines.com/contract-of-carriage/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "2I",
+      "name": "Star Peru",
+      "cargoLink": "https://www.starperu.com/es/mascotas",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "SV",
+      "name": "Saudi Arabian Airlines",
+      "cargoLink": "https://www.saudia.com/pages/before-flying/travel-information/travelling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "RJ",
+      "name": "Royal Jordanian",
+      "cargoLink": "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "TN",
+      "name": "Air Tahiti Nui",
+      "cargoLink": "https://www.airtahitinui.com/en/transporting-pets-and-animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "CV",
+      "name": "Cargolux",
+      "cargoLink": "https://www.cargolux.com/your-shipment-s-journey/embargoed-goods/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "EI",
+      "name": "Aer Lingus",
+      "cargoLink": "https://www.aerlingus.com/prepare/bags/travelling-with-pets/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "VA",
+      "name": "Virgin Australia",
+      "cargoLink": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "OZ",
+      "name": "Asiana Airlines",
+      "cargoLink": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 14,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LH",
+      "name": "Lufthansa",
+      "cargoLink": "https://www.lufthansa-cargo.com/en/live-animals",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 48,
+      "identityStatus": "active"
+    },
+    {
+      "code": "CK",
+      "name": "China Cargo Airlines",
+      "cargoLink": "https://www.ckair.com/files/1751012603292.pdf",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "KZ",
+      "name": "Nippon Cargo Airlines",
+      "cargoLink": "https://www.nca.aero/e/service/transport/nca_avi.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "TK",
+      "name": "Turkish Airlines",
+      "cargoLink": "https://www.turkishcargo.com/en/products-and-services/special-cargo/tk-live",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "OS",
+      "name": "Austrian Airlines",
+      "cargoLink": "https://www.austrian.com/at/en/travelling-with-animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "CI",
+      "name": "China Airlines",
+      "cargoLink": "https://www.china-airlines.com/it/en/fly/prepare-for-the-fly/baggage/pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "DE",
+      "name": "Condor",
+      "cargoLink": "https://www.condor.com/us/flight-preparation/baggage-and-animals/travelling-with-pets.jsp",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "TJ",
+      "name": "Tradewind Aviation",
+      "cargoLink": "https://www.flytradewind.com/blog/aviation-private-aviation-for-pets-when-dogs-fly-tradewind/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "LX",
+      "name": "Swiss International Air Lines",
+      "cargoLink": "https://www.swissworldcargo.com/product/swiss-live-animals/",
+      "dedicatedCargoContact": true,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 4,
+      "identityStatus": "active"
+    },
+    {
+      "code": "CA",
+      "name": "Air China",
+      "cargoLink": "https://www.airchina.us/US/GB/info/assistance/pets.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 3,
+      "identityStatus": "active"
+    },
+    {
+      "code": "QX",
+      "name": "Horizon Air",
+      "cargoLink": "https://www.alaskaair.com/content/travel-info/pets?srsltid=AfmBOor_mk30L6RysmsZ5QPZlxlIrTiFxdaYOqkFKPObcLUPVPVM_11d",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "M5",
+      "name": "Kenmore Air",
+      "cargoLink": "https://kenmoreair.com/flying-with-your-fur-baby/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "S4",
+      "name": "SATA International",
+      "cargoLink": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "JB",
+      "name": "Helijet",
+      "cargoLink": "https://airhex.com/airlines/helijet/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "GB",
+      "name": "ABX Air",
+      "cargoLink": "/contactUs?service=pet-reservation",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "active"
+    },
+    {
+      "code": "AI",
+      "name": "Air India",
+      "cargoLink": "https://www.airindia.com/in/en/travel-information/travelling-with-pets.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 2,
+      "identityStatus": "active"
+    },
+    {
+      "code": null,
+      "name": "North Coast Air Services Ltd",
+      "cargoLink": "/contactUs?service=pet-reservation",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "archived"
+    },
+    {
+      "code": "OR",
+      "name": "TUI fly",
+      "cargoLink": "/contactUs?service=pet-reservation",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "active"
+    },
+    {
+      "code": "GQ",
+      "name": "SKY express",
+      "cargoLink": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "TW",
+      "name": "Trinity Airways",
+      "cargoLink": "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "E9",
+      "name": "Iberojet (Evelop Airlines)",
+      "cargoLink": "https://www.iberojet.com/en/passenger-guide",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "OW",
+      "name": "Skyward Airlines",
+      "cargoLink": "https://skywardairlines.com/pet-carriage-policy/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "GR",
+      "name": "Aurigny Air Services",
+      "cargoLink": "https://static.aurigny.com/cms/media/Documents/Forms/PET%20DECLARATION%20FORM.pdf",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "4O",
+      "name": "Air Montenegro",
+      "cargoLink": "https://airmontenegro.com/en/special-requirements/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 6,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "PT",
+      "name": "Piedmont Airlines",
+      "cargoLink": "https://www.aa.com/pubcontent/en_US/travel-info/special-assistance/pets.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "B4",
+      "name": "beOnd",
+      "cargoLink": "https://flybeond.com/en/faqs/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "DV",
+      "name": "SCAT Airlines",
+      "cargoLink": "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 5,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "BQ",
+      "name": "SkyAlps",
+      "cargoLink": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "2F",
+      "name": "Azul Conecta",
+      "cargoLink": "https://www.voeazul.com.br/br/pt/azul-conecta.html",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "RF",
+      "name": "Aero K Airlines",
+      "cargoLink": "https://www.aerok.com/en/service/pet",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "3C",
+      "name": "Air Chathams",
+      "cargoLink": "https://www.airchathams.co.nz/pets-animals",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": false,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "BF",
+      "name": "French Bee",
+      "cargoLink": "https://us.frenchbee.com/en/fare-conditions",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 3,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "NE",
+      "name": "Nesma Airlines",
+      "cargoLink": "https://www.nesmaairlines.com/pets-in-cabin",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "KP",
+      "name": "ASKY",
+      "cargoLink": "https://www.flyasky.com/bj/en/plan/essentials/luggage",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 2,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "HB",
+      "name": "Greater Bay Airlines",
+      "cargoLink": "https://www.greaterbay-airlines.com/content/dam/gba/hk/pdf/legal-and-policy/Conditions%20of%20Carriage%20For%20Passenger%20EN%20%28eff.%2005Sep25%29.pdf",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "6A",
+      "name": "Armenia Airways",
+      "cargoLink": "https://www.armeniaairways.am/travelling-with-pet",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "W2",
+      "name": "FlexFlight",
+      "cargoLink": "https://flexflight.dk/wp-content/uploads/2026/01/FXT_GTC_REV3_010726.pdf",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "J7",
+      "name": "FlyGabon (Afrijet Business Service)",
+      "cargoLink": "https://www.flygabon.online/en",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 0,
+      "identityStatus": "verified"
+    },
+    {
+      "code": "TI",
+      "name": "Tailwind Airlines",
+      "cargoLink": "https://www.tailwind.com.tr/seyahat-bilgileri",
+      "dedicatedCargoContact": false,
+      "cargoContactUnverified": true,
+      "checkedNumericFees": 1,
+      "identityStatus": "verified"
+    }
+  ]
+}
