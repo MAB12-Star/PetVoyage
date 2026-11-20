@@ -1,0 +1,116 @@
+{
+  "checkedAtUtc": "2026-11-20T17:04:10.198Z",
+  "scope": "Read-only Shopify daily review",
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "verified": true
+  },
+  "baseline": "daily-2026-11-19-store.json; retained Nov19 live product snapshot for field comparisons",
+  "orders": {
+    "covered": 13,
+    "hasNextPage": false,
+    "newestCreatedAt": "2026-11-07T22:04:55Z",
+    "latestUpdatedAt": "2026-11-08T20:11:04Z",
+    "financialStatusCounts": {
+      "PAID": 10,
+      "REFUNDED": 3
+    },
+    "fulfillmentStatusCounts": {
+      "REQUEST_DECLINED": 2,
+      "FULFILLMENT_NOT_REQUIRED": 3,
+      "UNFULFILLED": 4,
+      "ON_HOLD": 3,
+      "IN_PROGRESS": 1
+    },
+    "conclusion": "All13 orders covered. No order updated since Nov8; aggregate statuses unchanged from Nov19. Known owner test #1013 remains request declined; no action taken."
+  },
+  "products": {
+    "covered": 50,
+    "totalCount": 122,
+    "hasNextPage": true,
+    "statusCounts": {
+      "ACTIVE": 30,
+      "DRAFT": 20
+    },
+    "activeZeroAggregateInventoryCount": 3,
+    "fieldDeltas": [
+      {
+        "title": "Foldable Travel Cat Toilet Litter Box",
+        "id": "gid://shopify/Product/8417922744492",
+        "updatedAt": "2026-11-20T10:49:48Z",
+        "changes": [],
+        "oldMinPrice": {
+          "amount": "11.84",
+          "currencyCode": "USD"
+        },
+        "currentMinPrice": {
+          "amount": "11.84",
+          "currencyCode": "USD"
+        },
+        "oldInventory": 50,
+        "currentInventory": 50
+      },
+      {
+        "title": "Pecute Expandable Mesh Cat Backpack — Purple",
+        "id": "gid://shopify/Product/9652863795372",
+        "updatedAt": "2026-11-19T18:23:21Z",
+        "changes": [
+          "priceRangeV2",
+          "variants"
+        ],
+        "oldMinPrice": {
+          "amount": "51.65",
+          "currencyCode": "USD"
+        },
+        "currentMinPrice": {
+          "amount": "52.77",
+          "currencyCode": "USD"
+        },
+        "oldInventory": 10,
+        "currentInventory": 10
+      },
+      {
+        "title": "Travel Cat Backpack Carrier with Ventilation",
+        "id": "gid://shopify/Product/8417893351596",
+        "updatedAt": "2026-11-19T18:21:34Z",
+        "changes": [
+          "priceRangeV2",
+          "variants"
+        ],
+        "oldMinPrice": {
+          "amount": "77.0",
+          "currencyCode": "USD"
+        },
+        "currentMinPrice": {
+          "amount": "61.6",
+          "currencyCode": "USD"
+        },
+        "oldInventory": 30,
+        "currentInventory": 30
+      }
+    ],
+    "note": "First50 by UPDATED_AT. Pecute purple price is now USD52.77, matching earlier campaign copy recorded Nov10; no campaign mutation made. Product timestamps alone are not proof of changed visible fields; toilet box compared fields unchanged."
+  },
+  "existingIssue": {
+    "product": "Reflective Soft Neoprene Padded Dog Collar",
+    "id": "8415069208748",
+    "status": "ACTIVE",
+    "descriptionMismatchPersists": true,
+    "summary": "Dog collar listing still describes kennel cover. Same issue documented Nov19; proposed supplier/copy/price review remains unpublished."
+  },
+  "newActionableDelta": false,
+  "conclusion": "No new urgent store operations issue. Two observed product price updates recorded; no new orders or changed order state. Existing collar defect unchanged; do not re-notify as new.",
+  "changesMade": [],
+  "customerMessagesSent": 0,
+  "spend": 0,
+  "coverageGaps": [
+    "Remaining72 products unreviewed",
+    "Supplier stock and fulfillment readiness not independently verified",
+    "No sellability inference from aggregate inventory"
+  ],
+  "method": {
+    "orders": "Shopify read-only GraphQL, schema inspected and validator passed2026-10",
+    "products": "Shopify search_products50 newest updated",
+    "noPersonalDataRecorded": true
+  }
+}

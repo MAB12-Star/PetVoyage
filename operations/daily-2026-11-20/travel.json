@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-20",
+  "specialist": "travel-content",
+  "status": "Review complete; prepared correction awaiting root publication",
+  "scope": "Read-only deployed policy comparison. Root is sole writer; no DB/source mutations, provider bookings, spending or external messages.",
+  "inventory": {
+    "countries": 131,
+    "airlines": 164,
+    "method": "Actual deployed model countDocuments; alias lookup boundedJapan",
+    "countsAreNotCoverage": true
+  },
+  "priorityChecks": [
+    {
+      "route": "United States → Mexico",
+      "species": "dog",
+      "originTransitHistory": "Domestic dogs originating in and proceeding from United States; other origins/transit require separate requirements.",
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "sourceModified": "2026-10-27",
+      "checked": "2026-11-20",
+      "effective": "2026-08-03",
+      "finding": "USDA-accredited vet NWS inspection certificate within five days; no APHIS endorsement; SENASICA arrival inspection.",
+      "deployed": "Consistent in current combinedDog&Cat certificate description.",
+      "correction": null
+    },
+    {
+      "route": "United States → Mexico",
+      "species": "cat",
+      "originTransitHistory": "US-origin/proceeding cats; other origins and carrier requirements separate.",
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "checked": "2026-11-20",
+      "effective": null,
+      "finding": "No cat NWS/health-certificate requirement under this pathway. Do not add cats to dog/bird forms; arrival inspection remains.",
+      "deployed": "Existing cat exemption and keep-offforms qualification retained.",
+      "correction": null
+    },
+    {
+      "route": "Mexico → United States",
+      "species": "dog",
+      "originTransitHistory": "Includes US-origin returningdogs; CDC six-monthtravelhistory/vaccination pathway and receivingstate obligations additional.",
+      "source": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs",
+      "sourceModified": "2026-04-01",
+      "checked": "2026-11-20",
+      "effective": null,
+      "finding": "Inspection within five days before shipment; screwworm-freedom certificate. Authorized Mexican clinical vet may sign for government veterinarian.",
+      "deployed": "Existing Screwworm Certificate description and requirements consistent.",
+      "correction": null
+    },
+    {
+      "route": "Mexico → United States",
+      "species": "cat",
+      "source": "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/cats",
+      "sourceModified": "2025-12-24",
+      "checked": "2026-11-20",
+      "effective": null,
+      "finding": "APHIS federal animal-health baseline remains no petcat importrequirements; other federal and state/territory requirements remain.",
+      "deployed": "Existing healthcertificate qualification remains; not treated as stateexemption.",
+      "correction": null
+    }
+  ],
+  "nextBoundedBatch": {
+    "destination": "Japan",
+    "species": [
+      "dog",
+      "cat"
+    ],
+    "originTransitHistory": "Designated and non-designated region certificate pathways distinguished; eligibility also depends onresidence/transit history.",
+    "databaseId": "6900bd56b55bb8ac536b3222",
+    "prior": "Certificate title/description FormA/C and recommendation useFormAorFormC; no clinicalinspectionwindow.",
+    "corrected": "CombinedFormACrecommendedfornondesignated andFormABfordesignatedeligibleanimals; governmentendorsement; clinicalinspectionwithin10daysbeforeboarding; origin/residence/transit qualification.",
+    "sources": [
+      "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+      "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html"
+    ],
+    "lastChecked": "2026-11-20",
+    "sourceLastModified": null,
+    "effectiveDate": null,
+    "uncertainty": "Exacttemplate/rulechangedate notestablished; do notclaimnewNovemberrequirement. This is correctionofinaccuratestored advice.",
+    "liveBefore": [
+      {
+        "url": "https://www.petvoyage.ai/country/Japan?petType=dog",
+        "status": 200,
+        "oldFormAdvicePresent": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Japan?petType=cat",
+        "status": 200,
+        "oldFormAdvicePresent": true
+      }
+    ],
+    "patchFile": "daily-2026-11-20-japan-patch.json",
+    "status": "PREPARED_NOT_PUBLISHED_BY_SPECIALIST",
+    "remainingGaps": "Japanother-species andfullport/certificateexceptionreview incomplete; JAL domestic/international speciesrepresentation stillheld."
+  },
+  "baselineObservation": "Nov19 NH/SQ updatedordinarycabinNo andSGlicencechanges retained in current read-only records; no freshfull re-audit implied.",
+  "coverageIncomplete": true,
+  "coverageNotes": "Complete inventory counts refreshed; only priority four route/species cases plus boundedJapan certificate followup reviewed. No inference allcountries/airlinesunchanged.",
+  "evidenceFiles": [
+    "daily-2026-11-20-travel-db.json",
+    "daily-2026-11-20-travel-live-before.json",
+    "daily-2026-11-20-japan-patch.json"
+  ],
+  "writesBySpecialist": 0,
+  "bookingsOrCharges": 0,
+  "customerDataChanged": false
+}

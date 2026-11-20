@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-20",
+  "status": "PUBLISHED_LIVE_VERIFIED",
+  "model": "./models/countryPetRegulationList",
+  "databaseId": "6900bd56b55bb8ac536b3222",
+  "destinationCountry": "Japan",
+  "species": [
+    "dog",
+    "cat"
+  ],
+  "scope": "Certificate form identity, origin pathway and clinical-inspection timing only; not full Japan import review",
+  "priorKey": "Health Certificate (Government-endorsed; AQS Form A/C)",
+  "newKey": "Government-issued or endorsed health certificate",
+  "parentField": "regulationsByPetType.Dog & Cat.certifications",
+  "prior": {
+    "description": "<p>A government-issued or -endorsed certificate is required. AQS provides Form A/C templates.</p>",
+    "requirements": [
+      "Issued or endorsed by the competent government authority of the exporting country/region.",
+      "Must include microchip number, animal identification details, rabies vaccination history (dates, product), and (for non-designated regions) rabies antibody (FAVN) test information.",
+      "Use of AQS Form A or Form C is recommended to ensure all required items are covered."
+    ]
+  },
+  "corrected": {
+    "description": "<p>A certificate issued or endorsed by the exporting country’s competent government authority is required. AQS recommends Form AC for dogs and cats from non-designated regions and Form AB for eligible animals from designated regions. These are combined forms, not separate Form A and Form C documents.</p><p><a href=\"https://www.maff.go.jp/aqs/english/animal/dog/import-other.html\" target=\"_blank\" rel=\"noopener noreferrer\">AQS non-designated-region guidance</a> · <a href=\"https://www.maff.go.jp/aqs/english/animal/dog/import-free.html\" target=\"_blank\" rel=\"noopener noreferrer\">AQS designated-region guidance</a></p>",
+    "requirements": [
+      "Use the certificate for the applicable origin, residence and transit pathway. Designated-region eligibility depends on residence history, not only the departure airport.",
+      "Include animal identification, microchip number and implantation date, and the clinical inspection details. Non-designated-region certification also includes rabies vaccination and antibody-test details; designated-region certification includes the required residence and regional rabies-status attestations.",
+      "A veterinarian must examine the dog or cat within 10 days before boarding and confirm no clinical signs of rabies; dogs must also show no clinical signs of leptospirosis.",
+      "A private veterinarian may complete the recommended form, but the exporting country’s government authority must endorse it; a government veterinarian may complete and issue it directly."
+    ]
+  },
+  "priorParent": {
+    "Advance Notification": {
+      "description": "<p>Notify the Animal Quarantine Service (AQS) in advance of arrival.</p>",
+      "requirements": [
+        "Submit advance notification to the intended AQS station at least 40 days before arrival.",
+        "Provide planned port of entry, arrival date/time, flight/voyage, microchip number, animal details, and exporter/importer contact information.",
+        "Retain the Approval Notice/response from AQS to present at arrival inspection."
+      ]
+    },
+    "Health Certificate (Government-endorsed; AQS Form A/C)": {
+      "description": "<p>A government-issued or -endorsed certificate is required. AQS provides Form A/C templates.</p>",
+      "requirements": [
+        "Issued or endorsed by the competent government authority of the exporting country/region.",
+        "Must include microchip number, animal identification details, rabies vaccination history (dates, product), and (for non-designated regions) rabies antibody (FAVN) test information.",
+        "Use of AQS Form A or Form C is recommended to ensure all required items are covered."
+      ]
+    },
+    "Transit Via Non-designated Regions (if applicable)": {
+      "description": "<p>Applies to animals originating in designated regions that transit through non-designated regions.</p>",
+      "requirements": [
+        "If transiting a non-designated region, the transport container should remain sealed or the competent authority must certify the animal was not opened to potential rabies exposure during transit.",
+        "If appropriate transit proof is not available, the animal may be treated as coming from a non-designated region."
+      ]
+    }
+  },
+  "newKeyAbsentBefore": true,
+  "metadataPreservation": "Corrected object cloned from prior object; only description and requirements changed. Preserve other certifications; rename this one key atomically with prior parent equality guard.",
+  "japanAliases": [
+    {
+      "_id": "6900bd56b55bb8ac536b3222",
+      "destinationCountry": "Japan"
+    }
+  ],
+  "effectiveDate": null,
+  "effectiveDateNote": "Exact rule/template change dates not established. This corrects inaccurate stored advice against current official primary pages; do not present as a newly effective November rule.",
+  "sources": [
+    {
+      "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html",
+      "checkedAt": "2026-11-20",
+      "sourceLastModified": null,
+      "evidence": "Step6: clinical inspection within10daysbeforeboarding; Step7: combinedFormACrecommended,governmentendorsement."
+    },
+    {
+      "url": "https://www.maff.go.jp/aqs/english/animal/dog/import-free.html",
+      "checkedAt": "2026-11-20",
+      "sourceLastModified": null,
+      "evidence": "Step4: clinicalinspectionwithin10daysbeforeboarding; Step5: combinedFormABrecommended,governmentendorsement; Step2residenceeligibility."
+    }
+  ],
+  "liveBefore": [
+    {
+      "url": "https://www.petvoyage.ai/country/Japan?petType=dog",
+      "status": 200,
+      "oldFormAdvicePresent": true,
+      "oldHeadingPresent": true,
+      "clinicalInspectionTenDayPresent": false
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Japan?petType=cat",
+      "status": 200,
+      "oldFormAdvicePresent": true,
+      "oldHeadingPresent": true,
+      "clinicalInspectionTenDayPresent": false
+    }
+  ],
+  "mutationsBySpecialist": false,
+  "backup": "/home/ec2-user/petvoyage-rollback/japan-certificate-2026-11-20-1795194374055",
+  "publicationTime": "2026-11-20T17:06:14.066Z",
+  "sourceCommit": "4c104df340652fd9903f9a34a9e14bdabac6bfb7",
+  "appDeploymentRequired": false,
+  "liveVerification": [
+    {
+      "url": "https://www.petvoyage.ai/country/Japan?petType=dog",
+      "status": 200,
+      "checkedAt": "2026-11-20T17:07:10.969228+00:00",
+      "newHeadingPresent": true,
+      "formACPresent": true,
+      "formABPresent": true,
+      "tenDayWindowPresent": true,
+      "oldAdviceAbsent": true,
+      "canonical": [
+        "https://www.petvoyage.ai/country/Japan?petType=dog-cat"
+      ],
+      "actualIndexing": "unverified; live HTTP is not proof of indexing"
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Japan?petType=cat",
+      "status": 200,
+      "checkedAt": "2026-11-20T17:07:10.969639+00:00",
+      "newHeadingPresent": true,
+      "formACPresent": true,
+      "formABPresent": true,
+      "tenDayWindowPresent": true,
+      "oldAdviceAbsent": true,
+      "canonical": [
+        "https://www.petvoyage.ai/country/Japan?petType=dog-cat"
+      ],
+      "actualIndexing": "unverified; live HTTP is not proof of indexing"
+    }
+  ],
+  "indexingChecks": [
+    {
+      "engine": "Google",
+      "page": "https://www.petvoyage.ai/country/Japan?petType=dog",
+      "method": "Limited public search HTTP fetch; not authorized URL Inspection",
+      "checkedAt": "2026-11-20",
+      "queryUrl": "https://www.google.com/search?q=site%3Ahttps%3A%2F%2Fwww.petvoyage.ai%2Fcountry%2FJapan%3FpetType%3Ddog",
+      "httpStatus": 200,
+      "error": null,
+      "canonicalMentionedInResponse": false,
+      "actualIndexing": "unverified",
+      "limitation": "Search responses may be blocked, generic, stale or incomplete. Presence/absence here is not an indexing verdict. No Search Console/Bing Webmaster inspection access available."
+    },
+    {
+      "engine": "Bing",
+      "page": "https://www.petvoyage.ai/country/Japan?petType=dog",
+      "method": "Limited public search HTTP fetch; not authorized URL Inspection",
+      "checkedAt": "2026-11-20",
+      "queryUrl": "https://www.bing.com/search?q=site%3Ahttps%3A%2F%2Fwww.petvoyage.ai%2Fcountry%2FJapan%3FpetType%3Ddog",
+      "httpStatus": 200,
+      "error": null,
+      "canonicalMentionedInResponse": true,
+      "actualIndexing": "unverified",
+      "limitation": "Search responses may be blocked, generic, stale or incomplete. Presence/absence here is not an indexing verdict. No Search Console/Bing Webmaster inspection access available."
+    },
+    {
+      "engine": "Google",
+      "page": "https://www.petvoyage.ai/country/Japan?petType=cat",
+      "method": "Limited public search HTTP fetch; not authorized URL Inspection",
+      "checkedAt": "2026-11-20",
+      "queryUrl": "https://www.google.com/search?q=site%3Ahttps%3A%2F%2Fwww.petvoyage.ai%2Fcountry%2FJapan%3FpetType%3Dcat",
+      "httpStatus": 200,
+      "error": null,
+      "canonicalMentionedInResponse": false,
+      "actualIndexing": "unverified",
+      "limitation": "Search responses may be blocked, generic, stale or incomplete. Presence/absence here is not an indexing verdict. No Search Console/Bing Webmaster inspection access available."
+    },
+    {
+      "engine": "Bing",
+      "page": "https://www.petvoyage.ai/country/Japan?petType=cat",
+      "method": "Limited public search HTTP fetch; not authorized URL Inspection",
+      "checkedAt": "2026-11-20",
+      "queryUrl": "https://www.bing.com/search?q=site%3Ahttps%3A%2F%2Fwww.petvoyage.ai%2Fcountry%2FJapan%3FpetType%3Dcat",
+      "httpStatus": 200,
+      "error": null,
+      "canonicalMentionedInResponse": true,
+      "actualIndexing": "unverified",
+      "limitation": "Search responses may be blocked, generic, stale or incomplete. Presence/absence here is not an indexing verdict. No Search Console/Bing Webmaster inspection access available."
+    }
+  ]
+}

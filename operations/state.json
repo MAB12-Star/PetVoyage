@@ -86,5 +86,35 @@
     "appDeploymentRequired": false,
     "publicationMethod": "Scoped database compare-and-set; source unchanged; rollback saved",
     "evidence": "daily-2026-11-19/review.json"
+  },
+  "review20261120": {
+    "date": "2026-11-20",
+    "sourceCommitBefore": "4c104df340652fd9903f9a34a9e14bdabac6bfb7",
+    "productionWorkingTreeBefore": "clean",
+    "process": "app online; duplicate legacy process stopped",
+    "inventory": {
+      "countryRecords": 131,
+      "airlineRecords": 164,
+      "coverageIncomplete": true
+    },
+    "store": "petsvoyage.myshopify.com verified;13orders unchanged;50of122products sampled; two productprice changes recorded, no newactionable issue",
+    "travelCoverage": "Bounded US-Mexico dogs/cats unchanged against current primary sources; Japan dog/cat certificate correction published; full inventory review incomplete",
+    "published": [
+      {
+        "record": "Japan dog/cat certificate forms",
+        "change": "Replace separate FormAorC advice with combinedAC for non-designated andAB for eligible designated origins; add10dayclinicalinspection andgovernmentendorsement",
+        "effectiveDate": null,
+        "sourceCheckedDate": "2026-11-20",
+        "liveStatus": "Both affected pages HTTP200; new SSRpresent, old advice absent",
+        "evidence": "JAPAN-CERTIFICATE-PUBLISHED.json"
+      }
+    ],
+    "quality": "Sampled pages crawlable/selfcanonical/sitemaplisted; no newly verified SEOregression. Sitemap742URLs; historical749delta unassigned, not asserted lost pages.",
+    "actualIndexing": "Google/Bing actual indexing and submission unverified; perURLlimited public checks and inspectionaccess gaps recorded",
+    "customerDataChanged": false,
+    "spend": 0,
+    "appDeploymentRequired": false,
+    "publicationMethod": "Scoped database compare-and-set with owner-onlyrollback; app source unchanged",
+    "evidence": "daily-2026-11-20/review.json"
   }
 }

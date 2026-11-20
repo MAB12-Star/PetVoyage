@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-20",
+  "productionCommit": "4c104df340652fd9903f9a34a9e14bdabac6bfb7",
+  "workingTree": "clean",
+  "sitemap": {
+    "status": 200,
+    "urlCount": 742
+  },
+  "checks": [
+    {
+      "url": "https://www.petvoyage.ai/",
+      "status": 200,
+      "bytes": 52216,
+      "canonical": "https://www.petvoyage.ai/",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "policySSR": false,
+      "officialLink": false
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/singapore-airlines",
+      "status": 200,
+      "bytes": 47420,
+      "canonical": "https://www.petvoyage.ai/airlines/singapore-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "policySSR": true,
+      "officialLink": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/klm-royal-dutch-airlines",
+      "status": 200,
+      "bytes": 41512,
+      "canonical": "https://www.petvoyage.ai/airlines/klm-royal-dutch-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "policySSR": true,
+      "officialLink": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+      "status": 200,
+      "bytes": 41487,
+      "canonical": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "policySSR": true,
+      "officialLink": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/asiana-airlines",
+      "status": 200,
+      "bytes": 51860,
+      "canonical": "https://www.petvoyage.ai/airlines/asiana-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "policySSR": true,
+      "officialLink": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Singapore?petType=dog",
+      "status": 200,
+      "bytes": 76954,
+      "canonical": "https://www.petvoyage.ai/country/Singapore?petType=dog",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "policySSR": true,
+      "officialLink": false,
+      "ssrEvidence": "Regulation accordion and saved requirement text present in initial HTML; dog Changi arrival clearance directly checked, cat structural content checked."
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Singapore?petType=cat",
+      "status": 200,
+      "bytes": 76769,
+      "canonical": "https://www.petvoyage.ai/country/Singapore?petType=cat",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "policySSR": true,
+      "officialLink": false,
+      "ssrEvidence": "Regulation accordion and saved requirement text present in initial HTML; dog Changi arrival clearance directly checked, cat structural content checked."
+    }
+  ],
+  "indexing": {
+    "actualBing": "unverified; no authorized URL Inspection",
+    "publicSearch": "Web search surfaced Singapore Airlines canonical page; search provider unspecified, not attributed to Google/Bing. Search crawl label four months old does not prove yesterday changes recrawled.",
+    "missingResults": "not proof of non-indexing",
+    "submission": "unverified",
+    "actualGoogle": "unverified; no authorized URL Inspection"
+  },
+  "baseline": {
+    "yesterday": "operations/daily-2026-11-19/review.json",
+    "newActionableRegression": false,
+    "oldStateSitemap749": "November10 historical state",
+    "coverage": "bounded, not full131countries164airlines",
+    "current742": "count delta not attributed to missing pages without full inventory diff"
+  },
+  "guidance": [
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://developers.google.com/search/docs/essentials/technical"
+  ],
+  "template": {
+    "finding": "official policy, fee-source, restriction-source, country links remain server-rendered; no new link regression verified",
+    "source": "views/regulations/showAirline.ejs",
+    "recent": "db9e01b and 0c1dc3c shared airline template"
+  }
+}
