@@ -5,11 +5,11 @@
   "counts": {
     "existing_fee_reference_not_reverified": 43,
     "previous_service_restriction": 3,
-    "unresolved_checked_fee": 55,
-    "verified_service_restriction": 10,
-    "new_published_fee": 9,
+    "unresolved_checked_fee": 49,
+    "verified_service_restriction": 13,
+    "new_published_fee": 10,
     "identity_excluded": 35,
-    "verified_quote_method": 3,
+    "verified_quote_method": 5,
     "existing_quote_or_calculator_not_reverified": 6
   },
   "allFeesVerified": false,
@@ -1461,7 +1461,7 @@
           ],
           "notes": [
             "Official page timed out twice. Indexed tariffPDF was not audited here; no numerical rate approved.",
-            "Official market pages differ. EUR 80\u2013100 is a provisional source-based planning interval; verify departure market, billing and itinerary.\nConflicting official pages display EUR 85 versus EUR 215. Interval spans those observations, not a published continuous tariff; verify directly.",
+            "Official market pages differ. EUR 80–100 is a provisional source-based planning interval; verify departure market, billing and itinerary.\nConflicting official pages display EUR 85 versus EUR 215. Interval spans those observations, not a published continuous tariff; verify directly.",
             "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required."
           ],
           "fees": [
@@ -1469,16 +1469,16 @@
               "mode": "cabin",
               "priceType": "estimate",
               "basis": "needs_confirmation",
-              "routeScope": "SWISS Europe zone; combined \u22648 kg",
+              "routeScope": "SWISS Europe zone; combined ≤8 kg",
               "species": [],
               "conditions": [
                 "Planning estimate only. Airline confirmation and pet-space approval required.",
                 "Taxes included: Not confirmed",
                 "Planning estimate only. Applicability, currency assumptions, current price and pet space require airline confirmation.",
-                "Estimate basis: Official market pages differ. EUR 80\u2013100 is a provisional source-based planning interval; verify departure market, billing and itinerary."
+                "Estimate basis: Official market pages differ. EUR 80–100 is a provisional source-based planning interval; verify departure market, billing and itinerary."
               ],
               "sourceUrl": "https://www.swiss.com/ar/en/prepare/special-care/animals-travelling",
-              "evidenceNote": "Official market pages differ. EUR 80\u2013100 is a provisional source-based planning interval; verify departure market, billing and itinerary.",
+              "evidenceNote": "Official market pages differ. EUR 80–100 is a provisional source-based planning interval; verify departure market, billing and itinerary.",
               "provenance": {
                 "workbook": "PetVoyage-airline-fee-research-final.xlsx",
                 "sheet": "Fee entry",
@@ -1493,7 +1493,7 @@
               "mode": "cabin",
               "priceType": "estimate",
               "basis": "needs_confirmation",
-              "routeScope": "SWISS to/from Japan; combined \u22648 kg",
+              "routeScope": "SWISS to/from Japan; combined ≤8 kg",
               "species": [],
               "conditions": [
                 "Planning estimate only. Airline confirmation and pet-space approval required.",
@@ -1532,7 +1532,7 @@
           ],
           "notes": [
             "Official page timed out twice. Indexed tariffPDF was not audited here; no numerical rate approved.",
-            "Official market pages differ. EUR 80\u2013100 is a provisional source-based planning interval; verify departure market, billing and itinerary.\nConflicting official pages display EUR 85 versus EUR 215. Interval spans those observations, not a published continuous tariff; verify directly.",
+            "Official market pages differ. EUR 80–100 is a provisional source-based planning interval; verify departure market, billing and itinerary.\nConflicting official pages display EUR 85 versus EUR 215. Interval spans those observations, not a published continuous tariff; verify directly.",
             "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required.",
             "Checked-pet review November19,2026: published ranges retain route/crate/season qualifications; quote methods are not zero prices. See checked-fee audit for coverage limitations."
           ],
@@ -1541,16 +1541,16 @@
               "mode": "cabin",
               "priceType": "estimate",
               "basis": "needs_confirmation",
-              "routeScope": "SWISS Europe zone; combined \u22648 kg",
+              "routeScope": "SWISS Europe zone; combined ≤8 kg",
               "species": [],
               "conditions": [
                 "Planning estimate only. Airline confirmation and pet-space approval required.",
                 "Taxes included: Not confirmed",
                 "Planning estimate only. Applicability, currency assumptions, current price and pet space require airline confirmation.",
-                "Estimate basis: Official market pages differ. EUR 80\u2013100 is a provisional source-based planning interval; verify departure market, billing and itinerary."
+                "Estimate basis: Official market pages differ. EUR 80–100 is a provisional source-based planning interval; verify departure market, billing and itinerary."
               ],
               "sourceUrl": "https://www.swiss.com/ar/en/prepare/special-care/animals-travelling",
-              "evidenceNote": "Official market pages differ. EUR 80\u2013100 is a provisional source-based planning interval; verify departure market, billing and itinerary.",
+              "evidenceNote": "Official market pages differ. EUR 80–100 is a provisional source-based planning interval; verify departure market, billing and itinerary.",
               "provenance": {
                 "workbook": "PetVoyage-airline-fee-research-final.xlsx",
                 "sheet": "Fee entry",
@@ -1565,7 +1565,7 @@
               "mode": "cabin",
               "priceType": "estimate",
               "basis": "needs_confirmation",
-              "routeScope": "SWISS to/from Japan; combined \u22648 kg",
+              "routeScope": "SWISS to/from Japan; combined ≤8 kg",
               "species": [],
               "conditions": [
                 "Planning estimate only. Airline confirmation and pet-space approval required.",
@@ -1762,7 +1762,7 @@
               "amount": 105,
               "currency": "EUR",
               "basis": "needs_confirmation",
-              "routeScope": "Europe\u2013Jordan/Egypt/Iran/Iraq/Israel",
+              "routeScope": "Europe–Jordan/Egypt/Iran/Iraq/Israel",
               "species": [
                 "dog",
                 "cat"
@@ -1779,7 +1779,7 @@
               "amount": 115,
               "currency": "EUR",
               "basis": "needs_confirmation",
-              "routeScope": "Europe\u2013Chicago/Maldives/Miami/Canada/New York/WashingtonDC",
+              "routeScope": "Europe–Chicago/Maldives/Miami/Canada/New York/WashingtonDC",
               "species": [
                 "dog",
                 "cat"
@@ -1796,7 +1796,7 @@
               "amount": 125,
               "currency": "EUR",
               "basis": "needs_confirmation",
-              "routeScope": "Europe\u2013Thailand/SouthAfrica/LosAngeles/Mauritius/China/Japan",
+              "routeScope": "Europe–Thailand/SouthAfrica/LosAngeles/Mauritius/China/Japan",
               "species": [
                 "dog",
                 "cat"
@@ -1867,7 +1867,7 @@
               "amount": 105,
               "currency": "EUR",
               "basis": "needs_confirmation",
-              "routeScope": "Europe\u2013Jordan/Egypt/Iran/Iraq/Israel",
+              "routeScope": "Europe–Jordan/Egypt/Iran/Iraq/Israel",
               "species": [
                 "dog",
                 "cat"
@@ -1884,7 +1884,7 @@
               "amount": 115,
               "currency": "EUR",
               "basis": "needs_confirmation",
-              "routeScope": "Europe\u2013Chicago/Maldives/Miami/Canada/New York/WashingtonDC",
+              "routeScope": "Europe–Chicago/Maldives/Miami/Canada/New York/WashingtonDC",
               "species": [
                 "dog",
                 "cat"
@@ -1901,7 +1901,7 @@
               "amount": 125,
               "currency": "EUR",
               "basis": "needs_confirmation",
-              "routeScope": "Europe\u2013Thailand/SouthAfrica/LosAngeles/Mauritius/China/Japan",
+              "routeScope": "Europe–Thailand/SouthAfrica/LosAngeles/Mauritius/China/Japan",
               "species": [
                 "dog",
                 "cat"
@@ -1928,7 +1928,7 @@
                 "Planning range across published categories, not a confirmed route-specific quote.",
                 "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
                 "Additional taxes, handling and transfer fees are not assumed included.",
-                "Range spans domestic to long-haul and both crate sizes. Small crate at most 60\u00d745\u00d740 cm; larger crates use higher tier. Additional ticket service fee applies."
+                "Range spans domestic to long-haul and both crate sizes. Small crate at most 60×45×40 cm; larger crates use higher tier. Additional ticket service fee applies."
               ],
               "sourceUrl": "https://www.austrian.com/ba/en/plan/special-requirements/travelling-with-animals",
               "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -2565,7 +2565,7 @@
           ],
           "notes": [
             "Only cabin EUR starting prices captured; full hold weights/channels and USD/CAD tables remain to extract.",
-            "High season11Dec2026\u20134Jan2027,19Mar\u20135Apr2027,1Jul\u201331Aug2027; other dates low season.",
+            "High season11Dec2026–4Jan2027,19Mar–5Apr2027,1Jul–31Aug2027; other dates low season.",
             "Prices are per route and local-currency exchange applies; published starting price is not a final quote."
           ],
           "fees": [
@@ -2593,7 +2593,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -2650,7 +2650,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -2707,7 +2707,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -2764,7 +2764,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -2821,7 +2821,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -2878,7 +2878,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -2927,7 +2927,7 @@
           ],
           "notes": [
             "Only cabin EUR starting prices captured; full hold weights/channels and USD/CAD tables remain to extract.",
-            "High season11Dec2026\u20134Jan2027,19Mar\u20135Apr2027,1Jul\u201331Aug2027; other dates low season.",
+            "High season11Dec2026–4Jan2027,19Mar–5Apr2027,1Jul–31Aug2027; other dates low season.",
             "Prices are per route and local-currency exchange applies; published starting price is not a final quote.",
             "Checked-pet review November19,2026: published ranges retain route/crate/season qualifications; quote methods are not zero prices. See checked-fee audit for coverage limitations."
           ],
@@ -2956,7 +2956,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -3013,7 +3013,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -3070,7 +3070,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -3127,7 +3127,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -3184,7 +3184,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -3241,7 +3241,7 @@
               "priceType": "from",
               "currency": "EUR",
               "basis": "per_route",
-              "routeScope": "Europe, Morocco, Tunisia and Accra\u2013SaoTome",
+              "routeScope": "Europe, Morocco, Tunisia and Accra–SaoTome",
               "species": [
                 "dog",
                 "cat"
@@ -3290,7 +3290,7 @@
                 "Planning range across published categories, not a confirmed route-specific quote.",
                 "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
                 "Additional taxes, handling and transfer fees are not assumed included.",
-                "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon\u2013Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+                "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
               ],
               "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
               "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -3325,7 +3325,7 @@
                 "Planning range across published categories, not a confirmed route-specific quote.",
                 "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
                 "Additional taxes, handling and transfer fees are not assumed included.",
-                "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon\u2013Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+                "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
               ],
               "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
               "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -3360,7 +3360,7 @@
                 "Planning range across published categories, not a confirmed route-specific quote.",
                 "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
                 "Additional taxes, handling and transfer fees are not assumed included.",
-                "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon\u2013Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+                "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
               ],
               "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
               "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -4241,7 +4241,7 @@
                 "Planning range across published categories, not a confirmed route-specific quote.",
                 "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
                 "Additional taxes, handling and transfer fees are not assumed included.",
-                "Official page gives $110\u2013133 each direction; CAD currency is a planning assumption for this Canadian domestic carrier. Confirm currency/taxes. Maximum2 connections and10h transit; call 1-888-865-8585 to pre-register."
+                "Official page gives $110–133 each direction; CAD currency is a planning assumption for this Canadian domestic carrier. Confirm currency/taxes. Maximum2 connections and10h transit; call 1-888-865-8585 to pre-register."
               ],
               "sourceUrl": "https://www.flycma.com/terms-conditions",
               "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -4409,9 +4409,9 @@
                 "cat"
               ],
               "conditions": [
-                "Register \u226512 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
+                "Register ≥12 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
                 "Maximum combined pet/carrier weight (kg): 4",
-                "Carrier dimensions (cm): 40.64 \u00d7 30.48 \u00d7 22.86",
+                "Carrier dimensions (cm): 40.64 × 30.48 × 22.86",
                 "Taxes included: Not confirmed"
               ],
               "sourceUrl": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
@@ -4435,9 +4435,9 @@
                 "cat"
               ],
               "conditions": [
-                "Register \u226512 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
+                "Register ≥12 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
                 "Maximum combined pet/carrier weight (kg): 4",
-                "Carrier dimensions (cm): 40.64 \u00d7 30.48 \u00d7 22.86",
+                "Carrier dimensions (cm): 40.64 × 30.48 × 22.86",
                 "Taxes included: Not confirmed"
               ],
               "sourceUrl": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
@@ -4481,9 +4481,9 @@
                 "cat"
               ],
               "conditions": [
-                "Register \u226512 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
+                "Register ≥12 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
                 "Maximum combined pet/carrier weight (kg): 4",
-                "Carrier dimensions (cm): 40.64 \u00d7 30.48 \u00d7 22.86",
+                "Carrier dimensions (cm): 40.64 × 30.48 × 22.86",
                 "Taxes included: Not confirmed"
               ],
               "sourceUrl": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
@@ -4507,9 +4507,9 @@
                 "cat"
               ],
               "conditions": [
-                "Register \u226512 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
+                "Register ≥12 hours ahead. Page conflicts on number of pets per flight: confirm capacity.",
                 "Maximum combined pet/carrier weight (kg): 4",
-                "Carrier dimensions (cm): 40.64 \u00d7 30.48 \u00d7 22.86",
+                "Carrier dimensions (cm): 40.64 × 30.48 × 22.86",
                 "Taxes included: Not confirmed"
               ],
               "sourceUrl": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
@@ -4632,7 +4632,7 @@
           ],
           "notes": [
             "Official fetch returned HTTP402. No numeric fee approved.",
-            "CAD/USD 50 base plus tax; published total 50\u201357.50 per pet per direction. Soft carrier up to 55 \u00d7 40 \u00d7 27 cm. No pets in hold.",
+            "CAD/USD 50 base plus tax; published total 50–57.50 per pet per direction. Soft carrier up to 55 × 40 × 27 cm. No pets in hold.",
             "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required."
           ],
           "fees": [
@@ -4646,12 +4646,12 @@
                 "cat"
               ],
               "conditions": [
-                "Book \u226524 hours ahead; no hold service.",
-                "Carrier dimensions (cm): 55 \u00d7 40 \u00d7 27",
+                "Book ≥24 hours ahead; no hold service.",
+                "Carrier dimensions (cm): 55 × 40 × 27",
                 "Taxes included: Yes"
               ],
               "sourceUrl": "https://www.flyporter.com/en-us/book-travel/our-fares-and-fees/optional-services-and-fees",
-              "evidenceNote": "Tax-inclusive range. Currency follows booking country/currency.\nCAD/USD 50 base plus tax; published total 50\u201357.50 per pet per direction. Soft carrier up to 55 \u00d7 40 \u00d7 27 cm. No pets in hold.",
+              "evidenceNote": "Tax-inclusive range. Currency follows booking country/currency.\nCAD/USD 50 base plus tax; published total 50–57.50 per pet per direction. Soft carrier up to 55 × 40 × 27 cm. No pets in hold.",
               "provenance": {
                 "workbook": "PetVoyage-airline-fee-research-final.xlsx",
                 "sheet": "Fee entry",
@@ -4672,8 +4672,8 @@
                 "cat"
               ],
               "conditions": [
-                "Book \u226524 hours ahead; no hold service.",
-                "Carrier dimensions (cm): 55 \u00d7 40 \u00d7 27",
+                "Book ≥24 hours ahead; no hold service.",
+                "Carrier dimensions (cm): 55 × 40 × 27",
                 "Taxes included: Yes"
               ],
               "sourceUrl": "https://www.flyporter.com/en-us/book-travel/our-fares-and-fees/optional-services-and-fees",
@@ -4777,7 +4777,7 @@
             "https://www.skyalps.com/en/policies/general-conditions-of-sale-and-carriage/"
           ],
           "notes": [
-            "Cabin EUR 22 per flight, combined maximum 8 kg. No UK transport or hold service. Two official pages disagree on one carrier-size option; 45 \u00d7 42 \u00d7 20 cm is common to both.",
+            "Cabin EUR 22 per flight, combined maximum 8 kg. No UK transport or hold service. Two official pages disagree on one carrier-size option; 45 × 42 × 20 cm is common to both.",
             "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required."
           ],
           "fees": [
@@ -4790,11 +4790,11 @@
               "conditions": [
                 "No hold transport. Pet-space approval required.",
                 "Maximum combined pet/carrier weight (kg): 8",
-                "Carrier dimensions (cm): 45 \u00d7 42 \u00d7 20",
+                "Carrier dimensions (cm): 45 × 42 × 20",
                 "Taxes included: Not confirmed"
               ],
               "sourceUrl": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
-              "evidenceNote": "Cabin EUR 22 per flight, combined maximum 8 kg. No UK transport or hold service. Two official pages disagree on one carrier-size option; 45 \u00d7 42 \u00d7 20 cm is common to both.",
+              "evidenceNote": "Cabin EUR 22 per flight, combined maximum 8 kg. No UK transport or hold service. Two official pages disagree on one carrier-size option; 45 × 42 × 20 cm is common to both.",
               "provenance": {
                 "workbook": "PetVoyage-airline-fee-research-final.xlsx",
                 "sheet": "Fee entry",
@@ -4963,7 +4963,7 @@
           "notes": [
             "An introductory 149 price is published, but the source explicitly makes currency dependent on the booking's country of origin. Currency selection is unresolved; no numeric bookable quote imported.",
             "Service is limited to selected domestic routes and approved seats; not network-wide.",
-            "149 introductory cabin price. Entered only Adelaide\u2013Melbourne through January 31, 2027 from current page. AUD inferred from origin-country currency rule. September 2026 newsroom expands routes, but live page retains expired September windows elsewhere. Do not assume network-wide eligibility.",
+            "149 introductory cabin price. Entered only Adelaide–Melbourne through January 31, 2027 from current page. AUD inferred from origin-country currency rule. September 2026 newsroom expands routes, but live page retains expired September windows elsewhere. Do not assume network-wide eligibility.",
             "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required."
           ],
           "fees": [
@@ -4994,7 +4994,7 @@
               "mode": "cabin",
               "priceType": "estimate",
               "basis": "per_pet_per_segment",
-              "routeScope": "Adelaide \u2194 Melbourne trial",
+              "routeScope": "Adelaide ↔ Melbourne trial",
               "species": [
                 "dog",
                 "cat"
@@ -5061,7 +5061,7 @@
               "amount": 150,
               "currency": "USD",
               "basis": "per_flight",
-              "routeScope": "LosAngeles\u2192Paris",
+              "routeScope": "LosAngeles→Paris",
               "species": [
                 "dog",
                 "cat"
@@ -5076,7 +5076,7 @@
               "amount": 150,
               "currency": "EUR",
               "basis": "per_flight",
-              "routeScope": "Paris\u2192LosAngeles",
+              "routeScope": "Paris→LosAngeles",
               "species": [
                 "dog",
                 "cat"
@@ -5091,7 +5091,7 @@
               "amount": 14000,
               "currency": "XPF",
               "basis": "per_flight",
-              "routeScope": "Papeete\u2192LosAngeles",
+              "routeScope": "Papeete→LosAngeles",
               "species": [
                 "dog",
                 "cat"
@@ -5106,7 +5106,7 @@
               "amount": 24000,
               "currency": "XPF",
               "basis": "per_flight",
-              "routeScope": "Papeete\u2192Paris",
+              "routeScope": "Papeete→Paris",
               "species": [
                 "dog",
                 "cat"
@@ -5238,7 +5238,7 @@
           ],
           "notes": [
             "Official species/eligibility FAQ read. Fare table not established from this page; no numerical quote approved.",
-            "Cabin and hold route tables entered. Regional includes South America cross-border, South America\u2013Central America/Canc\u00fan, Punta Cana\u2013Miami and Santiago\u2013Easter Island. Long haul includes South America\u2013Europe/North America. Some taxes extra; airport-exit stopovers can trigger another charge. See sources for acceptance limits.",
+            "Cabin and hold route tables entered. Regional includes South America cross-border, South America–Central America/Cancún, Punta Cana–Miami and Santiago–Easter Island. Long haul includes South America–Europe/North America. Some taxes extra; airport-exit stopovers can trigger another charge. See sources for acceptance limits.",
             "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required."
           ],
           "fees": [
@@ -5252,13 +5252,13 @@
                 "cat"
               ],
               "conditions": [
-                "0\u201323 kg. Confirm billing basis and stopover charges.",
+                "0–23 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 23",
                 "Taxes included: Not confirmed"
               ],
               "sourceUrl": "https://www.latamairlines.com/us/en/experience/prepare-your-trip/pets-transportation/hold",
-              "evidenceNote": "Cabin and hold route tables entered. Regional includes South America cross-border, South America\u2013Central America/Canc\u00fan, Punta Cana\u2013Miami and Santiago\u2013Easter Island. Long haul includes South America\u2013Europe/North America. Some taxes extra; airport-exit stopovers can trigger another charge. See sources for acceptance limits.",
+              "evidenceNote": "Cabin and hold route tables entered. Regional includes South America cross-border, South America–Central America/Cancún, Punta Cana–Miami and Santiago–Easter Island. Long haul includes South America–Europe/North America. Some taxes extra; airport-exit stopovers can trigger another charge. See sources for acceptance limits.",
               "provenance": {
                 "workbook": "PetVoyage-airline-fee-research-final.xlsx",
                 "sheet": "Fee entry",
@@ -5278,7 +5278,7 @@
                 "cat"
               ],
               "conditions": [
-                "24\u201332 kg. Confirm billing basis and stopover charges.",
+                "24–32 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 32",
                 "Taxes included: Not confirmed"
@@ -5304,7 +5304,7 @@
                 "cat"
               ],
               "conditions": [
-                "33\u201345 kg. Confirm billing basis and stopover charges.",
+                "33–45 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 45",
                 "Taxes included: Not confirmed"
@@ -5330,7 +5330,7 @@
                 "cat"
               ],
               "conditions": [
-                "0\u201323 kg. Confirm billing basis and stopover charges.",
+                "0–23 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 23",
                 "Taxes included: Not confirmed"
@@ -5356,7 +5356,7 @@
                 "cat"
               ],
               "conditions": [
-                "24\u201332 kg. Confirm billing basis and stopover charges.",
+                "24–32 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 32",
                 "Taxes included: Not confirmed"
@@ -5382,7 +5382,7 @@
                 "cat"
               ],
               "conditions": [
-                "33\u201345 kg. Confirm billing basis and stopover charges.",
+                "33–45 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 45",
                 "Taxes included: Not confirmed"
@@ -5408,7 +5408,7 @@
                 "cat"
               ],
               "conditions": [
-                "0\u201323 kg. Confirm billing basis and stopover charges.",
+                "0–23 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 23",
                 "Taxes included: Not confirmed"
@@ -5434,7 +5434,7 @@
                 "cat"
               ],
               "conditions": [
-                "24\u201332 kg. Confirm billing basis and stopover charges.",
+                "24–32 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 32",
                 "Taxes included: Not confirmed"
@@ -5460,7 +5460,7 @@
                 "cat"
               ],
               "conditions": [
-                "33\u201345 kg. Confirm billing basis and stopover charges.",
+                "33–45 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 45",
                 "Taxes included: Not confirmed"
@@ -5486,7 +5486,7 @@
                 "cat"
               ],
               "conditions": [
-                "0\u201323 kg. Confirm billing basis and stopover charges.",
+                "0–23 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 23",
                 "Taxes included: Not confirmed"
@@ -5512,7 +5512,7 @@
                 "cat"
               ],
               "conditions": [
-                "24\u201332 kg. Confirm billing basis and stopover charges.",
+                "24–32 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 32",
                 "Taxes included: Not confirmed"
@@ -5538,7 +5538,7 @@
                 "cat"
               ],
               "conditions": [
-                "33\u201345 kg. Confirm billing basis and stopover charges.",
+                "33–45 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 45",
                 "Taxes included: Not confirmed"
@@ -5564,7 +5564,7 @@
                 "cat"
               ],
               "conditions": [
-                "0\u201323 kg. Confirm billing basis and stopover charges.",
+                "0–23 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 23",
                 "Taxes included: Not confirmed"
@@ -5590,7 +5590,7 @@
                 "cat"
               ],
               "conditions": [
-                "24\u201332 kg. Confirm billing basis and stopover charges.",
+                "24–32 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 32",
                 "Taxes included: Not confirmed"
@@ -5616,7 +5616,7 @@
                 "cat"
               ],
               "conditions": [
-                "33\u201345 kg. Confirm billing basis and stopover charges.",
+                "33–45 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 45",
                 "Taxes included: Not confirmed"
@@ -5642,7 +5642,7 @@
                 "cat"
               ],
               "conditions": [
-                "0\u201323 kg. Confirm billing basis and stopover charges.",
+                "0–23 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 23",
                 "Taxes included: Not confirmed"
@@ -5668,7 +5668,7 @@
                 "cat"
               ],
               "conditions": [
-                "24\u201332 kg. Confirm billing basis and stopover charges.",
+                "24–32 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 32",
                 "Taxes included: Not confirmed"
@@ -5694,7 +5694,7 @@
                 "cat"
               ],
               "conditions": [
-                "33\u201345 kg. Confirm billing basis and stopover charges.",
+                "33–45 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 45",
                 "Taxes included: Not confirmed"
@@ -5720,7 +5720,7 @@
                 "cat"
               ],
               "conditions": [
-                "0\u201323 kg. Confirm billing basis and stopover charges.",
+                "0–23 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 23",
                 "Taxes included: Not confirmed"
@@ -5746,7 +5746,7 @@
                 "cat"
               ],
               "conditions": [
-                "24\u201332 kg. Confirm billing basis and stopover charges.",
+                "24–32 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 32",
                 "Taxes included: Not confirmed"
@@ -5772,7 +5772,7 @@
                 "cat"
               ],
               "conditions": [
-                "33\u201345 kg. Confirm billing basis and stopover charges.",
+                "33–45 kg. Confirm billing basis and stopover charges.",
                 "Official LATAM Corporate hold price table rechecked. LATAM-operated only; at most one connection, layover under 7 hours. Some countries add taxes.",
                 "Maximum combined pet/carrier weight (kg): 45",
                 "Taxes included: Not confirmed"
@@ -5986,7 +5986,7 @@
           ],
           "notes": [
             "Official species/eligibility FAQ read. Fare table not established from this page; no numerical quote approved.",
-            "Cabin and hold route tables entered. Regional includes South America cross-border, South America\u2013Central America/Canc\u00fan, Punta Cana\u2013Miami and Santiago\u2013Easter Island. Long haul includes South America\u2013Europe/North America. Some taxes extra; airport-exit stopovers can trigger another charge. See sources for acceptance limits.",
+            "Cabin and hold route tables entered. Regional includes South America cross-border, South America–Central America/Cancún, Punta Cana–Miami and Santiago–Easter Island. Long haul includes South America–Europe/North America. Some taxes extra; airport-exit stopovers can trigger another charge. See sources for acceptance limits.",
             "Returned workbook reviewed November 18, 2026. Estimates, historical prices, currency assumptions and fee components retain their qualifications. Airline confirmation required.",
             "Checked-pet review November19,2026: published ranges retain route/crate/season qualifications; quote methods are not zero prices. See checked-fee audit for coverage limitations."
           ],
@@ -6005,7 +6005,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6035,7 +6035,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6064,7 +6064,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6094,7 +6094,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6123,7 +6123,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6153,7 +6153,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6182,7 +6182,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6212,7 +6212,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6241,7 +6241,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6271,7 +6271,7 @@
               "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
               "conditions": [
                 "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-                "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+                "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
               ],
               "calculation": {
                 "routeRule": {
@@ -6827,7 +6827,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined"
+            "33–45kg combined"
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
           "evidenceNote": "Official fee table checked on 18 November 2026."
@@ -6845,7 +6845,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6864,7 +6864,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6883,7 +6883,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6902,7 +6902,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6921,7 +6921,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6940,7 +6940,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6959,7 +6959,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6978,7 +6978,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -6997,7 +6997,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -7016,7 +7016,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -7035,7 +7035,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -7054,7 +7054,7 @@
             "bird"
           ],
           "conditions": [
-            "33\u201345kg combined",
+            "33–45kg combined",
             "Prior transportation approval required."
           ],
           "sourceUrl": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide?hl=en",
@@ -7307,8 +7307,8 @@
         "textLength": 23267,
         "reviewHints": [
           "ation requirements. We only accept checked pets at the ticket counter for active-duty U.S. Military and U.S. State Department Foreign Service personnel traveling",
-          "t when traveling to / from Hawaii. Checked pets You can travel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s ",
-          "ravel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s quarantine rules Animal quarantine rules in Hawaii Opens "
+          "t when traveling to / from Hawaii. Checked pets You can travel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii’s ",
+          "ravel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii’s quarantine rules Animal quarantine rules in Hawaii Opens "
         ],
         "status": "content_requires_review"
       },
@@ -7386,7 +7386,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_crate",
-          "routeScope": "Japan/Asia/India/Oceania \u2194 Hawaii/Americas/Europe/Moscow/Middle East/Africa",
+          "routeScope": "Japan/Asia/India/Oceania ↔ Hawaii/Americas/Europe/Moscow/Middle East/Africa",
           "species": [
             "dog",
             "cat"
@@ -7409,7 +7409,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_crate",
-          "routeScope": "Japan/Asia/India/Oceania \u2194 Hawaii/Americas/Europe/Moscow/Middle East/Africa",
+          "routeScope": "Japan/Asia/India/Oceania ↔ Hawaii/Americas/Europe/Moscow/Middle East/Africa",
           "species": [
             "dog",
             "cat"
@@ -7432,7 +7432,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_crate",
-          "routeScope": "Japan/Asia/India/Oceania \u2194 Hawaii/Americas/Europe/Moscow/Middle East/Africa",
+          "routeScope": "Japan/Asia/India/Oceania ↔ Hawaii/Americas/Europe/Moscow/Middle East/Africa",
           "species": [
             "dog",
             "cat"
@@ -7455,7 +7455,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_crate",
-          "routeScope": "Japan \u2194 Asia/Guam/Vladivostok/Oceania",
+          "routeScope": "Japan ↔ Asia/Guam/Vladivostok/Oceania",
           "species": [
             "dog",
             "cat"
@@ -7478,7 +7478,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_crate",
-          "routeScope": "Japan \u2194 Asia/Guam/Vladivostok/Oceania",
+          "routeScope": "Japan ↔ Asia/Guam/Vladivostok/Oceania",
           "species": [
             "dog",
             "cat"
@@ -7501,7 +7501,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_crate",
-          "routeScope": "Japan \u2194 Asia/Guam/Vladivostok/Oceania",
+          "routeScope": "Japan ↔ Asia/Guam/Vladivostok/Oceania",
           "species": [
             "dog",
             "cat"
@@ -7655,10 +7655,10 @@
           "amount": 72,
           "currency": "USD",
           "basis": "reported_one_way_booking_quote",
-          "routeScope": "DFW\u2192MTY only",
+          "routeScope": "DFW→MTY only",
           "species": [],
           "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
-          "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW\u2192Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+          "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
           "conditions": [
             "Route/date-specific planning estimate; not fixedViva tariff",
             "Do not generalize to PV ordomesticMexico",
@@ -7677,14 +7677,14 @@
             "amount": 72,
             "currency": "USD",
             "basis": "reported_one_way_booking_quote",
-            "routeScope": "DFW\u2192MTY only",
+            "routeScope": "DFW→MTY only",
             "species": [],
             "evidenceType": "firsthand_booking_price_observation",
             "sourceUrl": "https://upgradedpoints.com/travel/airlines/viva-aerobus-dtw-mty-review/",
             "sourceUpdatedDate": "2026-05-20",
             "travelPeriod": "lateApril2026",
             "currencyAssumption": "USD inferred from US-facing Dallas itinerary and dollarnotation; actualsettlementnotexplicitlyISOstated.",
-            "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW\u2192Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
+            "evidenceNote": "Reviewer observed optionalpet prices duringownonewayDFW→Monterreybooking:79cabin/72hold. Reviewer did not purchasepetservice; thisisabookingdisplayobservation,notpaidpetreceipt.",
             "conditions": [
               "Route/date-specific planning estimate; not fixedViva tariff",
               "Do not generalize to PV ordomesticMexico",
@@ -7884,7 +7884,7 @@
           "amount": 400,
           "currency": "USD",
           "basis": "reported_one_way_trip",
-          "routeScope": "IAD\u2192Paris; reported July travel in previous year",
+          "routeScope": "IAD→Paris; reported July travel in previous year",
           "species": [
             "dog"
           ],
@@ -7894,7 +7894,7 @@
             "Historical route-specific report; not a universal AirFrance rate",
             "Hold only, not unaccompanied freight or cabin",
             "No exact combinedweight orcrate dimensions provided",
-            "Newer secondary sources give varying cabin125\u2013250EUR; those are a different product and not directly comparable",
+            "Newer secondary sources give varying cabin125–250EUR; those are a different product and not directly comparable",
             "USD inferred from dollaramount and Dulles origin; not explicit ISOcurrency in source.",
             "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
           ],
@@ -7908,7 +7908,7 @@
             "confirmationRequired": true,
             "sourceUrl": "https://www.reddit.com/r/AmerExit/comments/1rj4ui0/pet_relocation_help_airfare/",
             "basis": "reported_one_way_trip",
-            "routeScope": "IAD\u2192Paris; reported July travel in previous year",
+            "routeScope": "IAD→Paris; reported July travel in previous year",
             "species": [
               "dog"
             ],
@@ -7922,7 +7922,7 @@
               "Historical route-specific report; not a universal AirFrance rate",
               "Hold only, not unaccompanied freight or cabin",
               "No exact combinedweight orcrate dimensions provided",
-              "Newer secondary sources give varying cabin125\u2013250EUR; those are a different product and not directly comparable"
+              "Newer secondary sources give varying cabin125–250EUR; those are a different product and not directly comparable"
             ],
             "primarySourceVerified": false,
             "researchCheckedAt": "2026-11-18"
@@ -8053,7 +8053,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_route",
-          "routeScope": "Miami / Boston / Delhi / Mal\u00e9 / NYC / Washington / Chicago / Toronto",
+          "routeScope": "Miami / Boston / Delhi / Malé / NYC / Washington / Chicago / Toronto",
           "species": [
             "dog",
             "cat"
@@ -8077,7 +8077,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_route",
-          "routeScope": "LAX / Houston / Buenos Aires / Rio / S\u00e3o Paulo / Tokyo / Bangkok / SFO / Mauritius",
+          "routeScope": "LAX / Houston / Buenos Aires / Rio / São Paulo / Tokyo / Bangkok / SFO / Mauritius",
           "species": [
             "dog",
             "cat"
@@ -8251,7 +8251,7 @@
           ],
           "conditions": [
             "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-            "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
           ],
           "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
           "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date.",
@@ -8282,7 +8282,7 @@
           ],
           "conditions": [
             "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-            "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
           ],
           "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
           "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date.",
@@ -8313,7 +8313,7 @@
           ],
           "conditions": [
             "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-            "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
           ],
           "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
           "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date.",
@@ -8344,7 +8344,7 @@
           ],
           "conditions": [
             "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-            "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
           ],
           "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
           "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date.",
@@ -8375,7 +8375,7 @@
           ],
           "conditions": [
             "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
-            "Pet+kennel1\u201345kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
           ],
           "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
           "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date.",
@@ -8478,7 +8478,7 @@
         "contentType": "text/html; charset=utf-8",
         "textLength": 16624,
         "reviewHints": [
-          "rior to the flight. \u25a0 On board and checked pet services are not available for Frontier-operated flights, whether direct or connecting. \u25a0 Dogs may travel in any w"
+          "rior to the flight. ■ On board and checked pet services are not available for Frontier-operated flights, whether direct or connecting. ■ Dogs may travel in any w"
         ],
         "status": "content_requires_review"
       },
@@ -9291,7 +9291,7 @@
             "cat"
           ],
           "conditions": [
-            "Combined weight \u226470 lb. Billing conflict: pet webpage says one way; confirm tariff treatment.",
+            "Combined weight ≤70 lb. Billing conflict: pet webpage says one way; confirm tariff treatment.",
             "Maximum combined pet/carrier weight (kg): 31.7514659",
             "Taxes included: Yes"
           ],
@@ -9426,7 +9426,7 @@
         "contentType": "text/html;charset=utf-8",
         "textLength": 55422,
         "reviewHints": [
-          "on item \u2013 $55-$66 \u2013 each direction Pet in Baggage Compartment \u2013 counts as one additional checked baggage (does not reduce your baggage allotment) \u2013 $110-$133 \u2013 each"
+          "on item – $55-$66 – each direction Pet in Baggage Compartment – counts as one additional checked baggage (does not reduce your baggage allotment) – $110-$133 – each"
         ],
         "status": "content_requires_review"
       },
@@ -9448,7 +9448,7 @@
             "Planning range across published categories, not a confirmed route-specific quote.",
             "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
             "Additional taxes, handling and transfer fees are not assumed included.",
-            "Official page gives $110\u2013133 each direction; CAD currency is a planning assumption for this Canadian domestic carrier. Confirm currency/taxes. Maximum2 connections and10h transit; call 1-888-865-8585 to pre-register."
+            "Official page gives $110–133 each direction; CAD currency is a planning assumption for this Canadian domestic carrier. Confirm currency/taxes. Maximum2 connections and10h transit; call 1-888-865-8585 to pre-register."
           ],
           "sourceUrl": "https://www.flycma.com/terms-conditions",
           "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -9785,9 +9785,10 @@
       "code": "B6",
       "name": "JetBlue Airways",
       "inventoryCheckedAt": "2026-11-19",
-      "status": "unresolved_checked_fee",
+      "status": "verified_service_restriction",
       "sourceUrls": [
-        "https://www.jetblue.com/traveling-together/traveling-with-pets"
+        "https://www.jetblue.com/traveling-together/traveling-with-pets",
+        "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf"
       ],
       "sourceRetrieval": {
         "code": "B6",
@@ -9805,7 +9806,7 @@
       "fees": [],
       "lastFeeCheck": "2026-11-18",
       "coverageComplete": false,
-      "notes": "Previous evidence retained. Direct-page retrieval alone does not establish current fees or service availability.",
+      "notes": "Supplemental official policy review published; see CHECKED-FEE-SUPPLEMENT-2026-11-19.json",
       "nextAction": "Use official reservation/quote instructions. Current numeric checked fee remains unresolved; do not infer free transport."
     },
     {
@@ -9837,9 +9838,10 @@
       "code": "ZN",
       "name": "Zambia Airlines",
       "inventoryCheckedAt": "2026-11-19",
-      "status": "unresolved_checked_fee",
+      "status": "verified_quote_method",
       "sourceUrls": [
-        "https://www.zambia-airways.com/"
+        "https://www.zambia-airways.com/",
+        "https://www.zambia-airways.com/zm/information/special/travelling-with-pets"
       ],
       "sourceRetrieval": {
         "code": "ZN",
@@ -9857,7 +9859,7 @@
       "fees": [],
       "lastFeeCheck": "2026-11-18",
       "coverageComplete": false,
-      "notes": "Previous evidence retained. Direct-page retrieval alone does not establish current fees or service availability.",
+      "notes": "Supplemental research agent findings reviewed and published. See RESEARCH-AGENT-CHECKED-FEES-2026-11-19.json.",
       "nextAction": "Use official reservation/quote instructions. Current numeric checked fee remains unresolved; do not infer free transport."
     },
     {
@@ -10179,16 +10181,16 @@
           "mode": "hold",
           "priceType": "estimate",
           "basis": "per_direction",
-          "routeScope": "PAL scheduled eligible flights; combined \u226445 kg",
+          "routeScope": "PAL scheduled eligible flights; combined ≤45 kg",
           "species": [],
           "conditions": [
             "Planning estimate only. Airline confirmation and pet-space approval required.",
             "Taxes included: Not confirmed",
             "Planning estimate only. Applicability, currency assumptions, current price and pet space require airline confirmation.",
-            "Estimate basis: Official page displays $100\u2013115 plus applicable taxes. CAD assumed. Hold suspended December 18, 2026\u2013January 1, 2027."
+            "Estimate basis: Official page displays $100–115 plus applicable taxes. CAD assumed. Hold suspended December 18, 2026–January 1, 2027."
           ],
           "sourceUrl": "https://palairlines.ca/travel-hub/travelling-with-pets/",
-          "evidenceNote": "Official page displays $100\u2013115 plus applicable taxes. CAD assumed. Hold suspended December 18, 2026\u2013January 1, 2027.",
+          "evidenceNote": "Official page displays $100–115 plus applicable taxes. CAD assumed. Hold suspended December 18, 2026–January 1, 2027.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -10545,7 +10547,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_kennel_per_direction",
-          "routeScope": "Canada \u2192 US",
+          "routeScope": "Canada → US",
           "species": [
             "dog",
             "cat"
@@ -10554,7 +10556,7 @@
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.westjet.com/content/dam/westjet/documents/en/tariffs/WSI_EN_FE_2026-04-07.pdf",
-          "evidenceNote": "Rule 65(C), pages 55\u201356. Published tariff amount; check final taxes.",
+          "evidenceNote": "Rule 65(C), pages 55–56. Published tariff amount; check final taxes.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -10568,7 +10570,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_kennel_per_direction",
-          "routeScope": "US \u2192 Canada",
+          "routeScope": "US → Canada",
           "species": [
             "dog",
             "cat"
@@ -10577,7 +10579,7 @@
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.westjet.com/content/dam/westjet/documents/en/tariffs/WSI_EN_FE_2026-04-07.pdf",
-          "evidenceNote": "Rule 65(C), pages 55\u201356. Published tariff amount; check final taxes.",
+          "evidenceNote": "Rule 65(C), pages 55–56. Published tariff amount; check final taxes.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -10591,7 +10593,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_kennel_per_direction",
-          "routeScope": "Canada \u2194 other international",
+          "routeScope": "Canada ↔ other international",
           "species": [
             "dog",
             "cat"
@@ -10600,7 +10602,7 @@
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.westjet.com/content/dam/westjet/documents/en/tariffs/WSI_EN_FE_2026-04-07.pdf",
-          "evidenceNote": "Rule 65(C), pages 55\u201356. Published tariff amount; check final taxes.",
+          "evidenceNote": "Rule 65(C), pages 55–56. Published tariff amount; check final taxes.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -10684,7 +10686,7 @@
             "bird"
           ],
           "conditions": [
-            "Combined weight24\u201332kg and dimensions150\u2013300cm."
+            "Combined weight24–32kg and dimensions150–300cm."
           ],
           "sourceUrl": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/",
           "evidenceNote": "Official fee table checked on 18 November 2026."
@@ -10702,7 +10704,7 @@
             "bird"
           ],
           "conditions": [
-            "Combined weight24\u201332kg and dimensions150\u2013300cm."
+            "Combined weight24–32kg and dimensions150–300cm."
           ],
           "sourceUrl": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/",
           "evidenceNote": "Official fee table checked on 18 November 2026."
@@ -10720,7 +10722,7 @@
             "bird"
           ],
           "conditions": [
-            "Combined weight over32kg and dimensions150\u2013300cm."
+            "Combined weight over32kg and dimensions150–300cm."
           ],
           "sourceUrl": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/",
           "evidenceNote": "Official fee table checked on 18 November 2026."
@@ -10738,7 +10740,7 @@
             "bird"
           ],
           "conditions": [
-            "Combined weight over32kg and dimensions150\u2013300cm."
+            "Combined weight over32kg and dimensions150–300cm."
           ],
           "sourceUrl": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/",
           "evidenceNote": "Official fee table checked on 18 November 2026."
@@ -10948,7 +10950,7 @@
           "mode": "hold",
           "priceType": "range",
           "basis": "per_direction",
-          "routeScope": "Canada / Canada\u2013US",
+          "routeScope": "Canada / Canada–US",
           "species": [
             "dog",
             "cat"
@@ -11052,7 +11054,7 @@
             "cat"
           ],
           "conditions": [
-            "New policy2units<=23kg;3units>23\u201332kg;4units>32\u201345kg combined pet/carrier",
+            "New policy2units<=23kg;3units>23–32kg;4units>32–45kg combined pet/carrier",
             "Use current route excess-baggage table",
             "Ticket-issued/reissued date and actual travel date affect transitional policy",
             "Dimensions<=292cm; normal maximum45kg",
@@ -11113,7 +11115,7 @@
             "Planning range across published categories, not a confirmed route-specific quote.",
             "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
             "Additional taxes, handling and transfer fees are not assumed included.",
-            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon\u2013Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
           ],
           "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
           "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -11149,7 +11151,7 @@
             "Planning range across published categories, not a confirmed route-specific quote.",
             "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
             "Additional taxes, handling and transfer fees are not assumed included.",
-            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon\u2013Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
           ],
           "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
           "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -11185,7 +11187,7 @@
             "Planning range across published categories, not a confirmed route-specific quote.",
             "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
             "Additional taxes, handling and transfer fees are not assumed included.",
-            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon\u2013Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
           ],
           "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
           "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -11400,7 +11402,7 @@
     },
     {
       "code": "G3",
-      "name": "Gol Transportes A\u00e9reos",
+      "name": "Gol Transportes Aéreos",
       "inventoryCheckedAt": "2026-11-19",
       "status": "unresolved_checked_fee",
       "sourceUrls": [
@@ -11408,7 +11410,7 @@
       ],
       "sourceRetrieval": {
         "code": "G3",
-        "name": "Gol Transportes A\u00e9reos",
+        "name": "Gol Transportes Aéreos",
         "url": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
         "checkedAt": "2026-11-19",
         "method": "direct primary-page HTTP retrieval; no fee verification inferred",
@@ -11427,15 +11429,16 @@
     },
     {
       "code": "AR",
-      "name": "Aerol\u00edneas Argentinas",
+      "name": "Aerolíneas Argentinas",
       "inventoryCheckedAt": "2026-11-19",
-      "status": "unresolved_checked_fee",
+      "status": "new_published_fee",
       "sourceUrls": [
-        "https://www.aerolineas.com.ar/en-us/useful-information/pets"
+        "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+        "https://www.aerolineas.com.ar/informacion-util/mascotas"
       ],
       "sourceRetrieval": {
         "code": "AR",
-        "name": "Aerol\u00edneas Argentinas",
+        "name": "Aerolíneas Argentinas",
         "url": "https://www.aerolineas.com.ar/en-us/useful-information/pets",
         "checkedAt": "2026-11-19",
         "method": "direct primary-page HTTP retrieval; no fee verification inferred",
@@ -11449,7 +11452,7 @@
       "fees": [],
       "lastFeeCheck": "2026-11-18",
       "coverageComplete": false,
-      "notes": "Previous evidence retained. Direct-page retrieval alone does not establish current fees or service availability.",
+      "notes": "Supplemental research agent findings reviewed and published. See RESEARCH-AGENT-CHECKED-FEES-2026-11-19.json.",
       "nextAction": "Use official reservation/quote instructions. Current numeric checked fee remains unresolved; do not infer free transport."
     },
     {
@@ -12091,7 +12094,7 @@
             "cat"
           ],
           "conditions": [
-            "After 19 May 2026. Includes Hokkaido routes; Haneda\u2013Hachijojima; Fukuoka\u2013Tsushima/GotoFukue/Miyazaki; Nagasaki\u2013Tsushima/Iki/GotoFukue; Naha\u2013Miyako/Ishigaki; Miyako\u2013Ishigaki."
+            "After 19 May 2026. Includes Hokkaido routes; Haneda–Hachijojima; Fukuoka–Tsushima/GotoFukue/Miyazaki; Nagasaki–Tsushima/Iki/GotoFukue; Naha–Miyako/Ishigaki; Miyako–Ishigaki."
           ],
           "sourceUrl": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
           "evidenceNote": "Official fee table checked on 18 November 2026."
@@ -12198,7 +12201,7 @@
           "mode": "hold",
           "priceType": "range",
           "basis": "per_direction",
-          "routeScope": "Canada / Canada\u2013US",
+          "routeScope": "Canada / Canada–US",
           "species": [
             "dog",
             "cat"
@@ -12574,13 +12577,13 @@
             "cat"
           ],
           "conditions": [
-            "2\u20138 kg",
+            "2–8 kg",
             "Maximum combined pet/carrier weight (kg): 8",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
-          "evidenceNote": "Replacement official page publishes international 2\u20138 / >8\u201323 / >23\u201332 kg tiers and origin-specific currencies. No connections for checked pets. Schedule is published on live official page; newh5 version dates sales rule May 20, 2019. Reconfirm before quoting.",
+          "evidenceNote": "Replacement official page publishes international 2–8 / >8–23 / >23–32 kg tiers and origin-specific currencies. No connections for checked pets. Schedule is published on live official page; newh5 version dates sales rule May 20, 2019. Reconfirm before quoting.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -12600,9 +12603,9 @@
             "cat"
           ],
           "conditions": [
-            ">8\u201323 kg",
+            ">8–23 kg",
             "Maximum combined pet/carrier weight (kg): 23",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12626,9 +12629,9 @@
             "cat"
           ],
           "conditions": [
-            ">23\u201332 kg",
+            ">23–32 kg",
             "Maximum combined pet/carrier weight (kg): 32",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12652,9 +12655,9 @@
             "cat"
           ],
           "conditions": [
-            "2\u20138 kg",
+            "2–8 kg",
             "Maximum combined pet/carrier weight (kg): 8",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12678,9 +12681,9 @@
             "cat"
           ],
           "conditions": [
-            ">8\u201323 kg",
+            ">8–23 kg",
             "Maximum combined pet/carrier weight (kg): 23",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12704,9 +12707,9 @@
             "cat"
           ],
           "conditions": [
-            ">23\u201332 kg",
+            ">23–32 kg",
             "Maximum combined pet/carrier weight (kg): 32",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12730,9 +12733,9 @@
             "cat"
           ],
           "conditions": [
-            "2\u20138 kg",
+            "2–8 kg",
             "Maximum combined pet/carrier weight (kg): 8",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12756,9 +12759,9 @@
             "cat"
           ],
           "conditions": [
-            ">8\u201323 kg",
+            ">8–23 kg",
             "Maximum combined pet/carrier weight (kg): 23",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12782,9 +12785,9 @@
             "cat"
           ],
           "conditions": [
-            ">23\u201332 kg",
+            ">23–32 kg",
             "Maximum combined pet/carrier weight (kg): 32",
-            "Carrier dimensions (cm): 90 \u00d7 60 \u00d7 66",
+            "Carrier dimensions (cm): 90 × 60 × 66",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.csair.com/sg/en/tourguide/luggage_service/pets/",
@@ -12923,8 +12926,8 @@
         "textLength": 21616,
         "reviewHints": [
           " Airport. Strict ban on snub-nosed animals in the hold Cats British Shorthair, Burmese, Exotic Shorthair, Himalayan, Persian, Scottish Fold British Shorthair, Burmese, E",
-          "20 CAD Passenger travelling with a pet in hold* *(AVIH): Up to 23 KG 580 MAD 580 MAD/60 \u20ac 1730 MAD/180 \u20ac/180 USD/180 CAD Passenger travelling with a pet in hold*",
-          "r travelling with a pet in hold* *(AVIH): Up to 23 KG 580 MAD 580 MAD/60 \u20ac 1730 MAD/180 \u20ac/180 USD/180 CAD Passenger travelling with a pet in hold* *(AVIH)"
+          "20 CAD Passenger travelling with a pet in hold* *(AVIH): Up to 23 KG 580 MAD 580 MAD/60 € 1730 MAD/180 €/180 USD/180 CAD Passenger travelling with a pet in hold*",
+          "r travelling with a pet in hold* *(AVIH): Up to 23 KG 580 MAD 580 MAD/60 € 1730 MAD/180 €/180 USD/180 CAD Passenger travelling with a pet in hold* *(AVIH)"
         ],
         "status": "content_requires_review"
       },
@@ -13060,7 +13063,7 @@
             "cat"
           ],
           "conditions": [
-            "24\u201346kg"
+            "24–46kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13077,7 +13080,7 @@
             "cat"
           ],
           "conditions": [
-            "24\u201346kg"
+            "24–46kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13094,7 +13097,7 @@
             "cat"
           ],
           "conditions": [
-            "24\u201346kg"
+            "24–46kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13111,7 +13114,7 @@
             "cat"
           ],
           "conditions": [
-            "24\u201346kg"
+            "24–46kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13128,7 +13131,7 @@
             "cat"
           ],
           "conditions": [
-            "24\u201346kg"
+            "24–46kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13145,7 +13148,7 @@
             "cat"
           ],
           "conditions": [
-            "24\u201346kg"
+            "24–46kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13162,7 +13165,7 @@
             "cat"
           ],
           "conditions": [
-            "24\u201346kg"
+            "24–46kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13179,7 +13182,7 @@
             "cat"
           ],
           "conditions": [
-            "47\u201370kg"
+            "47–70kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13196,7 +13199,7 @@
             "cat"
           ],
           "conditions": [
-            "47\u201370kg"
+            "47–70kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13213,7 +13216,7 @@
             "cat"
           ],
           "conditions": [
-            "47\u201370kg"
+            "47–70kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13230,7 +13233,7 @@
             "cat"
           ],
           "conditions": [
-            "47\u201370kg"
+            "47–70kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13247,7 +13250,7 @@
             "cat"
           ],
           "conditions": [
-            "47\u201370kg"
+            "47–70kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13264,7 +13267,7 @@
             "cat"
           ],
           "conditions": [
-            "47\u201370kg"
+            "47–70kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13281,7 +13284,7 @@
             "cat"
           ],
           "conditions": [
-            "47\u201370kg"
+            "47–70kg"
           ],
           "sourceUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
           "evidenceNote": "Official source checked on 18 November 2026."
@@ -13392,7 +13395,7 @@
       "code": "KQ",
       "name": "Kenya Airways",
       "inventoryCheckedAt": "2026-11-19",
-      "status": "unresolved_checked_fee",
+      "status": "verified_service_restriction",
       "sourceUrls": [
         "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/"
       ],
@@ -13416,7 +13419,7 @@
       "fees": [],
       "lastFeeCheck": "2026-11-18",
       "coverageComplete": false,
-      "notes": "Previous evidence retained. Direct-page retrieval alone does not establish current fees or service availability.",
+      "notes": "Supplemental official policy review published; see CHECKED-FEE-SUPPLEMENT-2026-11-19.json",
       "nextAction": "Use official reservation/quote instructions. Current numeric checked fee remains unresolved; do not infer free transport."
     },
     {
@@ -13542,9 +13545,10 @@
       "code": "N8",
       "name": "National Airlines",
       "inventoryCheckedAt": "2026-11-19",
-      "status": "unresolved_checked_fee",
+      "status": "verified_quote_method",
       "sourceUrls": [
-        "https://www.nationalairlines.com/contract-of-carriage/"
+        "https://www.nationalairlines.com/contract-of-carriage/",
+        "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf"
       ],
       "sourceRetrieval": {
         "code": "N8",
@@ -13562,7 +13566,7 @@
       "fees": [],
       "lastFeeCheck": "2026-11-18",
       "coverageComplete": false,
-      "notes": "Previous evidence retained. Direct-page retrieval alone does not establish current fees or service availability.",
+      "notes": "Supplemental research agent findings reviewed and published. See RESEARCH-AGENT-CHECKED-FEES-2026-11-19.json.",
       "nextAction": "Use official reservation/quote instructions. Current numeric checked fee remains unresolved; do not infer free transport."
     },
     {
@@ -13823,7 +13827,7 @@
           "amount": 140000,
           "currency": "KRW",
           "basis": "needs_confirmation",
-          "routeScope": "Korea\u2013Japan/China/Taiwan/HongKong/Mongolia",
+          "routeScope": "Korea–Japan/China/Taiwan/HongKong/Mongolia",
           "species": [
             "dog",
             "cat"
@@ -13840,7 +13844,7 @@
           "amount": 140,
           "currency": "USD",
           "basis": "needs_confirmation",
-          "routeScope": "Korea\u2013Japan/China/Taiwan/HongKong/Mongolia",
+          "routeScope": "Korea–Japan/China/Taiwan/HongKong/Mongolia",
           "species": [
             "dog",
             "cat"
@@ -13931,7 +13935,7 @@
             "cat"
           ],
           "conditions": [
-            "32\u201345kg combined"
+            "32–45kg combined"
           ],
           "sourceUrl": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
           "evidenceNote": "Official fee section reviewed on 18 November 2026."
@@ -13942,13 +13946,13 @@
           "amount": 290000,
           "currency": "KRW",
           "basis": "needs_confirmation",
-          "routeScope": "Korea\u2013Japan/China/Taiwan/HongKong/Mongolia",
+          "routeScope": "Korea–Japan/China/Taiwan/HongKong/Mongolia",
           "species": [
             "dog",
             "cat"
           ],
           "conditions": [
-            "32\u201345kg combined"
+            "32–45kg combined"
           ],
           "sourceUrl": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
           "evidenceNote": "Official fee section reviewed on 18 November 2026."
@@ -13959,13 +13963,13 @@
           "amount": 290,
           "currency": "USD",
           "basis": "needs_confirmation",
-          "routeScope": "Korea\u2013Japan/China/Taiwan/HongKong/Mongolia",
+          "routeScope": "Korea–Japan/China/Taiwan/HongKong/Mongolia",
           "species": [
             "dog",
             "cat"
           ],
           "conditions": [
-            "32\u201345kg combined"
+            "32–45kg combined"
           ],
           "sourceUrl": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
           "evidenceNote": "Official fee section reviewed on 18 November 2026."
@@ -13982,7 +13986,7 @@
             "cat"
           ],
           "conditions": [
-            "32\u201345kg combined"
+            "32–45kg combined"
           ],
           "sourceUrl": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
           "evidenceNote": "Official fee section reviewed on 18 November 2026."
@@ -13999,7 +14003,7 @@
             "cat"
           ],
           "conditions": [
-            "32\u201345kg combined"
+            "32–45kg combined"
           ],
           "sourceUrl": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
           "evidenceNote": "Official fee section reviewed on 18 November 2026."
@@ -14016,7 +14020,7 @@
             "cat"
           ],
           "conditions": [
-            "32\u201345kg combined"
+            "32–45kg combined"
           ],
           "sourceUrl": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
           "evidenceNote": "Official fee section reviewed on 18 November 2026."
@@ -14033,7 +14037,7 @@
             "cat"
           ],
           "conditions": [
-            "32\u201345kg combined"
+            "32–45kg combined"
           ],
           "sourceUrl": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
           "evidenceNote": "Official fee section reviewed on 18 November 2026."
@@ -15158,7 +15162,7 @@
           "currency": "USD",
           "priceType": "addon",
           "basis": "needs_confirmation",
-          "routeScope": "Interline arriving/departingT\u00fcrkiye",
+          "routeScope": "Interline arriving/departingTürkiye",
           "species": [
             "dog",
             "cat"
@@ -15211,7 +15215,7 @@
             "Planning range across published categories, not a confirmed route-specific quote.",
             "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
             "Additional taxes, handling and transfer fees are not assumed included.",
-            "Range spans domestic to long-haul and both crate sizes. Small crate at most 60\u00d745\u00d740 cm; larger crates use higher tier. Additional ticket service fee applies."
+            "Range spans domestic to long-haul and both crate sizes. Small crate at most 60×45×40 cm; larger crates use higher tier. Additional ticket service fee applies."
           ],
           "sourceUrl": "https://www.austrian.com/ba/en/plan/special-requirements/travelling-with-animals",
           "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
@@ -15542,7 +15546,7 @@
           "mode": "hold",
           "priceType": "estimate",
           "basis": "per_container",
-          "routeScope": "Air China piece-concept small-animal tariff; combined 2\u20138 kg",
+          "routeScope": "Air China piece-concept small-animal tariff; combined 2–8 kg",
           "species": [],
           "conditions": [
             "Planning estimate only. Airline confirmation and pet-space approval required.",
@@ -15565,7 +15569,7 @@
           "mode": "hold",
           "priceType": "estimate",
           "basis": "per_container",
-          "routeScope": "Air China piece-concept small-animal tariff; combined >8\u201323 kg",
+          "routeScope": "Air China piece-concept small-animal tariff; combined >8–23 kg",
           "species": [],
           "conditions": [
             "Planning estimate only. Airline confirmation and pet-space approval required.",
@@ -15588,7 +15592,7 @@
           "mode": "hold",
           "priceType": "estimate",
           "basis": "per_container",
-          "routeScope": "Air China piece-concept small-animal tariff; combined >23\u201332 kg",
+          "routeScope": "Air China piece-concept small-animal tariff; combined >23–32 kg",
           "species": [],
           "conditions": [
             "Planning estimate only. Airline confirmation and pet-space approval required.",
@@ -15699,7 +15703,7 @@
       "code": "S4",
       "name": "SATA International",
       "inventoryCheckedAt": "2026-11-19",
-      "status": "unresolved_checked_fee",
+      "status": "verified_service_restriction",
       "sourceUrls": [
         "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets"
       ],
@@ -15723,7 +15727,7 @@
       "fees": [],
       "lastFeeCheck": "2026-11-18",
       "coverageComplete": false,
-      "notes": "Previous evidence retained. Direct-page retrieval alone does not establish current fees or service availability.",
+      "notes": "Supplemental official policy review published; see CHECKED-FEE-SUPPLEMENT-2026-11-19.json",
       "nextAction": "Use official reservation/quote instructions. Current numeric checked fee remains unresolved; do not infer free transport."
     },
     {
@@ -15877,7 +15881,7 @@
           ],
           "conditions": [
             "Official page states EUR 90 per direction, per kennel when prebooked or per animal at the airport.",
-            "Carrier dimensions (cm): 121 \u00d7 81 \u00d7 86",
+            "Carrier dimensions (cm): 121 × 81 × 86",
             "Booking channel: Airport",
             "Taxes included: Not confirmed"
           ],
@@ -15924,12 +15928,12 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "Eligible ATR-operated routes; >8\u201325 kg combined",
+          "routeScope": "Eligible ATR-operated routes; >8–25 kg combined",
           "species": [],
           "conditions": [
-            "ATR only. Reserve \u226524 hours ahead.",
+            "ATR only. Reserve ≥24 hours ahead.",
             "Maximum combined pet/carrier weight (kg): 25",
-            "Carrier dimensions (cm): 70 \u00d7 50 \u00d7 51.5",
+            "Carrier dimensions (cm): 70 × 50 × 51.5",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
@@ -16135,16 +16139,16 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_direction",
-          "routeScope": "Group I: BEG,LJU; published bracket 9\u201323 kg",
+          "routeScope": "Group I: BEG,LJU; published bracket 9–23 kg",
           "species": [],
           "conditions": [
-            "Select route group and combined weight; reserve hold transport \u226548 hours ahead.",
+            "Select route group and combined weight; reserve hold transport ≥48 hours ahead.",
             "Maximum combined pet/carrier weight (kg): 23",
-            "Carrier dimensions (cm): 120 \u00d7 101 \u00d7 71",
+            "Carrier dimensions (cm): 120 × 101 × 71",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://airmontenegro.com/en/special-requirements/",
-          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin \u22648 kg. Hold brackets are 9\u201323 and 24\u201332 kg as published; confirm fractional boundary weights.",
+          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin ≤8 kg. Hold brackets are 9–23 and 24–32 kg as published; confirm fractional boundary weights.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16158,16 +16162,16 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_direction",
-          "routeScope": "Group I: BEG,LJU; published bracket 24\u201332 kg",
+          "routeScope": "Group I: BEG,LJU; published bracket 24–32 kg",
           "species": [],
           "conditions": [
-            "Select route group and combined weight; reserve hold transport \u226548 hours ahead.",
+            "Select route group and combined weight; reserve hold transport ≥48 hours ahead.",
             "Maximum combined pet/carrier weight (kg): 32",
-            "Carrier dimensions (cm): 120 \u00d7 101 \u00d7 71",
+            "Carrier dimensions (cm): 120 × 101 × 71",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://airmontenegro.com/en/special-requirements/",
-          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin \u22648 kg. Hold brackets are 9\u201323 and 24\u201332 kg as published; confirm fractional boundary weights.",
+          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin ≤8 kg. Hold brackets are 9–23 and 24–32 kg as published; confirm fractional boundary weights.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16181,16 +16185,16 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_direction",
-          "routeScope": "Group II: PRG,BRQ,FCO,BTS,ZRH,IST,ADB; published bracket 9\u201323 kg",
+          "routeScope": "Group II: PRG,BRQ,FCO,BTS,ZRH,IST,ADB; published bracket 9–23 kg",
           "species": [],
           "conditions": [
-            "Select route group and combined weight; reserve hold transport \u226548 hours ahead.",
+            "Select route group and combined weight; reserve hold transport ≥48 hours ahead.",
             "Maximum combined pet/carrier weight (kg): 23",
-            "Carrier dimensions (cm): 120 \u00d7 101 \u00d7 71",
+            "Carrier dimensions (cm): 120 × 101 × 71",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://airmontenegro.com/en/special-requirements/",
-          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin \u22648 kg. Hold brackets are 9\u201323 and 24\u201332 kg as published; confirm fractional boundary weights.",
+          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin ≤8 kg. Hold brackets are 9–23 and 24–32 kg as published; confirm fractional boundary weights.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16204,16 +16208,16 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_direction",
-          "routeScope": "Group II: PRG,BRQ,FCO,BTS,ZRH,IST,ADB; published bracket 24\u201332 kg",
+          "routeScope": "Group II: PRG,BRQ,FCO,BTS,ZRH,IST,ADB; published bracket 24–32 kg",
           "species": [],
           "conditions": [
-            "Select route group and combined weight; reserve hold transport \u226548 hours ahead.",
+            "Select route group and combined weight; reserve hold transport ≥48 hours ahead.",
             "Maximum combined pet/carrier weight (kg): 32",
-            "Carrier dimensions (cm): 120 \u00d7 101 \u00d7 71",
+            "Carrier dimensions (cm): 120 × 101 × 71",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://airmontenegro.com/en/special-requirements/",
-          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin \u22648 kg. Hold brackets are 9\u201323 and 24\u201332 kg as published; confirm fractional boundary weights.",
+          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin ≤8 kg. Hold brackets are 9–23 and 24–32 kg as published; confirm fractional boundary weights.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16227,16 +16231,16 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_direction",
-          "routeScope": "Group III: CDG,FRA,GYD,LYS,NTE; published bracket 9\u201323 kg",
+          "routeScope": "Group III: CDG,FRA,GYD,LYS,NTE; published bracket 9–23 kg",
           "species": [],
           "conditions": [
-            "Select route group and combined weight; reserve hold transport \u226548 hours ahead.",
+            "Select route group and combined weight; reserve hold transport ≥48 hours ahead.",
             "Maximum combined pet/carrier weight (kg): 23",
-            "Carrier dimensions (cm): 120 \u00d7 101 \u00d7 71",
+            "Carrier dimensions (cm): 120 × 101 × 71",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://airmontenegro.com/en/special-requirements/",
-          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin \u22648 kg. Hold brackets are 9\u201323 and 24\u201332 kg as published; confirm fractional boundary weights.",
+          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin ≤8 kg. Hold brackets are 9–23 and 24–32 kg as published; confirm fractional boundary weights.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16250,16 +16254,16 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "per_direction",
-          "routeScope": "Group III: CDG,FRA,GYD,LYS,NTE; published bracket 24\u201332 kg",
+          "routeScope": "Group III: CDG,FRA,GYD,LYS,NTE; published bracket 24–32 kg",
           "species": [],
           "conditions": [
-            "Select route group and combined weight; reserve hold transport \u226548 hours ahead.",
+            "Select route group and combined weight; reserve hold transport ≥48 hours ahead.",
             "Maximum combined pet/carrier weight (kg): 32",
-            "Carrier dimensions (cm): 120 \u00d7 101 \u00d7 71",
+            "Carrier dimensions (cm): 120 × 101 × 71",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://airmontenegro.com/en/special-requirements/",
-          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin \u22648 kg. Hold brackets are 9\u201323 and 24\u201332 kg as published; confirm fractional boundary weights.",
+          "evidenceNote": "EUR one-way fares apply only to Air Montenegro-operated flights. Group I BEG/LJU; II PRG/BRQ/FCO/BTS/ZRH/IST/ADB; III CDG/FRA/GYD/LYS/NTE. Cabin ≤8 kg. Hold brackets are 9–23 and 24–32 kg as published; confirm fractional boundary weights.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16295,8 +16299,8 @@
         "textLength": 20448,
         "reviewHints": [
           "ation requirements. We only accept checked pets at the ticket counter for active-duty U.S. Military and U.S. State Department Foreign Service personnel traveling",
-          "t when traveling to / from Hawaii. Checked pets You can travel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s ",
-          "ravel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s quarantine rules Animal quarantine rules in Hawaii Opens "
+          "t when traveling to / from Hawaii. Checked pets You can travel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii’s ",
+          "ravel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii’s quarantine rules Animal quarantine rules in Hawaii Opens "
         ],
         "status": "content_requires_review"
       },
@@ -16355,7 +16359,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "Kazakhstan domestic; combined weight >0\u20138 kg",
+          "routeScope": "Kazakhstan domestic; combined weight >0–8 kg",
           "species": [],
           "conditions": [
             "Billing unit not stated. No UAE transport.",
@@ -16377,7 +16381,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "Kazakhstan domestic; combined weight >8\u201314 kg",
+          "routeScope": "Kazakhstan domestic; combined weight >8–14 kg",
           "species": [],
           "conditions": [
             "Billing unit not stated. No UAE transport.",
@@ -16399,7 +16403,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "Kazakhstan domestic; combined weight >14\u201323 kg",
+          "routeScope": "Kazakhstan domestic; combined weight >14–23 kg",
           "species": [],
           "conditions": [
             "Billing unit not stated. No UAE transport.",
@@ -16421,7 +16425,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "Kazakhstan domestic; combined weight >23\u201332 kg",
+          "routeScope": "Kazakhstan domestic; combined weight >23–32 kg",
           "species": [],
           "conditions": [
             "Billing unit not stated. No UAE transport.",
@@ -16443,7 +16447,7 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "Kazakhstan domestic; combined weight >32\u201350 kg",
+          "routeScope": "Kazakhstan domestic; combined weight >32–50 kg",
           "species": [],
           "conditions": [
             "Billing unit not stated. No UAE transport.",
@@ -16573,7 +16577,7 @@
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.airchathams.co.nz/pets-animals",
-          "evidenceNote": "Unaccompanied freight per sector: NZD 3/kg minimum 29.99 mainland, or 4.13/kg minimum 24.99 mainland\u2013Chathams, incl. GST. Add crate handling 100 \u226423 kg or 150 >23\u201332 kg. Cargo page adds 20% freight surcharge; confirm its calculation base. Accompanied pets use baggage allowance plus handling.",
+          "evidenceNote": "Unaccompanied freight per sector: NZD 3/kg minimum 29.99 mainland, or 4.13/kg minimum 24.99 mainland–Chathams, incl. GST. Add crate handling 100 ≤23 kg or 150 >23–32 kg. Cargo page adds 20% freight surcharge; confirm its calculation base. Accompanied pets use baggage allowance plus handling.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16607,7 +16611,7 @@
         "contentType": "text/html; charset=utf-8",
         "textLength": 9340,
         "reviewHints": [
-          " Dangerous Animals 275 324 200 N/A Animal in the Hold 195 225 150 N/A Animal in Cabin 100 115 75 N/A Equipment $ $CAD \u20ac XPF Bicycle in the Hold 100 - 145 100 - 150 75 -"
+          " Dangerous Animals 275 324 200 N/A Animal in the Hold 195 225 150 N/A Animal in Cabin 100 115 75 N/A Equipment $ $CAD € XPF Bicycle in the Hold 100 - 145 100 - 150 75 -"
         ],
         "status": "content_requires_review"
       },
@@ -16733,8 +16737,8 @@
         "textLength": 8184,
         "reviewHints": [
           "BO 120 Pets Transportation (PETC / AVIH) Cats and dogs, as defined in current passenger tariffs, may be transported in the cabin or baggage compartment wh",
-          "USD) PETC (in cabin) Up to 7 kg 60 AVIH (in hold) 8 kg \u2013 23 kg 205 AVIH (in hold) 24 kg \u2013 32 kg 285 Book a Flight One way Round Trip Multi City From To Da",
-          "60 AVIH (in hold) 8 kg \u2013 23 kg 205 AVIH (in hold) 24 kg \u2013 32 kg 285 Book a Flight One way Round Trip Multi City From To Date Departure Date Return 1 Passe"
+          "USD) PETC (in cabin) Up to 7 kg 60 AVIH (in hold) 8 kg – 23 kg 205 AVIH (in hold) 24 kg – 32 kg 285 Book a Flight One way Round Trip Multi City From To Da",
+          "60 AVIH (in hold) 8 kg – 23 kg 205 AVIH (in hold) 24 kg – 32 kg 285 Book a Flight One way Round Trip Multi City From To Date Departure Date Return 1 Passe"
         ],
         "status": "content_requires_review"
       },
@@ -16743,15 +16747,15 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "ASKY-operated eligible flights; published bracket 8\u201323 kg",
+          "routeScope": "ASKY-operated eligible flights; published bracket 8–23 kg",
           "species": [],
           "conditions": [
-            "Reserve \u226548 hours ahead; confirm billing unit and actual operating carrier.",
+            "Reserve ≥48 hours ahead; confirm billing unit and actual operating carrier.",
             "Maximum combined pet/carrier weight (kg): 23",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.flyasky.com/bj/en/plan/essentials/luggage",
-          "evidenceNote": "ASKY table publishes cabin USD 60 \u22647 kg, hold USD 205 for 8\u201323 kg and USD 285 for 24\u201332 kg. Above 32 kg goes as freight. Partner-operated flights follow the actual carrier. Billing unit is not explicit.",
+          "evidenceNote": "ASKY table publishes cabin USD 60 ≤7 kg, hold USD 205 for 8–23 kg and USD 285 for 24–32 kg. Above 32 kg goes as freight. Partner-operated flights follow the actual carrier. Billing unit is not explicit.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16765,15 +16769,15 @@
           "mode": "hold",
           "priceType": "fixed",
           "basis": "needs_confirmation",
-          "routeScope": "ASKY-operated eligible flights; published bracket 24\u201332 kg",
+          "routeScope": "ASKY-operated eligible flights; published bracket 24–32 kg",
           "species": [],
           "conditions": [
-            "Reserve \u226548 hours ahead; confirm billing unit and actual operating carrier.",
+            "Reserve ≥48 hours ahead; confirm billing unit and actual operating carrier.",
             "Maximum combined pet/carrier weight (kg): 32",
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.flyasky.com/bj/en/plan/essentials/luggage",
-          "evidenceNote": "ASKY table publishes cabin USD 60 \u22647 kg, hold USD 205 for 8\u201323 kg and USD 285 for 24\u201332 kg. Above 32 kg goes as freight. Partner-operated flights follow the actual carrier. Billing unit is not explicit.",
+          "evidenceNote": "ASKY table publishes cabin USD 60 ≤7 kg, hold USD 205 for 8–23 kg and USD 285 for 24–32 kg. Above 32 kg goes as freight. Partner-operated flights follow the actual carrier. Billing unit is not explicit.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",
@@ -16835,7 +16839,7 @@
         "reviewHints": [
           "l method. In-Cabin Pets (PETC) vs. Animal in Hold (AVIH) In-Cabin (PETC) : Pets are allowed in the aircraft cabin if the total weight (including carrier) is 7 kg or",
           "in Pets (PETC) vs. Animal in Hold (AVIH) In-Cabin (PETC) : Pets are allowed in the aircraft cabin if the total weight (including carrier) is 7 kg or less ",
-          " carrier that fits under the seat. Animal in Hold (AVIH) : If the pet\u2019s total weight exceeds 7 kg , it must be transported in the aircraft hold as checked animal ba"
+          " carrier that fits under the seat. Animal in Hold (AVIH) : If the pet’s total weight exceeds 7 kg , it must be transported in the aircraft hold as checked animal ba"
         ],
         "status": "content_requires_review"
       },
@@ -16946,7 +16950,7 @@
             "Taxes included: Not confirmed"
           ],
           "sourceUrl": "https://www.tailwind.com.tr/seyahat-bilgileri",
-          "evidenceNote": "Official travel-information table lists cabin EUR 15 and hold EUR 50. Cabin combined maximum 6 kg, 55 \u00d7 40 \u00d7 20 cm. The billing unit is unclear, so these are published amounts, not confirmed all-in itinerary totals.",
+          "evidenceNote": "Official travel-information table lists cabin EUR 15 and hold EUR 50. Cabin combined maximum 6 kg, 55 × 40 × 20 cm. The billing unit is unclear, so these are published amounts, not confirmed all-in itinerary totals.",
           "provenance": {
             "workbook": "PetVoyage-airline-fee-research-final.xlsx",
             "sheet": "Fee entry",

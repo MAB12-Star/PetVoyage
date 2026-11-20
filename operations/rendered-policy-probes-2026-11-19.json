@@ -1,0 +1,97 @@
+[
+  {
+    "code": "F8",
+    "url": "https://www.flyflair.com/pet-in-cabin",
+    "status": 403,
+    "length": 685,
+    "hints": []
+  },
+  {
+    "code": "MX",
+    "url": "https://www.flybreeze.com/support?a=Traveling-with-Pets-%28Dogs-and-Cats%29---id--qM_XO2oTRkaFa3JII8uRuQ",
+    "status": 403,
+    "length": 263,
+    "hints": []
+  },
+  {
+    "code": "SY",
+    "url": "https://www.suncountry.com/help-center/traveling-with-kids-or-pets",
+    "status": 200,
+    "length": 0,
+    "hints": []
+  },
+  {
+    "code": "G4",
+    "url": "https://www.allegiantair.com/traveling-with-pets",
+    "status": 403,
+    "length": 266,
+    "hints": []
+  },
+  {
+    "code": "EY",
+    "error": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.etihad.com/en-us/fly-etihad/baggage/travelling-with-pets\nCall lo"
+  },
+  {
+    "code": "9K",
+    "url": "https://www.flycapeair.com/flying_with_us/traveling-with-pets.html",
+    "status": 200,
+    "length": 0,
+    "hints": []
+  },
+  {
+    "code": "9X",
+    "url": "https://www.iflysouthern.com/contract-of-carriage/",
+    "status": 200,
+    "length": 131648,
+    "hints": []
+  },
+  {
+    "code": "LF",
+    "url": "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+    "status": 200,
+    "length": 3708,
+    "hints": []
+  },
+  {
+    "code": "JU",
+    "url": "https://www.airserbia.com/en/info-and-help/travel-guidelines/traveling-with-your-pets",
+    "status": 403,
+    "length": 263,
+    "hints": []
+  },
+  {
+    "code": "2F",
+    "url": "https://www.voeazul.com.br/br/pt/azul-conecta.html",
+    "status": 403,
+    "length": 221,
+    "hints": []
+  },
+  {
+    "code": "NE",
+    "url": "https://www.flyplus.com/pets-in-cabin",
+    "status": 404,
+    "length": 1260,
+    "hints": []
+  },
+  {
+    "code": "BZ",
+    "url": "https://www.bluebirdair.com/TRAVEL-INFORMATION/PETS-ON-BOARD",
+    "status": 200,
+    "length": 3533,
+    "hints": []
+  },
+  {
+    "code": "TW",
+    "url": "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG",
+    "status": 403,
+    "length": 230,
+    "hints": []
+  },
+  {
+    "code": "3M",
+    "url": "https://www.silverairways.com/travel-information/pets-in-cabin",
+    "status": 522,
+    "length": 887,
+    "hints": []
+  }
+]

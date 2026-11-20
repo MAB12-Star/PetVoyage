@@ -1,0 +1,131 @@
+{
+  "evidenceDate": "2026-11-19",
+  "scope": "Assigned unresolved checked-dog airline research only. No database writes.",
+  "methods": [
+    "Web search targeting official stored policy links and Google-indexed results",
+    "Targeted site:reddit.com traveler reports",
+    "Read-only Chromium rendering where public page required JavaScript"
+  ],
+  "findings": [
+    {
+      "code": "AR",
+      "status": "verified_numeric",
+      "structuredFile": "checked-AR-verified-fees-2026-11-19.json",
+      "notes": "42 international currency/size rows and2 domestic groups; explicit POS restrictions. Raw DOM tables and screenshot retained."
+    },
+    {
+      "code": "ZN",
+      "status": "verified_quote_method",
+      "sourceURL": "https://www.zambia-airways.com/zm/information/special/travelling-with-pets",
+      "quoteMethod": "Applicable excess-baggage tariff, regardless of other baggage allowance. Advance arrangements required.",
+      "contact": {
+        "phone": "+260 211 431 500",
+        "email": "reservations@zambiaairways.co.zm"
+      },
+      "notes": "Sector-dependent rate no numeric tariff linked on excess baggage page. ZN secondary Naysa/Binter identity collision rejected."
+    },
+    {
+      "code": "N8",
+      "status": "verified_quote_method",
+      "sourceURL": "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf",
+      "section": "06 pp6-7",
+      "contact": {
+        "phone": "1-888-472-9611"
+      },
+      "eligibility": "Dogs/cats over8weeks, reserve48h, pet+kennel<=100lb, general3kennels/aircraft weatherconditional.",
+      "notes": "July2026 primary contract has no numeric pet fee. Secondary150USD hold claim not supported by official contract; rejected as currentverifiedrate."
+    },
+    {
+      "code": "RJ",
+      "status": "official_numeric_needs_scope_review",
+      "sourceURL": "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+      "notes": "Official geographic table shows small up32kg <=203cm $175-$400; medium>32..45kg <=203cm $275-$600; large>32..45kg >203..250cm $400-$800. AQJ-AMM60/90/120. Table uses $ without explicit currency in extracted context. Other official NorthAmerica rules use2/3/4x excess-baggage amounts; do not import universal flat price. DFW checked dogs temporarily suspended except narrow conditions."
+    },
+    {
+      "code": "RF",
+      "status": "primary_blocked",
+      "sourceURL": "https://www.aerok.com/en/service/pet",
+      "notes": "403/security verification.2023 Korean traveler transcription and current seatmap/Lapaport say cabin only/no checked; no primary confirmation, do not publish currentrestriction on secondary alone."
+    },
+    {
+      "code": "E9",
+      "status": "official_content_missing",
+      "sourceURL": "https://www.iberojet.com/en/special-requeriments",
+      "evidenceFile": "rendered-policy-E9-correct.txt",
+      "notes": "Correct linked URL is misspelled requeriments; public rendered page has heading but no pet-policy content. Secondary150EUR per direction lacks reliable mode identification; rejected."
+    },
+    {
+      "code": "2S",
+      "status": "primary_unavailable",
+      "notes": "Stored Southwind official page timed out; southwind.ru secondary80EUR hold is unverified domain and conflicts with other cabin-only secondary claims. Not imported."
+    },
+    {
+      "code": "5D",
+      "status": "scope_unresolved",
+      "notes": "Need explicit AeromexicoConnect E190 applicability before mainlineAM checked tariff proxy. Reddit4000MXN/segment Nov2026 confirmed by author CABIN, rejected for hold."
+    },
+    {
+      "code": "SV",
+      "status": "primary_blocked",
+      "notes": "Official policy access blocked; phone-stuffed thirdparty PDFs rejected. Reddit500SAR June2025 cat is cabin and not checked-dog evidence."
+    },
+    {
+      "code": "YQ",
+      "status": "no_verified_numeric",
+      "notes": "TAR secondary hold availability but no verified numeric rate; do not use generic luggage charges."
+    },
+    {
+      "code": "GV",
+      "status": "quote_only_secondary",
+      "sourceURL": "https://www.bringfido.com/travel/airline_policies/grant_aviation/",
+      "notes": "Official FAQ402; official indexed company post confirms appropriate hardkennel, no amount. BringFido says call(888)359-4726 for exact charge. Fabricated AnyFlip policy rejected."
+    },
+    {
+      "code": "J7",
+      "status": "no_verified_numeric",
+      "notes": "FlyGabon identity confirmed; no currentpet tariff. Legacy Afrijet rates and69500FCFA passenger advertisement rejected."
+    }
+  ],
+  "redditEvidence": [
+    {
+      "url": "https://www.reddit.com/r/aeromexico/comments/1xrw3vg/aeromexico_are_crooks_not_allowing_a_simple/",
+      "date": "2026-11",
+      "amount": "MXN4000 per segment",
+      "decision": "Rejected for checked mode; author explicitly cabin"
+    },
+    {
+      "url": "https://www.reddit.com/r/saudiarabia/comments/1l2thz6",
+      "date": "2025-06-04",
+      "amount": "SAR500",
+      "decision": "Rejected checked-dog use; cabin cat"
+    },
+    {
+      "url": "https://www.reddit.com/r/BuenosAires/comments/1htg896",
+      "date": "2025-01",
+      "amount": "ARS29000",
+      "decision": "Rejected checked use; cabin domestic cat"
+    },
+    {
+      "url": "https://www.reddit.com/r/Cordoba/comments/1bqau1d",
+      "date": "2024-03-28",
+      "amount": "ARS250000",
+      "decision": "Rejected fare use; kennel purchase price"
+    },
+    {
+      "url": "https://www.reddit.com/r/argentina/comments/1rdqylw/experiencia_de_viajar_con_mascotas_por_aa/",
+      "date": "2026-02-24",
+      "decision": "Hold discussion no price"
+    },
+    {
+      "url": "https://www.reddit.com/r/Airports/comments/1ky64xk",
+      "date": "2025-05-29",
+      "decision": "AM doghold Mexico-DFW discussion no fee"
+    },
+    {
+      "url": "https://www.reddit.com/r/jordan/comments/1sdq89u/bringing_cat_on_royal_jordanian_airlines/",
+      "date": "2026-04",
+      "decision": "Cabin cat no fee"
+    }
+  ],
+  "conclusion": "No usable numeric checked-dog traveler estimate among examined assigned-code Reddit reports. AR is strong current primary numeric evidence; ZN and N8 usable verified quote methods. Remaining rates should stay unpriced rather than inventing/using cabin or cargo prices."
+}

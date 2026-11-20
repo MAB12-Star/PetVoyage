@@ -81,7 +81,7 @@ async function estimate(item,dependencies={}){
    if(charged.has(key)){row.amount=0;row.minAmount=0;row.included=true;row.message='Included in the '+chosen.billing+' allowance shown for '+charged.get(key)+'.';}
    else{
     row.minAmount=chosen.values[0];row.amount=chosen.values[1];row.label=chosen.fee.priceType==='ceiling'?'Published ceiling for planning':chosen.fee.priceType==='range'?'Published planning range':chosen.score===5?'Comparable-route estimate':'Pet fee estimate';
-    row.message=(chosen.fee.calculation?.generalPlanningRange?'Range spans published route/crate categories; exact category and extra charges require airline confirmation. ':'')+(chosen.score===5?'Historical comparable route: '+chosen.fee.routeScope+'. ':'')+'One charge per pet/carrier per '+chosen.billing+'. Airline confirmation required.';
+    row.message=(chosen.fee.calculation?.pointOfSaleUnconfirmedEstimate&&!item.pointOfSaleCountry?'Estimate assumes tickets sold outside Paraguay, Peru and Dominican Republic. Aerolíneas must confirm its price for your booking. ':'')+(chosen.fee.calculation?.generalPlanningRange?'Range spans published route/crate categories; exact category and extra charges require airline confirmation. ':'')+(chosen.score===5?'Historical comparable route: '+chosen.fee.routeScope+'. ':'')+'One charge per pet/carrier per '+chosen.billing+'. Airline confirmation required.';
     charged.set(key,row.route);
     output.totals[row.currency]=(output.totals[row.currency]||0)+row.amount;output.lowerTotals[row.currency]=(output.lowerTotals[row.currency]||0)+row.minAmount;
    }

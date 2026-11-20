@@ -1,0 +1,4046 @@
+{
+  "date": "2026-11-19",
+  "status": "published_database",
+  "rollback": "/home/ec2-user/petvoyage-rollback/agent-research-1795148109222",
+  "changes": [
+    {
+      "code": "AR",
+      "name": "Aerol\u00edneas Argentinas",
+      "prior": {
+        "version": 1,
+        "status": "partial",
+        "checkedAt": "2026-11-18",
+        "sourceUrls": [
+          "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+          "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/"
+        ],
+        "notes": [
+          "Official page returned an empty analytics shell. No numerical fees verified.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs."
+        ],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 54450,
+            "currency": "ARS",
+            "basis": "per_segment",
+            "routeScope": "Argentina domestic, except Tierra del Fuego",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+            "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+            "conditions": [
+              "Secondary estimate, not live airline quote.",
+              "Combined pet and carrier maximum 9 kg according to source.",
+              "Confirm route eligibility and current fee before purchase.",
+              "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "cabin",
+              "amount": 54450,
+              "currency": "ARS",
+              "currencyAssumption": "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "priceType": "estimate",
+              "basis": "per_segment",
+              "routeScope": "Argentina domestic, except Tierra del Fuego",
+              "species": [
+                "dog",
+                "cat"
+              ],
+              "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+              "evidenceType": "secondary_policy_review",
+              "primarySourceVerified": false,
+              "sourceUpdatedDate": "2026-10-19",
+              "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+              "conditions": [
+                "Secondary estimate, not live airline quote.",
+                "Combined pet and carrier maximum 9 kg according to source.",
+                "Confirm route eligibility and current fee before purchase."
+              ],
+              "researchCheckedAt": "2026-11-18"
+            }
+          },
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 45000,
+            "currency": "ARS",
+            "basis": "per_segment",
+            "routeScope": "Argentina domestic to/from Tierra del Fuego",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+            "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+            "conditions": [
+              "Secondary estimate, not live airline quote.",
+              "Combined pet and carrier maximum 9 kg according to source.",
+              "Confirm route eligibility and current fee before purchase.",
+              "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "cabin",
+              "amount": 45000,
+              "currency": "ARS",
+              "currencyAssumption": "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "priceType": "estimate",
+              "basis": "per_segment",
+              "routeScope": "Argentina domestic to/from Tierra del Fuego",
+              "species": [
+                "dog",
+                "cat"
+              ],
+              "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+              "evidenceType": "secondary_policy_review",
+              "primarySourceVerified": false,
+              "sourceUpdatedDate": "2026-10-19",
+              "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+              "conditions": [
+                "Secondary estimate, not live airline quote.",
+                "Combined pet and carrier maximum 9 kg according to source.",
+                "Confirm route eligibility and current fee before purchase."
+              ],
+              "researchCheckedAt": "2026-11-18"
+            }
+          }
+        ],
+        "reviewMethod": "official_url_attempt",
+        "researchBatch": "web-reddit-estimates-2026-11-18"
+      },
+      "corrected": {
+        "version": 2,
+        "status": "partial",
+        "checkedAt": "2026-11-19",
+        "sourceUrls": [
+          "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+          "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+          "https://www.aerolineas.com.ar/informacion-util/mascotas"
+        ],
+        "notes": [
+          "Official page returned an empty analytics shell. No numerical fees verified.",
+          "Supplemental traveler-reported or secondary-source estimate reviewed November 18, 2026. Evidence dates and currency assumptions appear in each estimate. These are not verified current airline tariffs.",
+          "Research-agent supplemental checked-pet review November19,2026. Official interactive international checked-pet table loaded. Domestic Argentina rows retained as evidence; not auto-applied without exact route and sale scope."
+        ],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 54450,
+            "currency": "ARS",
+            "basis": "per_segment",
+            "routeScope": "Argentina domestic, except Tierra del Fuego",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+            "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+            "conditions": [
+              "Secondary estimate, not live airline quote.",
+              "Combined pet and carrier maximum 9 kg according to source.",
+              "Confirm route eligibility and current fee before purchase.",
+              "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "cabin",
+              "amount": 54450,
+              "currency": "ARS",
+              "currencyAssumption": "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "priceType": "estimate",
+              "basis": "per_segment",
+              "routeScope": "Argentina domestic, except Tierra del Fuego",
+              "species": [
+                "dog",
+                "cat"
+              ],
+              "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+              "evidenceType": "secondary_policy_review",
+              "primarySourceVerified": false,
+              "sourceUpdatedDate": "2026-10-19",
+              "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+              "conditions": [
+                "Secondary estimate, not live airline quote.",
+                "Combined pet and carrier maximum 9 kg according to source.",
+                "Confirm route eligibility and current fee before purchase."
+              ],
+              "researchCheckedAt": "2026-11-18"
+            }
+          },
+          {
+            "mode": "cabin",
+            "priceType": "estimate",
+            "amount": 45000,
+            "currency": "ARS",
+            "basis": "per_segment",
+            "routeScope": "Argentina domestic to/from Tierra del Fuego",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+            "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+            "conditions": [
+              "Secondary estimate, not live airline quote.",
+              "Combined pet and carrier maximum 9 kg according to source.",
+              "Confirm route eligibility and current fee before purchase.",
+              "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "Planning estimate only; confirm the applicable route, taxes, total fee and pet space with the operating airline."
+            ],
+            "provenance": {
+              "checkedAt": "2026-11-18",
+              "bookingEnabled": false,
+              "confirmationRequired": true,
+              "mode": "cabin",
+              "amount": 45000,
+              "currency": "ARS",
+              "currencyAssumption": "Argentine pesos inferred from Argentina domestic article and peso wording; carrier must confirm current quote.",
+              "priceType": "estimate",
+              "basis": "per_segment",
+              "routeScope": "Argentina domestic to/from Tierra del Fuego",
+              "species": [
+                "dog",
+                "cat"
+              ],
+              "sourceUrl": "https://patitaspets.com.ar/cuidados/viajar-con-perro-en-avion/",
+              "evidenceType": "secondary_policy_review",
+              "primarySourceVerified": false,
+              "sourceUpdatedDate": "2026-10-19",
+              "evidenceNote": "Argentine pet-travel guide lists national cabin tariffs of 54,450 pesos and Tierra del Fuego 45,000.",
+              "conditions": [
+                "Secondary estimate, not live airline quote.",
+                "Combined pet and carrier maximum 9 kg according to source.",
+                "Confirm route eligibility and current fee before purchase."
+              ],
+              "researchCheckedAt": "2026-11-18"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 330,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 575,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 379,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Bolivia a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 661,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Bolivia a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 389,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Per\u00fa a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 679,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Per\u00fa a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 330,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Colombia a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 575,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Colombia a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 589,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Rep\u00fablica Dominicana a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "DO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1356,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Rep\u00fablica Dominicana a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "DO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 579,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De M\u00e9xico a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "MX"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1333,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De M\u00e9xico a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "MX"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 499,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Estados Unidos a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "US"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Estados Unidos a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "US"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 499,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay y Uruguay a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay y Uruguay a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 574,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Bolivia a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1321,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Bolivia a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 589,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Per\u00fa a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1356,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Per\u00fa a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 499,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Colombia a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Colombia a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 499,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 419,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 969,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 499,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Europa y Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "EUROPE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 90
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 419,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Europa y Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "EUROPE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 90
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Europa y Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "EUROPE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 90
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 969,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Europa y Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "EUROPE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 90
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 574,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Bolivia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 482,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Bolivia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1321,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Bolivia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1114,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Bolivia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 589,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Per\u00fa y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 494,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Per\u00fa y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1356,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Per\u00fa y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1143,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Per\u00fa y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 499,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Colombia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 419,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Colombia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 80\u00d755\u00d760 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Colombia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "fixed",
+            "amount": 969,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Colombia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Official published amount per kennel per flight segment, taxes included.",
+              "International crate tier 100\u00d770\u00d780 cm.",
+              "Ticket-sale markets Paraguay, Peru and Dominican Republic excluded. Sale country must be confirmed independently of nationality, route and display currency.",
+              "Reserve >=72h; pets/crate/aircraft/route require approval. Same-airport connections need >=3h and pet re-check for each segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Official rendered checked-pet policy, November19,2026.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "saleMarketRequired": true,
+              "crateMeasurementsRequired": true,
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ],
+              "minCrateOutsideCm": [
+                80,
+                55,
+                60
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 330,
+            "maxAmount": 575,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 379,
+            "maxAmount": 661,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Bolivia a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 389,
+            "maxAmount": 679,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Per\u00fa a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 330,
+            "maxAmount": 575,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Colombia a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 589,
+            "maxAmount": 1356,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Rep\u00fablica Dominicana a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "DO"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 579,
+            "maxAmount": 1333,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De M\u00e9xico a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "MX"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 499,
+            "maxAmount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Estados Unidos a Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "US"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 499,
+            "maxAmount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay y Uruguay a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 574,
+            "maxAmount": 1321,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Bolivia a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 589,
+            "maxAmount": 1356,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Per\u00fa a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 499,
+            "maxAmount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Colombia a Rep\u00fablica Dominicana, M\u00e9xico, Estados Unidos",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "DO",
+                  "MX",
+                  "US"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 499,
+            "maxAmount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 419,
+            "maxAmount": 969,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "AR",
+                  "BR",
+                  "CL",
+                  "PY",
+                  "UY"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": false,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 499,
+            "maxAmount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Europa y Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "EUROPE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 90
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 419,
+            "maxAmount": 969,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Europa y Sudam\u00e9rica",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "EUROPE"
+                ],
+                "destinationCountries": [
+                  "AR",
+                  "BR",
+                  "BO",
+                  "CL",
+                  "PY",
+                  "UY",
+                  "CO",
+                  "PE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 90
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 574,
+            "maxAmount": 1321,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Bolivia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 482,
+            "maxAmount": 1114,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Bolivia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "BO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 589,
+            "maxAmount": 1356,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Per\u00fa y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 494,
+            "maxAmount": 1143,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Per\u00fa y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "PE"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 499,
+            "maxAmount": 1149,
+            "currency": "USD",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Colombia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          },
+          {
+            "mode": "hold",
+            "priceType": "range",
+            "minAmount": 419,
+            "maxAmount": 969,
+            "currency": "EUR",
+            "basis": "per_kennel_per_segment",
+            "routeScope": "Entre Colombia y Europa",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Published range across two international crate tiers; includes taxes.",
+              "Planning assumes an eligible ticket-sale market; sale market and exact crate tier need confirmation. Prices excluded for sales in Paraguay, Peru or Dominican Republic.",
+              "Crate must not exceed100\u00d770\u00d780cm. Reserve72h ahead; same-airport connections>=3h; charge applies to each flight segment."
+            ],
+            "sourceUrl": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+            "evidenceNote": "Derived planning range from two published crate categories for this exact directional route group; no inferred sale market.",
+            "calculation": {
+              "routeRule": {
+                "kind": "countryPair",
+                "originCountries": [
+                  "CO"
+                ],
+                "destinationCountries": [
+                  "EUROPE"
+                ],
+                "bidirectional": true,
+                "internationalOnly": true,
+                "priority": 100
+              },
+              "rangeFallback": true,
+              "generalPlanningRange": true,
+              "pointOfSaleUnconfirmedEstimate": true,
+              "saleExcludedCountries": [
+                "PY",
+                "PE",
+                "DO"
+              ],
+              "maxCrateCm": [
+                100,
+                70,
+                80
+              ]
+            },
+            "provenance": {
+              "batch": "research-agent-google-official-reddit-2026-11-19",
+              "sourceType": "official_rendered_policy"
+            }
+          }
+        ],
+        "reviewMethod": "official_source",
+        "researchBatch": "research-agent-google-official-reddit-2026-11-19"
+      },
+      "status": "published_database",
+      "source": "https://www.aerolineas.com.ar/informacion-util/mascotas"
+    },
+    {
+      "code": "ZN",
+      "name": "Zambia Airlines",
+      "prior": {
+        "version": 1,
+        "status": "unresolved",
+        "checkedAt": "2026-11-18",
+        "sourceUrls": [
+          "https://www.zambia-airways.com/"
+        ],
+        "reviewMethod": "official_url_attempt",
+        "notes": [
+          "Official homepage returned no readable content; no current fee verified."
+        ],
+        "fees": [],
+        "researchBatch": "pet-fee-research-2026-11-18"
+      },
+      "corrected": {
+        "version": 2,
+        "status": "partial",
+        "checkedAt": "2026-11-19",
+        "sourceUrls": [
+          "https://www.zambia-airways.com/",
+          "https://www.zambia-airways.com/zm/information/special/travelling-with-pets"
+        ],
+        "reviewMethod": "official_source",
+        "notes": [
+          "Official homepage returned no readable content; no current fee verified.",
+          "Research-agent supplemental checked-pet review November19,2026. Current canonical official policy confirms charge method; no numerical universal tariff."
+        ],
+        "fees": [
+          {
+            "mode": "hold",
+            "priceType": "quote",
+            "basis": "needs_confirmation",
+            "routeScope": "Eligible ZN operated routes",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Applicable excess-baggage tariff for pet+container, regardless of other baggage allowance. Advance arrangement required.",
+              "Call +260211431500 or use reservations@zambiaairways.co.zm for route, date, combined weight, crate and complete price."
+            ],
+            "sourceUrl": "https://www.zambia-airways.com/zm/information/special/travelling-with-pets",
+            "evidenceNote": "Current canonical official policy confirms charge method; no numerical universal tariff."
+          }
+        ],
+        "researchBatch": "research-agent-google-official-reddit-2026-11-19"
+      },
+      "status": "published_database",
+      "source": "https://www.zambia-airways.com/zm/information/special/travelling-with-pets"
+    },
+    {
+      "code": "N8",
+      "name": "National Airlines",
+      "prior": {
+        "version": 1,
+        "status": "unresolved",
+        "checkedAt": "2026-11-18",
+        "sourceUrls": [
+          "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf"
+        ],
+        "reviewMethod": "official_url_attempt",
+        "notes": [
+          "Official July2026 contract documents cabin and checked pet acceptance with 48h notice, but no numerical pet fee."
+        ],
+        "fees": [],
+        "researchBatch": "pet-fee-research-2026-11-18"
+      },
+      "corrected": {
+        "version": 2,
+        "status": "partial",
+        "checkedAt": "2026-11-19",
+        "sourceUrls": [
+          "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf"
+        ],
+        "reviewMethod": "official_source",
+        "notes": [
+          "Official July2026 contract documents cabin and checked pet acceptance with 48h notice, but no numerical pet fee.",
+          "Research-agent supplemental checked-pet review November19,2026. Official July2026 contract section06 confirms checked service but no numerical pet fee."
+        ],
+        "fees": [
+          {
+            "mode": "hold",
+            "priceType": "quote",
+            "basis": "needs_confirmation",
+            "routeScope": "Eligible N8 operated routes",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Contact reservations at least48h ahead; call1-888-472-9611 for exact route pet fee and availability.",
+              "Dogs/cats over8weeks; pet+kennel maximum100lb. Aircraft kennel count, weather, health and destination restrictions apply."
+            ],
+            "sourceUrl": "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf",
+            "evidenceNote": "Official July2026 contract section06 confirms checked service but no numerical pet fee."
+          }
+        ],
+        "researchBatch": "research-agent-google-official-reddit-2026-11-19"
+      },
+      "status": "published_database",
+      "source": "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf"
+    }
+  ],
+  "research": {
+    "evidenceDate": "2026-11-19",
+    "scope": "Assigned unresolved checked-dog airline research only. No database writes.",
+    "methods": [
+      "Web search targeting official stored policy links and Google-indexed results",
+      "Targeted site:reddit.com traveler reports",
+      "Read-only Chromium rendering where public page required JavaScript"
+    ],
+    "findings": [
+      {
+        "code": "AR",
+        "status": "verified_numeric",
+        "structuredFile": "checked-AR-verified-fees-2026-11-19.json",
+        "notes": "42 international currency/size rows and2 domestic groups; explicit POS restrictions. Raw DOM tables and screenshot retained."
+      },
+      {
+        "code": "ZN",
+        "status": "verified_quote_method",
+        "sourceURL": "https://www.zambia-airways.com/zm/information/special/travelling-with-pets",
+        "quoteMethod": "Applicable excess-baggage tariff, regardless of other baggage allowance. Advance arrangements required.",
+        "contact": {
+          "phone": "+260 211 431 500",
+          "email": "reservations@zambiaairways.co.zm"
+        },
+        "notes": "Sector-dependent rate no numeric tariff linked on excess baggage page. ZN secondary Naysa/Binter identity collision rejected."
+      },
+      {
+        "code": "N8",
+        "status": "verified_quote_method",
+        "sourceURL": "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf",
+        "section": "06 pp6-7",
+        "contact": {
+          "phone": "1-888-472-9611"
+        },
+        "eligibility": "Dogs/cats over8weeks, reserve48h, pet+kennel<=100lb, general3kennels/aircraft weatherconditional.",
+        "notes": "July2026 primary contract has no numeric pet fee. Secondary150USD hold claim not supported by official contract; rejected as currentverifiedrate."
+      },
+      {
+        "code": "RJ",
+        "status": "official_numeric_needs_scope_review",
+        "sourceURL": "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+        "notes": "Official geographic table shows small up32kg <=203cm $175-$400; medium>32..45kg <=203cm $275-$600; large>32..45kg >203..250cm $400-$800. AQJ-AMM60/90/120. Table uses $ without explicit currency in extracted context. Other official NorthAmerica rules use2/3/4x excess-baggage amounts; do not import universal flat price. DFW checked dogs temporarily suspended except narrow conditions."
+      },
+      {
+        "code": "RF",
+        "status": "primary_blocked",
+        "sourceURL": "https://www.aerok.com/en/service/pet",
+        "notes": "403/security verification.2023 Korean traveler transcription and current seatmap/Lapaport say cabin only/no checked; no primary confirmation, do not publish currentrestriction on secondary alone."
+      },
+      {
+        "code": "E9",
+        "status": "official_content_missing",
+        "sourceURL": "https://www.iberojet.com/en/special-requeriments",
+        "evidenceFile": "rendered-policy-E9-correct.txt",
+        "notes": "Correct linked URL is misspelled requeriments; public rendered page has heading but no pet-policy content. Secondary150EUR per direction lacks reliable mode identification; rejected."
+      },
+      {
+        "code": "2S",
+        "status": "primary_unavailable",
+        "notes": "Stored Southwind official page timed out; southwind.ru secondary80EUR hold is unverified domain and conflicts with other cabin-only secondary claims. Not imported."
+      },
+      {
+        "code": "5D",
+        "status": "scope_unresolved",
+        "notes": "Need explicit AeromexicoConnect E190 applicability before mainlineAM checked tariff proxy. Reddit4000MXN/segment Nov2026 confirmed by author CABIN, rejected for hold."
+      },
+      {
+        "code": "SV",
+        "status": "primary_blocked",
+        "notes": "Official policy access blocked; phone-stuffed thirdparty PDFs rejected. Reddit500SAR June2025 cat is cabin and not checked-dog evidence."
+      },
+      {
+        "code": "YQ",
+        "status": "no_verified_numeric",
+        "notes": "TAR secondary hold availability but no verified numeric rate; do not use generic luggage charges."
+      },
+      {
+        "code": "GV",
+        "status": "quote_only_secondary",
+        "sourceURL": "https://www.bringfido.com/travel/airline_policies/grant_aviation/",
+        "notes": "Official FAQ402; official indexed company post confirms appropriate hardkennel, no amount. BringFido says call(888)359-4726 for exact charge. Fabricated AnyFlip policy rejected."
+      },
+      {
+        "code": "J7",
+        "status": "no_verified_numeric",
+        "notes": "FlyGabon identity confirmed; no currentpet tariff. Legacy Afrijet rates and69500FCFA passenger advertisement rejected."
+      }
+    ],
+    "redditEvidence": [
+      {
+        "url": "https://www.reddit.com/r/aeromexico/comments/1xrw3vg/aeromexico_are_crooks_not_allowing_a_simple/",
+        "date": "2026-11",
+        "amount": "MXN4000 per segment",
+        "decision": "Rejected for checked mode; author explicitly cabin"
+      },
+      {
+        "url": "https://www.reddit.com/r/saudiarabia/comments/1l2thz6",
+        "date": "2025-06-04",
+        "amount": "SAR500",
+        "decision": "Rejected checked-dog use; cabin cat"
+      },
+      {
+        "url": "https://www.reddit.com/r/BuenosAires/comments/1htg896",
+        "date": "2025-01",
+        "amount": "ARS29000",
+        "decision": "Rejected checked use; cabin domestic cat"
+      },
+      {
+        "url": "https://www.reddit.com/r/Cordoba/comments/1bqau1d",
+        "date": "2024-03-28",
+        "amount": "ARS250000",
+        "decision": "Rejected fare use; kennel purchase price"
+      },
+      {
+        "url": "https://www.reddit.com/r/argentina/comments/1rdqylw/experiencia_de_viajar_con_mascotas_por_aa/",
+        "date": "2026-02-24",
+        "decision": "Hold discussion no price"
+      },
+      {
+        "url": "https://www.reddit.com/r/Airports/comments/1ky64xk",
+        "date": "2025-05-29",
+        "decision": "AM doghold Mexico-DFW discussion no fee"
+      },
+      {
+        "url": "https://www.reddit.com/r/jordan/comments/1sdq89u/bringing_cat_on_royal_jordanian_airlines/",
+        "date": "2026-04",
+        "decision": "Cabin cat no fee"
+      }
+    ],
+    "conclusion": "No usable numeric checked-dog traveler estimate among examined assigned-code Reddit reports. AR is strong current primary numeric evidence; ZN and N8 usable verified quote methods. Remaining rates should stay unpriced rather than inventing/using cabin or cargo prices."
+  },
+  "tests": [
+    "AR MEX-EZE directional range1078\u20132482USD round trip",
+    "AR JFK-EZE known small998USD and large2298USD round trip",
+    "Excluded sale marketPE rejected",
+    "Unknown point-of-sale expressly qualified",
+    "Domestic raw tariff evidence retained but not auto-applied"
+  ],
+  "coverageComplete": false,
+  "remainingUnresolved": 49,
+  "deployment": {
+    "status": "published",
+    "warmRollout": true,
+    "livePages": [
+      {
+        "url": "https://www.petvoyage.ai/airlines/aerolineas-argentinas",
+        "status": "404"
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/jetblue-airways",
+        "status": "200"
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/kenya-airways",
+        "status": "200"
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/sata-international",
+        "status": "200"
+      }
+    ],
+    "authenticatedCheckout": "Not exercised in a signed-in browser; production estimator and DB readback tested."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-19",
+  "status": "published_database",
+  "rollback": "/home/ec2-user/petvoyage-rollback/checked-supplement-1795147759310",
+  "changes": [
+    {
+      "code": "B6",
+      "name": "JetBlue Airways",
+      "status": "published_database",
+      "prior": [],
+      "corrected": [
+        {
+          "id": "jetblue-checked-not-offered",
+          "mode": "hold",
+          "ordinaryPetsProhibited": true,
+          "message": "JetBlue does not accept animals as checked baggage. Choose an airline that offers checked-pet transport; no checked-pet fee applies to this service.",
+          "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+          "sourceDate": "2026-11-19",
+          "effectiveFrom": "2026-11-03"
+        },
+        {
+          "id": "jetblue-eu-uk-pets",
+          "mode": "cabin",
+          "excludedCountries": [
+            "Austria",
+            "Belgium",
+            "Bulgaria",
+            "Croatia",
+            "Cyprus",
+            "Czechia",
+            "Denmark",
+            "Estonia",
+            "Finland",
+            "France",
+            "Germany",
+            "Greece",
+            "Hungary",
+            "Ireland",
+            "Italy",
+            "Latvia",
+            "Lithuania",
+            "Luxembourg",
+            "Malta",
+            "Netherlands",
+            "Poland",
+            "Portugal",
+            "Romania",
+            "Slovakia",
+            "Slovenia",
+            "Spain",
+            "Sweden",
+            "United Kingdom"
+          ],
+          "message": "JetBlue does not permit ordinary pets on flights to or from the United Kingdom or European Union. Trained service animals have separate rules.",
+          "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+          "sourceDate": "2026-11-19",
+          "effectiveFrom": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "code": "KQ",
+      "name": "Kenya Airways",
+      "status": "published_database",
+      "prior": [],
+      "corrected": [
+        {
+          "id": "kenya-hold-cargo-only",
+          "mode": "hold",
+          "ordinaryPetsProhibited": true,
+          "message": "Kenya Airways does not accept ordinary pets as checked baggage or cabin pets. Live animals must be arranged as cargo; service dogs have separate rules.",
+          "source": "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+          "sourceDate": "2026-11-19"
+        },
+        {
+          "id": "kenya-cabin-cargo-only",
+          "mode": "cabin",
+          "ordinaryPetsProhibited": true,
+          "message": "Kenya Airways does not accept ordinary pets as checked baggage or cabin pets. Live animals must be arranged as cargo; service dogs have separate rules.",
+          "source": "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+          "sourceDate": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "code": "S4",
+      "name": "SATA International",
+      "status": "published_database",
+      "prior": [
+        {
+          "mode": "hold",
+          "excludedCountries": [
+            "US",
+            "United States",
+            "CA",
+            "Canada"
+          ],
+          "source": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+          "message": "Azores Airlines does not transport pets in the hold to or from the United States or Canada.",
+          "checkedAt": "2026-11-18"
+        }
+      ],
+      "corrected": [
+        {
+          "mode": "hold",
+          "excludedCountries": [
+            "US",
+            "United States",
+            "CA",
+            "Canada"
+          ],
+          "source": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+          "message": "Azores Airlines does not transport pets in the hold to or from the United States or Canada.",
+          "checkedAt": "2026-11-18"
+        },
+        {
+          "id": "azores-north-america-checked",
+          "mode": "hold",
+          "excludedCountries": [
+            "United States",
+            "Canada"
+          ],
+          "message": "Azores Airlines does not accept ordinary pets in the hold on flights to or from the United States or Canada. Cabin eligibility and assistance-dog exceptions are separate.",
+          "source": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+          "sourceDate": "2026-11-19"
+        }
+      ]
+    }
+  ],
+  "verification": "Production DB readback and actual itinerary assessment passed for all three carriers, including JetBlue SFO-CDG cabin and hold.",
+  "research": {
+    "directGoogle": "Direct google.com search retrieval unavailable; accessible web-search index and official links used.",
+    "reddit": [
+      {
+        "url": "https://www.reddit.com/r/TravelWithPets/comments/1x21z0w/1st_time_traveling_with_my_dog_help/",
+        "date": "2026-10-10",
+        "finding": "Traveler discussion supports JetBlue checked-pet unavailability; official contract controls."
+      },
+      {
+        "url": "https://www.reddit.com/r/unitedairlines/comments/1qhj8j2/moving_with_pets_especially_pcs_to_hawaii/",
+        "date": "2026-01-19",
+        "finding": "United service-restriction lead only. No generic checked-pet amount established."
+      },
+      {
+        "url": "https://www.reddit.com/r/Lufthansa/comments/1gzxhsg",
+        "date": "2024-12-01",
+        "finding": "Reported USD3000 dog quote associated with British Airways/IAG is cargo, not checked baggage. Not imported as hold fee."
+      },
+      {
+        "url": "https://www.reddit.com/r/azores/comments/z098c4/azores_airlines/",
+        "date": "2024-02-10",
+        "finding": "Older hold-acceptance discussion is superseded by current official US/Canada prohibition. No numerical fee established."
+      }
+    ],
+    "excluded": "Cargo quotes, cabin fares, ordinary luggage fees and scam telephone spam are not checked-dog price evidence."
+  }
+}

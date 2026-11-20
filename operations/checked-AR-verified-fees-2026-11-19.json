@@ -1,0 +1,1068 @@
+{
+  "airlineCode": "AR",
+  "evidenceDate": "2026-11-19",
+  "sourceURL": "https://www.aerolineas.com.ar/informacion-util/mascotas",
+  "sourceType": "official_rendered_policy",
+  "mode": "checked_hold",
+  "selector": "getByText(\"Transporte de mascotas en bodega\", {exact:true})",
+  "evidenceFiles": [
+    "rendered-policy-AR-hold.txt",
+    "research-AR-tables.json",
+    "research-AR-hold.png"
+  ],
+  "pointOfSale": {
+    "excludedCountries": [
+      "PY",
+      "PE",
+      "DO"
+    ],
+    "sourceText": "Venta en todos los países, excepto Paraguay, Perú y República Dominicana.",
+    "mustBeExplicit": true,
+    "warning": "Flight origin and display currency do not establish point of sale. USD/EUR are published alternatives; currency does not establish market."
+  },
+  "internationalFees": [
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Sudamérica",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 330,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Sudamérica",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 575,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Bolivia a Sudamérica",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 379,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Bolivia a Sudamérica",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 661,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Perú a Sudamérica",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 389,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Perú a Sudamérica",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 679,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Colombia a Sudamérica",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 330,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Colombia a Sudamérica",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 575,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De República Dominicana a Sudamérica",
+      "originCountries": [
+        "DO"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 589,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De República Dominicana a Sudamérica",
+      "originCountries": [
+        "DO"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1356,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De México a Sudamérica",
+      "originCountries": [
+        "MX"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 579,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De México a Sudamérica",
+      "originCountries": [
+        "MX"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1333,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Estados Unidos a Sudamérica",
+      "originCountries": [
+        "US"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 499,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Estados Unidos a Sudamérica",
+      "originCountries": [
+        "US"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1149,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay y Uruguay a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 499,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay y Uruguay a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1149,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Bolivia a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 574,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Bolivia a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1321,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Perú a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 589,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Perú a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1356,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Colombia a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 499,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Colombia a República Dominicana, México, Estados Unidos",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "DO",
+        "MX",
+        "US"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1149,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 499,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": false,
+      "currency": "EUR",
+      "amount": 419,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": false,
+      "currency": "USD",
+      "amount": 1149,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "De Argentina, Brasil, Chile, Paraguay, Uruguay a Europa",
+      "originCountries": [
+        "AR",
+        "BR",
+        "CL",
+        "PY",
+        "UY"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": false,
+      "currency": "EUR",
+      "amount": 969,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Europa y Sudamérica",
+      "originCountries": [
+        "EUROPE"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 499,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Europa y Sudamérica",
+      "originCountries": [
+        "EUROPE"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 419,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Europa y Sudamérica",
+      "originCountries": [
+        "EUROPE"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 1149,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Europa y Sudamérica",
+      "originCountries": [
+        "EUROPE"
+      ],
+      "destinationCountries": [
+        "AR",
+        "BR",
+        "BO",
+        "CL",
+        "PY",
+        "UY",
+        "CO",
+        "PE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 969,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Bolivia y Europa",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 574,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Bolivia y Europa",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 482,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Bolivia y Europa",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 1321,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Bolivia y Europa",
+      "originCountries": [
+        "BO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 1114,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Perú y Europa",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 589,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Perú y Europa",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 494,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Perú y Europa",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 1356,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Perú y Europa",
+      "originCountries": [
+        "PE"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 1143,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Colombia y Europa",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 499,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Colombia y Europa",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 419,
+      "maxCrateCm": [
+        80,
+        55,
+        60
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Colombia y Europa",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "USD",
+      "amount": 1149,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    },
+    {
+      "routeText": "Entre Colombia y Europa",
+      "originCountries": [
+        "CO"
+      ],
+      "destinationCountries": [
+        "EUROPE"
+      ],
+      "bidirectional": true,
+      "currency": "EUR",
+      "amount": 969,
+      "maxCrateCm": [
+        100,
+        70,
+        80
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true
+    }
+  ],
+  "domesticFees": [
+    {
+      "routeText": "Entre Buenos Aires e: Mar del Plata/Rosario/Santa Fe/Paraná/También Intertramos\nSan Rafael/Bahía Blanca/Corrientes/Córdoba/Catamarca/Formosa/Iguazú/La Rioja/San Luis/Mendoza/Neuquén/Posadas/Resistencia/Río Cuarto/Río Hondo/Santa Rosa/Santiago del Estero/Tucumán/San Juan/Viedma\nBariloche/Chapelco/Comodoro Rivadavia/Esquel/Jujuy/Salta/Trelew/Puerto Madryn\nEl Calafate/Río Gallegos",
+      "amounts": [
+        229900,
+        338800
+      ],
+      "currency": "ARS",
+      "crateDimensionsCm": [
+        [
+          60,
+          40,
+          45
+        ],
+        [
+          100,
+          70,
+          80
+        ]
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true,
+      "pointOfSaleText": "Venta en Argentina y otros puntos"
+    },
+    {
+      "routeText": "Entre Buenos Aires e: Ushuaia/Río Grande",
+      "amounts": [
+        190000,
+        280000
+      ],
+      "currency": "ARS",
+      "crateDimensionsCm": [
+        [
+          60,
+          40,
+          45
+        ],
+        [
+          100,
+          70,
+          80
+        ]
+      ],
+      "basis": "per_kennel_per_segment",
+      "taxesIncluded": true,
+      "pointOfSaleText": "Venta en Argentina y otros puntos"
+    }
+  ],
+  "eligibility": {
+    "species": [
+      "dog",
+      "cat"
+    ],
+    "minimumAgeWeeks": 12,
+    "reserveHoursBefore": 72,
+    "contact": "+54 11 5199-3555",
+    "maximumWeightKg": null,
+    "notes": [
+      "No published animal maximum; crate/aircraft/weather restrictions apply.",
+      "Connections require at least 3 hours at same airport, and each segment must be checked separately.",
+      "Flights over 2 hours may have aircraft restrictions; contact airline.",
+      "Brachycephalic pets and listed dangerous breeds must use cargo, not accompanied checked baggage.",
+      "Rigid kennel required.",
+      "Larger crates than the published table use cargo."
+    ]
+  },
+  "reviewNotes": [
+    "European broad South America row overlaps more specific Bolivia/Peru/Colombia rows. Specific country rules must take precedence.",
+    "Do not calculate a quote when explicit point of sale is unavailable.",
+    "No fee effective date published; checked on evidenceDate."
+  ]
+}
