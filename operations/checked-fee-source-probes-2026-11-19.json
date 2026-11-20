@@ -1,0 +1,1811 @@
+[
+  {
+    "code": null,
+    "name": "North Coast Air Services Ltd",
+    "url": null,
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "1L",
+    "name": "Open Skies Consultative Commission",
+    "url": "https://www.citizenplane.com/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "2F",
+    "name": "Azul Conecta",
+    "url": "https://www.voeazul.com.br/br/pt/azul-conecta.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "2I",
+    "name": "Star Peru",
+    "url": "https://www.starperu.com/es/mascotas",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "2S",
+    "name": "Southwind Airline",
+    "url": "https://www.southwindairlines.com/en/baggage/animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "<urlopen error _ssl.c:1126: The handshake operation timed out>"
+  },
+  {
+    "code": "2V*",
+    "name": "Amtrak",
+    "url": "https://www.amtrak.com/pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "3C",
+    "name": "Air Chathams",
+    "url": "https://www.airchathams.co.nz/pets-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.airchathams.co.nz/pets-animals",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 3529,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "3M",
+    "name": "Silver Airways",
+    "url": "https://www.silverairways.com/travel-information/pets-in-cabin",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "4I",
+    "name": "Knighthawk Air Express",
+    "url": "https://www.airantilles.com/eng/infos-voyageurs",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "4O",
+    "name": "Air Montenegro",
+    "url": "https://airmontenegro.com/en/special-requirements/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://airmontenegro.com/en/special-requirements/",
+    "contentType": "text/html",
+    "textLength": 21498,
+    "reviewHints": [
+      "cabin (PETC) 40 60 80 Transport of pets in the baggage hold (AVIH) An animal that due to its weight/size cannot be transported in the passenger cabin will be transported",
+      "sport of pets in the baggage hold (AVIH) An animal that due to its weight/size cannot be transported in the passenger cabin will be transported in the air",
+      ", IST, ADB CDG, FRA, GYD, LYS, NTE Pet in hold (9-23 kg) 70 90 100 Pet in hold (24-32 kg) 80 100 120 Transport of pets - required documents If the passenger plan"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "5D",
+    "name": "AeroMexico Connect",
+    "url": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+    "contentType": "text/html",
+    "textLength": 79,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "5Y",
+    "name": "Atlas Air",
+    "url": "https://www.atlasair.com/cargo-services/special-cargo/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.atlasair.com/cargo-services/special-cargo/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 5944,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "6A",
+    "name": "Armenia Airways",
+    "url": "https://www.armeniaairways.am/travelling-with-pet",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.armeniaairways.am/travelling-with-pet",
+    "contentType": "text/html",
+    "textLength": 3614,
+    "reviewHints": [
+      "l method. In-Cabin Pets (PETC) vs. Animal in Hold (AVIH) In-Cabin (PETC) : Pets are allowed in the aircraft cabin if the total weight (including carrier) is 7 kg or",
+      "in Pets (PETC) vs. Animal in Hold (AVIH) In-Cabin (PETC) : Pets are allowed in the aircraft cabin if the total weight (including carrier) is 7 kg or less ",
+      " carrier that fits under the seat. Animal in Hold (AVIH) : If the pet\u2019s total weight exceeds 7 kg , it must be transported in the aircraft hold as checked animal ba"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "7H",
+    "name": "Northern \nPacific Airways",
+    "url": "https://np.com/faq",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "7L",
+    "name": "Silk Way West Airlines",
+    "url": "https://www.silkwaywest.com/products-and-services/live-animals/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.silkwaywest.com/products-and-services/live-animals/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 2457,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "9K",
+    "name": "Cape Air",
+    "url": "https://www.flycapeair.com/flying_with_us/traveling-with-pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.flycapeair.com/flying_with_us/traveling-with-pets.html",
+    "contentType": "text/html",
+    "textLength": 82,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "9L",
+    "name": "Colgan Air",
+    "url": "https://www.airtanker.co.uk/wp-content/uploads/2024/07/AS-4001-AirTanker-Ground-Handling-Manual.pdf",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "9M",
+    "name": "Central Mountain Air",
+    "url": "https://www.flycma.com/terms-conditions",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.flycma.com/terms-conditions",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 55422,
+    "reviewHints": [
+      "on item \u2013 $55-$66 \u2013 each direction Pet in Baggage Compartment \u2013 counts as one additional checked baggage (does not reduce your baggage allotment) \u2013 $110-$133 \u2013 each"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "9X",
+    "name": "Southern Airways",
+    "url": "https://www.iflysouthern.com/contract-of-carriage/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.iflysouthern.com/contract-of-carriage/",
+    "contentType": "text/html",
+    "textLength": 132616,
+    "reviewHints": [
+      " animal that is not a domesticated dog or cat. Baggage All luggage, including suitcases, garment bags, tote bags, packages, boxes, coolers, and similar articles that wil"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "AA",
+    "name": "American Airlines",
+    "url": "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 23267,
+    "reviewHints": [
+      "ation requirements. We only accept checked pets at the ticket counter for active-duty U.S. Military and U.S. State Department Foreign Service personnel traveling",
+      "t when traveling to / from Hawaii. Checked pets You can travel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s ",
+      "ravel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s quarantine rules Animal quarantine rules in Hawaii Opens "
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "AC",
+    "name": "Air Canada",
+    "url": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 24900,
+    "reviewHints": [
+      " apply to travelling with a cat or dog in the baggage compartment? Click on the links below to learn about very important rules and restrictions that apply to travellin",
+      "that apply to travelling with your pet in the baggage compartment. Minimum age restriction In most cases, your cat or dog must be at least 10 weeks old and fully weaned",
+      "It is not recommended to transport animals as checked baggage on our Airbus A319-100 , A320-200 and A321-200 aircraft: the cargo compartment is not heated and temperatures can "
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "AF",
+    "name": "Air France",
+    "url": "https://wwws.airfrance.us/information/passagers/voyager-avec-son-animal-chien-chat",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "AI",
+    "name": "Air India",
+    "url": "https://www.airindia.com/in/en/travel-information/first-time-flyers/carriage-of-pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "AM",
+    "name": "Aeromexico",
+    "url": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+    "contentType": "text/html",
+    "textLength": 79,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "AR",
+    "name": "Aerol\u00edneas Argentinas",
+    "url": "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 30,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "AS",
+    "name": "Alaska Airlines",
+    "url": "https://www.alaskaair.com/content/travel-info/pets?srsltid=AfmBOorqHzZQRF8N9_4QishXgcyWp1L2HLJPlLOvtmbkUMYCUqqdcK2g",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.alaskaair.com/content/travel-info/pets?srsltid=AfmBOorqHzZQRF8N9_4QishXgcyWp1L2HLJPlLOvtmbkUMYCUqqdcK2g",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 6262,
+    "reviewHints": [
+      "in a cabin. Pets in cabin policies Pets in baggage compartment Pets can travel in our climate-controlled baggage compartment. Pets in baggage compartment policies Pe",
+      "te-controlled baggage compartment. Pets in baggage compartment policies Pet traveling to Hawaii and pets traveling internationally have additional requirements. Gues"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "AT",
+    "name": "Royal Air Maroc",
+    "url": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.royalairmaroc.com/ru-en/information/travel-with-animals",
+    "contentType": "text/html;charset=UTF-8",
+    "textLength": 21616,
+    "reviewHints": [
+      " Airport. Strict ban on snub-nosed animals in the hold Cats British Shorthair, Burmese, Exotic Shorthair, Himalayan, Persian, Scottish Fold British Shorthair, Burmese, E",
+      "20 CAD Passenger travelling with a pet in hold* *(AVIH): Up to 23 KG 580 MAD 580 MAD/60 \u20ac 1730 MAD/180 \u20ac/180 USD/180 CAD Passenger travelling with a pet in hold*",
+      "r travelling with a pet in hold* *(AVIH): Up to 23 KG 580 MAD 580 MAD/60 \u20ac 1730 MAD/180 \u20ac/180 USD/180 CAD Passenger travelling with a pet in hold* *(AVIH)"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "AV",
+    "name": "Avianca",
+    "url": "https://ayuda.avianca.com/hc/en-us/articles/13091527349787-Can-I-fly-with-my-pet",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "AY",
+    "name": "Finnair",
+    "url": "https://www.finnair.com/en/pets-on-finnair-flights",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "AZ",
+    "name": "ITA Airways",
+    "url": "https://www.ita-airways.com/en_en/fly-ita/organize-your-trip/pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "B4",
+    "name": "beOnd",
+    "url": "https://flybeond.com/en/faqs/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://flybeond.com/en/faqs/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 971,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "B6",
+    "name": "JetBlue Airways",
+    "url": "https://www.jetblue.com/traveling-together/traveling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.jetblue.com/traveling-together/traveling-with-pets",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 9,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "BA",
+    "name": "British Airways",
+    "url": "https://www.britishairways.com/en-gb/information/special-assistance/travelling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.britishairways.com/content/information/travel-assistance/travelling-with-pets",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 3730,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "BB",
+    "name": "Seaborne Airlines",
+    "url": "https://www.seaborneairlines.com/traveling-with-pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://seaborneairlines.com/traveling-with-pets/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 4090,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "BF",
+    "name": "French Bee",
+    "url": "https://us.frenchbee.com/en/fare-conditions",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://us.frenchbee.com/en/fare-conditions",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 9340,
+    "reviewHints": [
+      " Dangerous Animals 275 324 200 N/A Animal in the Hold 195 225 150 N/A Animal in Cabin 100 115 75 N/A Equipment $ $CAD \u20ac XPF Bicycle in the Hold 100 - 145 100 - 150 75 -"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "BN",
+    "name": "Forward Air International Airlines",
+    "url": "https://www.luxwing.com/flying-pets-benefits-private-flight/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "BQ",
+    "name": "SkyAlps",
+    "url": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 5777,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "BR",
+    "name": "EVA Air",
+    "url": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "BZ",
+    "name": "Bluebird Airways",
+    "url": "https://www.bluebirdair.com/TRAVEL-INFORMATION/PETS-ON-BOARD",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.bluebirdair.com/TRAVEL-INFORMATION/PETS-ON-BOARD",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 15977,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "CA",
+    "name": "Air China",
+    "url": "https://www.airchina.us/US/GB/info/assistance/pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.airchina.us/US/GB/info/assistance/pets.html",
+    "contentType": "text/html;charset=UTF-8",
+    "textLength": 19316,
+    "reviewHints": [
+      "fully booked the transport of your dog as checked baggage or as cabin baggage, we can grant ticket change or refund. We will continue to communicate with the CDC in the Uni"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "CI",
+    "name": "China Airlines",
+    "url": "https://www.china-airlines.com/it/en/fly/prepare-for-the-fly/baggage/pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "CK",
+    "name": "China Cargo Airlines",
+    "url": "https://www.ckair.com/files/1751012603292.pdf",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.ckair.com/files/1751012603292.pdf",
+    "contentType": "application/pdf;charset=UTF-8",
+    "status": "pdf_requires_review"
+  },
+  {
+    "code": "CV",
+    "name": "Cargolux",
+    "url": "https://www.cargolux.com/products-services/cv-alive/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.cargolux.com/products-services/cv-alive/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 6078,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "CX",
+    "name": "Cathay Pacific",
+    "url": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 4612,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "CZ",
+    "name": "China Southern Airlines",
+    "url": "http://www.csair.com/us/en/tourguide/luggage_service/special_baggage/pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "code": "DE",
+    "name": "Condor",
+    "url": "https://www.condor.com/us/flight-preparation/baggage-and-animals/travelling-with-pets.jsp",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "DL",
+    "name": "Delta Air Lines",
+    "url": "https://www.delta.com/us/en/pet-travel/overview",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.delta.com/us/en/pet-travel/overview",
+    "contentType": "text/html",
+    "textLength": 9111,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "DV",
+    "name": "SCAT Airlines",
+    "url": "https://www.scat.kz/ru/luggage-and-hand-luggage/transportation-of-animals/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "E9",
+    "name": "Iberojet (Evelop Airlines)",
+    "url": "https://www.iberojet.com/en/passenger-guide",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.iberojet.com/en/passenger-guide",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 24500,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "EI",
+    "name": "Aer Lingus",
+    "url": "https://www.aerlingus.com/prepare/bags/travelling-with-pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.aerlingus.com/prepare/bags/travelling-with-pets/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 2224,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "EK",
+    "name": "Emirates",
+    "url": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-is-the-baggage-policy-for-itineraries-departing-from-and-arriving-in-africa/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "EY",
+    "name": "Etihad Airways",
+    "url": "https://www.etihad.com/en-us/fly-etihad/baggage/travelling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "F8",
+    "name": "Flair Airlines",
+    "url": "https://flyflair.com/pet-in-cabin",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "F9",
+    "name": "Frontier Airlines",
+    "url": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 13638,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "FI",
+    "name": "Icelandair",
+    "url": "https://www.icelandair.com/support/special-assistance/animal-transportation/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "FJ",
+    "name": "Fiji Airways",
+    "url": "https://www.fijiairways.com/en-us/book/cargo-and-freight",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "G3",
+    "name": "Gol Transportes A\u00e9reos",
+    "url": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+    "contentType": "text/html;charset=UTF-8",
+    "textLength": 8861,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "G4",
+    "name": "Allegiant Air",
+    "url": "https://www.allegiantair.com/traveling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "GB",
+    "name": "ABX Air",
+    "url": null,
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "no_source_gap"
+  },
+  {
+    "code": "GF",
+    "name": "Gulf Air",
+    "url": "https://www.gulfair.com/cargo",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.gulfair.com/cargo",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 11096,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "GQ",
+    "name": "SKY express",
+    "url": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 11128,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "GR",
+    "name": "Aurigny Air Services",
+    "url": "https://static.aurigny.com/cms/media/Documents/Forms/PET%20DECLARATION%20FORM.pdf",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://static.aurigny.com/cms/media/Documents/Forms/PET%20DECLARATION%20FORM.pdf",
+    "contentType": "application/pdf",
+    "status": "pdf_requires_review"
+  },
+  {
+    "code": "GV",
+    "name": "Grant Aviation",
+    "url": "https://www.flygrant.com/flying-with-us/faq/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "H1",
+    "name": "Hooters Air",
+    "url": "https://www.hahnair.com/download/en/ef3f7dc12536f9f43ee1f8e6b4404b35/553",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "H6",
+    "name": "Hageland Aviation Services",
+    "url": "https://euaircharter.com/en/useful-information/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "HA",
+    "name": "Hawaiian Airlines",
+    "url": "https://www.hawaiianairlines.com/our-services/special-assistance/traveling-with-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 308: Unknown Error"
+  },
+  {
+    "code": "HB",
+    "name": "Greater Bay Airlines",
+    "url": "https://www.greaterbay-airlines.com/content/dam/gba/hk/pdf/legal-and-policy/Conditions%20of%20Carriage%20For%20Passenger%20EN%20%28eff.%2005Sep25%29.pdf",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.greaterbay-airlines.com/content/dam/gba/hk/pdf/legal-and-policy/Conditions%20of%20Carriage%20For%20Passenger%20EN%20%28eff.%2005Sep25%29.pdf",
+    "contentType": "application/pdf",
+    "status": "pdf_requires_review"
+  },
+  {
+    "code": "IB",
+    "name": "Iberia",
+    "url": "https://www.iberia.com/us/fly-with-iberia/pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "J7",
+    "name": "FlyGabon (Afrijet Business Service)",
+    "url": "https://www.flygabon.online/en",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.flygabon.online/en",
+    "contentType": "text/html",
+    "textLength": 10,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "JB",
+    "name": "Helijet",
+    "url": "https://airhex.com/airlines/helijet/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "JL",
+    "name": "Japan Airlines",
+    "url": "https://www.jal.co.jp/jp/en/inter/support/pet/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "JU",
+    "name": "Air Serbia",
+    "url": "https://www.airserbia.com/en/info-and-help/travel-guidelines/traveling-with-your-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "KE",
+    "name": "Korean Air",
+    "url": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "KH",
+    "name": "Aloha Air Cargo",
+    "url": "https://www.alohaaircargo.com/specialized-shipping/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.alohaaircargo.com/specialized-shipping/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 11427,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "KL",
+    "name": "KLM Royal Dutch Airlines",
+    "url": "https://www.klm.com/travel/us_en/prepare_for_travel/travel_planning/pets/index.htm",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "KP",
+    "name": "ASKY",
+    "url": "https://www.flyasky.com/bj/en/plan/essentials/luggage",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.flyasky.com/bj/en/plan/essentials/luggage",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 8184,
+    "reviewHints": [
+      "BO 120 Pets Transportation (PETC / AVIH) Cats and dogs, as defined in current passenger tariffs, may be transported in the cabin or baggage compartment wh",
+      "USD) PETC (in cabin) Up to 7 kg 60 AVIH (in hold) 8 kg \u2013 23 kg 205 AVIH (in hold) 24 kg \u2013 32 kg 285 Book a Flight One way Round Trip Multi City From To Da",
+      "60 AVIH (in hold) 8 kg \u2013 23 kg 205 AVIH (in hold) 24 kg \u2013 32 kg 285 Book a Flight One way Round Trip Multi City From To Date Departure Date Return 1 Passe"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "KQ",
+    "name": "Kenya Airways",
+    "url": "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 17618,
+    "reviewHints": [
+      "on Hand Baggage Baggage Allowances Pet Carriage Baggage Restrictions Lost or Delayed Baggage Lost and Found Items View More Travel Services Meetings, Incentives, Conventi",
+      "on Hand Baggage Baggage Allowances Pet Carriage Baggage Restrictions Lost or Delayed Baggage Lost and Found Items View More Travel Services Meetings, Incentives, Conventi",
+      "will not be accepted as checked-in Animal in Hold (AVIH) or Pet in Cabin (PETC) on Kenya Airways flights. Live animals shall be consigned as cargo only. Exception S"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "KS",
+    "name": "Peninsula Airways",
+    "url": "https://air-connect.com/en/travel-conditions",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "KZ",
+    "name": "Nippon Cargo Airlines",
+    "url": "https://www.nca.aero/e/service/transport/nca_avi.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.nca.aero/e/service/transport/nca_avi.html",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 937,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "L4",
+    "name": "Lynx Aviation",
+    "url": "https://www.landline.com/terms-and-conditions/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LA",
+    "name": "LATAM Airlines",
+    "url": "https://www.latamairlines.com/nz/en/help-center/faq/pets/transport/animals-allowed",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "LEGACY:2F:6760c7ba07b45e22c001cd77",
+    "name": "Frontier Flying Service",
+    "url": "https://www.voeazul.com.br/br/pt/sua-viagem/pet-na-cabine",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:3C:6760c7be07b45e22c001cd91",
+    "name": "RegionsAir",
+    "url": "https://www.airchathams.co.nz/pets-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:4O:6760c7bb07b45e22c001cd7d",
+    "name": "Interjet",
+    "url": "https://airmontenegro.com/en/information-and-services/special_requirements",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:6A:6760c7b607b45e22c001cd65",
+    "name": "Aviacsa",
+    "url": "https://www.armeniaairways.am/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:B4:6760c7b607b45e22c001cd67",
+    "name": "Bankair",
+    "url": "https://flybeond.com/faqs",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:BF:6760c7bc07b45e22c001cd86",
+    "name": "MarkAir",
+    "url": "https://www.frenchbee.com/en/organize-my-trip/before-the-flight/animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:BQ:6760c7b607b45e22c001cd66",
+    "name": "Baltia Air Lines",
+    "url": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:DV:6760c7bd07b45e22c001cd87",
+    "name": "Nantucket Airlines",
+    "url": "https://www.scat.kz/en/luggage-and-hand-luggage/transportation-of-animals/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:E9:6760c7b707b45e22c001cd69",
+    "name": "Boston-Maine Airways",
+    "url": "https://www.iberojet.com/en/passengers-guide",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:GQ:6760c7b707b45e22c001cd68",
+    "name": "Big Sky Airlines",
+    "url": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:GR:6760c7ba07b45e22c001cd78",
+    "name": "Gemini Air Cargo",
+    "url": "https://www.aurigny.com/news/post/pet-friendly-flying",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:HB:6760c7ba07b45e22c001cd7b",
+    "name": "Harbor Airlines",
+    "url": "https://www.greaterbay-airlines.com/hk/en_HK/manage/our-services/passengers-with-special-needs.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:J7:6760c7c107b45e22c001cd9b",
+    "name": "ValuJet Airlines",
+    "url": "https://www.afrijet.com/en/our-conditions-of-carriage/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:KP:6760c7bc07b45e22c001cd83",
+    "name": "Pan African",
+    "url": "https://www.flyasky.com/gh/en/plan/essentials/animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:NE:6760c7bd07b45e22c001cd8a",
+    "name": "Northeast Airlines",
+    "url": "https://www.nesmaairlines.com/pets-in-cabin",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:OW:6760c7b907b45e22c001cd73",
+    "name": "Executive Airlines",
+    "url": "https://www.skywardexpress.co.ke/TRAVEL-INFORMATION/No-Pets-Policy",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:PT:6760c7b807b45e22c001cd6e",
+    "name": "Capital Cargo International Airlines",
+    "url": "https://piedmont-airlines.com/2024/02/loveyourpetday-year-round-at-piedmont/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:RF:6760c7b907b45e22c001cd75",
+    "name": "Florida West International Airways",
+    "url": "https://www.aerok.com/en/service/pet",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:TI:6760c7c007b45e22c001cd98",
+    "name": "Tol-Air Services",
+    "url": "https://www.tailwind.com.tr/seyahat-bilgileri",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:TW:6760c7c007b45e22c001cd99",
+    "name": "Trans World Airlines",
+    "url": "https://www.twayair.com/app/serviceInfo/contents/1070?regionCode=JP&langCode=ja-JP",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LEGACY:W2:6760c7b707b45e22c001cd6c",
+    "name": "Canadian Western Airlines",
+    "url": "https://flexflight.dk/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "LF",
+    "name": "Contour Airlines",
+    "url": "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 4702,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "LH",
+    "name": "Lufthansa",
+    "url": "https://www.lufthansa.com/be/en/travelling-with-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "LO",
+    "name": "LOT Polish Airlines",
+    "url": "https://www.lot.com/us/en/journey/special-services/traveling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.lot.com/us/en/journey/special-services/traveling-with-pets",
+    "contentType": "text/html",
+    "textLength": 397,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "LX",
+    "name": "Swiss International Air Lines",
+    "url": "https://www.swiss.com/us/en/prepare/special-care/animals-travelling",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "LY",
+    "name": "El Al",
+    "url": "https://www.elal.com/eng/baggage/pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.elal.com/eng/baggage/pets",
+    "contentType": "text/html",
+    "textLength": 1,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "M5",
+    "name": "Kenmore Air",
+    "url": "https://kenmoreair.com/flying-with-your-fur-baby/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://kenmoreair.com/flying-with-your-fur-baby/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 4900,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "M6",
+    "name": "Amerijet International",
+    "url": "https://www.amerijet.com/shipping/products/live-animals/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://amerijet.com/products/live-animals-poultry/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 1538,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "MH",
+    "name": "Malaysia Airlines",
+    "url": "https://www.malaysiaairlines.com/us/en/home.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.malaysiaairlines.com/us/en/home.html",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 3385,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "MO",
+    "name": "Calm Air",
+    "url": "https://www.calmair.com/before-you-fly/special-items/pet-travel",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.calmair.com/before-you-fly/special-items/pet-travel",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 6296,
+    "reviewHints": [
+      "c. cannot be carried in the cabin. Pets in the Baggage Compartment Your pet will travel on the same flight as you do in a temperature-controlled and ventilated baggage c"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "MU",
+    "name": "China Eastern Airlines",
+    "url": "https://us.ceair.com/newCMS/us/en/content/en_Header/headerBottom/service/Infomation/ticket/201903/t20190305_2971.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "code": "MX",
+    "name": "Breeze Airways",
+    "url": "https://www.flybreeze.com/support?a=Traveling-with-Pets-%28Dogs-and-Cats%29---id--qM_XO2oTRkaFa3JII8uRuQ",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "N/A",
+    "name": "North Coast Air Services Ltd",
+    "url": "www.nesmaairlines.com",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "N8",
+    "name": "National Airlines",
+    "url": "https://www.nationalairlines.com/contract-of-carriage/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.nationalairlines.com/contract-of-carriage/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 3756,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "NC*",
+    "name": "Northern Air Cargo",
+    "url": "https://www.nac.aero/specialized-shipping/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.nac.aero/specialized-shipping/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 5283,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "NE",
+    "name": "Nesma Airlines",
+    "url": "https://www.nesmaairlines.com/pets-in-cabin",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "code": "NH",
+    "name": "All Nippon Airways",
+    "url": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 17774,
+    "reviewHints": [
+      " may not be possible to check in a pet as baggage due to the laws and regulations of a country/region and its quarantine system. Customers who will be entering the ",
+      "e Flight Conditions In addition to pets, baggage and cargo are also loaded in the cargo room. Environmental conditions inside the cargo room can affect your pet's ",
+      "ertificate is used to identify the animal, the holding period will be within 12 hours. If the animal cannot be identified by microchip, the holding period may be up t"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "OH",
+    "name": "PSA Airlines",
+    "url": null,
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "no_source_gap"
+  },
+  {
+    "code": "OO",
+    "name": "SkyWest Airlines",
+    "url": "https://www.skywest.com/fly-skywest-airlines/customer-information#!traveling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "OP",
+    "name": "Chalk's International Airlines",
+    "url": "https://flypassionair.com/pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "OR",
+    "name": "TUI fly",
+    "url": "",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "no_source_gap"
+  },
+  {
+    "code": "OS",
+    "name": "Austrian Airlines",
+    "url": "https://www.austrian.com/at/en/travelling-with-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "OW",
+    "name": "Skyward Airlines",
+    "url": "https://skywardairlines.com/pet-carriage-policy/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://skywardairlines.com/pet-carriage-policy/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 3962,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "OZ",
+    "name": "Asiana Airlines",
+    "url": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "PB",
+    "name": "Provincial Airlines",
+    "url": "https://www.palairlines.ca/en/fly-right/special-services/traveling-with-pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "code": "PD",
+    "name": "Porter Airlines",
+    "url": "https://www.flyporter.com/en-ca/travel-information/baggage/pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "PT",
+    "name": "Piedmont Airlines",
+    "url": "https://www.aa.com/pubcontent/en_US/travel-info/special-assistance/pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.aa.com/pubcontent/en_US/travel-info/special-assistance/pets.html",
+    "contentType": "text/html",
+    "textLength": 20448,
+    "reviewHints": [
+      "ation requirements. We only accept checked pets at the ticket counter for active-duty U.S. Military and U.S. State Department Foreign Service personnel traveling",
+      "t when traveling to / from Hawaii. Checked pets You can travel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s ",
+      "ravel with your pet to Hawaii as a checked pet if you: Only connect via Honolulu (HNL)* Follow Hawaii\u2019s quarantine rules Animal quarantine rules in Hawaii Opens "
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "Q4",
+    "name": "Euroairlines, S.L.",
+    "url": null,
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "no_source_gap"
+  },
+  {
+    "code": "QF",
+    "name": "Qantas Airways",
+    "url": "https://www.qantas.com/mx/en/travel-info/travelling-with-pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.qantas.com/en-mx/travel-information/pets",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 2042,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "QK",
+    "name": "Air Canada Jazz",
+    "url": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 24900,
+    "reviewHints": [
+      " apply to travelling with a cat or dog in the baggage compartment? Click on the links below to learn about very important rules and restrictions that apply to travellin",
+      "that apply to travelling with your pet in the baggage compartment. Minimum age restriction In most cases, your cat or dog must be at least 10 weeks old and fully weaned",
+      "It is not recommended to transport animals as checked baggage on our Airbus A319-100 , A320-200 and A321-200 aircraft: the cargo compartment is not heated and temperatures can "
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "QR",
+    "name": "Qatar Airways",
+    "url": "https://www.qatarairways.com/en/baggage/animals.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "QX",
+    "name": "Horizon Air",
+    "url": "https://www.alaskaair.com/content/travel-info/pets?srsltid=AfmBOor_mk30L6RysmsZ5QPZlxlIrTiFxdaYOqkFKPObcLUPVPVM_11d",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.alaskaair.com/content/travel-info/pets?srsltid=AfmBOor_mk30L6RysmsZ5QPZlxlIrTiFxdaYOqkFKPObcLUPVPVM_11d",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 6262,
+    "reviewHints": [
+      "in a cabin. Pets in cabin policies Pets in baggage compartment Pets can travel in our climate-controlled baggage compartment. Pets in baggage compartment policies Pe",
+      "te-controlled baggage compartment. Pets in baggage compartment policies Pet traveling to Hawaii and pets traveling internationally have additional requirements. Gues"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "RF",
+    "name": "Aero K Airlines",
+    "url": "https://www.aerok.com/en/service/pet",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "RJ",
+    "name": "Royal Jordanian",
+    "url": "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.rj.com/en/info-and-tips/special-services/flying-with-pets",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 29157,
+    "reviewHints": [
+      "eling with Children Traveling with Pets Baggage Checked Baggage Baggage Allowance Carry On Oversized Baggage Baggage Restrictions Baggage Claim Royal Club Program",
+      "triction. Pets Checked as Baggage (AVIH) Pets such as dogs, cats accompanying a passenger on the same flight may be accepted as checked baggage. Pets will",
+      "Procedures Section. A Maximum of 4 AVIH only, is allowed per aircraft. Live Animal Acceptance Checklist shall be signed by the passengers for AVIH accepta"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "RV",
+    "name": "Air Canada Rouge",
+    "url": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html#/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 24900,
+    "reviewHints": [
+      " apply to travelling with a cat or dog in the baggage compartment? Click on the links below to learn about very important rules and restrictions that apply to travellin",
+      "that apply to travelling with your pet in the baggage compartment. Minimum age restriction In most cases, your cat or dog must be at least 10 weeks old and fully weaned",
+      "It is not recommended to transport animals as checked baggage on our Airbus A319-100 , A320-200 and A321-200 aircraft: the cargo compartment is not heated and temperatures can "
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "S4",
+    "name": "SATA International",
+    "url": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.azoresairlines.pt/en/information/special-services/travelling-with-pets",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 41610,
+    "reviewHints": [
+      "d, free of charge, in the hold, as AVIH; or Travel on a later flight with seat availability, free of charge for the change associated with the purchased f",
+      "d, free of charge, in the hold, as AVIH; or If, due to the size of the service dog, an extra seat is needed and/or requested by the passenger to be transp",
+      "d, free of charge, in the hold, as AVIH*, or Upgrade to Comfort Class if the legroom is available, subject to the fare difference (the change penalty asso"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "SK",
+    "name": "Scandinavian Airlines",
+    "url": "https://www.flysas.com/us-en/travel-info/special-travel-needs/travel-with-animals/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "SN",
+    "name": "Brussels Airlines",
+    "url": "https://www.brusselsairlines.com/us/en/special-care/pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "SQ",
+    "name": "Singapore Airlines",
+    "url": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.singaporeair.com/en_UK/us/travel-info/special-assistance/travelling-with-pets/",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 11214,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "SV",
+    "name": "Saudi Arabian Airlines",
+    "url": "https://www.saudia.com/pages/before-flying/travel-information/travelling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.saudia.com/pages/before-flying/travel-information/travelling-with-pets",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 690,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "SY",
+    "name": "Sun Country Airlines",
+    "url": "https://www.suncountry.com/help-center/traveling-with-kids-or-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.suncountry.com/help-center/traveling-with-kids-or-pets",
+    "contentType": "text/html",
+    "textLength": 52,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "TI",
+    "name": "Tailwind Airlines",
+    "url": "https://www.tailwind.com.tr/seyahat-bilgileri",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "TJ",
+    "name": "Tradewind Aviation",
+    "url": "https://www.flytradewind.com/blog/aviation-private-aviation-for-pets-when-dogs-fly-tradewind/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.flytradewind.com/blog/aviation-private-aviation-for-pets-when-dogs-fly-tradewind/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 5338,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "TK",
+    "name": "Turkish Airlines",
+    "url": "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "TN",
+    "name": "Air Tahiti Nui",
+    "url": "https://www.airtahitinui.com/en/transporting-pets-and-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.airtahitinui.com/en/transporting-pets-and-animals",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 13420,
+    "reviewHints": [
+      "sa, ... Read more ... Transport of animals in the hold Special assistance Special meals Baggage Policies ATN: Footer menu block About us Our company News Photo & Video G"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "TP",
+    "name": "TAP Portugal",
+    "url": "https://www.flytap.com/en-us/information/traveling-with-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.flytap.com/en-us/information/traveling-with-animals",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 2181,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "TS",
+    "name": "Air Transat",
+    "url": "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 39723,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "TW",
+    "name": "Trinity Airways",
+    "url": "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.trinityairways.com/app/serviceInfo/contents/1070?langCode=en-US&regionCode=SG",
+    "contentType": "text/html;charset=UTF-8",
+    "textLength": 16956,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "UA",
+    "name": "United Airlines",
+    "url": "https://www.united.com/ual/en/us/fly/travel/animals.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "The read operation timed out"
+  },
+  {
+    "code": "UX",
+    "name": "Air Europa",
+    "url": "https://www.aireuropa.com/us/en/aea/travel-information/passengers/pets.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "code": "VA",
+    "name": "Virgin Australia",
+    "url": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 4624,
+    "reviewHints": [
+      "re ready to take good care of your animal in the cargo hold. Which travel experience is right for me and my animal or pet? Need help figuring out which service you need? Get "
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "VB",
+    "name": "Viva Aerobus",
+    "url": "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/travel-with-animals",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.vivaaerobus.com/en-us/info/get-ready-to-fly/travel-with-animals",
+    "contentType": "text/html",
+    "textLength": 136,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "VS",
+    "name": "Virgin Atlantic",
+    "url": "https://help.virginatlantic.com/pk/en/policies/conditions-of-carriage/article-16.html",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 308: Permanent Redirect"
+  },
+  {
+    "code": "W2",
+    "name": "FlexFlight",
+    "url": "https://flexflight.dk/wp-content/uploads/2026/01/FXT_GTC_REV3_010726.pdf",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://flexflight.dk/wp-content/uploads/2026/01/FXT_GTC_REV3_010726.pdf",
+    "contentType": "application/pdf",
+    "status": "pdf_requires_review"
+  },
+  {
+    "code": "WG",
+    "name": "Sunwing Airlines",
+    "url": "https://www.sunwing.ca/en/sunwing-airlines/special-assistance",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "identity_excluded"
+  },
+  {
+    "code": "WN",
+    "name": "Southwest Airlines",
+    "url": "https://support.southwest.com/helpcenter/article/pet-policy",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://support.southwest.com/helpcenter/article/pet-policy",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 1,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "WS",
+    "name": "WestJet",
+    "url": "https://www.westjet.com/en-ca/pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.westjet.com/en-ca/pets",
+    "contentType": "text/html;charset=utf-8",
+    "textLength": 25173,
+    "reviewHints": [
+      " for pets: In the cabin (carry-on) Checked animals Pets as cargo Reservations and fees Space for pets can be reserved online or by phone. To add your pet to your tr",
+      "ong breeds will not be accepted as checked animals. They must be transported in a CR 82 crate and booked by Westjet Cargo About the container or crate: A CR 82 crat",
+      "d. If you are travelling with your pet in checked baggage, please ensure you allow adequate time to check in. You may be required to accompany your pet through additional s"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "WT",
+    "name": "Wasaya Airways",
+    "url": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+    "contentType": "text/html; charset=UTF-8",
+    "textLength": 7370,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "XE",
+    "name": "JSX (airline)",
+    "url": "https://assets.ctfassets.net/we0wnls2rnwy/3u3gnTymRYEfJjhGNvw2nr/9825a4d30e81d54ed1e183f68af676c2/Pet_Policy__3_.pdf",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://assets.ctfassets.net/we0wnls2rnwy/3u3gnTymRYEfJjhGNvw2nr/9825a4d30e81d54ed1e183f68af676c2/Pet_Policy__3_.pdf",
+    "contentType": "application/pdf",
+    "status": "pdf_requires_review"
+  },
+  {
+    "code": "XP",
+    "name": "Avelo Airlines",
+    "url": "https://www.aveloair.com/help/traveling-with-pets",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "status": "retrieval_gap",
+    "error": "HTTP Error 406: Not Acceptable"
+  },
+  {
+    "code": "Y4",
+    "name": "Volaris",
+    "url": "https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 16624,
+    "reviewHints": [
+      "rior to the flight. \u25a0 On board and checked pet services are not available for Frontier-operated flights, whether direct or connecting. \u25a0 Dogs may travel in any w"
+    ],
+    "status": "content_requires_review"
+  },
+  {
+    "code": "YQ",
+    "name": "TAR Aerolineas",
+    "url": "https://tarmexico.com/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://tarmexico.com/",
+    "contentType": "text/html",
+    "textLength": 93,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  },
+  {
+    "code": "ZN",
+    "name": "Zambia Airlines",
+    "url": "https://www.zambia-airways.com/",
+    "checkedAt": "2026-11-19",
+    "method": "direct primary-page HTTP retrieval; no fee verification inferred",
+    "http": 200,
+    "finalUrl": "https://www.zambia-airways.com/",
+    "contentType": "text/html; charset=utf-8",
+    "textLength": 138,
+    "reviewHints": [],
+    "status": "no_readable_checked_pet_evidence"
+  }
+]

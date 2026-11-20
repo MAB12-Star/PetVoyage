@@ -1,0 +1,1270 @@
+{
+  "date": "2026-11-19",
+  "updates": [
+    {
+      "code": "IB",
+      "source": "https://www.iberia.com/es/fly-with-iberia/pets/",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 90,
+          "maxAmount": 385,
+          "currency": "EUR",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range includes direct and connecting tariffs across three weight bands and zones. Highest-priced zone applies. Pay at airport. Connections must be 90 minutes to 4 hours; request at least 48 hours ahead."
+          ],
+          "sourceUrl": "https://www.iberia.com/es/fly-with-iberia/pets/",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 45
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 110,
+          "maxAmount": 455,
+          "currency": "USD",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range includes direct and connecting tariffs across three weight bands and zones. Highest-priced zone applies. Pay at airport. Connections must be 90 minutes to 4 hours; request at least 48 hours ahead."
+          ],
+          "sourceUrl": "https://www.iberia.com/es/fly-with-iberia/pets/",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 45
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 80,
+          "maxAmount": 335,
+          "currency": "GBP",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range includes direct and connecting tariffs across three weight bands and zones. Highest-priced zone applies. Pay at airport. Connections must be 90 minutes to 4 hours; request at least 48 hours ahead."
+          ],
+          "sourceUrl": "https://www.iberia.com/es/fly-with-iberia/pets/",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 45
+          }
+        }
+      ]
+    },
+    {
+      "code": "LX",
+      "source": "https://www.swiss.com/content/lx/markets/ch/en/prepare/special-care/animals-travelling",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 80,
+          "maxAmount": 380,
+          "currency": "EUR",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans Swiss domestic through long-haul/Japan and both crate categories. Eligible transfers add EUR150/CHF170/USD170/CAD220; Zurich overnight handling adds CHF200. These surcharges are extra."
+          ],
+          "sourceUrl": "https://www.swiss.com/content/lx/markets/ch/en/prepare/special-care/animals-travelling",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 95,
+          "maxAmount": 445,
+          "currency": "USD",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans Swiss domestic through long-haul/Japan and both crate categories. Eligible transfers add EUR150/CHF170/USD170/CAD220; Zurich overnight handling adds CHF200. These surcharges are extra."
+          ],
+          "sourceUrl": "https://www.swiss.com/content/lx/markets/ch/en/prepare/special-care/animals-travelling",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 120,
+          "maxAmount": 570,
+          "currency": "CAD",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans Swiss domestic through long-haul/Japan and both crate categories. Eligible transfers add EUR150/CHF170/USD170/CAD220; Zurich overnight handling adds CHF200. These surcharges are extra."
+          ],
+          "sourceUrl": "https://www.swiss.com/content/lx/markets/ch/en/prepare/special-care/animals-travelling",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 90,
+          "maxAmount": 440,
+          "currency": "CHF",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans Swiss domestic through long-haul/Japan and both crate categories. Eligible transfers add EUR150/CHF170/USD170/CAD220; Zurich overnight handling adds CHF200. These surcharges are extra."
+          ],
+          "sourceUrl": "https://www.swiss.com/content/lx/markets/ch/en/prepare/special-care/animals-travelling",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "OS",
+      "source": "https://www.austrian.com/ba/en/plan/special-requirements/travelling-with-animals",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 80,
+          "maxAmount": 380,
+          "currency": "EUR",
+          "basis": "per_pet_per_segment",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans domestic to long-haul and both crate sizes. Small crate at most 60×45×40 cm; larger crates use higher tier. Additional ticket service fee applies."
+          ],
+          "sourceUrl": "https://www.austrian.com/ba/en/plan/special-requirements/travelling-with-animals",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "SN",
+      "source": "https://www.brusselsairlines.com/bg/en/special-care/pets/cats-and-dogs-in-the-hold",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 80,
+          "maxAmount": 380,
+          "currency": "EUR",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans intra-Africa, Europe and long-haul routes and both crate categories. Brussels-operated one-way travel only."
+          ],
+          "sourceUrl": "https://www.brusselsairlines.com/bg/en/special-care/pets/cats-and-dogs-in-the-hold",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 95,
+          "maxAmount": 445,
+          "currency": "USD",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans intra-Africa, Europe and long-haul routes and both crate categories. Brussels-operated one-way travel only."
+          ],
+          "sourceUrl": "https://www.brusselsairlines.com/bg/en/special-care/pets/cats-and-dogs-in-the-hold",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 120,
+          "maxAmount": 570,
+          "currency": "CAD",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans intra-Africa, Europe and long-haul routes and both crate categories. Brussels-operated one-way travel only."
+          ],
+          "sourceUrl": "https://www.brusselsairlines.com/bg/en/special-care/pets/cats-and-dogs-in-the-hold",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 90,
+          "maxAmount": 440,
+          "currency": "CHF",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range spans intra-Africa, Europe and long-haul routes and both crate categories. Brussels-operated one-way travel only."
+          ],
+          "sourceUrl": "https://www.brusselsairlines.com/bg/en/special-care/pets/cats-and-dogs-in-the-hold",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "source": "https://www.condor.com/en-us/information-services/special-needs/traveling-with-pets/",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 95,
+          "maxAmount": 310,
+          "currency": "USD",
+          "basis": "per_pet_per_segment",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Published USD range spans two crate widths and available flight zones. Advance registration required at least 48 hours ahead. Direct flights only; Egypt, China, Jamaica, Mauritius, South Africa and UAE exclusions must be checked. Late/unregistered charges extra."
+          ],
+          "sourceUrl": "https://www.condor.com/en-us/information-services/special-needs/traveling-with-pets/",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "TP",
+      "source": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 78,
+          "maxAmount": 320,
+          "currency": "EUR",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+          ],
+          "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 45,
+            "max32Countries": [
+              "US",
+              "HU",
+              "FR",
+              "NL"
+            ]
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 95,
+          "maxAmount": 379,
+          "currency": "USD",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+          ],
+          "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 45,
+            "max32Countries": [
+              "US",
+              "HU",
+              "FR",
+              "NL"
+            ]
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 132,
+          "maxAmount": 529,
+          "currency": "CAD",
+          "basis": "per_direction",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Range includes seasons, channels, routes and two loaded-weight categories. To/from/transit US, Hungary, France or Netherlands max32kg; elsewhere max45kg. Lisbon–Luanda requires cargo. Lisbon/Porto layovers >=6h require collection and re-check. African seasonal embargo applicability requires confirmation."
+          ],
+          "sourceUrl": "https://www.flytap.com/en-gb/information/traveling-with-animals/pets",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 45,
+            "max32Countries": [
+              "US",
+              "HU",
+              "FR",
+              "NL"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "code": "UX",
+      "source": "https://www.aireuropa.com/es/en/aea/informacion-para-volar/pasajeros/mascotas.html",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 90,
+          "maxAmount": 350,
+          "currency": "EUR",
+          "basis": "per_pet_per_segment",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Published range spans domestic to long-haul categories. Planning assumes a charge per flight; confirm connecting-flight billing. Maximum50kg pet+crate. Non-EU connections via Madrid require >=3h. Summer Madrid connection restrictions apply."
+          ],
+          "sourceUrl": "https://www.aireuropa.com/es/en/aea/informacion-para-volar/pasajeros/mascotas.html",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 50
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 110,
+          "maxAmount": 425,
+          "currency": "USD",
+          "basis": "per_pet_per_segment",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Published range spans domestic to long-haul categories. Planning assumes a charge per flight; confirm connecting-flight billing. Maximum50kg pet+crate. Non-EU connections via Madrid require >=3h. Summer Madrid connection restrictions apply."
+          ],
+          "sourceUrl": "https://www.aireuropa.com/es/en/aea/informacion-para-volar/pasajeros/mascotas.html",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 50
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 78,
+          "maxAmount": 304,
+          "currency": "GBP",
+          "basis": "per_pet_per_segment",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Published range spans domestic to long-haul categories. Planning assumes a charge per flight; confirm connecting-flight billing. Maximum50kg pet+crate. Non-EU connections via Madrid require >=3h. Summer Madrid connection restrictions apply."
+          ],
+          "sourceUrl": "https://www.aireuropa.com/es/en/aea/informacion-para-volar/pasajeros/mascotas.html",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 50
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 89,
+          "maxAmount": 345,
+          "currency": "CHF",
+          "basis": "per_pet_per_segment",
+          "routeScope": "General published range across eligible checked-pet routes and crate sizes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Published range spans domestic to long-haul categories. Planning assumes a charge per flight; confirm connecting-flight billing. Maximum50kg pet+crate. Non-EU connections via Madrid require >=3h. Summer Madrid connection restrictions apply."
+          ],
+          "sourceUrl": "https://www.aireuropa.com/es/en/aea/informacion-para-volar/pasajeros/mascotas.html",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true,
+            "maxCombinedKg": 50
+          }
+        }
+      ]
+    },
+    {
+      "code": "9M",
+      "source": "https://www.flycma.com/terms-conditions",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "range",
+          "minAmount": 110,
+          "maxAmount": 133,
+          "currency": "CAD",
+          "basis": "per_direction",
+          "routeScope": "Domestic flights within Canada",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "conditions": [
+            "Planning range across published categories, not a confirmed route-specific quote.",
+            "Pet, loaded crate, operating aircraft, route, weather and space must be accepted by the airline.",
+            "Additional taxes, handling and transfer fees are not assumed included.",
+            "Official page gives $110–133 each direction; CAD currency is a planning assumption for this Canadian domestic carrier. Confirm currency/taxes. Maximum2 connections and10h transit; call 1-888-865-8585 to pre-register."
+          ],
+          "sourceUrl": "https://www.flycma.com/terms-conditions",
+          "evidenceNote": "Official airline page/table reviewed November 19, 2026; range retains unresolved route/crate category instead of choosing a misleading exact fee.",
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "calculation": {
+            "generalPlanningRange": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "LO",
+      "source": "https://www.lot.com/ch/en/journey/special-services/traveling-with-pets/animal-in-hold",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "quote",
+          "basis": "per_direction",
+          "routeScope": "LOT-operated eligible routes",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.lot.com/es/en/help-center/animals-transport/how-much-it-costs-to-transport-a-pet",
+          "conditions": [
+            "Exact price shown during ticket booking or Manage My Booking. Register service up to12h before departure; availability not guaranteed. UK/UAE cargo-only; no pets to Iceland; brachycephalic breeds prohibited in hold.",
+            "https://www.lot.com/us/en/manage-booking"
+          ],
+          "evidenceNote": "Official LOT fee FAQ publishes a booking-specific price method, not a universal rate."
+        }
+      ]
+    },
+    {
+      "code": "MH",
+      "source": "https://www.malaysiaairlines.com/content/dam/mh/my/en/travel-info/baggage/MAB-general-conditions-of-carriage.pdf",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "quote",
+          "basis": "needs_confirmation",
+          "routeScope": "Eligible Malaysia-operated routes only",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.malaysiaairlines.com/content/dam/mh/my/en/travel-info/baggage/MAB-general-conditions-of-carriage.pdf",
+          "conditions": [
+            "Pet+container+food are excess baggage, not free baggage allowance. Ask airline for route-specific live-animal charge; do not substitute ordinary prepaid extra-baggage prices.",
+            "Contact Global Customer Contact Centre +603-7843-3000. Interline checked pets not accepted under published tariff."
+          ],
+          "evidenceNote": "Official conditions confirm charging method; no separately verified universal amount."
+        }
+      ]
+    },
+    {
+      "code": "WT",
+      "source": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "quote",
+          "basis": "needs_confirmation",
+          "routeScope": "Eligible Wasaya baggage-compartment arrangements",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://wasaya.com/travel-tips/pets-in-the-cabin/",
+          "conditions": [
+            "Arrange with Wasaya >=24h in advance. Hard kennel; no interlining. B1900D/PC12 rear holds lack temperature control; year-round liability waiver required. Ask airline for route/aircraft acceptance and price."
+          ],
+          "evidenceNote": "Official page distinguishes hold arrangements from the $50 cabin fee; hold fee not published."
+        }
+      ]
+    },
+    {
+      "code": "WN",
+      "source": "https://www.southwest.com/swa-resources/pdfs/corporate-commitments/contract-of-carriage.pdf",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Southwest does not transport pets in aircraft cargo compartments.",
+        "source": "https://www.southwest.com/swa-resources/pdfs/corporate-commitments/contract-of-carriage.pdf",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "PD",
+      "source": "https://www.flyporter.com/en-ca/travel-information/baggage/pets?version=10.1.1.0",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Porter does not permit pets in the baggage hold.",
+        "source": "https://www.flyporter.com/en-ca/travel-information/baggage/pets?version=10.1.1.0",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "XP",
+      "source": "https://www.aveloair.com/help/pet-policy",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Avelo does not allow pets in the cargo bin.",
+        "source": "https://www.aveloair.com/help/pet-policy",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "BQ",
+      "source": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "SkyAlps prohibits animals in the cargo hold.",
+        "source": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "JB",
+      "source": "https://helijet.com/scheduled-airline/travel-information/",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Helijet scheduled flights do not accept pets in cabin or cargo hold.",
+        "source": "https://helijet.com/scheduled-airline/travel-information/",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "F9",
+      "source": "https://faq.flyfrontier.com/help/do-you-allow-pets-on-the-plane",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Frontier does not accept checked pets; pet transport is in cabin only on eligible flights.",
+        "source": "https://faq.flyfrontier.com/help/do-you-allow-pets-on-the-plane",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "EI",
+      "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Aer Lingus pets require specialist pet-agent arrangements; animals presented at passenger check-in are not accepted. This is not a checked-baggage pet service.",
+        "source": "https://www.aerlingus.com/localized/en/modals/baggage-information.html",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "VA",
+      "source": "https://www.virginaustralia.com/eu/en/about-us/policies/legal/conditions-of-carriage/",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Virgin Australia freight animals are not checked baggage. Arrange cargo separately when cabin service does not apply.",
+        "source": "https://www.virginaustralia.com/eu/en/about-us/policies/legal/conditions-of-carriage/",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "TN",
+      "source": "https://au.airtahitinui.com/transport-animals-hold",
+      "rule": {
+        "id": "checked-hold-review-2026-11-19",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Air Tahiti Nui hold animals are arranged through cargo; request a shipment quote, not a checked-baggage pet price.",
+        "source": "https://au.airtahitinui.com/transport-animals-hold",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "AA",
+      "source": "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html",
+      "rule": {
+        "id": "american-hold-eligibility",
+        "mode": "hold",
+        "ordinaryPetsProhibited": true,
+        "message": "Checked pets are limited to active-duty U.S. Military and U.S. State Department Foreign Service personnel traveling on official orders. Ordinary travelers must arrange eligible American PetEmbark cargo separately. The military checked fee is not an ordinary-traveler offer.",
+        "source": "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html",
+        "checkedAt": "2026-11-19"
+      }
+    },
+    {
+      "code": "LA",
+      "source": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+      "fees": [
+        {
+          "mode": "hold",
+          "amount": 600,
+          "currency": "BRL",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic BR",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "BR"
+            },
+            "issuedFrom": "2026-11-18",
+            "maxCombinedKg": 45
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "cabin",
+          "amount": 250,
+          "currency": "BRL",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic BR",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "BR"
+            },
+            "issuedFrom": "2026-11-18"
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "hold",
+          "amount": 55000,
+          "currency": "CLP",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic CL excluding IPC",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "CL"
+            },
+            "issuedFrom": "2026-11-18",
+            "maxCombinedKg": 45
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "cabin",
+          "amount": 55000,
+          "currency": "CLP",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic CL excluding IPC",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "CL"
+            },
+            "issuedFrom": "2026-11-18"
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "hold",
+          "amount": 200000,
+          "currency": "COP",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic CO",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "CO"
+            },
+            "issuedFrom": "2026-11-18",
+            "maxCombinedKg": 45
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "cabin",
+          "amount": 90000,
+          "currency": "COP",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic CO",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "CO"
+            },
+            "issuedFrom": "2026-11-18"
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "hold",
+          "amount": 60,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic EC",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "EC"
+            },
+            "issuedFrom": "2026-11-18",
+            "maxCombinedKg": 45
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "cabin",
+          "amount": 45,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic EC",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "EC"
+            },
+            "issuedFrom": "2026-11-18"
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "hold",
+          "amount": 70,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic PE",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "PE"
+            },
+            "issuedFrom": "2026-11-18",
+            "maxCombinedKg": 45
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "cabin",
+          "amount": 50,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "Domestic PE",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "For passenger tickets issued on or after November18,2026; older tickets retain prior pricing.",
+            "Pet+kennel1–45kg for AVIH; breed, aircraft and route acceptance separate. Some taxes/stopover charges may be extra."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "domestic",
+              "country": "PE"
+            },
+            "issuedFrom": "2026-11-18"
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official November18,2026 LATAM notice. Effective date is ticket issue date, not flight date."
+        },
+        {
+          "mode": "hold",
+          "amount": 170,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "latam-regional",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "New ticket issuance from November18,2026; previous paid services/older-issued tickets retain applicable prior price.",
+            "All operating flights must be LATAM; maximum1 connection, layover under7h. Taxes and airport-exit stopovers may add charges."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "latam-regional"
+            },
+            "issuedFrom": "2026-11-18",
+            "maxCombinedKg": 45
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official LATAM Trade notice removes checked-pet weight price bands for newly issued tickets."
+        },
+        {
+          "mode": "cabin",
+          "amount": 200,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "latam-regional",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "New ticket issuance from November18,2026; previous paid services/older-issued tickets retain applicable prior price.",
+            "All operating flights must be LATAM; maximum1 connection, layover under7h. Taxes and airport-exit stopovers may add charges."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "latam-regional"
+            },
+            "issuedFrom": "2026-11-18"
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official LATAM Trade notice removes checked-pet weight price bands for newly issued tickets."
+        },
+        {
+          "mode": "hold",
+          "amount": 225,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "latam-longhaul",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "New ticket issuance from November18,2026; previous paid services/older-issued tickets retain applicable prior price.",
+            "All operating flights must be LATAM; maximum1 connection, layover under7h. Taxes and airport-exit stopovers may add charges."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "latam-longhaul"
+            },
+            "issuedFrom": "2026-11-18",
+            "maxCombinedKg": 45
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official LATAM Trade notice removes checked-pet weight price bands for newly issued tickets."
+        },
+        {
+          "mode": "cabin",
+          "amount": 250,
+          "currency": "USD",
+          "priceType": "fixed",
+          "basis": "per_direction",
+          "routeScope": "latam-longhaul",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.latamtrade.com/es_ar/comunicados/ANIMALES_EN_BODEGA_Y_CABINA_AVIH_PETC_Cambios_en_precios_mascotas_en_bodega_AVIH_y_cabina_PETC_SP",
+          "conditions": [
+            "New ticket issuance from November18,2026; previous paid services/older-issued tickets retain applicable prior price.",
+            "All operating flights must be LATAM; maximum1 connection, layover under7h. Taxes and airport-exit stopovers may add charges."
+          ],
+          "calculation": {
+            "routeRule": {
+              "kind": "latam-longhaul"
+            },
+            "issuedFrom": "2026-11-18"
+          },
+          "provenance": {
+            "batch": "checked-all-airlines-2026-11-19",
+            "method": "official_source"
+          },
+          "evidenceNote": "Official LATAM Trade notice removes checked-pet weight price bands for newly issued tickets."
+        }
+      ],
+      "replaceAllFees": true
+    }
+  ]
+}

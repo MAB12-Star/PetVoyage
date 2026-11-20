@@ -26,11 +26,11 @@ function amounts(fee){
  if(['fixed','estimate','ceiling'].includes(fee.priceType)&&Number.isFinite(fee.amount))return [fee.amount,fee.amount];
  return null;
 }
-function unit(fee){const b=String(fee.basis||'');return /segment|leg/.test(b)?'segment':/direction|one_way|connecting_journey/.test(b)?'direction':/per_booking|per_trip/.test(b)?'booking':'';}
+function unit(fee){const b=String(fee.basis||'');return /segment|leg/.test(b)?'segment':/direction|one_way|connecting_journey|per_journey/.test(b)?'direction':/per_booking|per_trip/.test(b)?'booking':'';}
 function currency(fee,origin,item,code){
  if(fee.currency)return fee.currency;
  if(code==='DL')return origin==='Canada'?'CAD':europe.has(origin)?'EUR':'USD';
- return fee.currencies?.includes(item.currency)?item.currency:fee.currencies?.length===1?fee.currencies[0]:'';
+ return fee.currencies?.includes(item.currency)?item.currency:fee.currencies?.includes('USD')?'USD':fee.currencies?.length===1?fee.currencies[0]:'';
 }
 function directions(legs,item){
  let inbound=false;
@@ -70,8 +70,8 @@ async function estimate(item,dependencies={}){
   if((mode==='cabin'&&String(record?.inCompartment).toLowerCase()==='no')||(mode==='hold'&&String(record?.inCargo).toLowerCase()==='no')){row.message='The saved airline policy does not permit ordinary pets in this travel method. Choose another method or airline.';output.rows.push(row);continue;}
   const options=(saved?.fresh?saved.fees:[]).filter(f=>f.mode===mode&&(!f.species?.length||f.species.some(s=>compact(s).includes(compact(pet.species))))).map(f=>{
    const billing=unit(f),origin=countries[(billing==='direction'?group[0]:leg).from],destination=countries[(billing==='direction'?group.at(-1):leg).to];
-   return {fee:f,billing,origin,destination,score:scopeScore(f,origin,destination,leg,leg.code),values:amounts(f),currency:currency(f,origin,item,leg.code)};
-  }).filter(x=>x.score&&x.values&&x.currency&&x.billing&&x.values.every(n=>n>=0&&Number.isFinite(n))&&(!x.fee.effectiveFrom||String(leg.depart).slice(0,10)>=x.fee.effectiveFrom)&&(!x.fee.effectiveUntil||String(leg.depart).slice(0,10)<=x.fee.effectiveUntil))
+   return {fee:f,billing,origin,destination,score:require('./checkedPetFeeMatch').score(f,origin,destination,leg)??scopeScore(f,origin,destination,leg,leg.code),values:amounts(f),currency:currency(f,origin,item,leg.code)};
+  }).filter(x=>require('./checkedPetFeeMatch').eligible(x.fee,item,pet,countries)&&x.score&&x.values&&x.currency&&x.billing&&x.values.every(n=>n>=0&&Number.isFinite(n))&&(!x.fee.effectiveFrom||String(leg.depart).slice(0,10)>=x.fee.effectiveFrom)&&(!x.fee.effectiveUntil||String(leg.depart).slice(0,10)<=x.fee.effectiveUntil))
   .sort((a,b)=>b.score-a.score||(b.currency===item.currency)-(a.currency===item.currency)||b.values[1]-a.values[1]);
   const chosen=options[0];
   if(chosen&&(chosen.fee.conditions||[]).some(c=>/season.*not confirmed|season dates.*unconfirmed/i.test(c))){const seasonal=options.filter(o=>o.score===chosen.score&&o.currency===chosen.currency&&o.billing===chosen.billing&&(o.fee.conditions||[]).some(c=>/season/i.test(c)));if(seasonal.length>1){chosen.values=[Math.min(...seasonal.map(o=>o.values[0])),Math.max(...seasonal.map(o=>o.values[1]))];chosen.fee={...chosen.fee,priceType:'range',conditions:[...new Set(seasonal.flatMap(o=>o.fee.conditions||[])),'Range covers saved seasonal prices; applicable season dates still need airline confirmation.']};}}
@@ -81,7 +81,7 @@ async function estimate(item,dependencies={}){
    if(charged.has(key)){row.amount=0;row.minAmount=0;row.included=true;row.message='Included in the '+chosen.billing+' allowance shown for '+charged.get(key)+'.';}
    else{
     row.minAmount=chosen.values[0];row.amount=chosen.values[1];row.label=chosen.fee.priceType==='ceiling'?'Published ceiling for planning':chosen.fee.priceType==='range'?'Published planning range':chosen.score===5?'Comparable-route estimate':'Pet fee estimate';
-    row.message=(chosen.score===5?'Historical comparable route: '+chosen.fee.routeScope+'. ':'')+'One charge per pet/carrier per '+chosen.billing+'. Airline confirmation required.';
+    row.message=(chosen.fee.calculation?.generalPlanningRange?'Range spans published route/crate categories; exact category and extra charges require airline confirmation. ':'')+(chosen.score===5?'Historical comparable route: '+chosen.fee.routeScope+'. ':'')+'One charge per pet/carrier per '+chosen.billing+'. Airline confirmation required.';
     charged.set(key,row.route);
     output.totals[row.currency]=(output.totals[row.currency]||0)+row.amount;output.lowerTotals[row.currency]=(output.lowerTotals[row.currency]||0)+row.minAmount;
    }
