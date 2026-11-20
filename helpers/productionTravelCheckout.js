@@ -378,27 +378,8 @@ async function mutate(req, res, next) {
       require('./savedPets').select(item,available.filter(p=>ids.includes(p._id)));
       await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#pets-trip');
     }else if(action==='reprice'){
-
-      if(item.kind!=='hotel'||item.stage!=='review')throw Error('Return to the hotel review before updating guest nationality.');
-
-      if(!countries.some(c=>c.code===req.body.nationality))throw Error('Choose the actual guest nationality.');
-
-      const settings={...item.hotelSettings,nationality:req.body.nationality,examplePricing:false};
-      if(item.hotelSearchUrl?.startsWith('/hotels?')){const back=new URL(item.hotelSearchUrl,PUBLIC);back.searchParams.set('nationality',settings.nationality);item.hotelSearchUrl=back.pathname+back.search;}
-
-
-      try {
-        const rates=await require('./nuiteeHotelProduction').ratesFor([{id:item.hotelId}],settings);
-        const match=(rates.get(item.hotelId)||[]).find(r=>r.room===item.hotelRateMatch?.room&&r.meal===item.hotelRateMatch?.meal&&r.refundable===item.hotelRateMatch?.refundable);
-        if(!match)throw Error('The selected room is no longer available for these guests.');
-        item.hotelSettings=settings;item.quoteIsExample=false;item.roomUnavailable=false;item.offerId=match.offerId;item.amount=match.total;item.total=match.total;item.expires=Date.now()+20*60000;
-        await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#guest-details');
-      }catch{
-        item.hotelSettings=settings;item.roomUnavailable=true;item.quoteIsExample=true;
-        await store.save(item,true);
-        return render(req,res,item,'This room could not be confirmed for your dates and guests. No booking or charge was made. Choose another room or try new dates.');
-      }
-
+      if(item.kind!=='hotel'||item.stage!=='review')throw Error('Return to hotel guest details.');
+      return res.redirect(303,'/travel-checkout/'+item.id+'#guest-details');
     } else if (action === 'organize') {
       if (!item.receipt) throw Error('Trip organization is available after booking.');
 
@@ -429,7 +410,14 @@ async function mutate(req, res, next) {
 
         item.travelers = travelers; item.contact = contact; item.passengerCount = travelers.length;
 
-      } else { if(item.roomUnavailable)throw Error('This room is unavailable. Choose another room before continuing.');if(item.quoteIsExample)throw Error('Recheck the room price using the actual guest nationality before continuing.');Object.assign(item, hotelGuestsFrom(item, req.body)); }
+      } else {
+        Object.assign(item,hotelGuestsFrom(item,req.body));
+        if(item.environment!=='sandbox'){
+          item.guestNationality=String(req.body.guestNationality||'').slice(0,2).toUpperCase();
+          let quote;try{quote=await require('./hotelCheckoutQuote').prepare(item,req.body.guestNationality);}catch(error){await store.save(item,true);return render(req,res,item,error.message);}
+          if(quote.changed||Number(req.body.acceptedAmount)!==item.total){await store.save(item,true);return render(req,res,item,'The latest room total has changed. Review the updated amount before continuing. No payment has started.');}
+        }
+      }
 
       item.clientReference = item.clientReference || 'PV-' + item.id; item.stage = 'preparing'; await store.save(item);
 
