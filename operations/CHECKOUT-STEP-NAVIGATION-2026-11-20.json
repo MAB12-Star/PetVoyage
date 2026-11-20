@@ -1,0 +1,22 @@
+{
+  "realBookings": 0,
+  "changes": [
+    "Completed checkout steps are POST-backed navigation with CSRF/owner/processing-lock protection",
+    "Current step anchors to active form; future steps disabled until prerequisites complete",
+    "Returning clears final-price consent, rotates return nonce and increments payment version",
+    "Authorized/processing/3DS/unverifiable payments, confirmed bookings, expired quotes and busy states cannot go backward",
+    "Existing traveler/guest details and selected extras retained; unchanged details reuse current prebook",
+    "Changed details require fresh prebook and clear prior extras"
+  ],
+  "status": "published",
+  "realPayments": 0,
+  "date": "2026-11-20",
+  "tests": [
+    "Step transition guards and flight/hotel step template matrix",
+    "390/1440px browser navigation layout and no overflow",
+    "Actual hotel handler backward navigation and unchanged prebook reuse; provider/storage mocked"
+  ],
+  "publishedAt": "2026-11-20T23:57:15.458659+00:00",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/checkout-steps-20261120-235611",
+  "verification": "Warm app rollout; public home/flight search accessible; anonymous back action remains access protected. Authenticated production purchase not exercised."
+}

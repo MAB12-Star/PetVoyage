@@ -361,7 +361,10 @@ async function mutate(req, res, next) {
 
     const action = req.params.action;
 
-    if(action==='pet-concierge'){
+    if(action==='back'){
+      await require('./checkoutSteps').back(item,req.body.step,provider);
+      await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#checkout-active-step');
+    }else if(action==='pet-concierge'){
       if(req.body.concierge==='yes'&&(await require('./petItineraryCheck').check(item)).status==='restricted')throw Error('Your selected pet travel method conflicts with a published connection rule. Change the itinerary or travel method before requesting setup.');
       require('./petFlightConcierge').choose(item,req.body.concierge==='yes');
       await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#pet-concierge');
@@ -403,6 +406,7 @@ async function mutate(req, res, next) {
       if (item.stage !== 'review') return res.redirect(303, '/travel-checkout/' + item.id);
 
       if (expired(item)) throw Error('This search quote expired. Start a fresh search.');
+      const previousDetails=require('./checkoutSteps').details(item);
 
       if(item.kind==='hotel'&&!item.hotelPetPolicy){try{const response=await require('./travelLookups').get(item.environment,'hotel',{hotelId:item.hotelId},180000);item.hotelPetPolicy=require('./hotelPetPolicy').interpret(response.data||{});}catch{throw Error('The hotel pet policy could not be checked. Try again before continuing.');}}
       if (req.body.detailsAccepted !== 'yes') throw Error('Confirm the traveler details before continuing.');
@@ -425,6 +429,7 @@ async function mutate(req, res, next) {
         }
       }
 
+      if(item.prebookId&&previousDetails===require('./checkoutSteps').details(item)){item.stage='extras';await store.save(item,true);return res.redirect(303,'/travel-checkout/'+item.id+'#checkout-active-step');}
       item.clientReference = item.clientReference || 'PV-' + item.id; item.stage = 'preparing'; await store.save(item);
 
       const body = item.kind === 'flight' ? { offerId: item.offerId, usePaymentSdk: true, contact: item.contact, passengers: item.travelers, sessionId: item.id } : { offerId: item.offerId, usePaymentSdk: true };
@@ -435,6 +440,7 @@ async function mutate(req, res, next) {
         applyPrebook(item,first(prebook.data));
       }else applyPrebook(item, first(await provider.request(item.kind,item.environment,'prebooks',body)));
 
+      item.selected=[];item.selectedLines=[];
       item.stage = 'extras'; await store.save(item, true);
 
     } else if (action === 'extras') {
