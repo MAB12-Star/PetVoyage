@@ -1,0 +1,34 @@
+<% const admin=currentUser?.role==='admin';const flight=kind==='flights'; %>
+<section class="pv-scout-booking" data-scout-booking="<%= kind %>">
+<h2><%= flight?'Compare flights for your trip':'Pet-friendly stays for your trip' %></h2>
+<p><%= flight?'Compare passenger fares and operating-airline pet policies, then continue to booking.':'Search PetVoyage hotels with Pets allowed selected. Review dog and cat policies before choosing a room.' %></p>
+<% if(admin){ %>
+<form class="pv-scout-search" data-scout-search="<%= kind %>">
+<label>Search mode<select name="environment"><option value="production">Production · admin preview</option><option value="sandbox">Sandbox · test inventory</option></select></label>
+<% if(flight){ %>
+<label>Trip type<select name="tripType"><option value="roundtrip" <%= plan.returnDate?'selected':'' %>>Round trip</option><option value="oneway" <%= !plan.returnDate?'selected':'' %>>One way</option></select></label>
+<label>From<input name="fromText" data-travel-lookup="airports" data-value-field="from" value="<%= plan.departureAirport||'' %>" required placeholder="City or airport"><input type="hidden" name="from" value="<%= plan.departureAirport||'' %>"></label>
+<label>To<input name="toText" data-travel-lookup="airports" data-value-field="to" value="<%= plan.destinationAirport||'' %>" required placeholder="City or airport"><input type="hidden" name="to" value="<%= plan.destinationAirport||'' %>"></label>
+<label>Departure<input type="date" name="depart" value="<%= plan.departureDate||'' %>" required></label>
+<label>Return<input type="date" name="returnDate" value="<%= plan.returnDate||'' %>"></label>
+<input type="hidden" name="pet" value="<%= plan.petType %>">
+<label class="pv-scout-direct"><input type="checkbox" name="nonstop" value="1"> Direct flights only</label>
+<% }else{ %>
+<label class="pv-scout-wide">Destination<input name="destination" data-travel-lookup="places" data-value-field="placeId" value="<%= [plan.destinationCity,plan.destination].filter(Boolean).join(', ') %>" required><input type="hidden" name="placeId"></label>
+<label>Check-in<input type="date" name="checkin" value="<%= plan.departureDate||'' %>" required></label>
+<label>Check-out<input type="date" name="checkout" value="<%= plan.returnDate||'' %>" required></label>
+<input type="hidden" name="pets" value="allowed">
+<p class="pv-scout-wide">Stay dates start from your trip dates. Adjust check-in for overnight flights. Guest nationality is confirmed before booking; search prices may be labeled examples.</p>
+<% } %>
+<label>Adults<select name="adults"><% for(let n=1;n<=6;n++){ %><option><%= n %></option><% } %></select></label>
+<label>Currency<select name="currency"><% for(const c of ['USD','CAD','EUR','GBP','MXN']){ %><option><%= c %></option><% } %></select></label>
+<button type="submit" class="pv-button pv-scout-wide"><%= flight?'Search & compare flights':'Search pet-friendly hotels' %> →</button>
+</form>
+<p><a data-scout-full href="<%= flight?'/flights/searchFlights':'/hotels' %>">Open full <%= kind %> search & filters →</a></p>
+<p data-scout-status role="status" aria-live="polite">Add the missing details above to see provider results.</p>
+<div data-scout-results></div>
+<% }else{ %>
+<p>Integrated production booking is currently available to admin accounts during testing.</p><a class="pv-button" href="<%= flight?'/flights/searchFlights?'+new URLSearchParams({departureAirport:plan.departureAirport||'',destinationAirport:plan.destinationAirport||'',departureDate:plan.departureDate||'',returnDate:plan.returnDate||'',petType:plan.petType,origin:plan.origin,destination:plan.destination}):'/hotels' %>">Open PetVoyage <%= kind %> →</a>
+<% } %>
+</section>
+<style>.pv-scout-booking{padding:20px;border:1px solid #bddbd9;border-radius:16px;background:white;margin:20px 0;min-width:0}.pv-scout-search{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pv-scout-search label{display:grid;gap:6px;font-weight:650;min-width:0}.pv-scout-search input:not([type=checkbox]),.pv-scout-search select{width:100%;min-width:0;box-sizing:border-box;padding:12px;border:1px solid #8daeb0;border-radius:8px;font:inherit;background:white;color:inherit}.pv-scout-wide{grid-column:1/-1}.pv-scout-search .pv-scout-direct{display:flex;gap:8px;align-items:center}.pv-scout-offer{border-top:1px solid #c7ddda;padding:20px 0;overflow-wrap:anywhere}.pv-scout-offer>img{max-width:100%;height:auto;border-radius:12px}.pv-scout-fare{padding:14px 0;border-top:1px solid #c7ddda}.pv-scout-booking .pv-button{white-space:normal;max-width:100%;box-sizing:border-box}.pv-scout-booking[aria-busy=true] [data-scout-status]{font-weight:700}@media(max-width:600px){.pv-scout-search{grid-template-columns:1fr}.pv-scout-booking{padding:16px}}</style>

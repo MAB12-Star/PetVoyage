@@ -1,0 +1,23 @@
+<% const money=(n,c)=>new Intl.NumberFormat('en',{style:'currency',currency:c}).format(n); %>
+<% if(kind==='flights'){ %>
+<p>Provider flight results · <%= data.form.environment==='sandbox'?'Sandbox test inventory':'Production search' %>. Passenger fares exclude separate pet fees; pet space requires confirmation.</p>
+<% if(!data.result?.journeys?.length){ %><p>No matching provider offers for these dates. Try nearby dates or fewer filters.</p><% } %>
+<% for(const [i,flight] of (data.result?.journeys||[]).slice(0,6).entries()){ %>
+<article class="pv-scout-offer"><h3><%= [...new Set(flight.segments.map(s=>s.operator))].join(' + ') %></h3>
+<% for(const s of flight.segments){ %><p><strong><%= s.from %> → <%= s.to %></strong> · <%= String(s.depart).replace('T',' ') %><br><%= s.code %><%= s.number||'' %> · <%= s.operator %></p><% } %>
+<p><strong><%= money(flight.offers[0].amount,flight.offers[0].currency) %></strong> · <%= data.form.returnDate?'Round-trip':'One-way' %> passenger total</p>
+<p>Cabin: <%= flight.cabin?'Listed for your pet type; confirm space':'Needs airline confirmation' %><br>Checked hold: <%= flight.hold?'Listed; confirm eligibility':'Needs eligibility review' %></p>
+<% for(const finding of flight.itineraryCheck?.findings||[]){ %><p><strong><%= finding.text %></strong></p><% } %>
+<details><summary>Compare fares and pet policies</summary>
+<%- include('petPolicyGroups',{policyEntries:flight.segments.map(s=>({policy:s.policy,route:s.from+' → '+s.to}))}) %>
+<% for(const offer of flight.offers){ %><div class="pv-scout-fare"><p><strong><%= offer.fare||'Passenger fare' %> · <%= money(offer.amount,offer.currency) %></strong></p><p><%= (offer.bags||[]).join(' · ') %></p><% if(offer.selectionId){ %><a class="pv-button" href="/travel-checkout/<%= offer.selectionId %>">Review flight & continue →</a><% } %></div><% } %>
+</details>
+<% if(flight.offers[0].selectionId){ %><p><a class="pv-button" href="/travel-checkout/<%= flight.offers[0].selectionId %>">Choose this flight →</a></p><% } %>
+<% if(new Set(flight.segments.map(s=>s.code)).size===1){ %><p><button type="button" class="pv-button" data-scout-airline="<%= flight.segments[0].code %>">Use airline in my itinerary</button></p><% } %>
+</article><% } %>
+<% }else{ %>
+<p><%= data.destinationLabel %> · <%= data.hotelSettings.checkin %> to <%= data.hotelSettings.checkout %> · Pets allowed filter · <%= data.hotelSettings.environment==='sandbox'?'Sandbox test inventory':'Production search' %></p>
+<% if(data.hotelSettings.examplePricing){ %><p>Example room prices use <%= data.hotelSettings.exampleMarket %> nationality. Confirm actual guest nationality and recheck the price before booking. Property pet fees are separate.</p><% } %>
+<% if(!data.hotels?.length){ %><p>No pet-allowed rooms returned for these dates. Change your dates or review the full hotel search.</p><% } %>
+<% for(const hotel of (data.hotels||[]).slice(0,4)){ %><article class="pv-scout-offer"><% if(hotel.image){ %><img src="<%= hotel.image %>" alt="<%= hotel.name %>" width="340" height="190" loading="lazy"><% } %><h3><%= hotel.name %></h3><p><%= hotel.address %></p><p><strong><%= money(hotel.rate.total,data.hotelSettings.currency) %></strong> · Total stay</p><p><%= hotel.status %><br>Dogs: <%= hotel.dogs %><br>Cats: <%= hotel.cats %></p><p><%= hotel.policy||'Confirm species, limits and fees with the property.' %></p><% if(hotel.rate.selectionId){ %><a class="pv-button" href="/travel-checkout/<%= hotel.rate.selectionId %>">Review room & continue →</a><% } %></article><% } %>
+<% } %>

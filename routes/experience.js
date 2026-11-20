@@ -31,6 +31,7 @@ router.get('/my-bookings', require('../middleware').ensureAdmin, require('../hel
 router.get('/admin/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/adminTravelCheckout').show);
 router.get('/travel-search/:kind', require('../middleware').ensureAdmin, require('../helpers/travelLookups').handle);
 router.get('/hotel-reviews/:id', require('../middleware').ensureAdmin, require('../helpers/hotelReviews'));
+router.get('/plan/offers/:kind',require('../middleware').ensureAdmin,require('../helpers/scoutBookingOffers').handle);
 router.get('/hotels', require('../middleware').ensureAdmin, require('../helpers/nuiteeHotelProduction').show);
 
 router.get('/plan/hotels', (req, res) => {
