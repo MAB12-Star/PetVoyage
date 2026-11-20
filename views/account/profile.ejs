@@ -1,8 +1,9 @@
 <% layout('layouts/boilerplate') %>
 <link rel="stylesheet" href="/css/travel-shopping.css">
 <main class="pv-profile-workspace pv-shopping">
-<%- include('../partials/savedPets',{pets,petToken,returnCheckout}) %>
-<details class="pv-profile-account"><summary>Account settings and password</summary>
+<nav aria-label="Profile settings" style="display:flex;gap:18px;flex-wrap:wrap;margin-bottom:24px"><a class="pv-shop-button" href="/account/profile">My profile</a><a class="pv-shop-button" href="/account/pets">My pets</a></nav>
+<% if(petSection){ %><%- include('../partials/savedPets',{pets,petToken,returnCheckout}) %><% } %>
+<details class="pv-profile-account" <%= !petSection?'open':'' %>><summary>My profile · Account settings and password</summary>
 
 <div class="container mt-5">
   <div class="row justify-content-center">
@@ -10,7 +11,7 @@
       <div class="card shadow-lg border-secondary rounded">
         <div class="card-body">
           <h3 class="mb-3 text-secondary-emphasis">
-            <strong>Profile Settings</strong>
+            <strong>Profile settings</strong>
           </h3>
           <p class="text-muted mb-4">
             Update your account information. As PetVoyage grows, more settings will show up here.
