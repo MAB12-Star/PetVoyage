@@ -1,0 +1,9 @@
+'use strict';
+async function build(item,estimate,convert=require('./allAirlinePetBudget').convert){
+ if(!estimate)return estimate;const currency=item.currency,rows=[];
+ for(const raw of estimate.rows||[]){const row={...raw};if(row.amount!==null&&row.currency&&row.currency!==currency&&!row.included){const value=await convert({[row.currency]:row.amount},{[row.currency]:row.minAmount??row.amount},currency);if(value){row.amount=value.amount;row.minAmount=value.minAmount;row.message+=' Planning conversion to '+currency+' using reference rates dated '+value.date+'. Card settlement may differ.';}else{row.amount=null;row.message+=' A reliable conversion to '+currency+' is unavailable. Check the linked airline quote.';}}row.currency=currency;rows.push(row);}
+ const groups=new Map();for(const row of rows.filter(r=>!r.included)){const code=(item.flightSegments||[]).find(l=>l.operator===row.airline||l.from+' - '+l.to===row.route)?.code||row.airline;if(!groups.has(code))groups.set(code,{code,name:row.airline,checkedAt:row.checkedAt||estimate.checkedAt||new Date().toISOString(),fees:[]});groups.get(code).fees.push({mode:estimate.mode,currency,amount:row.amount,minAmount:row.minAmount,maxAmount:row.amount,priceType:row.amount===null?'quote':row.priceType==='ceiling'?'ceiling':row.minAmount!==row.amount?'range':'estimate',basis:row.basis||'needs_confirmation',routeScope:row.pet+' · '+row.route,sourceUrl:row.source||'',conditions:[row.message,...(row.conditions||[])]});}
+ const totals={},lowerTotals={};for(const row of rows)if(row.amount!==null&&!row.included){totals[currency]=(totals[currency]||0)+row.amount;lowerTotals[currency]=(lowerTotals[currency]||0)+(row.minAmount??row.amount);}
+ return {...estimate,rows,totals,lowerTotals,catalog:[...groups.values()],references:undefined};
+}
+module.exports={build};

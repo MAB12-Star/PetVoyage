@@ -294,13 +294,14 @@ async function render(req, res, item, checkoutError = '') {
   const sample = item.kind === 'flight' ? item.travelers || (test ? sampleTravelers(item) : countTypes(item).map(type => ({ passengerType: type, firstName: '', lastName: '', birthday: '', gender: '', nationality: '', documentNumber: '', documentExpiry: '', documentIssueCountry: '' }))) : [];
 
   const airlineRecords=item.kind==='flight'?await require('../models/airline').find({airlineCode:{$in:[...new Set((item.flightSegments||[]).map(l=>require('./airlineFeeReferences').code(l.code)))]}}).lean():[];
-  const feeCatalog=require('./airlineFeeReferences').catalog(item,airlineRecords);
+  const petCostEstimate=await require('./checkoutPetFeeDisplay').build(item,await require('./scoutPetCosts').estimate(item,{records:airlineRecords}));
+  const feeCatalog=petCostEstimate?.catalog||[];
 
   return res.render('experience/productionTravelCheckout', { title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
 
     petItineraryCheck:item.kind==='flight'?await require('./petItineraryCheck').check(item):null,
     petQuoteGuidance:require('./petQuoteGuidance').build(item,airlineRecords),
-    feeCatalog, petCostEstimate:await require('./scoutPetCosts').estimate(item,{records:airlineRecords}), airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
+    feeCatalog, petCostEstimate, airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)).map(policy=>({...policy,feeReferences:feeCatalog.filter(c=>c.name===policy.name)})), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
     paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,
 
@@ -453,7 +454,7 @@ async function mutate(req, res, next) {
 
         if (item.environment === 'production' && petLines.length) throw Error('Production pet-ticket support has not been confirmed by Nuitée. Do not pay for an unverified pet service.');
 
-        if (!petLines.length && req.body.passengerOnly !== 'yes') throw Error('No pet service is selected. Explicitly choose passenger-flight payment only, or stop and confirm pet space with the airline.');
+        if (!petLines.length && !item.conciergeRequest?.selected && req.body.passengerOnly !== 'yes') throw Error('No pet service is selected. Explicitly choose passenger-flight payment only, or stop and confirm pet space with the airline.');
 
         item.stage = 'updating'; await store.save(item);
 
