@@ -1,0 +1,6 @@
+const assert=require('assert/strict'),checkout=require('../helpers/productionTravelCheckout'),fs=require('fs'),ejs=require('ejs');
+const holder={firstName:'Fixture',lastName:'Contact',email:'fixture@example.invalid',phone:'+12025550123'},item=rooms=>({environment:'production',hotelSettings:{rooms}});
+let result=checkout.hotelGuestsFrom(item(1),{holder,primaryGuestSameAsContact:'yes'});assert.equal(result.guests[0].firstName,'Fixture');assert.equal(result.guests[0].lastName,'Contact');
+result=checkout.hotelGuestsFrom(item(2),{holder,primaryGuestSameAsContact:'yes',guests:[{}, {firstName:'Second',lastName:'Guest'}]});assert.equal(result.guests[1].firstName,'Second');assert.equal(result.guests[0].firstName,'Fixture');
+result=checkout.hotelGuestsFrom(item(1),{holder,guests:[{firstName:'Different',lastName:'Guest'}]});assert.equal(result.guests[0].firstName,'Different');assert.throws(()=>checkout.hotelGuestsFrom(item(2),{holder,primaryGuestSameAsContact:'yes'}),/each room/);
+ejs.compile(fs.readFileSync('views/experience/productionTravelCheckout.ejs','utf8'),{filename:process.cwd()+'/views/experience/productionTravelCheckout.ejs'});console.log('PASS: room1 uses contact once, other guest override and additional rooms preserved, missing rooms rejected, EJS');

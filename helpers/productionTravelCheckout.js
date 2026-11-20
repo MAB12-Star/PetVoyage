@@ -98,7 +98,9 @@ function hotelGuestsFrom(item, body) {
 
     { firstName: name(body.holder?.firstName), lastName: name(body.holder?.lastName), email: email(body.holder?.email), phone: phone(body.holder?.phone) };
 
-  const rooms = Number(item.hotelSettings.rooms), submitted = body.guests;
+  const rooms = Number(item.hotelSettings.rooms), submitted = Array.isArray(body.guests)?body.guests.map(g=>({...g})):[];
+  if(!test&&body.primaryGuestSameAsContact==='yes')submitted[0]={firstName:holder.firstName,lastName:holder.lastName};
+  item.primaryGuestSameAsContact=body.primaryGuestSameAsContact==='yes';
 
   if (!test && (!Array.isArray(submitted) || submitted.length !== rooms)) throw Error('Enter a primary guest for each room.');
 
