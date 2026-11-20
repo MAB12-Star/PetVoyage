@@ -432,5 +432,5 @@ async function show(req, res) {
 
 
 
-module.exports={show,search,settingsFrom,validate,ratesFor};
+module.exports={show,search,settingsFrom,validate,ratesFor,policyFor};
 

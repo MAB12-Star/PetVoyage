@@ -8,7 +8,7 @@ async function handle(req,res,next){
  if(cache.has(key))return res.json(cache.get(key).value);
  if(!pending.has(key)){if(pending.size>=4)return res.status(429).json({error:'Search is busy. Please try again shortly.'});
  pending.set(key,(async()=>{
- const clone=Object.create(req);Object.defineProperty(clone,'query',{value:{...query,...(kind==='flights'?{nuiteeSearch:'1'}:{search:'1',pets:'allowed'})}});
+ const clone=Object.create(req);Object.defineProperty(clone,'query',{value:{...query,...(kind==='flights'?{nuiteeSearch:'1'}:{search:'1',pets:['allowed','review'].includes(query.pets)?query.pets:'allowed'})}});
  let locals;const capture={set:()=>capture,render:(view,data)=>{locals=data;}};
  await require(kind==='flights'?'./nuiteeFlightProduction':'./nuiteeHotelProduction').show(clone,capture,error=>{throw error;});
  if(!locals)throw Error('No search results were returned.');
