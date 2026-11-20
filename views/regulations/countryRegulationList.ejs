@@ -1,4 +1,20 @@
 <% layout('layouts/boilerplate') %>
+<style>
+.pv-directory{box-sizing:border-box;width:100%;max-width:1200px;margin-inline:auto}
+.pv-directory .pv-directory-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,300px);gap:24px;align-items:start}
+.pv-directory .pv-directory-columns>*,.pv-directory .pv-directory-rail>*{min-width:0;max-width:100%}
+.pv-directory .pv-directory-rail{display:grid;gap:20px;overflow-wrap:anywhere}
+.pv-directory .pv-directory-rail img{display:block;width:100%;max-width:100%;height:auto;object-fit:cover}
+.pv-directory .pv-pet-photo-accent{display:block;width:100%;box-sizing:border-box;margin:0}
+.pv-directory .pv-directory-rail .pv-pet-photo-accent>img,.pv-directory .pv-directory-rail .card-img-top{height:190px;object-fit:cover}
+.pv-directory .pv-directory-rail .card{width:100%;min-width:0;box-sizing:border-box}
+.pv-directory .pv-directory-results{align-items:start}
+.pv-directory .pv-directory-pets a{max-width:100%;overflow-wrap:anywhere}
+.pv-directory .pv-directory-fields>*{min-width:0}
+.pv-directory select{width:100%;max-width:100%;box-sizing:border-box}
+@media(max-width:900px){.pv-directory .pv-directory-columns{grid-template-columns:minmax(0,1fr)}.pv-directory .pv-directory-rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pv-directory .pv-directory-rail,.pv-directory .pv-directory-results,.pv-directory .pv-directory-fields{grid-template-columns:minmax(0,1fr)}}
+</style>
 <div class="pv-wrap pv-directory">
   <h1>Pet travel requirements by country</h1>
   <p>Choose a destination to explore entry rules and travel documents. Select a pet type to go straight to its rules.</p><p><a href="/regulations/airlineList">Check airline rules →</a> · <a href="/findAVet">Find a vet →</a></p>
