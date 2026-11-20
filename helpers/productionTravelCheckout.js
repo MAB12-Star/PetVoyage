@@ -215,6 +215,7 @@ function choicesFrom(item, body) {
 }
 
 function receiptFrom(item, value) {
+  item.bookingReceivedAt ||= new Date().toISOString();
 
   const booking = value?.booking || value;
 

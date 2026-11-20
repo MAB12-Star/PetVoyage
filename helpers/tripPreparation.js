@@ -3,7 +3,7 @@ const day=v=>String(v||'').slice(0,10),shift=(d,n)=>new Date(Date.parse(d+'T12:0
 function pets(item){return item.selectedPets?.length?item.selectedPets:[{name:'Your pet',species:item.flightForm?.pet||'pet'}];}
 function tasks(item){
  const depart=day(item.flightSegments?.[0]?.depart||item.flightForm?.depart);if(!/^\d{4}-\d{2}-\d{2}$/.test(depart))return [];
- const mode=item.petTravelMode||'cabin',hard=mode!=='cabin',when=shift(depart,-30),out=[];
+ const mode=item.petTravelMode||'cabin',hard=mode!=='cabin',when=[shift(depart,-30),day(item.ticketConfirmedAt||item.bookingReceivedAt||item.createdAt)].filter(Boolean).sort().at(-1),out=[];
  out.push({suffix:'vet-planning',title:'Book a travel-vet appointment and review paperwork dates',due:when,steps:['Suggested planning date, not a certificate deadline. Book early; complete each certificate only inside its required validity window.','Review species, microchip and vaccination records, residence/transit history, every destination and the return journey. Ask whether an accredited or government-authorized veterinarian and endorsement are required.','Use the dated country tasks below to schedule inspections and certificate issuance. If a timing rule is not verified, have the veterinarian confirm it rather than assuming a deadline.'],links:[{url:'/findAVet',label:'Find a travel veterinarian'},{url:'/getCountryRegulationList',label:'Review country requirements'}]});
  for(const [i,pet] of pets(item).entries()){
  const name=pet.name||pet.petName||pet.species||'Your pet';

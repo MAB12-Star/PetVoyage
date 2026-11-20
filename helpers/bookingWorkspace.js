@@ -51,7 +51,10 @@ function descriptor(item, group, suffix, title, due, steps, links = [], windowSt
   if (item.environment === 'sandbox') steps = ['Test reminder only. Do not contact an airline or hotel about this fictional booking.', ...steps];
   const html = '<span data-pv-booking-task="' + id + '" data-pv-checkout="' + escape(item.id) + '" data-pv-trip="' + escape(group._id) + '" data-pv-due="' + escape(due) + '" data-pv-title="' + escape(title) + '" data-pv-window="' + escape(windowStart) + '"><strong>' + escape((item.environment === 'sandbox' ? 'Test · ' : '') + group.title) + '</strong><br>' + escape(title) + (due ? '<br><small>Before / on ' + escape(due) + '</small>' : '') + '</span>' +
     '<details class="pv-booking-task-guide"><summary>What to do</summary><ol>' + steps.map(step => '<li>' + escape(step) + '</li>').join('') + '</ol>' + links.filter(l => l.url && (l.url.startsWith('/') && !l.url.startsWith('//') || https(l.url))).map(l => '<a href="' + escape(l.url) + '"' + (l.url.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(l.label) + '</a>').join(' · ') + '</details>';
-  return { id, checkoutId: item.id, html };
+  let widget='';
+  if(suffix==='vet-planning')widget='<div data-pv-vet-options></div>';
+  if(suffix.startsWith('carrier-preparation|')){const pet=(item.selectedPets||[])[Number(suffix.split('|')[1])];widget='<div data-pv-carrier-options data-mode="'+escape(item.petTravelMode||'cabin')+'" data-weight="'+escape(pet?.weight||'')+'"></div>';}
+  return { id, checkoutId: item.id, html:html+widget };
 }
 function buildTasks(item, group, airlineRecords) {
   const bookingLink = { url: '/travel-checkout/' + item.id, label: 'Open booking / airline code' };
@@ -63,7 +66,9 @@ function buildTasks(item, group, airlineRecords) {
     tasks.push(descriptor(item, group, 'hotel-arrival', 'Plan arrival, check-in and transport to ' + item.name, start, ['Compare your flight arrival with the property’s check-in arrangements. Allow for the airport-to-property journey.', 'Check the property address and how you will travel there with your pets.'], [bookingLink]));
     tasks.push(descriptor(item, group, 'hotel-checkout', 'Check out of ' + item.name, end, ['Confirm the property’s local check-out time and your onward transport or return-flight arrangements.'], [bookingLink]));
   } else {
-    if(item.conciergeRequest?.selected)tasks.push(descriptor(item,group,'concierge-pet-flight','PetVoyage pet-flight setup request',date(item.flightForm?.depart),['Your US$20 pet-flight setup request is flagged after your passenger booking is confirmed. We bill separately after confirming we can help; airline pet fees are extra.','Keep your airline reservation code available. Pet space is confirmed only when the airline accepts the pet on every relevant leg.','Review setup status in your booking and keep the separate pet confirmation.'],[bookingLink]));
+    const issued=/^(CONFIRMED|TICKETED|ISSUED)$/i.test(item.receipt?.status||'');
+    const purchaseDay=date(item.ticketConfirmedAt||item.bookingReceivedAt||item.createdAt)||new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+    if(item.conciergeRequest?.selected)tasks.push(descriptor(item,group,'concierge-pet-flight','PetVoyage will contact you about pet-flight setup',purchaseDay,['Our team will contact you using your booking contact details after your passenger ticket is confirmed. Keep your pet details and airline reservation code ready. Pet space is not reserved until the airline confirms it.','Your US$20 pet-flight setup request is flagged after your passenger booking is confirmed. We bill separately after confirming we can help; airline pet fees are extra.','Keep your airline reservation code available. Pet space is confirmed only when the airline accepts the pet on every relevant leg.','Review setup status in your booking and keep the separate pet confirmation.'],[bookingLink]));
     const legs = item.flightSegments || [];
     for (let i = 0; i < legs.length; i++) {
       const leg = legs[i], guide = guideFor(leg.code, airlineRecords.get(leg.code)), when = date(leg.depart), label = (leg.from || '?') + ' → ' + (leg.to || '?') + ' · ' + guide.name;
@@ -71,7 +76,10 @@ function buildTasks(item, group, airlineRecords) {
       for (const pet of species(item)) {
         if(item.environment==='sandbox'&&item.rehearsalId&&item.sandboxWorkflow?.petConfirmed){tasks.push(descriptor(item,group,'confirmed-test-pet|'+i+'|'+pet,'Review simulated '+pet+' confirmation '+label,when,['The fictional supplier returned pet confirmation '+item.sandboxWorkflow.petReference+'. No real pet space has been reserved.','Review the trip paperwork and carrier requirements in the other test tasks. Do not contact an airline with this test ID.'],[bookingLink]));continue;}
 
-        tasks.push(descriptor(item, group, 'space|' + i + '|' + pet, 'Confirm ' + pet + ' acceptance and space · ' + label, when,
+        if(item.conciergeRequest?.selected){
+          tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,issued?'PetVoyage: arrange '+pet+' reservation · '+label:'Await ticket confirmation for PetVoyage '+pet+' setup · '+label,purchaseDay,['Start immediately after the passenger ticket is issued, not on departure day. Flight date: '+when+'.','Our team will contact you using your booking contact details to confirm your pet, carrier and travel method. You do not need to arrange the pet service yourself while this request is active.','We will confirm whether we can help, the separate service fee and the airline pet charge before proceeding. No pet space is confirmed until the operating airline accepts every leg.'],[bookingLink]));continue;
+        }
+        tasks.push(descriptor(item, group, 'space|' + i + '|' + pet, 'Confirm ' + pet + ' acceptance and space · ' + label, purchaseDay,
           ['Before paying a passenger fare, ask the operating airline whether this ' + pet + ' can travel on this specific flight and whether space is available.', 'Confirm cabin, checked hold or separate cargo arrangements, breed restrictions, and the pet-plus-carrier weight and dimensions. Check connecting and return flights individually.', 'Keep the airline’s written reply with your trip documents.'], links));
         const steps = guide.manage ? [
           'Once your passenger ticket is issued, open Volaris My Trips. Use the Volaris airline reservation code and the passenger’s last name from the ticket, not the PetVoyage/provider booking ID.',
@@ -83,7 +91,7 @@ function buildTasks(item, group, airlineRecords) {
           'Use the linked official airline policy/contact to check how to add this ' + pet + ' to the issued ticket. Online pet booking is not assumed for this airline.',
           'Confirm this flight’s pet space, method of transport and exact fee directly with the airline. Keep written pet-service confirmation for each leg before marking the task complete.'
         ];
-        tasks.push(descriptor(item, group, 'reserve|' + i + '|' + pet, 'Arrange separate ' + pet + ' reservation · ' + label, when, steps, links));
+        tasks.push(descriptor(item, group, 'reserve|' + i + '|' + pet, (issued?'Arrange separate ':'Await passenger confirmation before adding ') + pet + ' reservation · ' + label, purchaseDay, ['Act immediately after the passenger ticket is issued; do not wait until the flight date '+when+'.',...steps], links));
       }
     }
     tasks.push(descriptor(item, group, 'flight-checkin', 'Prepare check-in, documents and carriers · ' + item.name, date(item.flightForm?.depart), ['Check the airline’s current check-in window, arrival instructions, pet forms and required travel documents.', 'Take the passenger and pet confirmations. For a return trip, recheck the requirements for that direction as well.'], [bookingLink]));

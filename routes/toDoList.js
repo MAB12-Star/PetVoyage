@@ -28,6 +28,8 @@ const STARTER_LIST = {
 // GET To-Do List Page
 // routes/toDoList.js
 // routes/toDoList.js
+router.get('/carrier-options',require('../middleware').ensureAuth,require('../helpers/tripTaskOptions').products);
+router.get('/vet-maps.js',require('../middleware').ensureAuth,require('../helpers/tripTaskOptions').maps);
 router.get('/', async (req,res) => {
   res.set('Cache-Control','private, no-store');res.set('X-Robots-Tag','noindex, nofollow');
   let bookingTrips=[],workspaceWarning='';
