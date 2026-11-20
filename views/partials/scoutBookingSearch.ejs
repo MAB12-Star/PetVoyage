@@ -1,9 +1,9 @@
 <% const admin=currentUser?.role==='admin';const flight=kind==='flights'; %>
 <section class="pv-scout-booking" data-scout-booking="<%= kind %>">
-<h2><%= flight?'Check your dates & compare fares':'Hotels in '+(plan.destinationCity||plan.destination) %></h2>
+<h2><%= flight?(plan.departureDate?'Compare flights for your trip':'Compare flights & fares'):'Hotels in '+(plan.destinationCity||plan.destination) %></h2>
 <p><%= flight?'Compare passenger fares and operating-airline pet policies, then continue to booking.':'Explore actual hotel properties and photos. Review each dog and cat policy; enter dates to compare rooms.' %></p>
 <% if(!flight&&admin){ %><div data-hotel-discovery aria-live="polite"></div><% } %>
-<% if(admin){ %><details class="pv-scout-search-details"><summary><%= flight?'Add dates or refine your flight search':'Add stay dates & find rooms' %></summary>
+<% if(admin){ %><details class="pv-scout-search-details"><summary><%= flight?(plan.departureDate?'Refine your flight search':'Add dates or refine your flight search'):'Add stay dates & find rooms' %></summary>
 <form class="pv-scout-search" data-scout-search="<%= kind %>">
 <label>Search mode<select name="environment"><option value="production">Production · admin preview</option><option value="sandbox">Sandbox · test inventory</option></select></label>
 <% if(flight){ %>
