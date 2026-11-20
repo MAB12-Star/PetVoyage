@@ -1,0 +1,18 @@
+{
+  "requirementsChanged": false,
+  "status": "published",
+  "date": "2026-11-20",
+  "scope": "Presentation only: consolidate route country rules and dated inspection/certificate tasks into one country-entry card per flight leg",
+  "timelineTasksChanged": false,
+  "tests": [
+    "Country grouping unit test: both directions, preserved full rules and dates, deduplicated prose and source links, France, unknown route and empty cases",
+    "390px and 1440px expanded country card browser checks, no overflow"
+  ],
+  "surfaces": [
+    "Flight search details dialog",
+    "Flight checkout country requirements"
+  ],
+  "publishedAt": "2026-11-20T23:51:43.275778+00:00",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/country-entry-20261120-235136",
+  "verification": "Shared production template renders both flight details and checkout; unit/render regressions passed; warm app rollout; authenticated live content not exercised with a real customer session."
+}

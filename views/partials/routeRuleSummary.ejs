@@ -1,5 +1,31 @@
-<% const ruleBrief=value=>{const text=String(value||'');return text.length>230?text.slice(0,230).replace(/\s+\S*$/,'')+'...':text;}; %>
-<section class="pv-route-rule-summary"><% for(const rule of routeRequirements||[]){ %><article class="pv-policy-group"><h3><%= rule.title %></h3>
-<% if(rule.windowStart){ %><p><strong>Valid inspection window: <%= rule.windowStart %> through <%= rule.due %></strong></p><p><%= ruleBrief(rule.steps[1]) %></p><% }else{ %><ul><% for(const step of rule.steps.filter(s=>!s.startsWith('Dates below')).slice(0,3)){ %><li><%= ruleBrief(step) %></li><% } %></ul><% } %>
-<details><summary>Read all requirements and official sources</summary><ul><% for(const step of rule.steps){ %><li><%= step %></li><% } %></ul><ul class="pv-policy-sources"><% for(const source of rule.links||[]){if(source.url.startsWith('https://')||source.url.startsWith('/country/')){ %><li><a href="<%= source.url %>" target="_blank" rel="noopener noreferrer"><%= source.label %></a></li><% }} %></ul></details></article><% } %>
-<% if(!routeRequirements?.length){ %><p>Check <a href="/getCountryRegulationList">destination and transit requirements</a> before booking.</p><% } %></section>
+<%
+// Timeline tasks keep independent deadlines; presentation groups them by the same flight leg.
+const entryGroups=new Map();
+for(const [index,rule] of (routeRequirements||[]).entries()){
+ const match=/^(?:country|screwworm|health-certificate)\|(\d+)$/.exec(rule.suffix||'');
+ const key=match?'leg-'+match[1]:'rule-'+index;
+ if(!entryGroups.has(key))entryGroups.set(key,{rules:[]});
+ entryGroups.get(key).rules.push(rule);
+}
+%>
+<section class="pv-route-rule-summary">
+<% for(const group of entryGroups.values()){
+ const primary=group.rules.find(r=>(r.suffix||'').startsWith('country|'))||group.rules[0];
+ const title=primary.title.replace(/^Review (.+) entry paperwork/,'$1 entry requirements');
+ const dated=group.rules.filter(r=>r.windowStart);
+ const visible=new Set();
+ const route=(primary.steps||[]).find(s=>s.startsWith('Route: '));if(route)visible.add(route);
+ const sources=new Map();for(const rule of group.rules)for(const source of rule.links||[])if(typeof source.url==='string'&&(source.url.startsWith('https://')||source.url.startsWith('/country/'))&&!sources.has(source.url))sources.set(source.url,source);
+ %><article class="pv-policy-group" data-country-entry-group><h3><%= title %></h3>
+<% if(route){ %><p><%= route %></p><% } %>
+<% for(const rule of dated){const explanation=rule.steps?.[1];if(explanation)visible.add(explanation);if(rule.steps?.[0]?.startsWith('Permitted inspection window: '))visible.add(rule.steps[0]); %>
+<div class="pv-entry-date"><h4><%= rule.title.split(' · ')[0] %></h4><p><strong>Valid <%= (rule.suffix||'').startsWith('health-certificate|')?'certificate planning':'inspection' %> window: <%= rule.windowStart %> through <%= rule.due %></strong></p><% if(explanation){ %><p><%= explanation %></p><% } %></div>
+<% } %>
+<details><summary>Entry rules and official sources</summary>
+<% const shown=new Set(visible);for(const rule of group.rules){const steps=(rule.steps||[]).filter(s=>!shown.has(s)&&shown.add(s));if(steps.length){ %>
+<% if(rule!==primary&&group.rules.length>1){ %><h4><%= rule.title.split(' · ')[0] %> · additional details</h4><% } %><ul><% for(const step of steps){ %><li><%= step %></li><% } %></ul><% }} %>
+<ul class="pv-policy-sources"><% for(const source of sources.values()){ %><li><a href="<%= source.url %>" target="_blank" rel="noopener noreferrer"><%= source.label %></a></li><% } %></ul></details></article>
+<% } %>
+<% if(!routeRequirements?.length){ %><p>Check <a href="/getCountryRegulationList">destination and transit requirements</a> before booking.</p><% } %>
+</section>
+<style>.pv-route-rule-summary .pv-entry-date{border-top:1px solid #d5e5e2;margin-top:16px;padding-top:14px}.pv-route-rule-summary h4{font-size:18px;line-height:1.35;margin:0 0 10px;font-weight:750}.pv-route-rule-summary p,.pv-route-rule-summary li{overflow-wrap:anywhere}</style>
