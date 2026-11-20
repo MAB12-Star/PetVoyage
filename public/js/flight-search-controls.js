@@ -9,10 +9,10 @@
  const strip=document.querySelector('[data-nearby-prices]');if(!strip)return;
  let pending=false;
  async function prices(){if(pending)return;pending=true;const retry=strip.querySelector('[data-retry-nearby]'),status=strip.querySelector('[data-nearby-status]');if(retry)retry.disabled=true;status.textContent='Checking nearby fares…';
- try{const response=await fetch('/flights/nearby-prices?'+location.search.slice(1),{credentials:'same-origin',headers:{Accept:'application/json'},signal:AbortSignal.timeout(60000)});if(!response.ok||!response.headers.get('content-type')?.includes('application/json'))throw Error('Nearby price check unavailable. Try again.');
- const data=await response.json();for(const row of data.rows||[]){const tile=[...strip.querySelectorAll('[data-flight-date]')].find(t=>t.dataset.flightDate===row.depart);if(!tile)continue;const label=tile.querySelector('[data-date-price]');label.textContent=Number.isFinite(row.amount)?new Intl.NumberFormat('en',{style:'currency',currency:data.currency}).format(row.amount):row.notice||'No matching offers';}
+ try{const response=await fetch('/flights/nearby-prices?'+location.search.slice(1),{credentials:'same-origin',headers:{Accept:'application/json'},signal:AbortSignal.timeout(60000)});if(!response.headers.get('content-type')?.includes('application/json'))throw Error('Sign in again to compare nearby fares.');
+ const data=await response.json();if(!response.ok)throw Error(data.error||'Nearby prices could not be checked. Select a date to search directly.');for(const row of data.rows||[]){const tile=[...strip.querySelectorAll('[data-flight-date]')].find(t=>t.dataset.flightDate===row.depart);if(!tile)continue;const label=tile.querySelector('[data-date-price]');label.textContent=Number.isFinite(row.amount)?new Intl.NumberFormat('en',{style:'currency',currency:data.currency}).format(row.amount):row.notice||'No matching offers';}
  status.textContent='Same passengers and filters. Select a date to load its flights. Fares are rechecked before payment.';
- }catch(error){strip.querySelectorAll('[data-date-price][data-awaiting]').forEach(label=>label.textContent='Check unavailable');status.textContent=error.message;}
+ }catch(error){strip.querySelectorAll('[data-date-price][data-awaiting]').forEach(label=>label.textContent='Select date to check');status.textContent=error.name==='TimeoutError'?'Nearby fare search timed out. Select a date to search directly, or retry.':error.message;}
  finally{pending=false;if(retry)retry.disabled=false;}}
  strip.querySelector('[data-retry-nearby]')?.addEventListener('click',prices);prices();
 })();

@@ -65,7 +65,7 @@ function policyMatch(record,pet,operator){
   ].map(([label,value])=>[label,plain(value)]).filter(([,value])=>value)
  };
 }
-async function search(form){
+async function search(form,options={}){
  const childAges=validate(form);
  if(activeSearches>=2)throw Error('Two searches are already running. Please try again shortly.');
  activeSearches++;
@@ -74,7 +74,7 @@ async function search(form){
   const key=(await readFile(join(homedir(),production?'.petvoyage-nuitee-production':'.petvoyage-nuitee-sandbox'),'utf8')).trim();
   if(!(production?/^prod[_-]/:/^sand(?:box)?[_-]/).test(key))throw Error('The selected environment is unavailable.');
   const legs=require('./flightTripTypes').legs(form);
-  const response=await fetch('https://api.liteapi.travel/v3.0/flights/rates',{
+  const response=await fetch('https://api.liteapi.travel/v3.0/flights/rates',{signal:AbortSignal.timeout(options.timeoutMs||90000),
    method:'POST',redirect:'error',signal:AbortSignal.timeout(25000),
    headers:{'X-API-Key':key,'Content-Type':'application/json',Accept:'application/json'},
    body:JSON.stringify({legs,adults:form.adults,children:childAges.length,childrenAges:childAges,infants:form.infants,
