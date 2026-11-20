@@ -1,0 +1,8 @@
+.pv-hotel-searchbar{align-items:start}
+.pv-hotel-searchbar>label{display:flex;flex-direction:column;gap:8px;line-height:22px;padding-bottom:22px;min-width:0;margin:0}
+.pv-hotel-searchbar input:not([type=hidden]),.pv-hotel-searchbar>button{height:52px;min-height:52px;box-sizing:border-box;margin:0}
+.pv-hotel-searchbar .pv-lookup{display:block;height:52px}
+.pv-hotel-searchbar .pv-lookup-message{position:absolute;top:56px;left:0;right:0;line-height:18px;margin:0}
+.pv-hotel-searchbar>button{margin-top:30px;white-space:nowrap}
+.pv-hotel-date-error{color:#8b2934;font-size:14px;grid-column:1/-1;margin:0}
+@media(max-width:700px){.pv-hotel-searchbar>label{padding-bottom:0}.pv-hotel-searchbar>label:first-child{padding-bottom:22px}.pv-hotel-searchbar>button{margin-top:0;width:100%}}
