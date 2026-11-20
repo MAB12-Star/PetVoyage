@@ -68,7 +68,6 @@ function buildTasks(item, group, airlineRecords) {
   } else {
     const issued=/^(CONFIRMED|TICKETED|ISSUED)$/i.test(item.receipt?.status||'');
     const purchaseDay=date(item.ticketConfirmedAt||item.bookingReceivedAt||item.createdAt)||new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-    if(item.conciergeRequest?.selected)tasks.push(descriptor(item,group,'concierge-pet-flight','PetVoyage will contact you about pet-flight setup',purchaseDay,['Our team will contact you using your booking contact details after your passenger ticket is confirmed. Keep your pet details and airline reservation code ready. Pet space is not reserved until the airline confirms it.','Your US$20 pet-flight setup request is flagged after your passenger booking is confirmed. We bill separately after confirming we can help; airline pet fees are extra.','Keep your airline reservation code available. Pet space is confirmed only when the airline accepts the pet on every relevant leg.','Review setup status in your booking and keep the separate pet confirmation.'],[bookingLink]));
     const legs = item.flightSegments || [];
     for (let i = 0; i < legs.length; i++) {
       const leg = legs[i], guide = guideFor(leg.code, airlineRecords.get(leg.code)), when = date(leg.depart), label = (leg.from || '?') + ' → ' + (leg.to || '?') + ' · ' + guide.name;
@@ -77,7 +76,7 @@ function buildTasks(item, group, airlineRecords) {
         if(item.environment==='sandbox'&&item.rehearsalId&&item.sandboxWorkflow?.petConfirmed){tasks.push(descriptor(item,group,'confirmed-test-pet|'+i+'|'+pet,'Review simulated '+pet+' confirmation '+label,when,['The fictional supplier returned pet confirmation '+item.sandboxWorkflow.petReference+'. No real pet space has been reserved.','Review the trip paperwork and carrier requirements in the other test tasks. Do not contact an airline with this test ID.'],[bookingLink]));continue;}
 
         if(item.conciergeRequest?.selected){
-          tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,issued?'PetVoyage: arrange '+pet+' reservation · '+label:'Await ticket confirmation for PetVoyage '+pet+' setup · '+label,purchaseDay,['Start immediately after the passenger ticket is issued, not on departure day. Flight date: '+when+'.','Our team will contact you using your booking contact details to confirm your pet, carrier and travel method. You do not need to arrange the pet service yourself while this request is active.','We will confirm whether we can help, the separate service fee and the airline pet charge before proceeding. No pet space is confirmed until the operating airline accepts every leg.'],[bookingLink]));continue;
+          tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,issued?'Pet-flight confirmation pending · PetVoyage handling '+pet+' · '+label:'Passenger confirmation pending · pet setup already requested · '+label,purchaseDay,['Start immediately after the passenger ticket is issued, not on departure day. Flight date: '+when+'.','Our team will contact you using your booking contact details to confirm your pet, carrier and travel method. You do not need to arrange the pet service yourself while this request is active.','We will confirm whether we can help, the separate service fee and the airline pet charge before proceeding. No pet space is confirmed until the operating airline accepts every leg.'],[bookingLink]));continue;
         }
         tasks.push(descriptor(item, group, 'space|' + i + '|' + pet, 'Confirm ' + pet + ' acceptance and space · ' + label, purchaseDay,
           ['Before paying a passenger fare, ask the operating airline whether this ' + pet + ' can travel on this specific flight and whether space is available.', 'Confirm cabin, checked hold or separate cargo arrangements, breed restrictions, and the pet-plus-carrier weight and dimensions. Check connecting and return flights individually.', 'Keep the airline’s written reply with your trip documents.'], links));
@@ -138,6 +137,7 @@ async function sync(owner) {
   for (const trip of trips) for (const item of trip.items) {
     item.routeTasks = item.receipt ? await require('./tripTimeline').rules(item) : [];
   }
+  const recordedSetupRequests=new Set(trips.flatMap(t=>t.items.filter(i=>i.conciergeRequest?.selected).map(i=>createHash('sha256').update(i.id+'|concierge-pet-flight').digest('hex').slice(0,24))));
   const desired = new Map(trips.flatMap(g => g.items.filter(i => i.receipt).flatMap(i => buildTasks(i, { _id: g.id, title: g.title, environment: g.environment }, airlines))).map(t => [t.id, t]));
   if (desired.size > 500) throw Error('This workspace has too many booking reminders. Link fewer active bookings before syncing.');
   const dismissed = new Set((await dismissals().find({ owner: String(owner) }).project({ taskId: 1 }).toArray()).map(d => d.taskId));
@@ -148,6 +148,7 @@ async function sync(owner) {
       const id = taskId(text);
       if (!id) { next[section].push(text); continue; }
       if (seen.has(id) || dismissed.has(id)) continue; seen.add(id);
+      if(recordedSetupRequests.has(id)){next.completed.push(text.includes('data-pv-archived')?text:'<small data-pv-archived="true">Setup request recorded during checkout — no new customer action.</small><br>'+text);continue;}
       const wanted = desired.get(id);
       next[section].push(wanted ? wanted.html : text.includes('data-pv-archived') ? text : '<small data-pv-archived="true">Previous trip details — review this older reminder.</small><br>' + text);
     }
