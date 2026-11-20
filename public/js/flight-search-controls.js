@@ -14,6 +14,6 @@
  status.textContent='Same passengers and filters. Select a date to load its flights. Fares are rechecked before payment.';
  }catch(error){strip.querySelectorAll('[data-date-price][data-awaiting]').forEach(label=>label.textContent='Select date to check');status.textContent=error.name==='TimeoutError'?'Nearby fare search timed out. Select a date to search directly, or retry.':error.message;}
  finally{pending=false;if(retry)retry.disabled=false;}}
- strip.querySelector('[data-retry-nearby]')?.addEventListener('click',prices);prices();
+ strip.querySelector('[data-retry-nearby]')?.addEventListener('click',prices);const disclosure=strip.closest('[data-nearby-disclosure]');if(disclosure){let started=false;disclosure.addEventListener('toggle',()=>{if(disclosure.open&&!started){started=true;prices();}});}else prices();
 })();
 

@@ -5,7 +5,7 @@
 .pv-completed-details>summary{font-size:19px;font-weight:750;cursor:pointer}.pv-completed-details:not([open]){padding:18px 24px}.pv-checkout .pv-check{margin:18px 0;line-height:1.55}.pv-checkout .pv-check+button{margin-top:12px}.pv-checkout-actions{row-gap:16px}.pv-checkout .pv-pet-ticket-guide form{margin-top:18px}</style>
 <% const flight=selection.kind==='flight'; const root='/travel-checkout/'+selection.id; const csrf=selection.csrf; %>
 <link rel="stylesheet" href="/css/travel-shopping.css"><link rel="stylesheet" href="/css/flight-seat-map.css"><main class="pv-checkout pv-shopping">
-<div class="pv-checkout-actions"><a href="<%= flight?'/flights/searchFlights':'/hotels' %>">← Back to search</a><a href="/my-bookings">Your bookings</a></div>
+<div class="pv-checkout-actions"><a href="<%= flight?(typeof flightSearchReturnUrl!=='undefined'?flightSearchReturnUrl:'/flights/searchFlights'):'/hotels' %>"><%= flight?'← Back to flight results':'← Back to search' %></a><a href="/my-bookings">Your bookings</a></div>
 <p><span class="pv-checkout-mode"><%= test?'TEST CHECKOUT · NO REAL TICKET OR CHARGE':'LIVE CHECKOUT · ADMIN ONLY' %></span></p>
 <h1><%= selection.receipt?'Your booking':flight?'Your flight, ready to review':'Your stay, ready to review' %></h1>
 <nav class="pv-checkout-progress" aria-label="Checkout steps"><% ['Review & details',flight?'Seats, bags & pets':'Room conditions','Final total','Payment','Confirmation'].forEach((label,n)=>{ %><span class="<%= n===({review:0,extras:1,'payment-review':2,payment:3,booked:4}[selection.stage]??0)?'current':'' %>"><%= n+1 %>. <%= label %></span><% }); %></nav>

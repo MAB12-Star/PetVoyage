@@ -1,0 +1,7 @@
+<details class="pv-flight-travelers"><summary><span data-traveler-summary><%= form.adults+(form.children?form.children.split(',').filter(s=>s.trim()).length:0)+form.infants %> traveler(s) · <%= form.cabin.replace('PremiumEconomy','Premium economy') %> · <%= form.currency %></span></summary><div class="pv-flight-traveler-fields">
+<label>Adults<select name="adults"><% for(let n=1;n<=9;n++){ %><option <%= form.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
+<label>Child ages (2–11)<input name="children" value="<%= form.children %>" placeholder="e.g. 5, 8" aria-describedby="pv-child-age-help"></label>
+<label>Infants under 2<select name="infants"><% for(let n=0;n<=2;n++){ %><option <%= form.infants===n?'selected':'' %>><%= n %></option><% } %></select></label>
+<label>Cabin class<select name="cabin"><% for(const [value,label] of [['Economy','Economy'],['PremiumEconomy','Premium economy'],['Business','Business'],['First','First']]){ %><option value="<%= value %>" <%= form.cabin===value?'selected':'' %>><%= label %></option><% } %></select></label>
+<label>Currency<select name="currency"><% for(const code of ['USD','CAD','EUR','GBP','MXN']){ %><option <%= form.currency===code?'selected':'' %>><%= code %></option><% } %></select></label><p id="pv-child-age-help" class="pv-shop-muted">Enter each child’s age separated by commas. Each infant needs an accompanying adult.</p><button type="button" class="pv-shop-button pv-shop-secondary" data-travelers-done>Done</button>
+</div></details>

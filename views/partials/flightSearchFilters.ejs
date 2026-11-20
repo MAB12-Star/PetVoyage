@@ -1,20 +1,16 @@
-<details class="pv-flight-filters" open><summary>Trip and pet filters</summary><div class="pv-flight-filter-fields">
-<label>Environment<select name="environment"><option value="sandbox" <%= form.environment==='sandbox'?'selected':'' %>>Sandbox</option><option value="production" <%= form.environment==='production'?'selected':'' %>>Production search</option></select></label>
-<label>Adults<select name="adults"><% for(let n=1;n<=9;n++){ %><option <%= form.adults===n?'selected':'' %>><%= n %></option><% } %></select></label>
-<label>Child ages<input name="children" value="<%= form.children %>" placeholder="Ages 2–11 · e.g. 5, 8"></label>
-<label>Infants under 2<select name="infants"><% for(let n=0;n<=2;n++){ %><option <%= form.infants===n?'selected':'' %>><%= n %></option><% } %></select></label>
-<label>Booking country (optional)<select name="country"><option value="">Provider default</option><% for(const c of guestCountries){ %><option value="<%= c.code %>" <%= form.country===c.code?'selected':'' %>><%= c.name %></option><% } %></select></label><p class="small">This is your booking market, not traveler nationality. Leave blank for the provider’s default search. Nationality is collected at checkout.</p>
-<label>Currency<select name="currency"><% for(const code of ['USD','CAD','EUR','GBP','MXN']){ %><option <%= form.currency===code?'selected':'' %>><%= code %></option><% } %></select></label>
-<label>Cabin<select name="cabin"><% for(const cabin of ['Economy','PremiumEconomy','Business','First']){ %><option <%= form.cabin===cabin?'selected':'' %>><%= cabin %></option><% } %></select></label>
-<label>Traveling with<select name="pet"><% for(const [value,label] of [['dog','Dog'],['cat','Cat'],['dog-and-cat','Dog and cat'],['bird','Bird'],['other','Other pet']]){ %><option value="<%= value %>" <%= form.pet===value?'selected':'' %>><%= label %></option><% } %></select></label>
-<label>Pet placement<select name="placement"><option value="any" <%= form.placement==='any'?'selected':'' %>>All flight options</option><option value="cabin" <%= form.placement==='cabin'?'selected':'' %>>Cabin listed in policy</option><option value="hold" <%= form.placement==='hold'?'selected':'' %>>Hold / cargo listed in policy</option></select></label>
-<label>Breed (optional)<input name="breed" value="<%= form.breed %>" maxlength="80"></label>
-<label>Pet + carrier weight, kg<input name="weight" value="<%= form.weight %>" type="number" min="0.1" max="200" step="0.1"></label>
-<label>Carrier dimensions, cm<input name="dimensions" value="<%= form.dimensions %>" placeholder="Length × width × height" maxlength="40"></label>
-<p class="small">Breed, weight and carrier details stay alongside the airline policies for review. Automated airline acceptance checks are pending.</p>
-<label>Operating airline (optional)<input type="hidden" name="airline" value="<%= form.airline %>"><input name="airlineText" value="<%= form.airlineText || form.airline %>" data-travel-lookup="airlines" data-value-field="airline" placeholder="Any airline · type a name"></label>
-<label>Maximum passenger total<input type="number" min="1" name="maxPrice" value="<%= form.maxPrice %>"></label>
-
+<details class="pv-flight-filters" open data-flight-filter-panel><summary>Filter flights</summary><div class="pv-flight-filter-fields">
+<label>Operating airline<input type="hidden" name="airline" value="<%= form.airline %>"><input name="airlineText" value="<%= form.airlineText||form.airline %>" data-travel-lookup="airlines" data-value-field="airline" placeholder="Any airline · type a name"></label>
+<label>Maximum passenger total (<%= form.currency %>)<input type="number" min="1" name="maxPrice" value="<%= form.maxPrice %>"></label>
 <label class="pv-flight-check"><input type="checkbox" name="refundable" value="1" <%= form.refundable?'checked':'' %>> Refundable fares</label>
+<details class="pv-flight-filter-group"><summary>Pet travel preferences</summary><div class="pv-flight-filter-fields">
+<label>Traveling with<select name="pet"><% for(const [value,label] of [['dog','Dog'],['cat','Cat'],['dog-and-cat','Dog and cat'],['bird','Bird'],['other','Other pet']]){ %><option value="<%= value %>" <%= form.pet===value?'selected':'' %>><%= label %></option><% } %></select></label>
+<label>Pet travel method<select name="placement"><option value="any" <%= form.placement==='any'?'selected':'' %>>All flight options</option><option value="cabin" <%= form.placement==='cabin'?'selected':'' %>>Cabin listed in airline policy</option><option value="hold" <%= form.placement==='hold'?'selected':'' %>>Checked pets listed in airline policy</option></select></label>
+<label>Breed (optional)<input name="breed" value="<%= form.breed %>" maxlength="80"></label>
+<label>Pet + carrier weight (kg)<input name="weight" value="<%= form.weight %>" type="number" min="0.1" max="200" step="0.1"></label>
+<label>Carrier dimensions (cm)<input name="dimensions" value="<%= form.dimensions %>" placeholder="Length × width × height" maxlength="40"></label>
+<p class="pv-shop-muted">Policy filters help narrow flights; they do not confirm your pet’s eligibility or space. Cargo quotes are arranged separately.</p>
+</div></details>
+<details class="pv-flight-filter-group"><summary>Search settings · admin</summary><div class="pv-flight-filter-fields"><label>Search inventory<select name="environment"><option value="sandbox" <%= form.environment==='sandbox'?'selected':'' %>>Test inventory</option><option value="production" <%= form.environment==='production'?'selected':'' %>>Live fares</option></select></label>
+<label>Booking market (optional)<select name="country"><option value="">Provider default</option><% for(const c of guestCountries){ %><option value="<%= c.code %>" <%= form.country===c.code?'selected':'' %>><%= c.name %></option><% } %></select></label><p class="pv-shop-muted">Leave the market blank to use the provider default.</p></div></details>
 <button type="submit" class="pv-button">Apply filters</button>
 </div></details>

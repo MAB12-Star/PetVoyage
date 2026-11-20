@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-20",
+  "scope": "Flight search, results and checkout navigation",
+  "sources": [
+    "https://www.expedia.com/Flights",
+    "https://www.booking.com/content/how_we_work.html"
+  ],
+  "competitorAccess": "Expedia search form read directly. Booking.com live flights blocked by verification; official ranking documentation used. No competitor booking or payment performed.",
+  "findings": [
+    "Search exposed too many unrelated fields at once.",
+    "Travelers, cabin and currency were buried in filters.",
+    "No visible result sort control.",
+    "Nearby-date searches ran before user requested them.",
+    "Return-selection progress stayed on Departure.",
+    "Checkout Back to search discarded route context.",
+    "Public route discovery and admin fare shopping are different flows."
+  ],
+  "changes": [
+    "Compact travelers/cabin/currency disclosure",
+    "Grouped optional pet preferences and admin settings",
+    "Collapsed filters on mobile",
+    "Swap airport control",
+    "Client date and traveler validation with hidden invalid fields opened",
+    "Lowest price and fewest stops sorting for loaded results",
+    "Nearby-date checks on demand",
+    "Selected-departure summary and current progress step",
+    "Return URL preserves search criteria, without traveler contact data",
+    "Public optional airline/flight identifiers collapsed"
+  ],
+  "limitations": [
+    "Live fare search and booking remain admin-only.",
+    "No signed-in live provider booking/payment executed.",
+    "No fastest sorting inferred from local airport times without time zones."
+  ],
+  "backup": "/home/ec2-user/petvoyage-rollback/flight-ux-20261120142909",
+  "validation": [
+    "Search templates render roundtrip, one-way, multicity with each field submitted once",
+    "Checkout clarity regression passed",
+    "Full populated and empty results rendering passed",
+    "Browser fixtures at 1440px and 390px: swap hidden codes and visible names, date validation, traveler validation, trip-type transitions, sorting, departure/return progress, Escape modal close, deferred nearby requests, no horizontal overflow",
+    "Search return URL preserves trip criteria and excludes contact data"
+  ],
+  "status": "published"
+}
