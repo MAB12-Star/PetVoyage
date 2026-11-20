@@ -11,6 +11,8 @@
 <% }else{ %><p>Check-in · <%= item.hotelSettings?.checkin||'Not supplied' %><br>Check-out · <%= item.hotelSettings?.checkout||'Not supplied' %></p><% } %>
 <a href="/travel-checkout/<%= item.id %>">Open booking & arrangements →</a></div></div><% } %>
 <% if(trip.nightGaps?.length){ %><p class="pv-trip-warning"><strong>Review these accommodation dates:</strong> <%= trip.nightGaps.slice(0,6).join(', ') %><%= trip.nightGaps.length>6?' and '+(trip.nightGaps.length-6)+' more night(s)':'' %>. No linked stay is shown for these nights between arrival and return. You may already have another arrangement.</p><% } %>
-<div class="pv-trip-controls"><a href="/toDoList?trip=<%= encodeURIComponent(trip.id) %>">View this trip’s tasks</a><% if(trip.planId){ %><a href="/plan?saved=<%= trip.planId %>">Open linked Scout plan</a><% } %>
+<div class="pv-trip-controls"><a class="pv-trip-task-button" href="/toDoList?trip=<%= encodeURIComponent(trip.id) %>#pv-travel-tasks">View this trip’s tasks</a><% if(trip.planId){ %><a href="/plan?saved=<%= trip.planId %>">Open linked Scout plan</a><% } %>
 <% if(typeof bookingWorkspaceToken!=='undefined'&&bookingWorkspaceToken){ %><form action="/toDoList/restoreBookingTasks" method="post"><input type="hidden" name="tripId" value="<%= trip.id %>"><input type="hidden" name="token" value="<%= bookingWorkspaceToken %>"><button class="pv-button" type="submit">Restore deleted booking reminders</button></form><% } %></div>
 </article><% } %></section><% } %>
+
+<style>.pv-trip-task-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;background:#316c70;color:white!important;border-radius:10px;font-weight:700;text-decoration:none;margin:8px 12px 8px 0;box-sizing:border-box}#pv-travel-tasks{scroll-margin-top:100px}@media(max-width:540px){.pv-trip-task-button{width:100%;margin-right:0}}</style>

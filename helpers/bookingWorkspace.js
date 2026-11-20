@@ -41,7 +41,7 @@ async function link(item, selection, title) {
   await groups().updateOne({ _id: group._id, owner }, { $addToSet: { checkoutIds: item.id }, $set: { updatedAt: new Date() } });
   item.tripId = group._id;
 }
-function species(item) { const pet = String(item.flightForm?.pet || '').toLowerCase(); return pet.includes('dog') && pet.includes('cat') ? ['dog', 'cat'] : [pet || 'pet']; }
+function species(item) { if(item.selectedPets?.length)return [...new Set(item.selectedPets.map(p=>p.species).filter(Boolean))]; const pet = String(item.flightForm?.pet || '').toLowerCase(); return pet.includes('dog') && pet.includes('cat') ? ['dog', 'cat'] : [pet || 'pet']; }
 function guideFor(code, record) {
   if (String(code).toUpperCase() === 'Y4') return { name: 'Volaris', policy: 'https://cms.volaris.com/en/travel-info/optional-services/fly-with-your-pet', manage: 'https://www.volaris.com/mytrips', contact: 'https://cms.volaris.com/en/travel-info/contact-us/', checked: '2026-11-17' };
   return { name: record?.name || code || 'Operating airline', policy: https(record?.petPolicyURL), manage: '', contact: https(record?.airlineURL) || https(record?.petPolicyURL), checked: '' };
@@ -56,7 +56,7 @@ function descriptor(item, group, suffix, title, due, steps, links = [], windowSt
 function buildTasks(item, group, airlineRecords) {
   const bookingLink = { url: '/travel-checkout/' + item.id, label: 'Open booking / airline code' };
   if (/CANCELLED|FAILED|REJECTED/.test(item.receipt?.status || '')) return [descriptor(item, group, 'review-cancelled', 'Review this changed or cancelled booking', '', ['Check the current provider status and adjust your trip plans. Do not assume a refund or replacement booking has been completed.'], [bookingLink])];
-  const tasks = (item.routeTasks || []).map(rule => descriptor(item, group, rule.suffix, rule.title, rule.due, rule.steps, rule.links, rule.windowStart));
+  const tasks = (item.routeTasks || []).concat(item.kind==='flight'?require('./tripPreparation').tasks(item):[]).map(rule => descriptor(item, group, rule.suffix, rule.title, rule.due, rule.steps, rule.links, rule.windowStart));
   if (item.kind === 'hotel') {
     const start = date(item.hotelSettings?.checkin), end = date(item.hotelSettings?.checkout);
     tasks.push(descriptor(item, group, 'hotel-pet', 'Confirm pets and any pet fee with ' + item.name, start, ['Tell the property the species, number and size of your pets and the room you are booking for ' + start + ' to ' + end + '.', 'Ask the property to confirm acceptance, restrictions and any additional pet charge in writing. A room booking or special-request remark alone does not confirm your pet.', 'Mark this done only after you receive the property’s confirmation.'], [bookingLink]));

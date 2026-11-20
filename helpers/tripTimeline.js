@@ -19,7 +19,7 @@ async function rules(item) {
   for(const iata of [...new Set(legs.flatMap(l=>[l.from,l.to]))])places.set(iata,countryName(item.environment==='sandbox'&&item.rehearsalId&&['LAX','PVR'].includes(iata)?({LAX:'US',PVR:'MX'})[iata]:await airport(iata,item.environment)));
   const pets=(item.selectedPets?.length ? item.selectedPets.map(p=>p.species).join(' ') : String(item.flightForm?.pet||'')).toLowerCase();
   for(let index=0;index<legs.length;index++){
-    const leg=legs[index],origin=places.get(leg.from),destination=places.get(leg.to),travel=day(leg.depart);
+    const leg=legs[index],origin=places.get(leg.from),destination=places.get(leg.to),travel=day(leg.arrive)||day(leg.depart);
     if(!origin||!destination){output.push({suffix:'route-unknown|'+index,title:'Confirm entry and transit rules · '+leg.from+' → '+leg.to,due:travel,steps:['The country for this airport could not be verified. Review the destination and any transit requirements with your veterinarian before travel.'],links:[{url:'/getCountryRegulationList',label:'Country requirements'}]});continue;}
     if(origin===destination)continue;
     const record=await Country.findOne({destinationCountry:destination}).lean();
@@ -36,16 +36,27 @@ async function rules(item) {
     if(originRule&&(!originRule.appliesTo?.length||originRule.appliesTo.some(p=>pets.includes(String(p).toLowerCase()))))steps.push(plain(originRule.details));
     if(!categories.length)steps.push('Detailed rules for this pet category need confirmation. Do not assume that the dog or cat requirements apply.');
     steps.push('Dates below are added only for verified route-specific rules. Any other timing in these requirements must be confirmed with your veterinarian for your pet before appointments are finalized.');
-    const links=[{url:'/country/'+encodeURIComponent(destination),label:destination+' requirements'},...(record?.officialLinks||[]).slice(0,8).map(l=>({url:l.url,label:l.name}))];
+    const links=[{url:'/findAVet',label:'Find a travel veterinarian'},{url:'/country/'+encodeURIComponent(destination),label:destination+' requirements'},...(record?.officialLinks||[]).slice(0,8).map(l=>({url:l.url,label:l.name}))];
     output.push({suffix:'country|'+index,title:'Review '+destination+' entry paperwork · '+leg.from+' → '+leg.to,due:travel,steps,links});
+    if(travel&&origin==='United States'&&destination==='France'&&/dog|cat|ferret/.test(pets)){
+      const source='https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-france';
+      output.push({suffix:'health-certificate|'+index,title:'Confirm France health certificate and endorsement dates · '+leg.from+' → '+leg.to,due:travel,windowStart:shift(travel,-9),steps:[
+        'Arrival in France: '+travel+'. Confirm the first EU entry date if the routing changes.',
+        'For qualifying non-commercial movement, USDA endorsement must be within 10 days of EU arrival. Planning window shown: '+shift(travel,-9)+' through '+travel+' (inclusive). Endorsement must be completed before travel; arrange processing time with your accredited veterinarian.',
+        'APHIS currently states the non-commercial certificate is valid for 30 days after the accredited veterinarian issues it. Ask your veterinarian to schedule issuance and endorsement separately; do not treat the endorsement window as the examination date.',
+        'Non-commercial versus commercial rules depend on ownership, number of pets and the owner/designated person travel timing. Cargo alone does not establish the certificate category. Commercial movement has different examination and endorsement windows; confirm classification before using these dates.',
+        'Check microchip-before-vaccination and valid rabies records. A primary or lapsed rabies course needs at least 21 days or the manufacturer immunity period; a timely booster may have no wait. No vaccination deadline is assumed without the pet records.',
+        'A valid EU pet passport may change the certificate requirement. Use the current certificate model, not an obsolete form. Official APHIS source checked November 19, 2026.'
+      ],links:[{url:'/findAVet',label:'Find an accredited travel veterinarian'},{url:source,label:'Official France certificate and timing requirements'}]});
+    }
     if(travel&&pets.includes('dog')&&((origin==='United States'&&destination==='Mexico')||(origin==='Mexico'&&destination==='United States'))){
       const outbound=destination==='Mexico';
       const source=outbound?'https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico':'https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs';
-      output.push({suffix:'screwworm|'+index,title:'Dog screwworm inspection window · '+origin+' → '+destination,due:travel,windowStart:shift(travel,-5),steps:[
-        'Permitted inspection window: '+shift(travel,-5)+' through '+travel+'. This is a validity window, not an instruction to complete the inspection earlier.',
+      output.push({suffix:'screwworm|'+index,title:'Dog screwworm inspection window · '+origin+' → '+destination,due:outbound?travel:day(leg.depart),windowStart:shift(outbound?travel:day(leg.depart),-4),steps:[
+        'Permitted inspection window: '+shift(outbound?travel:day(leg.depart),-4)+' through '+(outbound?travel:day(leg.depart))+'. This is a validity window, not an instruction to complete the inspection earlier.',
         outbound?'For dogs originating in and proceeding from the U.S.: obtain the NWS inspection certificate from a USDA-accredited veterinarian, issued no more than five days before entry. APHIS endorsement is not required. This requirement took effect August 3, 2026. Cats must not be added to the dog form.':'For dogs departing Mexico for the U.S.: obtain screwworm-freedom certification after inspection within five days before shipment. A trained and authorized Mexican clinical veterinarian may issue it. CDC and state requirements are separate.',
-        'Confirm the local travel/arrival date with your veterinarian, especially for overnight flights. Official source checked November 17, 2026.'
-      ],links:[{url:source,label:'Official APHIS requirement'}]});
+        'Confirm the local travel/arrival date with your veterinarian, especially for overnight flights. Official source checked November 19, 2026. The five-day display counts the travel day inclusively; confirm the appointment date with your veterinarian.'
+      ],links:[{url:'/findAVet',label:'Find a travel veterinarian'},{url:source,label:'Official APHIS requirement'}]});
     }
   }
   return output;
