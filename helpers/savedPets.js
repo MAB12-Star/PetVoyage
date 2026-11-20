@@ -32,6 +32,7 @@ async function save(owner,body){
 }
 function select(item,pets){
  item.selectedPets=pets;
+ if(item.kind==='hotel'){item.petLines=pets.map(p=>p.name+' | '+p.species+' | '+(p.breed||'Breed not supplied')+' | '+p.weight+' kg');item.petLines.push('The hotel must confirm pet acceptance, room limits and any pet fee.');return;}
  item.petLines=pets.map(p=>p.name+' | '+p.species+' | '+(p.breed||'Breed not supplied')+' | '+p.weight+' kg | Carrier: '+(p.carrier||'Not supplied')+(p.history?' | Recent countries: '+p.history:''));
  item.petLines.push('Saved details do not confirm airline acceptance, space or a pet fee. Confirm every pet with every operating airline.');
 }
