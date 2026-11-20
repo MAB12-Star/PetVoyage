@@ -74,8 +74,8 @@ async function search(form,options={}){
   const key=(await readFile(join(homedir(),production?'.petvoyage-nuitee-production':'.petvoyage-nuitee-sandbox'),'utf8')).trim();
   if(!(production?/^prod[_-]/:/^sand(?:box)?[_-]/).test(key))throw Error('The selected environment is unavailable.');
   const legs=require('./flightTripTypes').legs(form);
-  const response=await fetch('https://api.liteapi.travel/v3.0/flights/rates',{signal:AbortSignal.timeout(options.timeoutMs||90000),
-   method:'POST',redirect:'error',signal:AbortSignal.timeout(25000),
+  const response=await fetch('https://api.liteapi.travel/v3.0/flights/rates',{signal:AbortSignal.timeout(options.timeoutMs||25000),
+   method:'POST',redirect:'error',
    headers:{'X-API-Key':key,'Content-Type':'application/json',Accept:'application/json'},
    body:JSON.stringify({legs,adults:form.adults,children:childAges.length,childrenAges:childAges,infants:form.infants,
     currency:form.currency,...(form.country?{country:form.country}:{}),cabinClass:form.cabin==='PremiumEconomy'?'PREMIUM_ECONOMY':form.cabin.toUpperCase()})
