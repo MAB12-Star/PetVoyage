@@ -1,0 +1,50 @@
+{
+  "evidenceDate": "2026-11-19",
+  "mode": "cargo",
+  "pricesAreQuotes": true,
+  "records": [
+    {
+      "code": "CX",
+      "url": "https://www.cathaycargo.com/en-us/help-and-support/special-cargo-handling-procedures/live-animal/pet-travel.html",
+      "label": "Cathay Cargo pet shipping",
+      "instructions": "Contact your local Cathay Cargo office or qualified pet shipper for a route-specific cargo quote. Direct bookings require an IPATA/ATA member, IATA-accredited forwarder, or valid IATA LAR training holder from1 September2025.",
+      "sourceURL": "https://www.cathaycargo.com/en-us/solutions/cathay-live-animal.html",
+      "confidence": "official_current"
+    },
+    {
+      "code": "SK",
+      "url": "https://sascargo.com/Cargo-Solutions/What-we-ship/Live-Animals",
+      "label": "SAS Cargo live animals",
+      "instructions": "Arrange pet cargo through a specialized IPATA freight forwarder. Deliver and collect at the forwarder's facility. SAS cannot evaluate pet requests until14days before departure; animal acceptance depends on flight.",
+      "confidence": "official_current"
+    },
+    {
+      "code": "RJ",
+      "url": "https://rj-cargo.com/price_quote",
+      "label": "Request RJ Cargo price quote",
+      "policyURL": "https://rj-cargo.com/live-cargo.html",
+      "contactURL": "https://rj-cargo.com/offices",
+      "instructions": "Request a live-animal cargo quote; pricing requests route to the departure-station sales office. Contact RJ Cargo for documents and container requirements. Animals must be collected on arrival; Jordan imports require Ministry of Agriculture import licence.",
+      "confidence": "official_current"
+    },
+    {
+      "code": "SV",
+      "url": "https://china.saudiacargo.com/contact",
+      "label": "Saudia Cargo contact and quote",
+      "policyURL": "https://china.saudiacargo.com/faq",
+      "email": "cargoCIC@saudiacargo.com",
+      "phone": "+966920003111 ext1",
+      "instructions": "Contact the local Saudia Cargo agent for freight rates. Service is airport-to-airport. Supply your own IATA-standard pet crate; ask for the full animal shipment quote.",
+      "confidence": "official_current",
+      "language": "Chinese"
+    },
+    {
+      "code": "CI",
+      "url": "https://cargo.china-airlines.com/ccnetv2/content/services/LiveAnimals.aspx",
+      "label": "China Airlines Cargo live animals",
+      "instructions": "Use the live-animal cargo service to review acceptance and request station-specific arrangements. No universal pet cargo price published.",
+      "confidence": "official_indexed_only",
+      "note": "Primary indexed live-animal page found; direct fetch403. Root may publish source link with access caveat, not unsupported numeric fee."
+    }
+  ]
+}

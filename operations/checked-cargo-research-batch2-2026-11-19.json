@@ -1,0 +1,85 @@
+{
+  "evidenceDate": "2026-11-19",
+  "checkedFindings": [
+    {
+      "code": "LO",
+      "status": "verified_quote_method",
+      "sourceURL": "https://www.lot.com/ge/en/journey/special-services/traveling-with-pets/animal-in-hold",
+      "instructions": "Prices are displayed during booking or Manage My Booking. Reserve service before departure and confirm acceptance; baggage-hold prices exclude cargo.",
+      "charterReference": {
+        "sourceURL": "https://www.lot.com/pl/en/lot-charters/baggage",
+        "scope": "LOT Charters only; not scheduled commercial flight estimator",
+        "basis": "one_way",
+        "shortHaul": [
+          {
+            "currency": "PLN",
+            "amount": 720
+          },
+          {
+            "currency": "EUR",
+            "amount": 170
+          },
+          {
+            "currency": "USD",
+            "amount": 185
+          }
+        ],
+        "longHaul": [
+          {
+            "currency": "PLN",
+            "amount": 1200
+          },
+          {
+            "currency": "EUR",
+            "amount": 285
+          },
+          {
+            "currency": "USD",
+            "amount": 310
+          }
+        ],
+        "instructions": "Ask the tour operator well ahead for acceptance and payment. Informational public charter tariff; operator offer may differ.",
+        "effectiveDate": null,
+        "weightLimitPublishedInFeeTable": null
+      }
+    },
+    {
+      "code": "SV",
+      "status": "secondary_numeric_lead_only",
+      "amount": 300,
+      "currency": "USD",
+      "mode": "checked_hold",
+      "sources": [
+        "https://www.pettravel.com/information/airlines/saudia-pet-policy/",
+        "https://www.bringfido.com/travel/airline_policies/saudia/",
+        "https://www.pawmit.pet/en/airlines/saudia"
+      ],
+      "scope": "Pawmit says excluding USA/Canada, other sources do not clarify. Primary still blocked.",
+      "recommendation": "Do not import as verified universal fee. Could only display labeled third-party reference pending official quote."
+    }
+  ],
+  "cargoContacts": [
+    {
+      "code": "JU",
+      "url": "https://www.airserbia.com/cargo/en/Network%20contacts",
+      "policyURL": "https://www.airserbia.com/cargo/en",
+      "instructions": "Ask the cargo sales network for a live-animal shipment quote and actual aircraft acceptance. Cargo service is separate from in-cabin pet bookings.",
+      "confidence": "official_current"
+    },
+    {
+      "code": "QR",
+      "url": "https://www.qrcargo.com/s/products/live-cargo",
+      "policyURL": "https://www.qatarairways.com/en-ua/baggage/animals.html",
+      "instructions": "Use Qatar Airways Cargo for animals travelling alone, non-domestic animals, loads over75kg or300cm, and Australia/NewZealand routes. Request route-specific cargo pricing.",
+      "confidence": "official_passenger_page_link_to_cargo",
+      "note": "Dedicated cargo page is JavaScript shell; linked directly by official passenger policy."
+    }
+  ],
+  "rejectedClaims": [
+    {
+      "code": "JU",
+      "claim": "Lapaport180EUR hold with50kg",
+      "reason": "Current official passenger policy only publishes cabin service; general conditions do not establish actual checked-pet booking availability. Do not invent holdrate from secondary."
+    }
+  ]
+}

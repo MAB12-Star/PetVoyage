@@ -1,0 +1,127 @@
+{
+  "records": [
+    {
+      "code": "CX",
+      "url": "https://www.cathaycargo.com/en-us/help-and-support/special-cargo-handling-procedures/live-animal/pet-travel.html",
+      "label": "Cathay Cargo pet shipping",
+      "instructions": "Contact your local Cathay Cargo office or qualified pet shipper for a route-specific cargo quote. Direct bookings require an IPATA/ATA member, IATA-accredited forwarder, or valid IATA LAR training holder from 1 September 2025.",
+      "sourceURL": "https://www.cathaycargo.com/en-us/solutions/cathay-live-animal.html",
+      "confidence": "official_current"
+    },
+    {
+      "code": "SK",
+      "url": "https://sascargo.com/Cargo-Solutions/What-we-ship/Live-Animals",
+      "label": "SAS Cargo live animals",
+      "instructions": "Arrange pet cargo through a specialized IPATA freight forwarder. Deliver and collect at the forwarder's facility. SAS cannot evaluate pet requests until 14 days before departure; animal acceptance depends on flight.",
+      "confidence": "official_current"
+    },
+    {
+      "code": "RJ",
+      "url": "https://rj-cargo.com/price_quote",
+      "label": "Request RJ Cargo price quote",
+      "policyURL": "https://rj-cargo.com/live-cargo.html",
+      "contactURL": "https://rj-cargo.com/offices",
+      "instructions": "Request a live-animal cargo quote; pricing requests route to the departure-station sales office. Contact RJ Cargo for documents and container requirements. Animals must be collected on arrival; Jordan imports require Ministry of Agriculture import licence.",
+      "confidence": "official_current"
+    },
+    {
+      "code": "SV",
+      "url": "https://china.saudiacargo.com/contact",
+      "label": "Saudia Cargo contact and quote",
+      "policyURL": "https://china.saudiacargo.com/faq",
+      "email": "cargoCIC@saudiacargo.com",
+      "phone": "+966920003111 ext1",
+      "instructions": "Contact the local Saudia Cargo agent for freight rates. Service is airport-to-airport. Supply your own IATA-standard pet crate; ask for the full animal shipment quote.",
+      "confidence": "official_current",
+      "language": "Chinese"
+    },
+    {
+      "code": "CI",
+      "url": "https://cargo.china-airlines.com/ccnetv2/content/services/LiveAnimals.aspx",
+      "label": "China Airlines Cargo live animals",
+      "instructions": "Use the live-animal cargo service to review acceptance and request station-specific arrangements. No universal pet cargo price published.",
+      "confidence": "official_indexed_only",
+      "note": "Primary indexed live-animal page found; direct fetch403. Root may publish source link with access caveat, not unsupported numeric fee."
+    },
+    {
+      "code": "LA",
+      "url": "https://www.latamcargo.com/en/contactUs",
+      "label": "Contact LATAM Cargo for a pet quote",
+      "sourceURL": "https://www.latamcargo.com/en/alive",
+      "instructions": "Use Pet Reservations for dogs and cats. International private shipments must be arranged through a cargo agency. Ask pawssupport@latam.com about pet transport requirements and request the complete route-specific price through the cargo booking team."
+    },
+    {
+      "code": "KE",
+      "url": "https://cargo.koreanair.com/en/FAQ",
+      "label": "Contact Korean Air Cargo about pet shipping",
+      "instructions": "For a separate animal shipment, contact the Korean Air Cargo office at the origin or destination airport. Request advance acceptance, required documents and a complete cargo quote. Accompanied checked pets use the passenger pet service instead."
+    },
+    {
+      "code": "JL",
+      "url": "https://www.jal.co.jp/jp/en/jalcargo/inter/animal/mammalian/",
+      "label": "Arrange a JAL Cargo pet quote",
+      "instructions": "For international pet cargo, arrange a quote and booking through an air freight forwarder. Confirm animal eligibility, every route, crate dimensions and required declarations. Pets checked on your passenger ticket use JAL’s separate passenger pet service."
+    },
+    {
+      "code": "NH",
+      "url": "https://www.anacargo.jp/en/int/regulations/animal.html",
+      "label": "Arrange an ANA Cargo pet quote",
+      "instructions": "Use ANA Cargo’s animal transport guidance. International cargo bookings from outside Japan are handled through an air cargo agent; confirm all segments and the local departure process. Request a complete price using pet and crate weight and dimensions."
+    },
+    {
+      "code": "EY",
+      "url": "https://www.etihadcargo.com/en/products/liveanimals",
+      "label": "Request Etihad Cargo LiveAnimals arrangements",
+      "instructions": "Use Contact us or Find office on Etihad Cargo’s LiveAnimals page. Ask the cargo team for pet acceptance and a route-specific quote, including handling, transfers and destination charges."
+    },
+    {
+      "code": "AY",
+      "url": "https://cargo.finnair.com/en/send-your-shipment/animal-transportation",
+      "label": "Arrange a Finnair Cargo pet quote",
+      "instructions": "Book animal cargo through a forwarding company such as the provider linked by Finnair Cargo. Request the freight quote and destination terminal charges. Confirm the route before booking; Helsinki’s COOL terminal cannot accommodate overnight live-animal storage."
+    },
+    {
+      "code": "MH",
+      "url": "https://www.maskargo.com/en/home.html",
+      "label": "Request a MASkargo animal shipment quote",
+      "sourceURL": "https://www.maskargo.com/wp-content/uploads/2023/03/MAB-Shippers-Certification-For-Live-Animals.pdf",
+      "instructions": "Use Booking Inquiry or Global Offices on MASkargo’s official site. Specify a live-animal shipment and ask the cargo team for pet acceptance, a complete route-specific quote and the required shipper declarations."
+    },
+    {
+      "code": "JU",
+      "url": "https://www.airserbia.com/cargo/en/Network%20contacts",
+      "policyURL": "https://www.airserbia.com/cargo/en",
+      "instructions": "Ask the cargo sales network for a live-animal shipment quote and actual aircraft acceptance. Cargo service is separate from in-cabin pet bookings.",
+      "confidence": "official_current"
+    },
+    {
+      "code": "QR",
+      "url": "https://www.qrcargo.com/s/products/live-cargo",
+      "policyURL": "https://www.qatarairways.com/en-ua/baggage/animals.html",
+      "instructions": "Use Qatar Airways Cargo for animals travelling alone, non-domestic animals, loads over 75 kg or 300 cm, and Australia/NewZealand routes. Request route-specific cargo pricing.",
+      "confidence": "official_passenger_page_link_to_cargo",
+      "note": "Dedicated cargo page is JavaScript shell; linked directly by official passenger policy."
+    },
+    {
+      "code": "PB",
+      "url": "https://cargo.palairlines.ca/WebContent/EN/PALAirlinesLiveAnimals",
+      "label": "Request a PAL Airlines Cargo pet quote",
+      "instructions": "Request a live-animal shipment quote at least 48 hours ahead with the loaded kennel dimensions and weight. Contact cargo@palairlines.ca or 1-888-839-1999. For Montreal departures the owner must travel on the same flight. Confirm every route and all charges."
+    },
+    {
+      "code": "9K",
+      "url": "https://flights.capeair.com/en/cargo",
+      "label": "Review 9K pet shipping restrictions",
+      "instructions": "Cape Air cargo excludes live animals. Check its accompanied-pet passenger service instead.",
+      "unavailable": true
+    },
+    {
+      "code": "M5",
+      "url": "https://kenmoreair.com/faq/",
+      "label": "Review M5 pet shipping restrictions",
+      "instructions": "Kenmore Air does not transport unaccompanied pets. Contact the airline about accompanied-pet travel instead.",
+      "unavailable": true
+    }
+  ],
+  "evidenceDate": "2026-11-19"
+}

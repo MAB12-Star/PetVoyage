@@ -16,3 +16,6 @@ const entries={
 };
 const instructions='Provide all airports, travel dates, species, breed, pet and crate combined weight, and crate dimensions. Ask for taxes, handling, transfers and destination charges. Cargo is arranged separately from the passenger ticket; checked-pet fees do not apply.';
 module.exports=Object.fromEntries(Object.entries(entries).map(([code,[url,details]])=>[code,{modes:['cargo'],checkedAt:'2026-11-19',url,label:'Request '+({AA:'American Airlines',AS:'Alaska Air',HA:'Alaska and Hawaiian',LH:'Lufthansa',LX:'SWISS',AF:'Air France',KL:'KLM',EK:'Emirates',TK:'Turkish Airlines',AC:'Air Canada',IB:'Iberia',AM:'Aeromexico'}[code])+' cargo quote',instructions:details+' '+instructions}]));
+
+// Additional official-source cargo contacts from the continuing research pass.
+for(const entry of require('./airlineCargoResearch.json').records){module.exports[entry.code]={modes:['cargo'],checkedAt:'2026-11-19',unavailable:!!entry.unavailable,url:entry.url,label:entry.label||'Contact '+entry.code+' Cargo for a pet quote',instructions:entry.instructions+(entry.confidence==='official_indexed_only'?' If the linked page is unavailable, contact the airline cargo office.':''),source:entry.sourceURL||entry.policyURL||entry.url};}

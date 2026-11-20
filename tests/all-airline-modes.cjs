@@ -8,9 +8,9 @@ function trip(r,mode){return {kind:'flight',currency:'USD',environment:'producti
   for(const mode of ['cabin','hold','cargo']){
    const item=trip(r,mode),guide=guidance.build(item,[r])[0];assert(guide&&guide.url&&guide.mode===mode,r.airlineCode+' guidance '+mode);
    assert(refs.catalog(item,[r]).every(c=>c.fees.every(f=>f.mode===mode)));
-   if(mode!=='cargo'&&cargo[r.airlineCode])assert.notEqual(guide.url,cargo[r.airlineCode].url,r.airlineCode+' cargo URL leaks to '+mode);
+   if(mode!=='cargo'&&cargo[r.airlineCode]&&!cargo[r.airlineCode].unavailable)assert.notEqual(guide.url,cargo[r.airlineCode].url,r.airlineCode+' cargo URL leaks to '+mode);
   }
-  const guide=guidance.build(trip(r,'cargo'),[r])[0];coverage.push({code:r.airlineCode,name:r.name,cargoLink:guide.url,dedicatedCargoContact:!!cargo[r.airlineCode]||!!guidance.CONTACTS[r.airlineCode]?.modes?.includes('cargo'),cargoContactUnverified:guide.contactUnverified,checkedNumericFees:(r.petFeeSchedule?.fees||[]).filter(f=>f.mode==='hold'&&budget.amounts(f)).length,identityStatus:r.identityReview?.status||'active'});
+  const guide=guidance.build(trip(r,'cargo'),[r])[0];coverage.push({code:r.airlineCode,name:r.name,cargoLink:guide.url,cargoServiceUnavailable:guide.unavailable,dedicatedCargoContact:!guide.unavailable&&(!!cargo[r.airlineCode]||!!guidance.CONTACTS[r.airlineCode]?.modes?.includes('cargo')),cargoContactUnverified:guide.contactUnverified,checkedNumericFees:(r.petFeeSchedule?.fees||[]).filter(f=>f.mode==='hold'&&budget.amounts(f)).length,identityStatus:r.identityReview?.status||'active'});
  }
  // Exercise the actual estimator for every carrier code with distinct mode prices.
  // These are isolated fixtures, not added to airline records.

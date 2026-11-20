@@ -5,9 +5,9 @@
   "counts": {
     "existing_fee_reference_not_reverified": 43,
     "previous_service_restriction": 3,
-    "unresolved_checked_fee": 49,
+    "unresolved_checked_fee": 48,
     "verified_service_restriction": 13,
-    "new_published_fee": 10,
+    "new_published_fee": 11,
     "identity_excluded": 35,
     "verified_quote_method": 5,
     "existing_quote_or_calculator_not_reverified": 6
@@ -6405,6 +6405,14 @@
           "researchBatch": "checked-all-airlines-2026-11-19"
         }
       }
+    },
+    {
+      "code": "PB",
+      "name": "Provincial Airlines",
+      "status": "published_database",
+      "source": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+      "checkedAt": "2026-11-19",
+      "backup": "/home/ec2-user/petvoyage-rollback/pal-cargo-1795150140692"
     }
   ],
   "coverage": [

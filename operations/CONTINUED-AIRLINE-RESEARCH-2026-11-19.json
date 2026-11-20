@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-19",
+  "cargoAdditions": [
+    "CX",
+    "SK",
+    "RJ",
+    "SV",
+    "CI",
+    "LA",
+    "KE",
+    "JL",
+    "NH",
+    "EY",
+    "AY",
+    "MH",
+    "JU",
+    "QR"
+  ],
+  "checkedFeeChanges": [
+    {
+      "code": "LO",
+      "scope": "Charter-only display references; scheduled-flight estimator excluded",
+      "fees": [
+        {
+          "mode": "hold",
+          "priceType": "fixed",
+          "amount": 720,
+          "currency": "PLN",
+          "basis": "per_pet_one_way",
+          "routeScope": "LOT Charters only — Short-haul flights (not scheduled passenger fares)",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.lot.com/pl/en/lot-charters/baggage",
+          "conditions": [
+            "Charter flights only. Not an estimate for LOT scheduled services.",
+            "Ask the tour operator for acceptance and the actual offer before booking.",
+            "Published informational one-way tariff; tour operator terms may differ."
+          ],
+          "calculation": {
+            "displayOnly": true
+          },
+          "provenance": {
+            "evidenceType": "official_source",
+            "checkedAt": "2026-11-19",
+            "researchBatch": "continued-research-2026-11-19"
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "fixed",
+          "amount": 170,
+          "currency": "EUR",
+          "basis": "per_pet_one_way",
+          "routeScope": "LOT Charters only — Short-haul flights (not scheduled passenger fares)",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.lot.com/pl/en/lot-charters/baggage",
+          "conditions": [
+            "Charter flights only. Not an estimate for LOT scheduled services.",
+            "Ask the tour operator for acceptance and the actual offer before booking.",
+            "Published informational one-way tariff; tour operator terms may differ."
+          ],
+          "calculation": {
+            "displayOnly": true
+          },
+          "provenance": {
+            "evidenceType": "official_source",
+            "checkedAt": "2026-11-19",
+            "researchBatch": "continued-research-2026-11-19"
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "fixed",
+          "amount": 185,
+          "currency": "USD",
+          "basis": "per_pet_one_way",
+          "routeScope": "LOT Charters only — Short-haul flights (not scheduled passenger fares)",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.lot.com/pl/en/lot-charters/baggage",
+          "conditions": [
+            "Charter flights only. Not an estimate for LOT scheduled services.",
+            "Ask the tour operator for acceptance and the actual offer before booking.",
+            "Published informational one-way tariff; tour operator terms may differ."
+          ],
+          "calculation": {
+            "displayOnly": true
+          },
+          "provenance": {
+            "evidenceType": "official_source",
+            "checkedAt": "2026-11-19",
+            "researchBatch": "continued-research-2026-11-19"
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "fixed",
+          "amount": 1200,
+          "currency": "PLN",
+          "basis": "per_pet_one_way",
+          "routeScope": "LOT Charters only — Long-haul flights (not scheduled passenger fares)",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.lot.com/pl/en/lot-charters/baggage",
+          "conditions": [
+            "Charter flights only. Not an estimate for LOT scheduled services.",
+            "Ask the tour operator for acceptance and the actual offer before booking.",
+            "Published informational one-way tariff; tour operator terms may differ."
+          ],
+          "calculation": {
+            "displayOnly": true
+          },
+          "provenance": {
+            "evidenceType": "official_source",
+            "checkedAt": "2026-11-19",
+            "researchBatch": "continued-research-2026-11-19"
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "fixed",
+          "amount": 285,
+          "currency": "EUR",
+          "basis": "per_pet_one_way",
+          "routeScope": "LOT Charters only — Long-haul flights (not scheduled passenger fares)",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.lot.com/pl/en/lot-charters/baggage",
+          "conditions": [
+            "Charter flights only. Not an estimate for LOT scheduled services.",
+            "Ask the tour operator for acceptance and the actual offer before booking.",
+            "Published informational one-way tariff; tour operator terms may differ."
+          ],
+          "calculation": {
+            "displayOnly": true
+          },
+          "provenance": {
+            "evidenceType": "official_source",
+            "checkedAt": "2026-11-19",
+            "researchBatch": "continued-research-2026-11-19"
+          }
+        },
+        {
+          "mode": "hold",
+          "priceType": "fixed",
+          "amount": 310,
+          "currency": "USD",
+          "basis": "per_pet_one_way",
+          "routeScope": "LOT Charters only — Long-haul flights (not scheduled passenger fares)",
+          "species": [
+            "dog",
+            "cat"
+          ],
+          "sourceUrl": "https://www.lot.com/pl/en/lot-charters/baggage",
+          "conditions": [
+            "Charter flights only. Not an estimate for LOT scheduled services.",
+            "Ask the tour operator for acceptance and the actual offer before booking.",
+            "Published informational one-way tariff; tour operator terms may differ."
+          ],
+          "calculation": {
+            "displayOnly": true
+          },
+          "provenance": {
+            "evidenceType": "official_source",
+            "checkedAt": "2026-11-19",
+            "researchBatch": "continued-research-2026-11-19"
+          }
+        }
+      ]
+    },
+    {
+      "code": "PB",
+      "oneWayCAD": [
+        100,
+        115
+      ],
+      "taxes": "extra",
+      "blackout": [
+        "2026-12-18",
+        "2027-01-01"
+      ]
+    }
+  ],
+  "backup": "/home/ec2-user/petvoyage-rollback/lot-charter-1795150077164",
+  "verifiedAllAirlines": false,
+  "cargoUnavailable": [
+    "9K",
+    "M5"
+  ],
+  "remainingUnresolvedCheckedFees": 48
+}

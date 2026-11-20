@@ -1,0 +1,75 @@
+{
+  "evidenceDate": "2026-11-19",
+  "records": [
+    {
+      "code": "PB",
+      "status": "verified_checked_numeric",
+      "sourceURL": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+      "currency": "CAD",
+      "currencySourceURL": "https://palairlines.ca/wp-content/uploads/2025/07/PAL-Local-Domestic_-Tariff-CTA-No.3-Amendment-6-25-Feb-2025.pdf",
+      "currencyEvidence": "Rule10.D all fares and charges stated in Canadian dollars.",
+      "amountMin": 100,
+      "amountMax": 115,
+      "basis": "one_way",
+      "taxesIncluded": false,
+      "taxNote": "Website literally labels Fee for One-Way Travel (plus applicable taxes) $100-$115; do not infer final tax-inclusive100..115.",
+      "mode": "checked_hold",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "maxCombinedWeightKg": 45,
+      "maxExternalCrateInches": [
+        36,
+        25,
+        27
+      ],
+      "maxInternalCrateInches": [
+        32,
+        22,
+        26
+      ],
+      "minimumAgeWeeks": 10,
+      "blackout": {
+        "from": "2026-12-18",
+        "through": "2027-01-01",
+        "scope": "PAL scheduled checked baggage"
+      },
+      "operatorScope": "PAL Airlines scheduled flights, not blanket AirCanada codeshare proxy",
+      "cargo": {
+        "url": "https://cargo.palairlines.ca/WebContent/EN/PALAirlinesLiveAnimals",
+        "phone": "1-888-839-1999",
+        "email": "cargo@palairlines.ca",
+        "instructions": "Request at least48h ahead with loaded kennel dimensions and weight; price based on these. Montreal departures require owner on same flight."
+      }
+    },
+    {
+      "code": "9K",
+      "status": "verified_cargo_unavailable",
+      "sourceURL": "https://flights.capeair.com/en/cargo",
+      "evidence": "Cargo policies exclude live animals.",
+      "petPolicyURL": "https://www.capeair.com/flying_with_us/traveling-with-pets.html",
+      "notes": "Accompanied pets only suitable for in-cabin transport.49USD kennel service is cabin/planeside, not conventional checked hold. Do not apply generic cargo25USDflat or99c/lb to animals."
+    },
+    {
+      "code": "M5",
+      "status": "verified_cargo_unavailable",
+      "sourceURL": "https://kenmoreair.com/faq/",
+      "evidence": "No unaccompanied pet transport. Accompanied pet fees depend floatplane/landplane; do not label checkedhold.",
+      "notes": "Current FAQ petfees85/189USD, not checked-baggage service; kennel fit varies, mostdogkennels do notfit scheduled flights."
+    },
+    {
+      "code": "CI",
+      "status": "official_dynamic_fee_calculator_unavailable",
+      "sourceURL": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/pet-transport",
+      "notes": "Current primarypage confirms weight+crate determines price, departure/arrival selector, CAD only Canada departures. Browserdenied access so numeric calculator unverified. Additional2excessbagfees iftotaldimensions>292cm, not standalonepetprice.",
+      "restrictions": [
+        "No checked petsTaiwan-HongKong.",
+        "Taipei-Phoenix petsclosed annuallyApr1-Oct31.",
+        "B738/32C notaccepted.",
+        "Confirm48h ahead."
+      ],
+      "evidenceArtifact": "research-ci-rendered.txt (Access Denied)"
+    }
+  ]
+}

@@ -13,8 +13,11 @@ function score(fee,origin,destination,leg){
  if(rule.kind==='latam-longhaul')return (south.has(origin)&&(longhaul.has(destination)||europe.has(destination)||leg.to==='MEX'))||(south.has(destination)&&(longhaul.has(origin)||europe.has(origin)||leg.from==='MEX'))?90:0;
  return 0;
 }
-function eligible(fee,item,pet,countries){
+function eligible(fee,item,pet,countries,leg){
  const c=fee.calculation||{};
+ if(c.displayOnly)return false;
+ const date=String(leg?.depart||'').slice(0,10);
+ if(date&&c.blackouts?.some(b=>date>=b.from&&date<=b.through))return false;
  const sale=item.pointOfSaleCountry||item.hotelSettings?.pointOfSaleCountry;
  if(c.saleExcludedCountries?.includes(sale))return false;
  if(c.saleMarketRequired&&!sale)return false;
