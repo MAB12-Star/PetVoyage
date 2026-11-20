@@ -415,8 +415,9 @@ async function mutate(req, res, next) {
       } else {
         Object.assign(item,hotelGuestsFrom(item,req.body));
         if(item.environment!=='sandbox'){
-          item.guestNationality=String(req.body.guestNationality||'').slice(0,2).toUpperCase();
-          let quote;try{quote=await require('./hotelCheckoutQuote').prepare(item,req.body.guestNationality);}catch(error){await store.save(item,true);return render(req,res,item,error.message);}
+          const hotelRateMarket=item.guestNationality||item.hotelSettings.nationality||item.hotelSettings.exampleMarket;
+          item.hotelRateMarket=hotelRateMarket;
+          let quote;try{quote=await require('./hotelCheckoutQuote').prepare(item,hotelRateMarket);}catch(error){await store.save(item,true);return render(req,res,item,error.message);}
           if(quote.changed||Number(req.body.acceptedAmount)!==item.total){await store.save(item,true);return render(req,res,item,'The latest room total has changed. Review the updated amount before continuing. No payment has started.');}
         }
       }
