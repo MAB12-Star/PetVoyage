@@ -428,7 +428,11 @@ async function mutate(req, res, next) {
 
       const body = item.kind === 'flight' ? { offerId: item.offerId, usePaymentSdk: true, contact: item.contact, passengers: item.travelers, sessionId: item.id } : { offerId: item.offerId, usePaymentSdk: true };
 
-      applyPrebook(item, first(await provider.request(item.kind, item.environment, item.kind === 'flight' ? 'prebooks' : 'rates/prebook', body)));
+      if(item.kind==='hotel'){
+        const prebook=await require('./hotelPrebookRecovery').run(item);
+        if(prebook.review){await store.save(item,true);return render(req,res,item,prebook.message);}
+        applyPrebook(item,first(prebook.data));
+      }else applyPrebook(item, first(await provider.request(item.kind,item.environment,'prebooks',body)));
 
       item.stage = 'extras'; await store.save(item, true);
 

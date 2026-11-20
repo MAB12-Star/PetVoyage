@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-20",
+  "issue": "Hotel prebook error2001",
+  "meaning": "Selected offer unavailable at provider prebook; distinct from missing-total bug.",
+  "sources": [
+    "https://docs.nuitee.com/docs/step-3-pre-booking-a-room",
+    "https://docs.nuitee.com/reference/api-errors-for-hotel-booking-workflow"
+  ],
+  "changes": [
+    "Fetch fresh exact-matching room rate after definitive code2001",
+    "Never resend the same rejected offerId",
+    "At most one fresh-offer prebook retry, and only at the accepted price",
+    "Changed price returns to review for fresh consent",
+    "Unavailable rooms show recovery link; guest details retained",
+    "No automatic retries of uncertain outcomes, bookings or payments"
+  ],
+  "validation": [
+    "Mocked actual checkout start through final-total review",
+    "Recovery tests: success, changed price, no match, stale ID, second rejection, uncertain provider error",
+    "Search/checkout rendering regressions passed"
+  ],
+  "liveReservationOrPaymentExecuted": false,
+  "backup": "/home/ec2-user/petvoyage-rollback/hotel-2001-20261120165837"
+}

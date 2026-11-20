@@ -40,10 +40,11 @@ async function request(kind, environment, endpoint, body, method = 'POST') {
   catch { throw new ProviderError('The booking provider returned an incomplete response. Your checkout is saved.', response.status, null, true); }
   if (!response.ok || payload.error) {
     const code = payload.error?.code;
-    const message = response.status === 403 ? 'This booking capability is not enabled on the provider account.' :
+    const offerUnavailable=kind==='hotel'&&endpoint==='rates/prebook'&&Number(code)===2001;
+    const message = offerUnavailable?'The selected hotel room rate is no longer available. Search for a fresh room offer.':response.status === 403 ? 'This booking capability is not enabled on the provider account.' :
       response.status === 404 ? 'This offer or booking could not be found. It may have expired.' :
         'The provider could not complete this step' + (code ? ' (code ' + String(code).replace(/[^0-9]/g, '') + ')' : '') + '.';
-    throw new ProviderError(message, response.status, code, response.status === 409 || response.status >= 500);
+    throw new ProviderError(message, response.status, code, !offerUnavailable&&(response.status === 409 || response.status >= 500));
   }
   if (environment === 'production' && payload.sandbox === true) throw new ProviderError('The provider returned test data for a live request. Payment is blocked.', 0, null, true);
   if (payload.data === undefined || payload.data === null) throw new ProviderError('The provider returned no checkout data.', response.status, null, true);
