@@ -6,7 +6,7 @@ const plain=value=>cheerio.load(String(value||'')).text().replace(/\s+/g,' ').tr
 const entries=value=>value instanceof Map?[...value.entries()]:Object.entries(value||{});
 const useful=value=>{const text=plain(value);return /^not specified\.?$/i.test(text)?'':text;};
 async function build(item){
- if(item.kind!=='hotel')return null;
+ if(item.kind!=='hotel'||item.stage!=='review'||item.receipt||!item.selectedPets?.length)return null;
  const fallback={country:'',groups:[],originRules:[],links:[],available:false};
  try{
   const detail=(await lookups.get(item.environment,'hotel',{hotelId:item.hotelId},180000)).data||{};
@@ -28,7 +28,7 @@ async function build(item){
    if(sections.length)result.groups.push({species,sections});
    for(const link of regulations.links||[])if(/^https:\/\//.test(link.url||''))result.links.push({label:link.name,url:link.url});
   }
-  for(const [name,rule]of entries(record.originRequirements))if(useful(rule.details))result.originRules.push({name,details:useful(rule.details),appliesTo:(rule.appliesTo||[]).join(', ')});
+  for(const [name,rule]of entries(record.originRequirements))if(useful(rule.details)&&(!rule.appliesTo?.length||rule.appliesTo.some(species=>pets.includes(String(species).toLowerCase()))))result.originRules.push({name,details:useful(rule.details),appliesTo:(rule.appliesTo||[]).join(', ')});
   for(const link of record.officialLinks||[])if(/^https:\/\//.test(link.url||''))result.links.push({label:link.name,url:link.url});
   result.links=[...new Map(result.links.map(l=>[l.url,l])).values()];result.available=!!result.groups.length;return result;
  }catch{return fallback;}
