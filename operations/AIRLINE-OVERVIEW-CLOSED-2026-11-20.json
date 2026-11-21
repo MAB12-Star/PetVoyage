@@ -1,0 +1,7 @@
+{
+  "status": "published",
+  "change": "Complete policy overview collapsed by default; other accordion defaults and all content unchanged",
+  "verified": "Live Air China HTTP200, overview closed, health open",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/close-policy-overview-20261121-025351",
+  "publishedAt": "2026-11-21T02:53:58.353487+00:00"
+}
