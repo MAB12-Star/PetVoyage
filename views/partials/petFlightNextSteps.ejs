@@ -1,0 +1,47 @@
+<%
+const nextItem=selection;
+const nextCompact=typeof compact!=='undefined'&&compact;
+const nextStatus=String(nextItem.receipt?.status||'');
+const nextCancelled=/CANCELLED|CANCELED|FAILED|REJECTED|EXPIRED/i.test(nextStatus)||nextItem.cancellation?.state==='cancelled';
+const nextCancelPending=['pending','uncertain'].includes(nextItem.cancellation?.state);
+const nextConfirmed=/^(CONFIRMED|TICKETED|ISSUED)$/i.test(nextStatus);
+const nextTest=nextItem.environment==='sandbox';
+const nextManaged=!!nextItem.conciergeRequest?.selected;
+const nextCodes=(nextItem.receipt?.airlineReservations||[]).filter(r=>r.airlinePnr);
+const nextRoot='/travel-checkout/'+nextItem.id;
+const nextAlaska=(nextItem.flightSegments||[]).some(s=>s.code==='AS');
+%>
+<% if(nextItem.kind==='flight'&&nextItem.receipt){ %>
+<section class="pv-pet-next <%= nextCompact?'pv-pet-next-compact':'' %>" <%- nextCompact?'':'id="pet-flight-next-steps"' %> aria-label="Pet-flight next steps">
+<p class="pv-pet-next-eyebrow"><%= nextTest?'Test booking · Practice next steps':'After your passenger booking' %></p>
+<h2><%= nextCancelled?'Review pet arrangements for this changed booking':nextCancelPending?'Wait for cancellation confirmation':!nextConfirmed?'Next: wait for passenger confirmation':nextManaged?'Next: PetVoyage pet-flight setup':'Next: arrange your pet’s flight' %></h2>
+<% if(nextCancelled||nextCancelPending){ %>
+<p>Do not arrange a new pet reservation for these flights. Check the booking outcome and contact the airline about any pet service already arranged separately.</p>
+<a class="pv-pet-next-action" href="<%= nextRoot %>/cancellation">Review cancellation status →</a>
+<% }else{ %>
+<p class="pv-pet-next-owner"><strong><%= nextManaged?'Who handles this: PetVoyage':'Who handles this: you, with the operating airline' %></strong></p>
+<% if(nextItem.selectedPets?.length){ %><p><strong>Pets on this trip:</strong> <%= nextItem.selectedPets.map(p=>p.name+' ('+p.species+')').join(', ') %></p><% } %>
+<% if(!nextConfirmed){ %><p>Your passenger booking is awaiting confirmation. Payment alone does not confirm a ticket or pet space. <%= nextManaged?'Your setup request is saved; PetVoyage follows up after passenger confirmation.':'Refresh the booking to check for confirmation before arranging the pet service.' %></p>
+<% }else if(!nextCodes.length){ %><p>The airline reservation code has not arrived yet. <%= nextManaged?'Your setup request is saved. PetVoyage needs the airline code before reviewing arrangements.':'Refresh your booking status to check for the code, or contact PetVoyage if it remains unavailable.' %></p>
+<% }else{ %>
+<div class="pv-pet-next-codes"><% for(const code of nextCodes){ %><div><span><%= code.airlineCode %> reservation code</span><strong><%= code.airlinePnr %></strong></div><% } %></div>
+<% if(nextManaged){ %><p>Your pet-flight setup request is saved. PetVoyage follow-up is pending; airline acceptance is still needed. You do not need to submit another setup request.</p>
+<% }else{ %><p>Use this airline code and the passenger’s last name to find the booking. Ask the operating airline to add your selected pet to every connecting and return flight.</p><% } %>
+<% } %>
+<% if(!nextCompact){ %>
+<ol>
+<% if(nextManaged){ %><li><strong>Review your pet details.</strong> Have your pet’s weight, carrier dimensions and travel method ready. Contact PetVoyage if any booking details have changed.</li><li><strong>PetVoyage reviews the request.</strong> We confirm whether we can help, the separate service charge and airline pet fees before you proceed.</li><li><strong>Keep the pet confirmation.</strong> Pet space is only confirmed after the operating airline accepts the pet for every leg.</li>
+<% }else{ %><li><strong>Contact the operating airline.</strong> Have the airline code, passenger’s last name, pet species, weight and carrier dimensions ready. Adding a pet may require calling the airline.</li><li><strong>Confirm every flight.</strong> Ask about availability, cabin or hold travel, carrier rules, paperwork and the exact fee, including connections and the return.</li><li><strong>Save written confirmation.</strong> Keep the pet-service reference and receipt with your trip. Complete the pet task in My To-Do only after airline confirmation.</li><% } %>
+</ol>
+<p class="pv-pet-next-note"><%= nextTest?'Practice only: do not contact an airline or pay for pet services for this test booking.':'A passenger confirmation code does not reserve pet space. Airline pet fees and PetVoyage setup fees are separate from your passenger payment.' %></p>
+<% } %>
+<div class="pv-pet-next-actions">
+<% if(nextCompact||!nextConfirmed||!nextCodes.length){ %><a class="pv-pet-next-action" href="<%= nextRoot %>#pet-flight-next-steps"><%= nextCompact?'View pet-flight steps & details':'Refresh status using the booking controls below' %> →</a>
+<% }else if(nextManaged){ %><a class="pv-pet-next-action" href="/contactUs">Contact PetVoyage about this request →</a>
+<% }else if(!nextTest&&nextAlaska){ %><a class="pv-pet-next-action" href="https://www.alaskaair.com/content/about-us/help-contact" target="_blank" rel="noopener noreferrer">Contact Alaska about pet space ↗</a><a href="https://www.alaskaair.com/trips" target="_blank" rel="noopener noreferrer">Open Alaska reservation ↗</a>
+<% }else if(!nextTest){ %><a class="pv-pet-next-action" href="/contactUs">Get help contacting your operating airline →</a><% } %>
+<% if(!nextCompact){ %><a href="/toDoList<%= nextItem.tripId?'?trip='+encodeURIComponent(nextItem.tripId):'' %>#pv-travel-tasks">Open this trip’s pet tasks →</a><% } %>
+</div>
+<% } %>
+</section>
+<% } %>

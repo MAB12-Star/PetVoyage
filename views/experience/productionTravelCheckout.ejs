@@ -7,10 +7,11 @@
 <link rel="stylesheet" href="/css/travel-shopping.css"><link rel="stylesheet" href="/css/flight-seat-map.css"><link rel="stylesheet" href="/css/hotel-search-ux.css?v=1"><main class="pv-checkout pv-shopping <%= !flight?'pv-hotel-checkout':'' %>">
 <div class="pv-checkout-actions"><a href="<%= flight?(typeof flightSearchReturnUrl!=='undefined'?flightSearchReturnUrl:'/flights/searchFlights'):(typeof selection.hotelSearchUrl==='string'&&/^\/hotels\?/.test(selection.hotelSearchUrl)?selection.hotelSearchUrl:'/hotels') %>"><%= flight?'← Back to flight results':'← Back to search' %></a><a href="/my-bookings">Your bookings</a></div>
 <p><span class="pv-checkout-mode"><%= test?'TEST CHECKOUT · NO REAL TICKET OR CHARGE':'LIVE CHECKOUT · ADMIN ONLY' %></span></p>
-<h1><%= selection.receipt?'Your booking':flight?'Your flight, ready to review':'Your stay, ready to review' %></h1>
+<link rel="stylesheet" href="/css/pet-flight-next-steps.css?v=1"><h1><%= selection.receipt?'Your booking':flight?'Your flight, ready to review':'Your stay, ready to review' %></h1>
 <%- include('../partials/checkoutSteps',{selection,flight,root,csrf}) %>
 <% if(!flight&&selection.stage==='review'){ %><p class="pv-stay-context"><strong><%= selection.name %></strong><br><%= selection.hotelSettings.checkin %> → <%= selection.hotelSettings.checkout %> · <%= selection.hotelSettings.rooms %> room(s) <a href="#guest-details">Enter guest details ↓</a></p><% } %><% if(checkoutError){ %><p role="alert"><%= checkoutError %></p><% } %>
 <div class="pv-checkout-grid"><section>
+<% if(flight&&selection.receipt){ %><%- include('../partials/petFlightNextSteps',{selection,compact:false}) %><% } %>
 <details class="pv-checkout-card pv-completed-details" <%= selection.stage==="review"&&flight?"open":"" %>><summary><%= flight?'Trip, fare and pet details':'Hotel, room and pet details' %></summary>
 <% if(!flight&&selection.image){ %><img class="pv-checkout-photo" src="<%= selection.image %>" alt="<%= selection.name %>"><% } %>
 <h2><%= selection.name %></h2>
