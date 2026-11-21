@@ -304,5 +304,32 @@
     "width": 960,
     "height": 720,
     "smallWidth": 480
+  },
+  {
+    "name": "travelers-cat-airplane",
+    "src": "/images/family/travelers-cat-airplane.webp",
+    "small": "/images/family/travelers-cat-airplane-480.webp",
+    "alt": "Two travelers with a cat in a carrier inside an airplane cabin",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "aircraft-airport-palms",
+    "src": "/images/family/aircraft-airport-palms.webp",
+    "small": "/images/family/aircraft-airport-palms-480.webp",
+    "alt": "Passenger aircraft parked beside an airport terminal and palm trees",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "travelers-cat-cabin",
+    "src": "/images/family/travelers-cat-cabin.webp",
+    "small": "/images/family/travelers-cat-cabin-480.webp",
+    "alt": "Two travelers seated beside a cat in a carrier aboard an airplane",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
   }
 ]
