@@ -1,0 +1,22 @@
+<%
+const separateRows=(petCostEstimate?.rows||[]).filter(r=>!r.included);
+const separatePriced=separateRows.filter(r=>!r.restricted&&Number.isFinite(r.amount)&&r.amount>=0&&r.currency===selection.currency);
+const separateComplete=separateRows.length>0&&separatePriced.length===separateRows.length;
+const separateHigh=separatePriced.reduce((sum,r)=>sum+r.amount,0);
+const separateLow=separatePriced.reduce((sum,r)=>sum+(Number.isFinite(r.minAmount)?r.minAmount:r.amount),0);
+const separateCeiling=separatePriced.some(r=>r.priceType==='ceiling');
+const separateSetup=selection.conciergeRequest?.selected?20:0;
+const separatePaid=(selection.selectedLines||[]).some(r=>r.category==='pet');
+const separateRange=(low,high)=>low!==high?money(low,selection.currency)+' – '+money(high,selection.currency):(separateCeiling?'Up to ':'')+money(high,selection.currency);
+%>
+<section class="pv-separate-pet-total" aria-label="Pet services paid separately" style="margin:20px 0;padding:16px;background:#f1f7f5;border-radius:12px">
+<h3 style="font-size:19px;margin:0 0 12px">Pet services · paid separately</h3>
+<% if(separatePaid){ %><p>A provider pet-service charge is already included above. The planning estimate is not added again.</p>
+<% }else if(separatePriced.length){ %>
+<div class="pv-total-line"><span><%= separateComplete?'Estimated airline pet fees':'Known airline pet estimate · partial' %></span><strong><%= separateRange(separateLow,separateHigh) %></strong></div>
+<% if(!separateComplete){ %><p class="pv-small">Some pets or flights still need a quote or eligibility check. The full pet total is not yet known.</p><% } %>
+<% }else{ %><p><strong>Airline pet fees · quote needed</strong></p><p class="pv-small">Unpriced services are not counted as free.</p><% } %>
+<% if(separateSetup){ %><div class="pv-total-line"><span>PetVoyage setup requested</span><strong><%= money(20,'USD') %></strong></div><p class="pv-small">Billed separately after PetVoyage confirms it can help.</p><% } %>
+<% if(!separatePaid&&separateComplete&&(!separateSetup||selection.currency==='USD')){ %><p><strong>Estimated pet-service total<br><%= separateRange(separateLow+separateSetup,separateHigh+separateSetup) %></strong></p><% } %>
+<p class="pv-small"><strong>Not charged at booking. Not included in the booking total above.</strong> The airline confirms the actual fee and pet space.<%= separateSetup&&selection.currency!=='USD'?' The USD setup fee is shown separately; currencies are not combined.':'' %></p>
+</section>
