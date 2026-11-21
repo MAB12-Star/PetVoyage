@@ -1,0 +1,10 @@
+{
+  "status": "published",
+  "date": "2026-11-20",
+  "newPhotos": 7,
+  "totalLibraryPhotos": 16,
+  "video": "Privately preserved, not published",
+  "validation": "Existing nine manifest entries unchanged; seven new originals have uncropped responsive variants without EXIF; all 14 new images HTTP200; airline page HTTP200",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/family-photos-batch2-20261121-025955",
+  "publishedAt": "2026-11-21T03:00:02.281883+00:00"
+}

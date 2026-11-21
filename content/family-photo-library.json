@@ -79,5 +79,68 @@
     "width": 825,
     "height": 1100,
     "smallWidth": 413
+  },
+  {
+    "name": "dog-pack-rest",
+    "src": "/images/family/dog-pack-rest.webp",
+    "small": "/images/family/dog-pack-rest-480.webp",
+    "alt": "Dog resting on a rock while wearing a turquoise hiking pack",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "dog-rainbow-blanket",
+    "src": "/images/family/dog-rainbow-blanket.webp",
+    "small": "/images/family/dog-rainbow-blanket-480.webp",
+    "alt": "Dog sitting on a rainbow blanket overlooking a rocky landscape",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-woodland-closeup",
+    "src": "/images/family/dog-woodland-closeup.webp",
+    "small": "/images/family/dog-woodland-closeup-480.webp",
+    "alt": "Close-up of a smiling dog outdoors in woodland",
+    "width": 960,
+    "height": 960,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-trail-rest",
+    "src": "/images/family/dog-trail-rest.webp",
+    "small": "/images/family/dog-trail-rest-480.webp",
+    "alt": "Dog resting beside a grassy trail",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "dog-bed",
+    "src": "/images/family/dog-bed.webp",
+    "small": "/images/family/dog-bed-480.webp",
+    "alt": "Dog sitting on a bed and looking toward the camera",
+    "width": 480,
+    "height": 360,
+    "smallWidth": 480
+  },
+  {
+    "name": "two-dogs-trail",
+    "src": "/images/family/two-dogs-trail.webp",
+    "small": "/images/family/two-dogs-trail-480.webp",
+    "alt": "Two dogs wearing bandanas resting together outdoors",
+    "width": 960,
+    "height": 793,
+    "smallWidth": 480
+  },
+  {
+    "name": "traveler-dog-beach",
+    "src": "/images/family/traveler-dog-beach.webp",
+    "small": "/images/family/traveler-dog-beach-480.webp",
+    "alt": "A traveler and dog together on a beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
   }
 ]
