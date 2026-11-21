@@ -458,6 +458,7 @@ async function mutate(req, res, next) {
       if (item.kind === 'flight') {
 
         const { selected, lines } = choicesFrom(item, req.body);
+        const seatDecisions=require('./flightSeatReview').validate(item,selected,req.body.seatSkip);
 
         const petLines = lines.filter(line => line.category === 'pet');
 
@@ -469,7 +470,7 @@ async function mutate(req, res, next) {
 
         applyPrebook(item, first(await provider.request('flight', item.environment, 'prebooks/' + encodeURIComponent(item.prebookId) + '/services', { selectedServices: selected })));
 
-        item.selected = selected; item.selectedLines = lines;
+        item.selected = selected; item.selectedLines = lines; item.seatDecisions = seatDecisions;
 
       }
 
