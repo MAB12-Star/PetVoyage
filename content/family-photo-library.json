@@ -142,5 +142,77 @@
     "width": 960,
     "height": 720,
     "smallWidth": 480
+  },
+  {
+    "name": "dog-traveler-car",
+    "src": "/images/family/dog-traveler-car.webp",
+    "small": "/images/family/dog-traveler-car-480.webp",
+    "alt": "Dog nuzzling a traveler inside a car",
+    "width": 826,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "dog-car-selfie",
+    "src": "/images/family/dog-car-selfie.webp",
+    "small": "/images/family/dog-car-selfie-480.webp",
+    "alt": "Dog and traveler together inside a car",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-couch-sunset",
+    "src": "/images/family/dog-couch-sunset.webp",
+    "small": "/images/family/dog-couch-sunset-480.webp",
+    "alt": "Dog resting on a patterned couch in sunset light",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-back-seat",
+    "src": "/images/family/dog-back-seat.webp",
+    "small": "/images/family/dog-back-seat-480.webp",
+    "alt": "Dog sitting on a covered rear car seat",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "traveler-two-dogs-car",
+    "src": "/images/family/traveler-two-dogs-car.webp",
+    "small": "/images/family/traveler-two-dogs-car-480.webp",
+    "alt": "Traveler with two dogs visible in the rear of a car",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "cat-travel-carrier",
+    "src": "/images/family/cat-travel-carrier.webp",
+    "small": "/images/family/cat-travel-carrier-480.webp",
+    "alt": "Cat looking out of a soft-sided carrier",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "tan-dog-car",
+    "src": "/images/family/tan-dog-car.webp",
+    "small": "/images/family/tan-dog-car-480.webp",
+    "alt": "Tan dog standing in the rear of a car",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "traveler-cat-towel",
+    "src": "/images/family/traveler-cat-towel.webp",
+    "small": "/images/family/traveler-cat-towel-480.webp",
+    "alt": "Traveler holding a cat wrapped in a turquoise towel",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
   }
 ]

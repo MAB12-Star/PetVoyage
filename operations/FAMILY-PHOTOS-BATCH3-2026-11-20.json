@@ -1,0 +1,10 @@
+{
+  "status": "published",
+  "date": "2026-11-20",
+  "newPhotos": 8,
+  "totalLibraryPhotos": 24,
+  "privateOriginals": "Airport photos 7 and 9 retained privately because baggage labels and barcodes need removal",
+  "validation": "Existing sixteen manifest entries unchanged; eight new originals have uncropped responsive variants without EXIF; all 16 new images HTTP200; airline page HTTP200",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/family-photos-batch3-20261121-030136",
+  "publishedAt": "2026-11-21T03:01:43.575045+00:00"
+}
