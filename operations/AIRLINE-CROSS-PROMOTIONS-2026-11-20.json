@@ -1,0 +1,33 @@
+{
+  "scope": "Airline-page original photos, blog/guide links, concierge and verified PetVoyage store products",
+  "validation": [
+    "All 129 visible airline records compared for original policy paragraphs and source links",
+    "All 3 featured products checked against public petsvoyage.myshopify.com product endpoints for availability and image",
+    "390/1440px Air China fixture: photo/concierge presence, tabs, keyboard navigation, document anchors, currency mode and no overflow"
+  ],
+  "databaseWrites": 0,
+  "storeAccess": "Connected Shopify account is a different store; no changes made there. Used verified public PetVoyage listings via existing public catalog pattern.",
+  "changes": [
+    "Original family-album beach and waterfront photographs; contain fit avoids cropping",
+    "Airline-specific stories prioritized; general flight experiences explicitly labeled when exact matches unavailable",
+    "Existing blog pages already link to their matched airline pages",
+    "Concierge help links to existing contact page with scope/fee confirmation",
+    "Available soft carrier / rigid kennel / dog organizer cards matched to travel mode; omitted for blocked modes",
+    "No product prices duplicated; neutral labels and current-listing links; no airline approval implied"
+  ],
+  "status": "published",
+  "date": "2026-11-20",
+  "storeWrites": 0,
+  "policyContentPreserved": true,
+  "publishedAt": "2026-11-21T02:47:52.529122+00:00",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/airline-promotions-20261121-024745",
+  "liveVerifiedUrls": [
+    "/airlines/air-china",
+    "/airlines/volaris",
+    "/airlines/aeromexico",
+    "/images/petvoyage-two-dogs-beach.jpg",
+    "/images/emma.jpg",
+    "/contactUs",
+    "/guides/questions-before-choosing-a-pet-carrier"
+  ]
+}
