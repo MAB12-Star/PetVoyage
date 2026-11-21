@@ -14,7 +14,7 @@ const first = value => Array.isArray(value) ? value[0] : value;
 
 const plain = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
-const money = (value, currency) => new Intl.NumberFormat('en', { style: 'currency', currency }).format(value);
+const money = (value, currency) => new Intl.NumberFormat('en', { style: 'currency', currency }).format(value) + ' ' + String(currency).toUpperCase();
 
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026');
 
