@@ -409,6 +409,7 @@ async function mutate(req, res, next) {
       if (item.stage !== 'review') return res.redirect(303, '/travel-checkout/' + item.id);
 
       if (expired(item)) throw Error('This search quote expired. Start a fresh search.');
+      await require('./flightAccountCheckpoint').pets(item);
       const previousDetails=require('./checkoutSteps').details(item);
 
       if(item.kind==='hotel'&&!item.hotelPetPolicy){try{const response=await require('./travelLookups').get(item.environment,'hotel',{hotelId:item.hotelId},180000);item.hotelPetPolicy=require('./hotelPetPolicy').interpret(response.data||{});}catch{throw Error('The hotel pet policy could not be checked. Try again before continuing.');}}
@@ -485,6 +486,7 @@ async function mutate(req, res, next) {
 
       if (req.body.finalAccepted !== 'yes' || Number(req.body.acceptedAmount) !== item.total || Number(req.body.paymentVersion) !== item.paymentVersion) throw Error('Review and accept the final provider total and cancellation terms.');
 
+      await require('./flightAccountCheckpoint').pets(item);
       await provider.verifyPayment(item); // Validate intent amount, currency and environment before showing card entry.
 
       item.acceptedTotal = item.total; item.acceptedCurrency = item.currency; item.stage = 'payment'; await store.save(item, true);

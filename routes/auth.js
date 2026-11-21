@@ -7,6 +7,7 @@ const bcrypt = require('bcrypt');                           // 👈 NEW
 const User = require('../models/User');
 const router = express.Router();
 const { saveCurrentUrl, thisIsTheURL } = require('../middleware');
+const bookingCheckpoint=require('../helpers/flightAccountCheckpoint');
 
 console.log('FACEBOOK_APP_ID FROM ENV =', process.env.FACEBOOK_APP_ID);
 
@@ -171,14 +172,15 @@ passport.deserializeUser((id, done) => {
 ========================= */
 
 // LOGIN PAGE
-router.get('/login', saveCurrentUrl, (req, res) => {
-  res.render('login');
+router.get('/login', (req,res,next)=>{const target=bookingCheckpoint.returnTo(req);if(target){req.session.currentPage=target;return next();}return saveCurrentUrl(req,res,next);}, (req, res) => {
+  res.render('login',{bookingAccountStep:!!bookingCheckpoint.returnTo(req)});
 });
 
 // LOCAL LOGIN HANDLER
 router.post(
   '/login',
   (req, res, next) => {
+    req.bookingReturnTo=bookingCheckpoint.returnTo(req);
     // store redirect so LocalStrategy can also use it
     if (req.session && req.session.currentPage) {
       req.session.redirectUrl = req.session.currentPage;
@@ -190,7 +192,8 @@ router.post(
     failureFlash: true,
   }),
   (req, res) => {
-    const redirectUrl = req.session.redirectUrl || '/dashboard';
+    const redirectUrl = req.bookingReturnTo || req.session.redirectUrl || '/dashboard';
+    bookingCheckpoint.clear(req);
     delete req.session.redirectUrl;
     delete req.session.currentPage;
     res.redirect(redirectUrl);
@@ -212,12 +215,13 @@ router.get('/logout', (req, res, next) => {
 
 // SIGNUP PAGE
 router.get('/register', (req, res) => {
-  res.render('register');      // we’ll create this view next
+  res.render('register',{bookingAccountStep:!!bookingCheckpoint.returnTo(req)});      // we’ll create this view next
 });
 
 // SIGNUP HANDLER
 router.post('/register', async (req, res, next) => {
   try {
+    req.bookingReturnTo=bookingCheckpoint.returnTo(req);
     let { displayName, email, password, confirmPassword } = req.body;
 
     displayName = (displayName || '').trim();
@@ -258,7 +262,8 @@ router.post('/register', async (req, res, next) => {
     // Log them in immediately
     req.login(user, (err) => {
       if (err) return next(err);
-      const redirectUrl = req.session.redirectUrl || '/dashboard';
+      const redirectUrl = req.bookingReturnTo || req.session.redirectUrl || '/dashboard';
+      bookingCheckpoint.clear(req);
       delete req.session.redirectUrl;
       return res.redirect(redirectUrl);
     });
@@ -279,10 +284,12 @@ router.get('/google', (req, res, next) => {
 
 router.get(
   '/google/callback',
+  bookingCheckpoint.capture,
   thisIsTheURL,
   passport.authenticate('google', { failureRedirect: '/auth/login' }),
   (req, res) => {
-    const redirectUrl = req.redirectUrl || '/dashboard';
+    const redirectUrl = req.bookingReturnTo || req.redirectUrl || '/dashboard';
+    bookingCheckpoint.clear(req);
     delete req.session.currentPage;
     res.redirect(redirectUrl);
   }
@@ -299,10 +306,12 @@ router.get('/facebook', (req, res, next) => {
 
 router.get(
   '/facebook/callback',
+  bookingCheckpoint.capture,
   thisIsTheURL,
   passport.authenticate('facebook', { failureRedirect: '/auth/login' }),
   (req, res) => {
-    const redirectUrl = req.redirectUrl || '/dashboard';
+    const redirectUrl = req.bookingReturnTo || req.redirectUrl || '/dashboard';
+    bookingCheckpoint.clear(req);
     delete req.session.currentPage;
     res.redirect(redirectUrl);
   }
