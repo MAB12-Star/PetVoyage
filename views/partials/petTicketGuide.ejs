@@ -29,7 +29,7 @@
 </section>
 <% } %>
 
-<% if(!selection.conciergeRequest?.selected){ %><details><summary>How to add your pet yourself</summary><ol><li>Complete your passenger booking and get the operating airline’s reservation code.</li><li>Use that code and the passenger’s last name to add your pet with the airline.</li><li>Confirm pet space, transport method and the fee on every leg. Keep the separate pet confirmation.</li></ol></details>
+<% if(!selection.receipt||!selection.conciergeRequest?.selected){ %><details open><summary>How to add your pet yourself</summary><ol><li>Complete your passenger booking and get the operating airline’s reservation code.</li><li>Use that code and the passenger’s last name to add your pet with the airline.</li><li>Confirm pet space, transport method and the fee on every leg. Keep the separate pet confirmation.</li></ol></details>
 <% const operators=[...new Map((selection.flightSegments||[]).map(l=>[l.code,l])).values()]; %>
 <% if(selection.receipt&&operators.some(l=>l.code==='Y4')){ %><p><a class="pv-pay-button" href="https://www.volaris.com/mytrips" target="_blank" rel="noopener noreferrer">Add pet with Volaris</a></p><% } %>
 <% } %>
