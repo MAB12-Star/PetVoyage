@@ -107,7 +107,17 @@
 <div class="pv-checkout-card"><h2>4. <%= test?'Secure test payment':'Secure payment' %></h2>
 <% if(test){ %><p>Test card <strong>4242 4242 4242 4242</strong>, a future expiry and any three-digit security code. Do not use a real card.</p><% }else{ %><p>Pay <strong><%= money(selection.total,selection.currency) %></strong> through the secure payment form.</p><% } %>
 <% if(paymentConfig){ %><div id="pv-payment"><p id="pv-payment-loading">Loading secure payment…</p></div><p id="pv-payment-fallback" hidden role="alert">The payment form could not load. Refresh this saved checkout before trying again.</p><% }else{ %><p>The quote expired. If you already paid, use the confirmation button below so the payment can be checked. Do not pay again.</p><% } %>
-<form id="pv-finalize" method="post" action="<%= root %>/complete"><input type="hidden" name="csrf" value="<%= csrf %>"><input type="hidden" name="paymentVersion" value="<%= selection.paymentVersion %>"><button class="pv-pay-button" type="submit"><%= test?'Check payment & submit test booking':'Check payment & complete booking' %></button><p class="pv-small">Payment is verified with the payment provider before the booking is submitted. If confirmation is pending, return to Your bookings rather than paying again.</p></form>
+<style>
+.pv-checkout #pv-payment{margin:22px 0 0;padding-bottom:24px}
+.pv-checkout #pv-payment button{margin-top:16px}
+.pv-checkout #pv-finalize{border-top:1px solid #d5e5e2;padding-top:22px;margin-top:8px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.pv-checkout #pv-finalize h3{font-size:18px;margin:0;line-height:1.4}
+.pv-checkout #pv-finalize .pv-pay-button{background:#fff;color:#176b70!important;border:1px solid #176b70;padding:11px 16px;font-size:16px;line-height:1.4;white-space:normal;text-align:center}
+.pv-checkout #pv-finalize .pv-pay-button:hover{background:#e0f1ef}
+.pv-checkout #pv-finalize p{margin:0;max-width:65ch;font-size:14px;line-height:1.55;color:#48616a}
+@media(max-width:720px){.pv-checkout #pv-payment button,.pv-checkout #pv-finalize .pv-pay-button{width:100%;box-sizing:border-box}.pv-checkout #pv-finalize{align-items:stretch}}
+</style>
+<form id="pv-finalize" method="post" action="<%= root %>/complete"><input type="hidden" name="csrf" value="<%= csrf %>"><input type="hidden" name="paymentVersion" value="<%= selection.paymentVersion %>"><h3>Already completed payment?</h3><button class="pv-pay-button" type="submit"><%= test?'Check payment & submit test booking':'Check payment & complete booking' %></button><p class="pv-small">Payment is verified with the payment provider before the booking is submitted. If confirmation is pending, return to Your bookings rather than paying again.</p></form>
 </div>
 <% if(paymentConfig){ %><script src="https://payment-wrapper.liteapi.travel/dist/liteAPIPayment.js?v=a1"></script><script>(function(){const fallback=document.getElementById('pv-payment-fallback');if(typeof LiteAPIPayment==='undefined'){fallback.hidden=false;return;}try{Promise.resolve(new LiteAPIPayment(<%- paymentConfig %>).handlePayment()).catch(()=>{fallback.hidden=false;});}catch(e){fallback.hidden=false;}const observer=new MutationObserver(()=>{if(document.querySelector('#pv-payment iframe')){const loading=document.getElementById('pv-payment-loading');if(loading)loading.hidden=true;observer.disconnect();}});observer.observe(document.getElementById('pv-payment'),{childList:true,subtree:true});setTimeout(()=>{if(!document.querySelector('#pv-payment iframe'))fallback.hidden=false;},15000);})();</script><% } %>
 <% if(autoFinalize){ %><script>document.getElementById('pv-finalize').requestSubmit();</script><% } %>
