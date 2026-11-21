@@ -173,6 +173,7 @@ app.use((req, res, next) => {
 
 
 
+app.use(require("./helpers/petFlightConcierge").staffAlert);
 app.use("/admin", require("./routes/adminAgent"));
 app.use("/admin", require("./routes/adminAirlineAgent"));
 

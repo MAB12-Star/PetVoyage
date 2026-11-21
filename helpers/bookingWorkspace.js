@@ -49,7 +49,7 @@ function guideFor(code, record) {
 function descriptor(item, group, suffix, title, due, steps, links = [], windowStart = '') {
   const id = createHash('sha256').update(item.id + '|' + suffix).digest('hex').slice(0, 24);
   if (item.environment === 'sandbox') steps = ['Test reminder only. Do not contact an airline or hotel about this fictional booking.', ...steps];
-  const html = '<span data-pv-booking-task="' + id + '" data-pv-checkout="' + escape(item.id) + '" data-pv-trip="' + escape(group._id) + '" data-pv-due="' + escape(due) + '" data-pv-title="' + escape(title) + '" data-pv-window="' + escape(windowStart) + '"><strong>' + escape((item.environment === 'sandbox' ? 'Test · ' : '') + group.title) + '</strong><br>' + escape(title) + (due ? '<br><small>Before / on ' + escape(due) + '</small>' : '') + '</span>' +
+  const html = '<span data-pv-pet-priority="'+(suffix.startsWith('reserve|')?'1':'0')+'" data-pv-booking-task="' + id + '" data-pv-checkout="' + escape(item.id) + '" data-pv-trip="' + escape(group._id) + '" data-pv-due="' + escape(due) + '" data-pv-title="' + escape(title) + '" data-pv-window="' + escape(windowStart) + '"><strong>' + escape((item.environment === 'sandbox' ? 'Test · ' : '') + group.title) + '</strong><br>' + escape(title) + (due ? '<br><small>Before / on ' + escape(due) + '</small>' : '') + '</span>' +
     '<details class="pv-booking-task-guide"><summary>What to do</summary><ol>' + steps.map(step => '<li>' + escape(step) + '</li>').join('') + '</ol>' + links.filter(l => (item.environment !== 'sandbox' || l.url?.startsWith('/') && !l.url.startsWith('//')) && l.url && (l.url.startsWith('/') && !l.url.startsWith('//') || https(l.url))).map(l => '<a href="' + escape(l.url) + '"' + (l.url.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(l.label) + '</a>').join(' · ') + '</details>';
   let widget='';
   if(suffix==='vet-planning')widget='<div data-pv-vet-options></div>';
@@ -77,7 +77,7 @@ function buildTasks(item, group, airlineRecords) {
         if(item.environment==='sandbox'&&item.rehearsalId&&item.sandboxWorkflow?.petConfirmed){tasks.push(descriptor(item,group,'confirmed-test-pet|'+i+'|'+pet,'Review simulated '+pet+' confirmation '+label,when,['The fictional supplier returned pet confirmation '+item.sandboxWorkflow.petReference+'. No real pet space has been reserved.','Review the trip paperwork and carrier requirements in the other test tasks. Do not contact an airline with this test ID.'],[bookingLink]));continue;}
 
         if(item.conciergeRequest?.selected){
-          tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,'PetVoyage to set up pet ticket · '+pet+' · '+label,purchaseDay,[issued?'PetVoyage starts pet-ticket setup immediately after passenger ticket confirmation. Flight date: '+when+'.':'PetVoyage will start pet-ticket setup as soon as the passenger ticket is confirmed. Your setup request is already saved. Flight date: '+when+'.','Our team will contact you using your booking contact details to confirm your pet, carrier and travel method. You do not need to arrange the pet service yourself while this request is active.','We will confirm whether we can help, the separate service fee and the airline pet charge before proceeding. No pet space is confirmed until the operating airline accepts every leg.'],[bookingLink]));continue;
+          tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,'PetVoyage to set up pet ticket · '+pet+' · '+label,purchaseDay,[issued?'Your confirmed passenger booking is flagged for PetVoyage pet-ticket setup review. Flight date: '+when+'.':'PetVoyage will start pet-ticket setup as soon as the passenger ticket is confirmed. Your setup request is already saved. Flight date: '+when+'.','Our team will contact you using your booking contact details to confirm your pet, carrier and travel method. You do not need to arrange the pet service yourself while this request is active.','We will confirm whether we can help, the separate service fee and the airline pet charge before proceeding. No pet space is confirmed until the operating airline accepts every leg.'],[bookingLink]));continue;
         }
         const codeReady=(item.receipt?.airlineReservations||[]).some(r=>r.airlineCode===leg.code&&r.airlinePnr);
         const ready=issued&&codeReady;
@@ -94,7 +94,7 @@ function buildTasks(item, group, airlineRecords) {
     }
     tasks.push(descriptor(item, group, 'flight-checkin', 'Prepare check-in, documents and carriers · ' + item.name, date(item.flightForm?.depart), ['Check the airline’s current check-in window, arrival instructions, pet forms and required travel documents.', 'Take the passenger and pet confirmations. For a return trip, recheck the requirements for that direction as well.'], [bookingLink]));
   }
-  return tasks;
+  return tasks.sort((a,b)=>Number(b.html.includes('data-pv-pet-priority="1"'))-Number(a.html.includes('data-pv-pet-priority="1"')));
 }
 function nightGaps(items) {
   const hotels = items.filter(i => i.kind === 'hotel' && !/CANCELLED|FAILED/.test(i.receipt?.status || ''));
@@ -158,6 +158,7 @@ async function sync(owner) {
       next[section].push(wanted ? wanted.html : text.includes('data-pv-archived') ? text : '<small data-pv-archived="true">Previous trip details — review this older reminder.</small><br>' + text);
     }
     for (const task of desired.values()) if (!seen.has(task.id) && !dismissed.has(task.id) && !removed.has(tripOf(task.html))) next['To-Do'].push(task.html);
+    next['To-Do'].sort((a,b)=>Number(b.includes('data-pv-pet-priority="1"'))-Number(a.includes('data-pv-pet-priority="1"')));
     return next;
   });
   return trips;

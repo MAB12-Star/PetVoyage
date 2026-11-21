@@ -307,6 +307,7 @@ async function render(req, res, item, checkoutError = '') {
 
     petItineraryCheck:item.kind==='flight'?await require('./petItineraryCheck').check(item):null,
     petQuoteGuidance:require('./petQuoteGuidance').build(item,airlineRecords),
+    hotelHandoff:require('./flightHotelHandoff').build(item),
     flightSearchReturnUrl:require('./flightSearchReturnUrl')(item),
     feeCatalog, petCostEstimate, airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)).map(policy=>({...policy,feeReferences:feeCatalog.filter(c=>c.name===policy.name)})), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
