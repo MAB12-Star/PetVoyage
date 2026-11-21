@@ -1,0 +1,29 @@
+{
+  "scope": "Shared layout for all airline pages, no database/policy changes",
+  "realBookings": 0,
+  "changes": [
+    "Full-width cabin/checked/cargo panels with accessible keyboard-operated tabs",
+    "Complete overview collapsed without truncation",
+    "Eligibility and carrier details expandable; all fee conditions and source links preserved",
+    "Health, breed, service/support, reviews and community sections compact and expandable",
+    "Server-rendered content fully available without JavaScript; deep links open appropriate sections",
+    "Fee currency submission retains travel mode"
+  ],
+  "validation": [
+    "129 visible airline records compared through old/new templates: existing policy paragraphs, headings, fees and links retained",
+    "390px/1440px Air China fixture: tabs, keyboard, deep links, currency mode, no overflow",
+    "Without JavaScript all three modes remain visible"
+  ],
+  "realPayments": 0,
+  "date": "2026-11-20",
+  "status": "published",
+  "publishedAt": "2026-11-21T02:28:59.195837+00:00",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/airline-layout-20261121-022849",
+  "liveVerifiedPages": [
+    "air-china",
+    "aeromexico",
+    "aeromexico-connect",
+    "air-canada",
+    "volaris"
+  ]
+}
