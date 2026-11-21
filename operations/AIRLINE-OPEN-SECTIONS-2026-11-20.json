@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-20",
+  "status": "published",
+  "change": "All airline-page expandable sections open by default; user may collapse them. Travel mode tabs retained.",
+  "contentUnchanged": true,
+  "liveVerification": {
+    "page": "air-china",
+    "status": 200,
+    "openDetails": 12
+  },
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/airline-open-20261121-023833",
+  "publishedAt": "2026-11-21T02:38:40.293263+00:00"
+}
