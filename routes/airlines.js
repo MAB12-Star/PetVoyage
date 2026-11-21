@@ -88,6 +88,7 @@ router.get('/airlines/:slug', redirectOldAirlineLinks, async (req, res) => {
     res.render('regulations/showAirline', {
       airlinePolicyPage: require('../helpers/airlinePolicyPage').build(airline, req.query.currency),
       relatedStories: await require('../helpers/airlinePromotions').stories(airline).catch(() => []),
+      familyPhotos: require('../helpers/familyPhotos')(airline.slug),
       airlineStoreProducts: await require('../helpers/airlinePromotions').products().catch(() => []),
       airline,
       reviews: await require('../models/review').find({$or: [

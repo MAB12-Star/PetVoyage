@@ -1,0 +1,22 @@
+{
+  "metadata": "EXIF and location data omitted",
+  "video": "Original MOV retained privately in release artifact library, not published or autoplayed",
+  "policyChanges": 0,
+  "status": "published",
+  "bookingChanges": 0,
+  "photos": 9,
+  "date": "2026-11-20",
+  "renditions": 18,
+  "framing": "No crop, natural aspect ratios, contain fit",
+  "placements": [
+    "Stable varied pairs across all airline concierge panels",
+    "Lakeside photo in planning guides"
+  ],
+  "publishedAt": "2026-11-21T02:58:20.972950+00:00",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/family-photos-20261121-025813",
+  "validation": [
+    "129 actual airline records retain policy text; all nine photos distributed in stable pairs",
+    "18 image variants accessible HTTP200, no EXIF",
+    "Air China, Aeromexico, Volaris responsive photos and guides lakeside image verified live"
+  ]
+}

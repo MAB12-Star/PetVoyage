@@ -1,0 +1,83 @@
+[
+  {
+    "name": "dog-closeup",
+    "src": "/images/family/dog-closeup.webp",
+    "small": "/images/family/dog-closeup-480.webp",
+    "alt": "Close-up of a white and brindle dog looking at the camera",
+    "width": 960,
+    "height": 962,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-camping",
+    "src": "/images/family/dog-camping.webp",
+    "small": "/images/family/dog-camping-480.webp",
+    "alt": "Dog sitting in a sleeping bag outdoors among pine trees",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "dog-blanket",
+    "src": "/images/family/dog-blanket.webp",
+    "small": "/images/family/dog-blanket-480.webp",
+    "alt": "Dog wrapped in a blanket in warm evening light",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-grass",
+    "src": "/images/family/dog-grass.webp",
+    "small": "/images/family/dog-grass-480.webp",
+    "alt": "Dog resting on grass beside a sidewalk",
+    "width": 826,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "dogs-bandana",
+    "src": "/images/family/dogs-bandana.webp",
+    "small": "/images/family/dogs-bandana-480.webp",
+    "alt": "Dog wearing a blue bandana with another dog nearby",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-harness",
+    "src": "/images/family/dog-harness.webp",
+    "small": "/images/family/dog-harness-480.webp",
+    "alt": "White and brindle dog wearing a black harness outdoors",
+    "width": 960,
+    "height": 960,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-lake",
+    "src": "/images/family/dog-lake.webp",
+    "small": "/images/family/dog-lake-480.webp",
+    "alt": "Dog sitting on a rocky lakeshore at sunset",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-hiking-pack",
+    "src": "/images/family/dog-hiking-pack.webp",
+    "small": "/images/family/dog-hiking-pack-480.webp",
+    "alt": "Dog wearing a turquoise hiking pack on a wooded trail",
+    "width": 960,
+    "height": 960,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-stroller",
+    "src": "/images/family/dog-stroller.webp",
+    "small": "/images/family/dog-stroller-480.webp",
+    "alt": "Dog looking out of a red pet stroller",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  }
+]
