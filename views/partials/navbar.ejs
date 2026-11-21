@@ -58,6 +58,7 @@
           </li>
         <% } else { %>
 
+          <li class="nav-item d-lg-none"><a class="nav-link pv-mobile-logout" href="/auth/logout"><i class="fas fa-sign-out-alt" aria-hidden="true"></i> Log out</a></li>
           <!-- ✅ REQUIRED STRUCTURE -->
           <li class="nav-item dropdown">
             <a
@@ -111,6 +112,7 @@
     </div>
   </div>
 </nav>
+<style>@media(max-width:991.98px){.pv-header #userDropdown{position:static;min-height:44px}.pv-header #userDropdown .login-text{display:inline}.pv-header .navbar-nav>.dropdown>.dropdown-menu{position:static!important;width:100%;margin:4px 0 12px;max-height:none;box-shadow:none}.pv-header .pv-mobile-logout{display:flex;align-items:center;gap:8px;min-height:44px;border:1px solid #adc9c6;border-radius:10px;padding:10px 14px;margin:8px 0;font-weight:700}.pv-header .pv-mobile-logout:focus-visible{outline:3px solid #176b70;outline-offset:3px}}</style>
 
 
 
