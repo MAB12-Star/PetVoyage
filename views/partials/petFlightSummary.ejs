@@ -1,0 +1,12 @@
+<%
+const brief=selection,briefStatus=String(brief.receipt?.status||'');
+const briefCancelled=/CANCELLED|CANCELED|FAILED|REJECTED|EXPIRED/i.test(briefStatus)||brief.cancellation?.state==='cancelled';
+const briefCancelling=['pending','uncertain'].includes(brief.cancellation?.state);
+const briefConfirmed=/^(CONFIRMED|TICKETED|ISSUED)$/i.test(briefStatus);
+const briefCode=brief.receipt?.airlineReservations?.some(r=>r.airlinePnr);
+%>
+<% if(brief.kind==='flight'&&brief.receipt){ %><section class="pv-pet-next pv-pet-next-compact" aria-label="Pet-flight status"><h2>Pet-flight next step</h2>
+<% if(brief.environment==='sandbox'){ %><p><strong>Test trip · no real pet reservation</strong></p><% } %>
+<p><%= briefCancelled?'Review any separately arranged pet services for this changed booking.':briefCancelling?'Wait for cancellation confirmation before arranging pet services.':!briefConfirmed?'Waiting for passenger confirmation.':!briefCode?'Waiting for the airline reservation code.':brief.conciergeRequest?.selected?'PetVoyage setup requested · awaiting team follow-up.':'Your action: reserve pet space with the operating airline.' %></p>
+<a class="pv-pet-next-action" href="/travel-checkout/<%= brief.id %><%= briefCancelled||briefCancelling?'/cancellation':'#pet-flight-next-steps' %>"><%= briefCancelled||briefCancelling?'Review booking outcome':'Open airline codes & pet instructions' %> →</a>
+</section><% } %>

@@ -77,15 +77,15 @@ function buildTasks(item, group, airlineRecords) {
         if(item.environment==='sandbox'&&item.rehearsalId&&item.sandboxWorkflow?.petConfirmed){tasks.push(descriptor(item,group,'confirmed-test-pet|'+i+'|'+pet,'Review simulated '+pet+' confirmation '+label,when,['The fictional supplier returned pet confirmation '+item.sandboxWorkflow.petReference+'. No real pet space has been reserved.','Review the trip paperwork and carrier requirements in the other test tasks. Do not contact an airline with this test ID.'],[bookingLink]));continue;}
 
         if(item.conciergeRequest?.selected){
-          tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,'PetVoyage to set up pet ticket · '+pet+' · '+label,purchaseDay,[issued?'Your confirmed passenger booking is flagged for PetVoyage pet-ticket setup review. Flight date: '+when+'.':'PetVoyage will start pet-ticket setup as soon as the passenger ticket is confirmed. Your setup request is already saved. Flight date: '+when+'.','Our team will contact you using your booking contact details to confirm your pet, carrier and travel method. You do not need to arrange the pet service yourself while this request is active.','We will confirm whether we can help, the separate service fee and the airline pet charge before proceeding. No pet space is confirmed until the operating airline accepts every leg.'],[bookingLink]));continue;
+          tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,'PetVoyage to set up pet ticket · '+pet+' · '+label,purchaseDay,[issued?'PetVoyage has your setup request. Await team follow-up; no repeat request is needed.':'Waiting for passenger confirmation before PetVoyage setup review.','Open the booking for the information needed and separate charges. Complete this task only after airline pet acceptance.'],[bookingLink]));continue;
         }
         const codeReady=(item.receipt?.airlineReservations||[]).some(r=>r.airlineCode===leg.code&&r.airlinePnr);
         const ready=issued&&codeReady;
         const contact=(item.petBookingGuidance||[]).find(g=>g.code===leg.code);
         const steps=ready?[
-          'Use the airline reservation code and the passenger last name shown in your booking. '+(contact?.instructions||'Contact the operating airline to add your pet to this flight.'),
-          'Confirm pet acceptance, carrier rules, paperwork and the exact fee for this flight and each connection or return leg.',
-          'Keep written pet confirmation and the separate receipt. Mark this task complete only after airline acceptance.'
+          'Open your booking for the airline code, passenger last-name instructions and the full pet-booking steps.',
+          'Reserve pet space for this flight; confirm the fee and acceptance.',
+          'Keep the airline confirmation, then mark this task complete.'
         ]:[issued?'The operating airline code has not been supplied yet. Refresh the passenger booking or contact PetVoyage.':'Your passenger booking is awaiting confirmation. Payment or a reservation code alone does not confirm an issued ticket. Refresh the booking before arranging pet services.'];
         const actionLinks=[bookingLink];
         if(ready&&item.environment!=='sandbox'&&contact){actionLinks.push({url:contact.url,label:contact.label});if(contact.source&&contact.source!==contact.url)actionLinks.push({url:contact.source,label:'Official airline contact options'});if(contact.phone)steps.push('Call '+contact.phoneLabel+'.');}

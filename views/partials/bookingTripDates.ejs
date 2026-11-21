@@ -10,7 +10,7 @@
 <p><%= item.receipt?item.receipt.status.replaceAll('_',' '):'Selected · Not booked' %></p>
 <% if(flight){ %><% for(const leg of item.flightSegments||[]){ %><p><%= leg.from %> → <%= leg.to %> · <%= leg.operator %><br><%= String(leg.depart||'').replace('T',' ') %> → <%= String(leg.arrive||'').replace('T',' ') %></p><% } %>
 <% }else{ %><p>Check-in · <%= item.hotelSettings?.checkin||'Not supplied' %><br>Check-out · <%= item.hotelSettings?.checkout||'Not supplied' %></p><% } %>
-<% if(flight&&item.receipt){ %><%- include('petFlightNextSteps',{selection:item,compact:true}) %><% } %>
+<% if(flight&&item.receipt){ %><%- include('petFlightSummary',{selection:item}) %><% } %>
 <a href="/travel-checkout/<%= item.id %>">Open booking & arrangements →</a></div></div><% } %>
 <% if(trip.nightGaps?.length){ %><p class="pv-trip-warning"><strong>Review these accommodation dates:</strong> <%= trip.nightGaps.slice(0,6).join(', ') %><%= trip.nightGaps.length>6?' and '+(trip.nightGaps.length-6)+' more night(s)':'' %>. No linked stay is shown for these nights between arrival and return. You may already have another arrangement.</p><% } %>
 <div class="pv-trip-controls"><a class="pv-trip-task-button" href="/toDoList?trip=<%= encodeURIComponent(trip.id) %>#pv-travel-tasks">View this trip’s tasks</a><% if(trip.planId){ %><a href="/plan?saved=<%= trip.planId %>">Open linked Scout plan</a><% } %>

@@ -25,12 +25,11 @@ const nextGuides=typeof petQuoteGuidance!=='undefined'?petQuoteGuidance:(nextIte
 <% }else if(!nextCodes.length){ %><p>The airline reservation code has not arrived yet. <%= nextManaged?'Your setup request is saved. PetVoyage needs the airline code before reviewing arrangements.':'Refresh your booking status to check for the code, or contact PetVoyage if it remains unavailable.' %></p>
 <% }else{ %>
 <% if(nextCompact){ %><div class="pv-pet-next-codes"><% for(const code of nextCodes){ %><div><span><%= code.airlineCode %> reservation code</span><strong><%= code.airlinePnr %></strong></div><% } %></div><% } %>
-<% if(nextManaged){ %><p>Your setup request is saved for the PetVoyage team. We will review your booking, then contact you using your booking contact details to collect anything missing. You do not need to submit another request. Airline pet space is not yet confirmed.</p>
+<% if(nextManaged){ %><p>Request saved. PetVoyage will review your booking and contact you for any missing details. No new setup request is needed.</p>
 <% }else{ %><p>Use the airline code shown above. Follow the operating airline’s pet-booking instructions below.</p><% } %>
 <% } %>
 <% if(!nextCompact&&nextConfirmed&&nextCodes.length){ %>
-<% if(nextManaged){ %><ol><li><strong>Review your pet details.</strong> Have your pet’s weight, carrier dimensions and travel method ready. Contact PetVoyage if any booking details have changed.</li><li><strong>PetVoyage reviews the request.</strong> Our team needs your pet’s species, breed, age and weight, carrier dimensions, travel method and every flight leg. We confirm whether we can help, the separate service charge and airline pet fees before you proceed.</li><li><strong>Keep the pet confirmation.</strong> Pet space is only confirmed after the operating airline accepts the pet for every leg.</li>
-</ol><% } %>
+<% if(nextManaged){ %><ol><li><strong>Have pet and carrier details ready.</strong> Species, breed, age, weight, carrier dimensions and travel method.</li><li><strong>Review our follow-up.</strong> We confirm eligibility, service scope and separate fees before proceeding.</li><li><strong>Keep airline confirmation.</strong> Pet space must be accepted for every flight leg.</li></ol><% } %>
 <% if(!nextManaged){ for(const guide of nextGuides){ %><section class="pv-pet-next-airline"><h3><%= guide.name %> · <%= guide.legs.join(' / ') %></h3><% const matchingCode=nextCodes.find(r=>r.airlineCode===guide.code); %><% if(matchingCode){ %><p><strong>Use this airline code: <%= matchingCode.airlinePnr %></strong><br>Use the passenger’s last name exactly as on the ticket.</p><% }else{ %><p><strong>This operating airline’s code has not arrived. Contact PetVoyage before attempting to add the pet for these legs.</strong></p><% } %><p><%= guide.instructions %></p>
 <% if(!nextTest){ %><p><a class="pv-pet-next-action" href="<%= guide.url %>" target="_blank" rel="noopener noreferrer"><%= guide.label %> ↗</a></p><% if(guide.phone){ %><p><a href="tel:<%= guide.phone %>">Call <%= guide.phoneLabel %></a></p><% } %><% if(guide.source&&guide.source!==guide.url){ %><p><a href="<%= guide.source %>" target="_blank" rel="noopener noreferrer">Official airline contact options ↗</a></p><% } %><% } %>
 <% if(guide.unavailable){ %><p><strong>Pet service needs an eligibility check. Do not assume this route accepts your pet.</strong></p><% } %></section><% }} %>
@@ -40,7 +39,7 @@ const nextGuides=typeof petQuoteGuidance!=='undefined'?petQuoteGuidance:(nextIte
 <% if(nextCompact||!nextConfirmed||!nextCodes.length){ %><a class="pv-pet-next-action" href="<%= nextRoot %><%= nextCompact?'#pet-flight-next-steps':'#booking-confirmation' %>"><%= nextCompact?'View pet-flight steps & details':'Check passenger status above' %> →</a>
 <% }else if(nextManaged){ %><a class="pv-pet-next-action" href="/contactUs">Contact PetVoyage about this request →</a>
 <% }else if(!nextTest&&!nextGuides.length){ %><a class="pv-pet-next-action" href="/contactUs">Get help contacting your operating airline →</a><% } %>
-<% if(!nextCompact){ %><a href="/toDoList<%= nextItem.tripId?'?trip='+encodeURIComponent(nextItem.tripId):'' %>#pv-travel-tasks">Open this trip’s pet tasks →</a><% } %>
+
 </div>
 <% } %>
 </section>
