@@ -214,5 +214,95 @@
     "width": 825,
     "height": 1100,
     "smallWidth": 413
+  },
+  {
+    "name": "traveler-dog-couch",
+    "src": "/images/family/traveler-dog-couch.webp",
+    "small": "/images/family/traveler-dog-couch-480.webp",
+    "alt": "Traveler cuddling a dog on a blue couch",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "cat-cuddle-closeup",
+    "src": "/images/family/cat-cuddle-closeup.webp",
+    "small": "/images/family/cat-cuddle-closeup-480.webp",
+    "alt": "Cat resting in a traveler’s arms",
+    "width": 705,
+    "height": 1100,
+    "smallWidth": 352
+  },
+  {
+    "name": "two-dogs-home-beds",
+    "src": "/images/family/two-dogs-home-beds.webp",
+    "small": "/images/family/two-dogs-home-beds-480.webp",
+    "alt": "Two dogs resting on separate beds at home",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "traveler-tan-dog-cuddle",
+    "src": "/images/family/traveler-tan-dog-cuddle.webp",
+    "small": "/images/family/traveler-tan-dog-cuddle-480.webp",
+    "alt": "Tan dog nuzzling a traveler outdoors",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "tan-dog-beach-rocks",
+    "src": "/images/family/tan-dog-beach-rocks.webp",
+    "small": "/images/family/tan-dog-beach-rocks-480.webp",
+    "alt": "Tan dog standing on a sandy beach beside the ocean",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "traveler-tan-dog-outdoors",
+    "src": "/images/family/traveler-tan-dog-outdoors.webp",
+    "small": "/images/family/traveler-tan-dog-outdoors-480.webp",
+    "alt": "Traveler holding a tan dog near the beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "traveler-tan-dog-beach",
+    "src": "/images/family/traveler-tan-dog-beach.webp",
+    "small": "/images/family/traveler-tan-dog-beach-480.webp",
+    "alt": "Traveler cuddling a tan dog on the beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "white-brown-dog-beach",
+    "src": "/images/family/white-brown-dog-beach.webp",
+    "small": "/images/family/white-brown-dog-beach-480.webp",
+    "alt": "White and brown dog sitting on the beach",
+    "width": 825,
+    "height": 1100,
+    "smallWidth": 413
+  },
+  {
+    "name": "traveler-two-dogs-beach",
+    "src": "/images/family/traveler-two-dogs-beach.webp",
+    "small": "/images/family/traveler-two-dogs-beach-480.webp",
+    "alt": "Traveler with two dogs cuddling on the beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
+  },
+  {
+    "name": "dog-blue-couch-blankets",
+    "src": "/images/family/dog-blue-couch-blankets.webp",
+    "small": "/images/family/dog-blue-couch-blankets-480.webp",
+    "alt": "Dog resting among blankets on a blue couch",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480
   }
 ]
