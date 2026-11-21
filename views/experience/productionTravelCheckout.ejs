@@ -89,12 +89,9 @@
 <% if(!selection.conciergeRequest?.selected){ %><label class="pv-check"><input type="checkbox" name="passengerOnly" value="yes"><span>Buy the <strong>passenger ticket only</strong> if no pet service is selected. I will arrange and confirm the pet separately.</span></label><% }else{ %><p>Payment covers your passenger ticket and selected extras. Your PetVoyage pet-flight setup request remains separate.</p><% } %>
 <% }else{ %>
 <% if(selection.quoteChanged){ %><p class="pv-checkout-note">The provider changed the price or room/cancellation conditions. Review the updated quote below.</p><% } %>
-<% for(const room of selection.hotelTerms||[]){ %><fieldset><legend><%= room.name||'Selected room' %></legend><p><%= room.meal %></p><p><%= room.refundable?'Refundable under the cancellation conditions below.':'Review the cancellation penalties before paying.' %></p>
-<% if(!room.cancellation.length){ %><p>Cancellation deadline details were not supplied. Confirm conditions with the property before payment.</p><% } %>
-<% for(const policy of room.cancellation){ %><p><%= policy.cancelTime||policy.cancelDate||policy.from||'' %><%= policy.amount!==undefined?' · Penalty '+policy.amount+' '+(policy.currency||''):'' %><%= policy.description?' · '+policy.description:'' %></p><% } %>
-<% for(const fee of room.fees.filter(f=>f.included===false)){ %><p><strong>Payable at property:</strong> <%= fee.description||fee.name||'Additional property charge' %> <%= fee.amount!==undefined?' · '+fee.amount+' '+(fee.currency||''):'' %></p><% } %></fieldset><% } %>
+<%- include('../partials/hotelRoomTerms',{selection,money}) %>
 <% if(selection.termsAndConditions){ %><details><summary>Provider terms and conditions</summary><p><%= selection.termsAndConditions %></p></details><% } %>
-<p class="pv-checkout-note">Room payment does not confirm a pet request. The hotel must confirm acceptance, restrictions and any pet charges separately.</p>
+<p class="pv-room-pet-note"><strong>Pet approval is separate</strong>Paying for your room does not confirm your pet request. The hotel must confirm acceptance, restrictions and any pet charges.</p>
 <% } %>
 <label class="pv-check"><input type="checkbox" name="quoteAccepted" value="yes" required>I reviewed and accept the fare or room cancellation conditions.</label>
 <label class="pv-check"><input type="checkbox" name="petAcknowledged" value="yes" required>Pet charges and acceptance require separate confirmation unless explicitly included.</label>
