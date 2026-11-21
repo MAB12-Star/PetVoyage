@@ -50,7 +50,7 @@ function descriptor(item, group, suffix, title, due, steps, links = [], windowSt
   const id = createHash('sha256').update(item.id + '|' + suffix).digest('hex').slice(0, 24);
   if (item.environment === 'sandbox') steps = ['Test reminder only. Do not contact an airline or hotel about this fictional booking.', ...steps];
   const html = '<span data-pv-booking-task="' + id + '" data-pv-checkout="' + escape(item.id) + '" data-pv-trip="' + escape(group._id) + '" data-pv-due="' + escape(due) + '" data-pv-title="' + escape(title) + '" data-pv-window="' + escape(windowStart) + '"><strong>' + escape((item.environment === 'sandbox' ? 'Test · ' : '') + group.title) + '</strong><br>' + escape(title) + (due ? '<br><small>Before / on ' + escape(due) + '</small>' : '') + '</span>' +
-    '<details class="pv-booking-task-guide"><summary>What to do</summary><ol>' + steps.map(step => '<li>' + escape(step) + '</li>').join('') + '</ol>' + links.filter(l => l.url && (l.url.startsWith('/') && !l.url.startsWith('//') || https(l.url))).map(l => '<a href="' + escape(l.url) + '"' + (l.url.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(l.label) + '</a>').join(' · ') + '</details>';
+    '<details class="pv-booking-task-guide"><summary>What to do</summary><ol>' + steps.map(step => '<li>' + escape(step) + '</li>').join('') + '</ol>' + links.filter(l => (item.environment !== 'sandbox' || l.url?.startsWith('/') && !l.url.startsWith('//')) && l.url && (l.url.startsWith('/') && !l.url.startsWith('//') || https(l.url))).map(l => '<a href="' + escape(l.url) + '"' + (l.url.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + escape(l.label) + '</a>').join(' · ') + '</details>';
   let widget='';
   if(suffix==='vet-planning')widget='<div data-pv-vet-options></div>';
   if(suffix.startsWith('carrier-preparation|')){const pet=(item.selectedPets||[])[Number(suffix.split('|')[1])];widget='<div data-pv-carrier-options data-mode="'+escape(item.petTravelMode||'cabin')+'" data-weight="'+escape(pet?.weight||'')+'"></div>';}
@@ -58,7 +58,7 @@ function descriptor(item, group, suffix, title, due, steps, links = [], windowSt
 }
 function buildTasks(item, group, airlineRecords) {
   const bookingLink = { url: '/travel-checkout/' + item.id, label: 'Open booking / airline code' };
-  if (/CANCELLED|FAILED|REJECTED/.test(item.receipt?.status || '')) return [descriptor(item, group, 'review-cancelled', 'Review this changed or cancelled booking', '', ['Check the current provider status and adjust your trip plans. Do not assume a refund or replacement booking has been completed.'], [bookingLink])];
+  if (/CANCELLED|CANCELED|FAILED|REJECTED|EXPIRED/i.test(item.receipt?.status || '') || ['cancelled','pending','uncertain'].includes(item.cancellation?.state)) return [descriptor(item, group, 'review-cancelled', 'Review this changed or cancelled booking', '', ['Check the current provider status and adjust your trip plans. Do not assume a refund or replacement booking has been completed.'], [bookingLink])];
   const tasks = (item.routeTasks || []).concat(item.kind==='flight'?require('./tripPreparation').tasks(item):[]).map(rule => descriptor(item, group, rule.suffix, rule.title, rule.due, rule.steps, rule.links, rule.windowStart));
   if (item.kind === 'hotel') {
     const start = date(item.hotelSettings?.checkin), end = date(item.hotelSettings?.checkout);
@@ -79,19 +79,17 @@ function buildTasks(item, group, airlineRecords) {
         if(item.conciergeRequest?.selected){
           tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,'PetVoyage to set up pet ticket · '+pet+' · '+label,purchaseDay,[issued?'PetVoyage starts pet-ticket setup immediately after passenger ticket confirmation. Flight date: '+when+'.':'PetVoyage will start pet-ticket setup as soon as the passenger ticket is confirmed. Your setup request is already saved. Flight date: '+when+'.','Our team will contact you using your booking contact details to confirm your pet, carrier and travel method. You do not need to arrange the pet service yourself while this request is active.','We will confirm whether we can help, the separate service fee and the airline pet charge before proceeding. No pet space is confirmed until the operating airline accepts every leg.'],[bookingLink]));continue;
         }
-        tasks.push(descriptor(item, group, 'space|' + i + '|' + pet, 'Confirm ' + pet + ' acceptance and space · ' + label, purchaseDay,
-          ['Before paying a passenger fare, ask the operating airline whether this ' + pet + ' can travel on this specific flight and whether space is available.', 'Confirm cabin, checked hold or separate cargo arrangements, breed restrictions, and the pet-plus-carrier weight and dimensions. Check connecting and return flights individually.', 'Keep the airline’s written reply with your trip documents.'], links));
-        const steps = guide.manage ? [
-          'Once your passenger ticket is issued, open Volaris My Trips. Use the Volaris airline reservation code and the passenger’s last name from the ticket, not the PetVoyage/provider booking ID.',
-          'Look for the pet service and review the offered cabin or checked option for this flight. If the service is unavailable online or your ticket is not recognized, use Volaris’s official reservation contact for your country.',
-          'Ask for this ' + pet + ' to be added to ' + label + ' on ' + when + '. Confirm the quoted fee and space for every relevant leg, then pay the airline directly if required.',
-          'Keep the separate pet-service confirmation. Mark this task complete only after the airline has confirmed the pet; paying for the passenger ticket does not complete it.'
-        ] : [
-          'Open your booking to obtain the operating airline’s reservation code once available. Ask the airline/provider for it if only a platform reference is shown.',
-          'Use the linked official airline policy/contact to check how to add this ' + pet + ' to the issued ticket. Online pet booking is not assumed for this airline.',
-          'Confirm this flight’s pet space, method of transport and exact fee directly with the airline. Keep written pet-service confirmation for each leg before marking the task complete.'
-        ];
-        tasks.push(descriptor(item, group, 'reserve|' + i + '|' + pet, (issued?'Arrange separate ':'Await passenger confirmation before adding ') + pet + ' reservation · ' + label, purchaseDay, ['Act immediately after the passenger ticket is issued; do not wait until the flight date '+when+'.',...steps], links));
+        const codeReady=(item.receipt?.airlineReservations||[]).some(r=>r.airlineCode===leg.code&&r.airlinePnr);
+        const ready=issued&&codeReady;
+        const contact=(item.petBookingGuidance||[]).find(g=>g.code===leg.code);
+        const steps=ready?[
+          'Use the airline reservation code and the passenger last name shown in your booking. '+(contact?.instructions||'Contact the operating airline to add your pet to this flight.'),
+          'Confirm pet acceptance, carrier rules, paperwork and the exact fee for this flight and each connection or return leg.',
+          'Keep written pet confirmation and the separate receipt. Mark this task complete only after airline acceptance.'
+        ]:[issued?'The operating airline code has not been supplied yet. Refresh the passenger booking or contact PetVoyage.':'Your passenger booking is awaiting confirmation. Payment or a reservation code alone does not confirm an issued ticket. Refresh the booking before arranging pet services.'];
+        const actionLinks=[bookingLink];
+        if(ready&&item.environment!=='sandbox'&&contact){actionLinks.push({url:contact.url,label:contact.label});if(contact.source&&contact.source!==contact.url)actionLinks.push({url:contact.source,label:'Official airline contact options'});if(contact.phone)steps.push('Call '+contact.phoneLabel+'.');}
+        tasks.push(descriptor(item,group,'reserve|'+i+'|'+pet,(ready?'Arrange separate '+pet+' reservation · ':'Wait for passenger confirmation / airline code · ')+label,purchaseDay,steps,actionLinks));
       }
     }
     tasks.push(descriptor(item, group, 'flight-checkin', 'Prepare check-in, documents and carriers · ' + item.name, date(item.flightForm?.depart), ['Check the airline’s current check-in window, arrival instructions, pet forms and required travel documents.', 'Take the passenger and pet confirmations. For a return trip, recheck the requirements for that direction as well.'], [bookingLink]));
@@ -137,7 +135,9 @@ async function sync(owner) {
   const airlines = new Map((await Airline.find({ airlineCode: { $in: codes } }).select('airlineCode name petPolicyURL airlineURL').lean()).map(a => [a.airlineCode, a]));
   for (const trip of trips) for (const item of trip.items) {
     item.routeTasks = item.receipt ? await require('./tripTimeline').rules(item) : [];
+    item.petBookingGuidance=require('./petQuoteGuidance').build(item,[...airlines.values()]);
   }
+  const retiredSpaceTasks=new Set(trips.flatMap(t=>t.items.filter(i=>i.kind==='flight'&&i.receipt).flatMap(i=>(i.flightSegments||[]).flatMap((leg,n)=>species(i).map(pet=>createHash('sha256').update(i.id+'|space|'+n+'|'+pet).digest('hex').slice(0,24))))));
   const recordedSetupRequests=new Set(trips.flatMap(t=>t.items.filter(i=>i.conciergeRequest?.selected).map(i=>createHash('sha256').update(i.id+'|concierge-pet-flight').digest('hex').slice(0,24))));
   const desired = new Map(trips.flatMap(g => g.items.filter(i => i.receipt).flatMap(i => buildTasks(i, { _id: g.id, title: g.title, environment: g.environment }, airlines))).map(t => [t.id, t]));
   if (desired.size > 500) throw Error('This workspace has too many booking reminders. Link fewer active bookings before syncing.');
@@ -153,6 +153,7 @@ async function sync(owner) {
       if (!id) { next[section].push(text); continue; }
       if (seen.has(id) || dismissed.has(id)) continue; seen.add(id);
       if(recordedSetupRequests.has(id)){next.completed.push(text.includes('data-pv-archived')?text:'<small data-pv-archived="true">Setup request recorded during checkout — no new customer action.</small><br>'+text);continue;}
+      if(retiredSpaceTasks.has(id)){next.completed.push(text.includes('data-pv-retired-space')?text:'<details data-pv-retired-space="true"><summary>Archived pet-space planning reminder · replaced by the pet reservation task</summary>'+text+'</details>');continue;}
       const wanted = desired.get(id);
       next[section].push(wanted ? wanted.html : text.includes('data-pv-archived') ? text : '<small data-pv-archived="true">Previous trip details — review this older reminder.</small><br>' + text);
     }

@@ -1,7 +1,8 @@
 <div class="pv-checkout-card pv-booking-organizer" id="trip-workspace">
-<h2>Keep this trip together</h2>
-<p>Put your hotel, flights and separate pet reservations in the same My To-Do trip.</p>
-<% if(selection.tripId){ %><p role="status">Saved with this trip. Your dates and pet tasks are available in My To-Do.</p><p><a href="/toDoList?trip=<%= encodeURIComponent(selection.tripId) %>">Open this trip’s dates and tasks →</a></p><% } %>
+<h2><%= selection.tripId?'Added to My To-Do':'Add this trip to My To-Do' %></h2>
+<p>Your booking dates and pet preparation steps belong together in one trip.</p>
+<% if(selection.tripId){ %><p role="status">Saved with this trip. Your dates and pet tasks are available in My To-Do.</p><p><a class="pv-pay-button" href="/toDoList?trip=<%= encodeURIComponent(selection.tripId) %>">Open this trip’s dates and tasks →</a></p><% } %>
+<% if(selection.tripId){ %><details><summary>Change linked trip</summary><% } %>
 <form method="post" action="/travel-checkout/<%= selection.id %>/organize">
 <input type="hidden" name="csrf" value="<%= selection.csrf %>">
 <label>Save with a trip<select name="tripChoice">
@@ -14,4 +15,5 @@
 <p class="pv-small">For a hotel and flight belonging together, choose the same trip. Test bookings stay separate from live bookings.</p>
 <button type="submit" class="pv-pay-button">Save dates & pet tasks to My To-Do →</button>
 </form>
+<% if(selection.tripId){ %></details><% } %>
 </div>
