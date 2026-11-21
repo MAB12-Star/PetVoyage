@@ -1,0 +1,20 @@
+{
+  "realPayments": 0,
+  "realBookings": 0,
+  "status": "published",
+  "validation": [
+    "Real browser fixture tests at 390/1440px: field order, OAK retained, change to SFO/San Francisco, manual source, submitted dates and destination preserved, unique departure city, no overflow",
+    "Catalog HTTP500: both fields remain editable and invalidate stale partner field"
+  ],
+  "date": "2026-11-20",
+  "changes": [
+    "Refine-trip location fields ordered departure city, departure airport, destination city, destination airport, then dates",
+    "Departure city moved out of airline/transit details; exactly one submitted field",
+    "Departure airport now a country-based picklist retaining selected code and displaying airport name",
+    "Departure city/airport synchronized on edits; source marked manual; city change clears stale airport",
+    "Catalog failure falls back to editable city and three-letter airport inputs"
+  ],
+  "publishedAt": "2026-11-21T02:20:42.492657+00:00",
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/departure-picker-20261121-022035",
+  "liveVerification": "Planner HTTP200: new city and airport selectors served with OAK selected; picker JS HTTP200. Browser form behavior verified with fixtures."
+}

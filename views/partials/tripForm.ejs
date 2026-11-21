@@ -11,7 +11,8 @@
 <input type="hidden" name="departureSource" value="<%= selected.departureSource==='location-suggested'?'location':'manual' %>">
 <% if (refine) { %>
 <div class="pv-fields">
-<label>Departure airport <small>(optional)</small><input name="departureAirport" maxlength="3" pattern="[A-Za-z]{3}" value="<%= selected.departureAirport || '' %>" placeholder="e.g. SFO"></label>
+<label>Departure city <small>(optional)</small><select name="departureCity" data-departure-city-picker><option value="">Any departure city</option><% if(selected.departureCity){ %><option selected><%= selected.departureCity %></option><% } %></select></label>
+<label>Departure airport <small>(optional)</small><select name="departureAirport" data-departure-airport-picker><option value="">Choose an airport (optional)</option><% if(selected.departureAirport){ %><option value="<%= selected.departureAirport %>" selected><%= selected.departureAirport %></option><% } %></select><small data-departure-airport-status>Choose an airport in your departure country.</small></label>
 </div>
 <% } else { %>
 <details class="pv-planner-details" <%= selected.origin ? 'open' : '' %>>
@@ -30,9 +31,7 @@
 </div>
 <details class="pv-planner-details">
 <summary>Airline, flight number and transit</summary>
-<div class="pv-fields">
-<label><%= tr("Departure airport or city (optional)") %><input name="departureCity" maxlength="100" value="<%= selected.departureCity || '' %>"></label>
-</div>
+
 <div class="pv-fields">
 <% } %>
 <label><%= tr("Airline (if known)") %><select name="airline"><option value=""><%= tr("Not chosen yet") %></option><% (typeof airlines!=='undefined'?airlines:[]).forEach(a=>{ %><option value="<%= a._id %>" <%= selected.airlineId===String(a._id)?'selected':'' %>><%= a.name %></option><% }) %></select></label>
@@ -43,3 +42,5 @@
 <button class="pv-button" type="submit"><% if (selected.origin) { %><%= (typeof pageLanguage !== 'undefined' && ({es:'Actualizar mi itinerario',fr:'Mettre à jour mon itinéraire'})[pageLanguage]) || 'Update my itinerary' %><% } else { %><%= (typeof pageLanguage !== 'undefined' && ({es:'Crear mi plan de viaje',fr:'Créer mon plan de voyage'})[pageLanguage]) || 'Build my trip plan' %><% } %> →</button><% if (!refine) { %><p class="pv-fine-print"><%= tr("Confirm final travel requirements and pet acceptance with official authorities and the airline.") %></p><% } %></form><script src="/airport-handoff.js" defer></script>
 
 <script src="/destination-airports.js" defer></script><script src="/destination-city-suggestions.js" defer></script>
+
+<script src="/departure-airport-picker.js?v=1" defer></script>
