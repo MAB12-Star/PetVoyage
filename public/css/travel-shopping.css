@@ -6,3 +6,14 @@
 [data-reviews]{max-height:400px;overflow:auto;margin-top:12px}.pv-property-section details{margin-top:15px}.pv-shop-button:disabled{opacity:.6}
 
 .pv-shop-loading{box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:100%;min-height:100dvh}.pv-shop-loading>div{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;width:min(560px,100%);text-align:center;margin:0 auto}.pv-shop-loading .pv-shop-spinner,.pv-shop-loading .pv-shop-loaderbar{flex-shrink:0;margin:0 auto}.pv-shop-loading p{margin:0;max-width:100%}
+
+/* Give promotional cards room without squeezing flight and hotel results. */
+.pv-shop-layout>*,.pv-shop-promos,.pv-shop-promo{min-width:0}
+.pv-shop-promos .pv-shop-promo div{padding:18px}
+.pv-shop-promos .pv-shop-promo h3{line-height:1.3;margin:0 0 10px;font-size:19px;overflow-wrap:normal}
+.pv-shop-promos .pv-shop-promo p{line-height:1.55;margin:0 0 12px}
+.pv-shop-promos .pv-shop-promo img{display:block;width:100%;height:190px;object-fit:cover}
+@media(min-width:1351px){.pv-shop-layout{grid-template-columns:220px minmax(0,1fr) 260px;gap:24px}.pv-shop-promos{grid-template-columns:1fr;grid-column:auto}.pv-shop-promo{display:block}}
+@media(min-width:701px) and (max-width:1350px){.pv-shop-layout{grid-template-columns:210px minmax(0,1fr)}.pv-shop-promos{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}.pv-shop-promo{display:grid;grid-template-columns:140px minmax(0,1fr)}.pv-shop-promos .pv-shop-promo img{height:100%;min-height:190px}}
+@media(max-width:700px){.pv-shop-promos{grid-column:1/-1;grid-template-columns:1fr}.pv-shop-promo{display:grid;grid-template-columns:130px minmax(0,1fr)}.pv-shop-promos .pv-shop-promo img{height:100%;min-height:180px}}
+@media(max-width:450px){.pv-shop-promo{grid-template-columns:1fr}.pv-shop-promos .pv-shop-promo img{height:190px;min-height:0}}
