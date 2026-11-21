@@ -3,3 +3,11 @@
 .pv-seat-picker[hidden]{display:none!important}.pv-checkout .pv-pay-button:disabled{opacity:.5;cursor:not-allowed}
 
 .pv-checkout{box-sizing:border-box;width:100%;overflow-x:clip}.pv-checkout fieldset{min-inline-size:0;max-width:100%;box-sizing:border-box;margin-inline:0}.pv-seat-picker,.pv-plane-scroll{min-width:0;max-width:100%;box-sizing:border-box}
+
+/* Show each seat's price without hover or selection. */
+.pv-seat-picker .pv-seat{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:78px;height:64px;padding:4px 2px;line-height:1.15}
+.pv-seat-picker .pv-seat-column{width:78px}
+.pv-seat-number{font-size:14px;font-weight:800}
+.pv-seat-price{display:block;font-size:11px;font-weight:650;white-space:nowrap;line-height:1.2}
+.pv-seat-picker .pv-seat:disabled{font-size:18px}
+@media(max-width:720px){.pv-seat-picker .pv-seat,.pv-seat-picker .pv-seat-column{width:74px}.pv-seat-picker .pv-seat{height:62px}}
