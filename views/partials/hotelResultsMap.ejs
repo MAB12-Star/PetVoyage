@@ -1,11 +1,11 @@
-<% const mapHelper=hotelMap;const mapHotels=mapHelper.build(hotels,hotelSettings.currency,hotelSettings.examplePricing); %>
+<% const mapHelper=hotelMap;const mapHotels=mapHelper.build(hotels,hotelSettings.currency,hotelSettings.examplePricing,hotelSettings); %>
 <section class="pv-results-map-section" aria-labelledby="pv-results-map-title"><div class="pv-results-map-heading"><div><h3 id="pv-results-map-title">See where you'll stay</h3><p>Select a hotel or map pin to highlight both. Open a pin for rooms and directions.</p></div><a href="https://www.google.com/maps/search/?api=1&query=<%= encodeURIComponent('hotels in '+destinationLabel) %>" target="_blank" rel="noopener noreferrer">Open Google Maps ↗</a></div>
 <% if(mapHotels.length){ %>
 <div id="pv-results-map" class="pv-results-map" aria-label="Map of hotels in the search results"></div>
-<p class="pv-map-status" data-map-status role="status"><%= mapHotels.length %> of <%= hotels.length %> hotel locations shown. Prices match the displayed room offers.</p>
+<p class="pv-map-status" data-map-status role="status"><%= mapHotels.length %> of <%= hotels.length %> hotel locations shown. Prices are average nightly rates per room; open a pin for the full stay total.</p>
 <script type="application/json" id="pv-hotel-map-data"><%- mapHelper.json(mapHotels) %></script>
 <link rel="stylesheet" href="/vendor/leaflet-1.9.4/leaflet.css">
-<script src="/vendor/leaflet-1.9.4/leaflet.js" defer></script><script src="/js/hotel-results-map.js?v=20261118-selection" defer></script>
+<script src="/vendor/leaflet-1.9.4/leaflet.js" defer></script><script src="/js/hotel-results-map.js?v=20261121-nightly" defer></script>
 <noscript><p>Enable JavaScript to see the interactive hotel map. Property addresses are also listed below.</p></noscript>
 <% }else{ %><p>Location coordinates weren't supplied for these hotels. Their available street addresses are listed below.</p><% } %>
 </section>

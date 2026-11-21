@@ -27,14 +27,14 @@
  }
 
  for(const hotel of hotels){
-  const price=hotel.amount===null?'Hotel '+hotel.number:new Intl.NumberFormat('en',{style:'currency',currency:hotel.currency,maximumFractionDigits:0}).format(hotel.amount);
+  const price=hotel.amount===null?'Hotel '+hotel.number:new Intl.NumberFormat('en',{style:'currency',currency:hotel.currency,maximumFractionDigits:0}).format(hotel.amount)+' '+hotel.currency+(hotel.nightly?' / nt':'');
   const label=document.createElement('span');label.textContent=price;
-  const icon=L.divIcon({className:'pv-map-price-pin',html:label.outerHTML,iconSize:[100,34],iconAnchor:[50,17]});
+  const icon=L.divIcon({className:'pv-map-price-pin',html:label.outerHTML,iconSize:[145,42],iconAnchor:[72,21]});
   const marker=L.marker([hotel.lat,hotel.lon],{icon,title:hotel.name,alt:hotel.name,keyboard:true}).addTo(map);
   const popup=document.createElement('div');popup.className='pv-map-hotel-popup';
   const name=document.createElement('h4');name.textContent=hotel.name;popup.append(name);
   const address=document.createElement('p');address.textContent=hotel.address;popup.append(address);
-  if(hotel.amount!==null){const amount=document.createElement('p');amount.textContent=new Intl.NumberFormat('en',{style:'currency',currency:hotel.currency}).format(hotel.amount)+(hotel.example?' example stay total':' stay total');popup.append(amount);}
+  if(hotel.amount!==null){const amount=document.createElement('p');amount.textContent=new Intl.NumberFormat('en',{style:'currency',currency:hotel.currency}).format(hotel.amount)+' '+hotel.currency+(hotel.nightly?' average per night per room':hotel.example?' example stay total':' stay total');popup.append(amount);if(hotel.nightly){const total=document.createElement('p');total.textContent=new Intl.NumberFormat('en',{style:'currency',currency:hotel.currency}).format(hotel.total)+' '+hotel.currency+(hotel.example?' example stay total':' stay total')+' · '+hotel.nights+' night(s) · '+hotel.rooms+' room(s)';popup.append(total);}}
   const actions=document.createElement('div');actions.className='pv-map-popup-actions';
   const rooms=document.createElement('button');rooms.type='button';rooms.textContent='View rooms';rooms.addEventListener('click',()=>{map.closePopup();document.querySelector('[data-dialog="'+hotel.dialog+'"]')?.click();});actions.append(rooms);
   const directions=document.createElement('a');directions.href='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(hotel.lat+','+hotel.lon);directions.target='_blank';directions.rel='noopener noreferrer';directions.textContent='Directions';actions.append(directions);popup.append(actions);
