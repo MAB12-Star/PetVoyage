@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-20",
+  "status": "published",
+  "airline": "AeroMexico Connect",
+  "slug": "aeromexico-connect",
+  "reason": "Literal test/tes placeholders in four public policy fields",
+  "previous": {
+    "ImprovedPetPolicySummary": "test",
+    "PetPolicySummary": "test",
+    "inCargoDetails": "test",
+    "inCompartmentDetails": "tes"
+  },
+  "corrected": {
+    "ImprovedPetPolicySummary": "",
+    "PetPolicySummary": "",
+    "inCargoDetails": "",
+    "inCompartmentDetails": ""
+  },
+  "policyClaimsAdded": false,
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/airline-placeholder-1795227711017",
+  "liveVerification": {
+    "url": "https://www.petvoyage.ai/airlines/aeromexico-connect",
+    "status": 200,
+    "placeholderParagraphsPresent": false,
+    "checkedAt": "2026-11-21T02:21:51.113Z"
+  }
+}
