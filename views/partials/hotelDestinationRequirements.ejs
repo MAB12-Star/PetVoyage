@@ -1,0 +1,13 @@
+<section class="pv-checkout-card pv-hotel-country" id="destination-pet-requirements">
+<h3><%= hotelDestinationRequirements?.country?hotelDestinationRequirements.country+' pet entry requirements':'Destination pet entry requirements' %></h3>
+<p>Hotel pet approval and border entry rules are separate. If you are traveling internationally, review the destination requirements before booking transport.</p>
+<% if(hotelDestinationRequirements?.country){ %>
+<p class="pv-small">These are destination guidelines. Your departure country, recent residence, transit stops and pet species can change what applies. Your hotel check-in date does not establish your border arrival date.</p>
+<% if(!selection.selectedPets?.length){ %><p class="pv-small">Showing available pet categories. Select your pets for this trip to narrow the guidance.</p><% } %>
+<% for(const group of hotelDestinationRequirements.groups){ %><details><summary><%= group.species %> · entry requirements</summary><% for(const section of group.sections){ %><h4><%= section.name %></h4><% if(section.description){ %><p><%= section.description %></p><% } %><% if(section.requirements.length){ %><ul><% for(const requirement of section.requirements){ %><li><%= requirement %></li><% } %></ul><% } %><% } %></details><% } %>
+<% if(hotelDestinationRequirements.originRules.length){ %><details><summary>Departure-country and travel-history conditions</summary><p>Check which of these conditions apply to your route with your veterinarian.</p><% for(const rule of hotelDestinationRequirements.originRules){ %><% if(rule.appliesTo){ %><p><strong>Applies to: <%= rule.appliesTo %></strong></p><% } %><p><%= rule.details %></p><% } %></details><% } %>
+<% if(!hotelDestinationRequirements.available){ %><p>Detailed requirements for your pets could not be matched here. Review the country guide and official sources.</p><% } %>
+<ul><% for(const link of hotelDestinationRequirements.links){ %><li><a href="<%= link.url %>" target="_blank" rel="noopener noreferrer"><%= link.label %></a></li><% } %></ul>
+<% }else{ %><p>We could not verify the hotel's destination country. <a href="/getCountryRegulationList">Choose a country to review pet entry requirements</a>.</p><% } %>
+<p class="pv-small"><a href="/findAVet">Find a travel veterinarian</a> to confirm paperwork and appointment timing for your actual route.</p>
+</section>
