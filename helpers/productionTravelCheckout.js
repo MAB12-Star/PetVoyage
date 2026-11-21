@@ -311,6 +311,7 @@ async function render(req, res, item, checkoutError = '') {
     feeCatalog, petCostEstimate, airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)).map(policy=>({...policy,feeReferences:feeCatalog.filter(c=>c.name===policy.name)})), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
     hotelPetFeeSummary:item.kind==='hotel'?require('./hotelPetFees').summary(item):null,
+    hotelStoreProducts:item.kind==='hotel'&&((item.stage==='review'&&item.selectedPets?.length)||/^(CONFIRMED|BOOKED|SUCCESS|COMPLETED)$/.test(item.receipt?.status||''))?await require('./airlinePromotions').products():[],
     hotelDestinationRequirements:item.kind==='hotel'?await require('./hotelDestinationRequirements').build(item):null,
     paymentConfig: item.stage === 'payment' && !expired(item) && enabled ? json({ publicKey: test ? 'sandbox' : 'live', secretKey: item.secretKey,
 
