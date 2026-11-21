@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-20",
+  "status": "published",
+  "change": "Removed oversized repeated beach banner above policy/actions. Compact distinct family and Coco photographs beside concierge lower on page; existing story-specific photos retained.",
+  "policyContentPreserved": true,
+  "validation": [
+    "129 airline records policy/source preservation comparison",
+    "Live Air China and Volaris markup and both original photos HTTP200"
+  ],
+  "rollbackDirectory": "/home/ec2-user/petvoyage-rollback/airline-photo-placement-20261121-025143",
+  "publishedAt": "2026-11-21T02:51:49.794322+00:00"
+}
