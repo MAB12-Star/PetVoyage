@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-21",
+  "status": "published and production-render verified",
+  "sourceCommit": "e51656d",
+  "changes": [
+    "Owner-scoped automatic read-only provider reconciliation when opening a booking or cancellation page",
+    "Bounded automatic status refresh in booking lists and trip workspace, throttled to once per minute per booking",
+    "Confirmed cancellation clears the previous cancellation quote and persists provider refund and penalty amounts",
+    "Booking and bookings-list display final provider refund and zero penalty; original fare rules hidden after cancellation",
+    "Original purchase total retained as original booking total; no claim that refund has reached the customer's bank"
+  ],
+  "validation": [
+    "Existing cancellation regression suite passed, including no duplicate or uncertain cancellation retry",
+    "New status-sync regression suite passed: external cancellation, zero penalty, full refund, lease, throttle, rehearsal exclusion, provider outage retention and currency guard",
+    "Production owner's booking synchronized to CANCELLED using GET only; USD 517.86 refund and USD 0 penalty verified in saved booking and checkout records",
+    "Production booking handler and EJS render verified final refund and zero penalty, no old 254.72 penalty or pending-ticket guidance",
+    "Trip tasks synchronized from corrected state",
+    "Public homepage and flight search HTTP 200 after warm deployment"
+  ],
+  "rollback": "/home/ec2-user/petvoyage-rollback/cancellation-sync-20261122T024600Z",
+  "boundaries": [
+    "No cancellation, refund payment, rebooking or email submitted",
+    "No provider charges or original purchase amount changed",
+    "Provider-reported refund is not bank settlement confirmation",
+    "Refresh is page/workspace driven, not a background webhook subscription"
+  ]
+}
