@@ -303,6 +303,14 @@ router.get('/', async (req, res) => {
 /* =========================
    NEW STORY (form)
    ========================= */
+router.get('/sign-in', (req,res)=>{
+ const slug=typeof req.query.story==='string'&&/^[a-z0-9-]{1,120}$/i.test(req.query.story)?req.query.story:'';
+ const target=slug?'/blog/'+slug+'#comments':'/blog/new';
+ if(req.user)return res.redirect(303,target);
+ req.session.currentPage=target;req.session.redirectUrl=target;
+ res.render('login',{bookingAccountStep:false,title:'Sign in to the PetVoyage community'});
+});
+
 router.get('/new', ensureAuth, async (req, res) => {
   try {
     const airlines = await Airline.find({}, 'name slug').sort({ name: 1 }).lean();

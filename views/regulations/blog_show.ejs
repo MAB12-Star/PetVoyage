@@ -1,4 +1,5 @@
 <% layout('layouts/boilerplate') %>
+<link rel="stylesheet" href="/css/community.css?v=20261122"><div class="pv-community">
 
 <%
   // Helpers for SEO-safe values
@@ -167,7 +168,7 @@
     </form>
   <% } else { %>
     <div class="alert alert-light border">
-      <a href="/auth/login">Sign in</a> to comment.
+      <a href="/blog/sign-in?story=<%= encodeURIComponent(story.slug||story._id) %>">Sign in</a> to comment.
     </div>
   <% } %>
 
@@ -269,7 +270,7 @@
         });
 
         if (res.status === 401) {
-          window.location.href = '/auth/login';
+          window.location.href = '/blog/sign-in?story='+encodeURIComponent(storyId);
           return;
         }
 
@@ -326,3 +327,5 @@
 
 
 <div class="pv-wrap"><%- include('../partials/storeSelections',{productLimit:3}) %></div>
+
+</div>

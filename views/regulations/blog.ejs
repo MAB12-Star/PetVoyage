@@ -1,4 +1,5 @@
 <% layout('layouts/boilerplate') %>
+<link rel="stylesheet" href="/css/community.css?v=20261122"><div class="pv-community">
 <aside class="container my-3 p-3 border rounded" aria-label="Editorial planning guides">Looking for a practical checklist? <a href="/guides">Read PetVoyage's planning guides</a>. Community stories continue below.</aside>
 
 <%
@@ -8,6 +9,7 @@
   // Placements supported by your schema:
   // ['header','sidebar','inline-grid-2','inline-grid-6','footer','custom-spot']
   // ─────────────────────────────────────────────────────────────
+  const canonicalCountry=value=>({usa:'United States','united states of america':'United States',us:'United States'}[String(value||'').trim().toLowerCase()]||String(value||'').trim());
   const headerAd     = (typeof getAd === 'function') ? getAd('header')        : null;
   const footerAd     = (typeof getAd === 'function') ? getAd('footer')        : null;
   const sidebarAd    = (typeof getAd === 'function') ? getAd('sidebar')       : null;
@@ -84,11 +86,12 @@
       <% if (user) { %>
         <a class="btn btn-primary" href="/blog/new" rel="nofollow">Write a story</a>
       <% } else { %>
-        <a class="btn btn-outline-primary" href="/auth/login" rel="nofollow">Sign in to write a story</a>
+        <a class="btn btn-outline-primary" href="/blog/sign-in" rel="nofollow">Sign in to write a story</a>
       <% } %>
     </div>
   </div>
 
+</header>
 <main class="container mt-4" role="main" itemscope itemtype="https://schema.org/Blog">
   <meta itemprop="name" content="PetVoyage Community Blog">
   <meta itemprop="description" content="Community stories about flying with pets: tips, airline experiences, documents, and arrivals.">
@@ -107,7 +110,7 @@
     const countriesSet = new Set();
     (stories || []).forEach(s => {
       if (s.airline)  airlinesSet.add(String(s.airline).trim());
-      if (s.country)  countriesSet.add(String(s.country).trim());
+      if (s.country)  countriesSet.add(canonicalCountry(s.country));
     });
     const airlinesList = Array.from(airlinesSet).sort((a,b) => a.localeCompare(b));
     const countriesList = Array.from(countriesSet).sort((a,b) => a.localeCompare(b));
@@ -241,7 +244,7 @@
             const plain = (story.body || '').replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
             const excerpt = plain.slice(0, 240);
             const airlineAttr = (story.airline || '').trim();
-            const countryAttr = (story.country || '').trim();
+            const countryAttr = canonicalCountry(story.country);
         %>
 
         <!-- ✅ INLINE AD after the 2nd visible card -->
@@ -441,7 +444,7 @@
           const ct = res.headers.get('content-type') || '';
           // If not logged in, you’ll likely get HTML (redirect) not JSON
           if (!ct.includes('application/json')) {
-            window.location.href = '/auth/login';
+            window.location.href = '/blog/sign-in?story='+encodeURIComponent(form.dataset.storyId);
             return;
           }
 
@@ -528,6 +531,8 @@
   const $count    = document.getElementById('pv-count');
   const $crumbs   = document.getElementById('pv-crumbs');
 
+  const escapeFilter=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const empty=document.createElement('section');empty.className='pv-community-empty';empty.hidden=true;empty.setAttribute('role','status');empty.innerHTML='<h2>No matching stories yet</h2><p>Try a different search or clear your filters to see all community stories.</p><button type="button" class="btn btn-primary">Clear filters</button>';empty.querySelector('button').addEventListener('click',()=>{$clearBtn.click();});$list?.before(empty);
   function normalize(s){ return (s || '').toLowerCase().trim(); }
 
   function renderCrumbs() {
@@ -543,7 +548,7 @@
       '<nav aria-label="Active filters"><span class="small me-2 text-muted">You’re viewing:</span>'
     ].concat(parts.map(p => `
       <span class="badge rounded-pill text-bg-light border me-1 mb-1">
-        ${p.type}: ${p.value}
+        ${p.type}: ${escapeFilter(p.value)}
         <button type="button" class="btn btn-sm btn-link p-0 ms-1" aria-label="Clear ${p.type}" data-clear="${p.type}">×</button>
       </span>
     `)).concat('</nav>').join('');
@@ -584,6 +589,7 @@
     });
 
     if ($count) $count.textContent = visible + ' ' + (visible === 1 ? 'story' : 'stories');
+    empty.hidden=visible!==0;
     renderCrumbs();
   }
 
@@ -630,3 +636,5 @@
 <div class="pv-wrap"><%- include('../partials/storeSelections',{productLimit:3}) %></div>
 
 <div class="pv-wrap"><%- include('../partials/familyAlbum') %></div>
+
+</div>

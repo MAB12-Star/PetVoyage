@@ -1,4 +1,5 @@
 <% layout('layouts/boilerplate') %>
+<link rel="stylesheet" href="/css/community.css?v=20261122"><div class="pv-community">
 
 <div class="container py-4">
   <h1 class="mb-3">Write your pet travel story</h1>
@@ -351,3 +352,5 @@
 </script>
 
 <datalist id="storyCountries"><% (typeof countries !== "undefined" ? countries : []).sort().forEach(country=>{ %><option value="<%= country %>"><% }) %></datalist>
+
+</div>
