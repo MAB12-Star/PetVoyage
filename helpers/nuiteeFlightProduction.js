@@ -24,9 +24,10 @@ function fields(query){
   fromText:text('fromText',220)||text('departureCity',220),toText:text('toText',220)||text('destinationCity',220)||text('destination',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
  };
  if(query.showAllAirlines==='1'){form.airline='';form.airlineText='';}
- return require('./flightTripTypes').read(form,query);
+ return require('./flightDestinationChoice').apply(require('./flightTripTypes').read(form,query),query);
 }
 function validate(form){
+ require('./flightDestinationChoice').validate(form);
  const validDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value;
  if(!/^[A-Z]{3}$/.test(form.from)||!/^[A-Z]{3}$/.test(form.to)||form.from===form.to)throw Error('Choose two different three-letter airport codes.');
  if(!validDate(form.depart)||form.depart<new Date().toISOString().slice(0,10))throw Error('Choose a valid future departure date.');
@@ -146,7 +147,7 @@ for(const journey of result.journeys)for(const offer of journey.offers){
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result.showingAlternatives?{journeys:[]}:result):[]});}
+ try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,destinationChoice:require('./flightDestinationChoice').choice(form),nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result.showingAlternatives?{journeys:[]}:result):[]});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};

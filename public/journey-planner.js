@@ -54,7 +54,7 @@
       return section;
     }
     main.append(policyCard('Destination requirements','destination','pv-destination-requirements'));
-    const bookingActions=el('div',null,'pv-journey-actions');bookingActions.append(link('Compare & book flights →','/flights/searchFlights?'+new URLSearchParams({from:plan.departureAirport||'',to:plan.destinationAirport||'',fromText:plan.departureCity||'',toText:plan.destinationCity||plan.destination||'',depart:plan.departureDate||'',returnDate:plan.returnDate||'',pet:plan.petType,environment:'production',tripType:plan.returnDate?'roundtrip':'oneway',...(plan.departureAirport&&plan.destinationAirport&&plan.departureDate?{nuiteeSearch:'1'}:{})}),'pv-button'),link('Compare pet-friendly hotels ↓','#scout-hotels','pv-button'));main.append(bookingActions);
+    const bookingActions=el('div',null,'pv-journey-actions');bookingActions.append(link('Compare & book flights →','/flights/searchFlights?'+new URLSearchParams({from:plan.departureAirport||'',to:plan.destinationAirport||'',fromText:plan.departureCity||'',toText:plan.destinationCity||plan.destination||'',destinationCountry:plan.destination||'',depart:plan.departureDate||'',returnDate:plan.returnDate||'',pet:plan.petType,environment:'production',tripType:plan.returnDate?'roundtrip':'oneway',...(plan.departureAirport&&plan.destinationAirport&&plan.departureDate?{nuiteeSearch:'1'}:{})}),'pv-button'),link('Compare pet-friendly hotels ↓','#scout-hotels','pv-button'));main.append(bookingActions);
     const hotels = document.getElementById('scout-hotels');
     if (hotels) main.append(hotels);
     if (data.plan.airlineName) aside.append(policyCard(data.plan.airlineName + ' pet policy', 'airline', 'pv-airline-section'));

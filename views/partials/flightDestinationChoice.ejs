@@ -1,0 +1,21 @@
+<% if(destinationChoice){ %>
+<div class="pv-country-flight-target" data-country-flight-target>
+  <input type="hidden" name="destinationCountry" value="<%= destinationChoice.name %>">
+  <input type="hidden" name="toText" value="<%= form.toText %>">
+  <label>Where in <%= destinationChoice.name %> are you going?
+    <select name="to" required data-country-arrival aria-describedby="country-arrival-help">
+      <option value="">Choose a city or airport</option>
+      <% for(const airport of destinationChoice.airports){ %><option value="<%= airport.code %>" <%= form.to===airport.code?'selected':'' %>><%= airport.city?airport.city+' — ':'' %><%= airport.name %> (<%= airport.code %>)</option><% } %>
+    </select>
+  </label>
+  <p id="country-arrival-help" class="pv-shop-muted">Destination country: <strong><%= destinationChoice.name %></strong>. Choose your arrival airport and travel dates to compare fares. <a href="<%= destinationChoice.changeUrl %>" data-change-arrival-country>Change country</a></p>
+  <% if(destinationChoice.airports.length){ %>
+    <details class="pv-country-airport-options"><summary>I’m flexible—explore airports</summary>
+      <ul role="list"><% for(const airport of destinationChoice.airports){ %><li><button type="button" data-country-airport="<%= airport.code %>"><%= airport.city||airport.name %> (<%= airport.code %>)</button></li><% } %></ul>
+      <p class="pv-shop-muted">Choose one airport to search fares. This list does not confirm available flights.</p>
+    </details>
+  <% }else{ %><p>No passenger airports are listed for this country. Change the destination country to choose a nearby arrival airport.</p><% } %>
+</div>
+<% }else{ %>
+<label>To<input type="hidden" name="to" value="<%= form.to %>"><input name="toText" value="<%= form.toText||form.to %>" data-travel-lookup="airports" data-value-field="to" placeholder="Destination city or airport" required></label>
+<% } %>

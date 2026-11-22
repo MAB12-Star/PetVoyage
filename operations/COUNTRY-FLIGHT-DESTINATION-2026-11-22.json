@@ -1,0 +1,14 @@
+{
+  "verification": [
+    "Targeted country destination tests passed",
+    "Existing airline alternatives and clean search regressions passed",
+    "Live mobile 390px and desktop 1280px checked without overflow",
+    "Flexible Vienna selection and required date checked",
+    "Live change country preserves edited 2026-12-05 date"
+  ],
+  "rollback": "/home/ec2-user/petvoyage-rollback/country-flight-destination-20261122/source.tar",
+  "customer_data": "unchanged",
+  "change": "Country regulation flight handoff requires a real arrival airport in the destination country and travel dates; flexible airport exploration; preserves edited date on country change and swap.",
+  "status": "published",
+  "date": "2026-11-22"
+}
