@@ -14,11 +14,7 @@ function event(before,after){
  if(hash({status:before.status,codes:before.codes,legs:before.legs,hotel:before.hotel})!==hash({status:after.status,codes:after.codes,legs:after.legs,hotel:after.hotel}))return /^(CONFIRMED|TICKETED|ISSUED|BOOKED|SUCCESS|COMPLETED)$/i.test(after.status)&&!/^(CONFIRMED|TICKETED|ISSUED|BOOKED|SUCCESS|COMPLETED)$/i.test(before.status)?'confirmed':'updated';
  return '';
 }
-const escapeHtml=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function htmlBody(lines){
- const label=url=>{const p=new URL(url).pathname;return p==='/toDoList'?'Open My To-Do':p==='/flights/searchFlights'?'Search flights for this stay':p.startsWith('/travel-checkout/')?'View booking':p.startsWith('/admin/')?'Open staff setup queue':'Open PetVoyage';};
- return '<!doctype html><html><body><div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.6;color:#17333f;max-width:640px;margin:0 auto;padding:20px">'+lines.map(line=>'<p style="margin:0 0 16px">'+line.split(/(https:\/\/www\.petvoyage\.ai\/\S+)/g).map(part=>part.startsWith('https://www.petvoyage.ai/')?'<a style="color:#176b70;font-weight:700;text-decoration:underline" href="'+escapeHtml(part)+'">'+escapeHtml(label(part))+'</a>':escapeHtml(part)).join('')+'</p>').join('')+'</div></body></html>';
-}
+function htmlBody(lines){return require('./emailBrand').render(lines);}
 function message(item,type){
  const s=snapshot(item),money=v=>new Intl.NumberFormat('en-US',{style:'currency',currency:item.currency,currencyDisplay:'code'}).format(v);
  const label={pending:'Booking awaiting confirmation',confirmed:'Booking confirmed',updated:'Your booking has changed',cancelled:'Booking cancelled',refund:'Refund update',reminder:'Your upcoming trip',staff:'Pet-flight setup ready'}[type];
