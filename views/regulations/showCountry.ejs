@@ -61,7 +61,11 @@
     <nav aria-label="Trip resources" class="pv-airline-actions">
       <a class="pv-button" href="/findAVet">Find a vet</a>
       <a href="/regulations/airlineList">Airline policies</a>
-      <a href="/flights/searchFlights">Search flights</a>
+      <% const flightContext = new URLSearchParams({toText:regulations.destinationCountry});
+         const category = String(selectedPetType || '').toLowerCase();
+         const simpleCategory = category.replace(/\s+/g,'').replace(/&|and/g,'+');
+         if (!allPets) flightContext.set('pet',/^(dog\+cat|cat\+dog)$/.test(simpleCategory) ? 'dog-and-cat' : /^dogs?$/.test(category) ? 'dog' : /^cats?$/.test(category) ? 'cat' : /\bbirds?\b/.test(category) ? 'bird' : 'other'); %>
+      <a href="/flights/searchFlights?<%= flightContext.toString() %>">Search flights</a>
       <a href="#airline-reviews">Traveler reviews</a>
     </nav>
   </header>
