@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-22",
+  "mode": "read-only",
+  "store": "petsvoyage.myshopify.com",
+  "coverage": {
+    "orderCounts": "aggregate only; no customer details accessed",
+    "allOrders": 13,
+    "open": 6,
+    "unfulfilled": 8,
+    "newOrdersSinceNov21": 0,
+    "updatedOrdersSincePriorReview": 0,
+    "productsSampled": 50,
+    "productsTotal": 122,
+    "coverageIncomplete": true
+  },
+  "publishedByThisReview": false,
+  "changesDetected": {
+    "theme": {
+      "theme": "PetVoyage shop by pet 2026-11-07",
+      "role": "MAIN",
+      "hero": "shopify://shop_images/eva-red-stroller-enhanced.png"
+    },
+    "interpretation": "Owner or another session published the prepared Eva draft. This specialist made no writes.",
+    "litterBox": {
+      "id": "8417922744492",
+      "minimumPriceUSD": "19.14",
+      "inventory": 40,
+      "priorInventory": 30,
+      "action": "Nonurgent inventory delta; no price/inventory mutation."
+    }
+  },
+  "knownIssues": [
+    {
+      "id": "8415069208748",
+      "title": "Reflective Soft Neoprene Padded Dog Collar",
+      "status": "ACTIVE",
+      "issue": "Kennel-cover description still mismatches collar title",
+      "inventory": 0,
+      "minimumPriceUSD": "154.47",
+      "action": "Already recorded in prior reviews; supplier specifications and price require owner review; no new escalation."
+    },
+    {
+      "id": "8326843564204",
+      "title": "HD 1080P Camera Dog Tracker Collar",
+      "status": "DRAFT",
+      "issue": "Bluetooth anti-lost description does not establish camera specifications",
+      "action": "Already present in recovered paused-product evidence; remains draft; no new escalation."
+    }
+  ],
+  "verificationLimitations": [
+    "Admin API confirms MAIN theme159927009452 and enhanced Eva hero setting.",
+    "Fresh HTTP200 public SSR confirms Eva photo src and alt; browser visual layout not independently rechecked.",
+    "Bounded50of122product sample; all variants and supplier shipping terms not reverified."
+  ],
+  "newActionableStoreIssue": false,
+  "customerMessages": 0,
+  "spend": 0,
+  "writes": 0,
+  "publicStorefrontVerification": {
+    "method": "Direct fresh public HTTP read",
+    "url": "https://petsvoyage.myshopify.com/?pv_review=20261122",
+    "responsiveWidths": [
+      390,
+      600,
+      900,
+      1200
+    ],
+    "httpStatus": 200,
+    "mutations": 0,
+    "responseDate": "2026-11-22T17:04:25Z",
+    "conclusion": "Enhanced Eva photo publicly live in SSR; no browser rendering assertion",
+    "alt": "Eva smiling from her red stroller",
+    "imageSource": "//petsvoyage.myshopify.com/cdn/shop/files/eva-red-stroller-enhanced.png?v=1795232787&width=1200"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-22",
+  "status": "published",
+  "record": "67219a910310a8a5f2292a00",
+  "slug": "japan-airlines",
+  "sourceCheckedDate": "2026-11-22",
+  "effectiveDate": null,
+  "sources": {
+    "international": "https://www.jal.co.jp/jp/en/inter/support/pet/",
+    "domesticEnglish": "https://www.jal.co.jp/jp/en/dom/support/pet/",
+    "domesticJapanese": "https://www.jal.co.jp/jp/ja/dom/support/pet/"
+  },
+  "fields": [
+    "inCompartmentAnimals",
+    "inCompartmentDetails",
+    "carrierCompartmentDetails"
+  ],
+  "old": {
+    "inCompartment": "yes",
+    "inCompartmentAnimals": [
+      "Dogs",
+      "Cats",
+      "Small birds",
+      "Rabbits",
+      "Ferrets",
+      "Hamsters",
+      "Marmots",
+      "Squirrels",
+      "Chinchillas."
+    ],
+    "inCompartmentDetails": "Other animals mentioned (cabin): Rabbits, Ferrets, Hamsters, Marmots, Squirrels, Chinchillas.",
+    "carrierCompartmentDetails": ""
+  },
+  "new": {
+    "inCompartment": "yes",
+    "inCompartmentAnimals": [
+      "Japan domestic flights only: small turtles/tortoises",
+      "Japan domestic flights only: tadpoles and axolotls",
+      "Japan domestic flights only: small freshwater fish, small crabs and insects"
+    ],
+    "inCompartmentDetails": "Ordinary dogs, cats, small birds and small mammals are not accepted in the passenger cabin on JAL. International pet travel uses checked transport in the aircraft bulk cargo compartment, subject to advance reservation and acceptance. Japan domestic flights allow only limited carry-on species such as small turtles/tortoises, tadpoles, axolotls, small freshwater fish, small crabs and insects, subject to JAL's conditions. These domestic exceptions do not establish international cabin acceptance. Assistance/service dogs follow separate rules. Sources: https://www.jal.co.jp/jp/en/inter/support/pet/ and https://www.jal.co.jp/jp/ja/dom/support/pet/ (checked November 22, 2026).",
+    "carrierCompartmentDetails": "For the limited Japan domestic carry-on species only, JAL specifies a container no larger than 20 cm wide x 20 cm high x 30 cm deep. It must prevent escape and water leakage and be packed so its contents are not visible. Pets must be personal/noncommercial and must not disturb other passengers. Ordinary dog/cat/bird cabin carriers are not accepted under this exception. Venomous animals are not accepted."
+  },
+  "method": "Single-record compare-and-set; unrelated fields and customer data untouched",
+  "appDeploymentRequired": false,
+  "rollback": "/home/ec2-user/petvoyage-rollback/jal-cabin-20261122/before.json",
+  "checks": [
+    "Mongo readback exact values",
+    "Dog and cat policyMatch no longer cabin listed"
+  ]
+}

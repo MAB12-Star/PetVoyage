@@ -1,0 +1,28 @@
+{
+  "newActionableBlocker": false,
+  "productionWorkingTree": "Only unrelated public/images/marketing/features-20261122 untracked; preserved",
+  "process": "app online; duplicate legacy PetVoyage stopped",
+  "guidance": [
+    "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+    "https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl",
+    "https://www.bing.com/webmasters/help/url-inspection-55a30305"
+  ],
+  "coverageIncomplete": true,
+  "publishedChanges": [],
+  "date": "2026-11-22",
+  "customerDataChanged": false,
+  "notificationRecommendation": "DONT_NOTIFY",
+  "deploymentPerformed": false,
+  "indexing": "Actual Google/Bing indexing and sitemap submission remain unverified. No authorized URL Inspection connector available. Four direct public engine queries returned HTTP200 but extracted no authoritative result links; do not infer non-indexing.",
+  "checks": "Eight requested URLs return HTTP200; four species requests properly consolidate to dog-cat canonical targets. Canonical targets sitemap-listed, index/follow, one H1, useful initial HTML, valid JSON-LD syntax, Googlebot/bingbot/OAI-SearchBot allowed",
+  "result": "No newly verified crawlability/indexability regression in bounded sample",
+  "scope": "Read-only website quality/SEO bounded eight requested URLs, six distinct canonical targets",
+  "productionCommit": "20aeab1fb964d514e063fb3f190fb5de5fb4af88",
+  "sitemap": "742 unique HTTPS www URLs, unchanged versus Nov21",
+  "evidence": [
+    "web-quality-seo.json",
+    "indexing-public-checks.json",
+    "indexing-public-result-links.json"
+  ],
+  "preparedChanges": []
+}

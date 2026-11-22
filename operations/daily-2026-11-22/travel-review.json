@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-11-22",
+  "status": "prepared_only_no_mutations",
+  "inventory": {
+    "countryCollection": "country_regulations_list",
+    "countryRecords": 131,
+    "airlineCollection": "airlines",
+    "airlineRecords": 164,
+    "legacyAndTestCollectionsExcluded": true,
+    "coverageIncomplete": true
+  },
+  "mexicoUs": {
+    "status": "bounded_dog_cat_check_no_new_correction",
+    "directions": [
+      "United States to Mexico",
+      "Mexico to United States"
+    ],
+    "sources": [
+      "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs"
+    ],
+    "currentSourceModified": [
+      "2026-10-27",
+      "2026-04-01"
+    ],
+    "effectiveDateUsToMexicoDog": "2026-08-03",
+    "findings": "Live curl follows redirects and shows the existing dog NWS certificate rule within five days, USDA-accredited signature/no APHIS endorsement on U.S.-Mexico leg; returning dogs Mexico-U.S. require five-day screwworm freedom inspection, authorized Mexican clinical-veterinarian exception. Existing cat exemption retained for U.S.-Mexico origin/proceeding scope. No new discrepancy in bounded dog/cat sample.",
+    "cacheWarning": "web.open returned obsolete cached PetVoyage Mexico rendering; authoritative comparison used current live curl instead.",
+    "gaps": [
+      "Current review did not fully re-audit CDC six-month rabies history or transit histories",
+      "Pet birds and non-dog/cat species not fully compared today"
+    ]
+  },
+  "jal": {
+    "collection": "airlines",
+    "id": "67219a910310a8a5f2292a00",
+    "airlineCode": "JL",
+    "slug": "japan-airlines",
+    "liveUrl": "https://www.petvoyage.ai/airlines/japan-airlines",
+    "effectiveDate": null,
+    "sourceCheckedDate": "2026-11-22",
+    "sources": {
+      "international": "https://www.jal.co.jp/jp/en/inter/support/pet/",
+      "domesticEnglish": "https://www.jal.co.jp/jp/en/dom/support/pet/",
+      "domesticJapanese": "https://www.jal.co.jp/jp/ja/dom/support/pet/"
+    },
+    "old": {
+      "inCompartment": "yes",
+      "inCompartmentAnimals": [
+        "Dogs",
+        "Cats",
+        "Small birds",
+        "Rabbits",
+        "Ferrets",
+        "Hamsters",
+        "Marmots",
+        "Squirrels",
+        "Chinchillas."
+      ],
+      "inCompartmentDetails": "Other animals mentioned (cabin): Rabbits, Ferrets, Hamsters, Marmots, Squirrels, Chinchillas.",
+      "carrierCompartmentDetails": ""
+    },
+    "proposed": {
+      "inCompartment": "yes",
+      "inCompartmentAnimals": [
+        "Japan domestic flights only: small turtles/tortoises",
+        "Japan domestic flights only: tadpoles and axolotls",
+        "Japan domestic flights only: small freshwater fish, small crabs and insects"
+      ],
+      "inCompartmentDetails": "Ordinary dogs, cats, small birds and small mammals are not accepted in the passenger cabin on JAL. International pet travel uses checked transport in the aircraft bulk cargo compartment, subject to advance reservation and acceptance. Japan domestic flights allow only limited carry-on species such as small turtles/tortoises, tadpoles, axolotls, small freshwater fish, small crabs and insects, subject to JAL's conditions. These domestic exceptions do not establish international cabin acceptance. Assistance/service dogs follow separate rules. Sources: https://www.jal.co.jp/jp/en/inter/support/pet/ and https://www.jal.co.jp/jp/ja/dom/support/pet/ (checked November 22, 2026).",
+      "carrierCompartmentDetails": "For the limited Japan domestic carry-on species only, JAL specifies a container no larger than 20 cm wide x 20 cm high x 30 cm deep. It must prevent escape and water leakage and be packed so its contents are not visible. Pets must be personal/noncommercial and must not disturb other passengers. Ordinary dog/cat/bird cabin carriers are not accepted under this exception."
+    },
+    "schemaTracking": "airline.js declares no checkedAt/lastChecked/policyReviewedAt/update timestamps; selected JL record had none. identityReview Mixed is for identity validation and should not be repurposed. Record source dates/old/new fields and CAS/rollback in operations audit; do not invent schema fields.",
+    "scope": "CAS only three cabin species/details/container fields; retain inCompartment yes, existing checked/cargo fees, weights, service-animal policy and raw international summaries. Raw summaries have truncation/encoding issues outside this narrow correction. Generic cabin card introductory text is not route-scoped; details/species must remain explicit.",
+    "translationResolution": "Japanese domestic page has オタマジャクシ、ウーパールーパー: tadpoles and axolotls. The English page mistranslates the latter as woofers. No frogs claim proposed.",
+    "notChanged": true
+  },
+  "nextInventoryCandidates": {
+    "airlines": [
+      "ABX Air",
+      "ASKY",
+      "Aer Lingus",
+      "Aero K Airlines",
+      "AeroMexico Connect",
+      "Aerolíneas Argentinas"
+    ],
+    "countries": [
+      "Albania",
+      "Algeria",
+      "Anguilla",
+      "Antigua and Barbuda"
+    ],
+    "note": "Alphabetic candidates only. They are not claimed globally unchecked because historical complete per-record coverage ledger was not recovered."
+  }
+}

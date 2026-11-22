@@ -1,0 +1,59 @@
+{
+  "url": "https://www.petvoyage.ai/airlines/japan-airlines",
+  "checkedAt": "2026-11-22T09:05:41.872992-08:00",
+  "stage": "baseline_before_proposed_JAL_correction",
+  "method": "Public HTTPS GET and initial HTML without JavaScript",
+  "page": {
+    "status": 200,
+    "finalUrl": "https://www.petvoyage.ai/airlines/japan-airlines",
+    "headers": {
+      "Server": "nginx/1.24.0",
+      "Date": "Sun, 22 Nov 2026 17:05:41 GMT",
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": "65820",
+      "Connection": "close",
+      "X-Powered-By": "Express",
+      "ETag": "W/\"1011c-jCfXbd4kAZIpG4ThL5qGSKaKVKo\""
+    }
+  },
+  "title": [
+    "Japan Airlines Pet Policy | PetVoyage"
+  ],
+  "canonical": [
+    "https://www.petvoyage.ai/airlines/japan-airlines"
+  ],
+  "metaRobots": [
+    "index, follow, max-image-preview:large"
+  ],
+  "h1Count": 1,
+  "initialHtmlCharacters": 65701,
+  "sitemapListed": true,
+  "sitemapUrlCount": 742,
+  "robotsAllowed": {
+    "Googlebot": true,
+    "bingbot": true,
+    "OAI-SearchBot": true
+  },
+  "actualIndexing": "unverified; no authorized URL Inspection connector",
+  "sitemapSubmission": "unverified",
+  "publicIndexChecks": [
+    {
+      "engine": "Google",
+      "checkedAt": "2026-11-22T09:05:42.101955-08:00",
+      "method": "Direct public site:exact-URL query",
+      "status": 200,
+      "responseCharacters": 93042,
+      "actualIndexing": "unverified",
+      "limitation": "Public query availability or missing results does not establish indexed/non-indexed status."
+    },
+    {
+      "engine": "Bing",
+      "checkedAt": "2026-11-22T09:05:42.327201-08:00",
+      "method": "Direct public site:exact-URL query",
+      "status": 200,
+      "responseCharacters": 112796,
+      "actualIndexing": "unverified",
+      "limitation": "Public query availability or missing results does not establish indexed/non-indexed status."
+    }
+  ]
+}

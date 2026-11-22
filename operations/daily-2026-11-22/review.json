@@ -1,0 +1,36 @@
+{
+  "inventory": {
+    "countryRecords": 131,
+    "airlineRecords": 164,
+    "coverageIncomplete": true
+  },
+  "quality": "Eight regulation URL checks plus JAL baseline healthy;742unique sitemap URLs unchanged",
+  "notificationReason": "Verified JAL policy correction published, and owner-published Eva hero now publicly live",
+  "storeMutations": false,
+  "appDeploymentPerformed": false,
+  "published": [
+    {
+      "effectiveDate": null,
+      "sources": [
+        "https://www.jal.co.jp/jp/en/inter/support/pet/",
+        "https://www.jal.co.jp/jp/ja/dom/support/pet/"
+      ],
+      "method": "Scoped three-field database compare-and-set",
+      "change": "Correct misleading ordinary dog/cat/bird cabin listing; retain narrowly scoped Japan domestic small-species exceptions and container rules",
+      "evidence": "JAL-CABIN-PUBLISHED-2026-11-22.json",
+      "liveVerification": "HTTP200; new exclusion, domestic scope, axolotl/container rules present; previous cabin species wording absent",
+      "sourceCheckedDate": "2026-11-22",
+      "record": "Japan Airlines JL"
+    }
+  ],
+  "actualIndexing": "Google/Bing indexing and sitemap submission unverified; no authorized URL Inspection connector. Public searches inconclusive.",
+  "date": "2026-11-22",
+  "productionCommit": "20aeab1fb964d514e063fb3f190fb5de5fb4af88",
+  "rollback": "/home/ec2-user/petvoyage-rollback/jal-cabin-20261122/before.json",
+  "store": "Read-only;13orders unchanged;50of122products sampled. Owner-published draft159927009452 now MAIN; enhanced Eva image verified in fresh public SSR.",
+  "notificationDecision": "NOTIFY",
+  "triggeredAt": "2026-11-22T17:02:01.458Z",
+  "spend": 0,
+  "customerDataChanged": false,
+  "travelCoverage": "Bounded US-Mexico dog/cat source comparison unchanged; JAL cabin-scope correction published; full inventory coverage incomplete"
+}
