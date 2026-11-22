@@ -1,0 +1,16 @@
+{
+ "release":"separate-cancellation-help-and-provider-cancel",
+ "localDate":"2026-11-21",
+ "status":"published",
+ "baseline":"c3a56c1",
+ "ownerDirection":"Contact PetVoyage button must open a PetVoyage help page; separate eligible cancellation button must retain actual provider cancellation behavior.",
+ "changes":["Cancellation contact button opens account-owned /travel-checkout/:id/help page","Support form queues booking references, question and account reply address to admin@petvoyage.ai","Staff email links to protected admin booking review; replies target requesting account","Support submission makes no supplier cancellation call and does not change booking status","Existing Confirm cancellation action, quotes, fees, eligibility, explicit consent and duplicate protections remain unchanged","Support requests use encrypted outbox, ownership/CSRF/origin validation, request idempotency and five-minute per-booking cooldown","Direct email app link is a fallback on support page, not the primary cancellation-help button"],
+ "verification":{
+  "tests":["booking-support","booking-cancellation","booking-status-sync","trip-email","hotel-confirmation-email"],
+  "supportEmail":{"providerMessageId":"01a20180-9d46-75fa-8f17-b6ab71fd1118","accepted":true,"inboxArrival":"2026-11-22T04:25:39Z","recipient":"admin@petvoyage.ai","subject":"PetVoyage cancellation help · SETUP TEST CANCELLATION HELP","scope":"Synthetic request in separate petvoyage_booking_support_qa_20261121 database, no provider booking or cancellation calls"},
+  "liveAccess":"Live cancellation GET requires sign-in. Existing browser was at a POST-resubmission error; it was not reloaded or resubmitted. A fresh read-only GET verified the sign-in boundary.",
+  "service":"Warm rollout passed; main app online"
+ },
+ "rollback":"/home/ec2-user/petvoyage-rollback/booking-support-20261122T042627Z",
+ "limitations":["No real flight or hotel was cancelled for testing","Eligible cancellation submission verified with mocked supplier tests, not a paid reservation","Live authenticated support form exercised through controller/rendering tests; the owner's expired browser login was not bypassed","Support request saved means queued for staff email; it does not promise immediate delivery or a refund"]
+}

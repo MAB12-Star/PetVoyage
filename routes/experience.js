@@ -26,6 +26,9 @@ router.post('/admin/travel-workflow-test', require('../middleware').ensureAdmin,
 const cancellationManagement = require('../helpers/bookingCancellation').create();
 router.get('/travel-checkout/:id/cancellation', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, cancellationManagement.handle);
 router.post('/travel-checkout/:id/cancellation', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, cancellationManagement.handle);
+const bookingSupport = require('../helpers/bookingSupport').create();
+router.get('/travel-checkout/:id/help', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, bookingSupport.handle);
+router.post('/travel-checkout/:id/help', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, bookingSupport.handle);
 router.get('/travel-checkout/:id', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').show);
 router.get('/travel-checkout/:id/payment-return', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').show);
 router.post('/travel-checkout/:id/:action', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').mutate);
