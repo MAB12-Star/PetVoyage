@@ -110,6 +110,7 @@
     retry.type = 'button';
     retry.onclick = () => location.reload();
     main.append(retry);
+    if (plan.destination) main.append(link('Review country requirements →','/country/'+encodeURIComponent(plan.destination),'pv-text-link'));
     if (flightOptions) {
       flightOptions.classList.add('pv-flight-sidebar');
       aside.append(flightOptions);
@@ -128,7 +129,14 @@
   });
   if (edit && location.hash === '#edit-journey') edit.open = true;
   if(saved){show(saved);return;}
+  const unavailable = () => showFallback('Scout is temporarily unavailable', 'Your trip details are still here. Try Scout again, or review the country requirements below. Route suggestions are separate and do not confirm a flight or pet space.');
   fetch('/ai/journey',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(plan)})
-    .then(async r=>{const data=await r.json();if(!r.ok&&!data.evidence)throw Error(data.error||'Unable to build itinerary');show(data)})
-    .catch(e=>showFallback('Scout could not finish this plan', e.message));
+    .then(async r=>{
+      let data;
+      try { data=await r.json(); } catch { unavailable(); return; }
+      if (!data || typeof data !== 'object') { unavailable(); return; }
+      if(!r.ok&&!data.evidence){showFallback('Scout could not finish this plan',typeof data.error==='string'?data.error:'Please try again shortly.');return;}
+      show(data);
+    })
+    .catch(unavailable);
 })();
