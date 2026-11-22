@@ -42,6 +42,7 @@
 
             <!-- Map on the left -->
             <div class="col-md-6">
+              <p id="vetMapStatus" role="status" aria-live="polite">Loading map…</p>
               <div id="vetMap" class="border rounded" style="height: 500px; width: 100%;"></div>
 
               <div class="small text-muted mt-2">
@@ -60,8 +61,8 @@
                 <form id="vetSearchForm" class="validated-form" onsubmit="return false;">
                   <!-- Zip code input with a button -->
                   <div class="input-group mb-3">
-                    <input type="text" id="zipCode" class="form-control" placeholder="Enter zip code" required>
-                    <button id="searchButton" class="btn btn-outline-secondary" type="button">
+                    <input type="text" id="zipCode" aria-label="ZIP or postal code" class="form-control" placeholder="Enter zip code" required>
+                    <button id="searchButton" class="btn btn-outline-secondary" type="button" disabled>
                       <i class="bi bi-geo-alt"></i> Search
                     </button>
                   </div>
@@ -152,6 +153,10 @@
 
 <script>
   let vetMap;
+  let searchVersion=0;
+  const contactCache=new Map();
+  const detailsInFlight=new Set();
+  let detailsLimited=false;
 
   const clinicDetailsContainer = document.getElementById('clinicDetails');
   const zipCodeInput = document.getElementById('zipCode');
@@ -233,6 +238,9 @@
 
   function setSelected(placeId) {
     selectedPlaceId = placeId;
+    const selected=placesCache.get(placeId);
+    if(selected&&!selected.detailsLoaded&&!detailsLimited)getClinicDetails(placeId,selected.searchContext);
+
 
     markerByPlaceId.forEach((marker, pid) => {
       marker.setIcon(pid === selectedPlaceId ? blueIcon() : redIcon());
@@ -248,6 +256,8 @@
   }
 
   function initVetMap(lat, lng) {
+    searchButton.disabled=false;
+    document.getElementById("vetMapStatus").hidden=true;
     vetMap = new google.maps.Map(document.getElementById('vetMap'), {
       center: { lat, lng },
       zoom: 12
@@ -258,12 +268,14 @@
 
   // Fetch nearby veterinary clinics using Text Search
   function fetchNearbyVetClinics(lat, lng) {
+    const version=++searchVersion;
     const service = new google.maps.places.PlacesService(vetMap);
     const query = buildVetQuery();
     const radiusMeters = kmToMeters(radiusKmEl?.value || 10);
 
     const request = {
       query,
+      type: 'veterinary_care',
       location: new google.maps.LatLng(lat, lng),
       radius: radiusMeters
     };
@@ -276,6 +288,11 @@
     if (countEl) countEl.textContent = 'Searching...';
 
     service.textSearch(request, function (results, status) {
+      if(version!==searchVersion)return;
+      if(Array.isArray(results))results=results.filter(place=>{
+        const location=place.geometry?.location;
+        return location&&(!Array.isArray(place.types)||place.types.includes('veterinary_care'))&&haversineMeters(lat,lng,location.lat(),location.lng())<=radiusMeters;
+      });
       if (status === google.maps.places.PlacesServiceStatus.OK && Array.isArray(results) && results.length) {
         results.forEach(place => {
           if (!place?.place_id || !place?.geometry?.location) return;
@@ -298,10 +315,14 @@
             });
           });
 
-          getClinicDetails(place.place_id, { centerLat: lat, centerLng: lng });
+          placesCache.set(place.place_id,{placeId:place.place_id,name:place.name||'Clinic',address:place.formatted_address||place.vicinity||'',phone:'Select this clinic for contact details',website:'',detailsLoaded:false,...(contactCache.get(place.place_id)||{}),distanceMeters:haversineMeters(lat,lng,place.geometry.location.lat(),place.geometry.location.lng()),searchContext:{centerLat:lat,centerLng:lng,version}});
         });
+        const sorted=Array.from(placesCache.values()).sort((a,b)=>a.distanceMeters-b.distanceMeters);
+        renderCardsInDistanceOrder(sorted);if(sorted.length)setSelected(sorted[0].placeId);
       } else {
-        console.error('[ERROR] Places textSearch failed:', status);
+        const failed=status!==google.maps.places.PlacesServiceStatus.OK&&status!==google.maps.places.PlacesServiceStatus.ZERO_RESULTS;
+        if(failed){clinicDetailsContainer.innerHTML='<p>Clinic search is temporarily unavailable. Please try again or <a href="https://www.google.com/maps/search/veterinary+clinics/" target="_blank" rel="noopener">search Google Maps</a>.</p>';if(countEl)countEl.textContent='Unavailable';return;}
+        console.warn('No matching veterinary clinics in the selected radius.');
         clinicDetailsContainer.innerHTML =
           '<p class="text-center text-muted">No clinics found in this area. Try a different zip code or adjust filters.</p>';
         if (countEl) countEl.textContent = '0 results';
@@ -343,7 +364,7 @@
 
       const websiteHtml = p.website
         ? `<a href="${escapeHtml(p.website)}" target="_blank" rel="noopener">${escapeHtml(p.website)}</a>`
-        : 'No website available';
+        : p.detailsLoaded?'Website not supplied':'Select this clinic for website details';
 
       const phoneHtml = escapeHtml(p.phone || 'Phone not available');
 
@@ -374,6 +395,7 @@
       `;
 
       card.querySelector('.pv-select-btn')?.addEventListener('click', () => {
+        document.getElementById('vetMap').scrollIntoView({behavior:'smooth',block:'center'});
         const marker = markerByPlaceId.get(p.placeId);
         if (marker) {
           vetMap.panTo(marker.getPosition());
@@ -398,6 +420,8 @@
 
   // Fetch clinic details (phone number, website, address)
   function getClinicDetails(placeId, ctx) {
+    if(!ctx||detailsInFlight.has(placeId)||detailsLimited)return;
+    detailsInFlight.add(placeId);
     const service = new google.maps.places.PlacesService(vetMap);
     const request = {
       placeId,
@@ -405,6 +429,8 @@
     };
 
     service.getDetails(request, function (place, status) {
+      detailsInFlight.delete(placeId);
+      if(ctx?.version!==searchVersion)return;
       if (status === google.maps.places.PlacesServiceStatus.OK && place) {
         const phoneNumber = place.formatted_phone_number || place.international_phone_number || "Phone not available";
         const website = place.website || "";
@@ -416,8 +442,9 @@
           ? haversineMeters(ctx.centerLat, ctx.centerLng, pLat, pLng)
           : Number.POSITIVE_INFINITY;
 
+        const contact={detailsLoaded:true,name:place.name||'Clinic',address:place.formatted_address||'',phone:phoneNumber,website,lat:pLat,lng:pLng};contactCache.set(placeId,contact);
         placesCache.set(placeId, {
-          placeId,
+          searchContext:ctx,detailsLoaded:true,placeId,
           name: place.name || 'Clinic',
           address: place.formatted_address || '',
           phone: phoneNumber,
@@ -434,12 +461,18 @@
           setSelected(sorted[0].placeId);
         }
       } else {
-        console.error(`[ERROR] Failed to get details for Place ID: ${placeId} - Status: ${status}`);
+        if(status==='OVER_QUERY_LIMIT'||status==='REQUEST_DENIED'){
+          detailsLimited=true;
+          const notice=document.getElementById('vetMapStatus');notice.hidden=false;notice.textContent='Some clinic contact details are temporarily unavailable. Open a clinic in Google Maps for its current contact options.';
+        }
+        const existing=placesCache.get(placeId);if(existing){existing.detailsLoaded=true;existing.phone='Use Google Maps for contact details';renderCardsInDistanceOrder(Array.from(placesCache.values()).sort((a,b)=>a.distanceMeters-b.distanceMeters));}
+
       }
     });
   }
 
   function searchByZipCode() {
+    if(!vetMap)return;
     const zipCode = zipCodeInput.value.trim();
     if (!zipCode) {
       alert('Please enter a zip code.');
@@ -481,21 +514,24 @@
     });
   });
 
-  navigator.geolocation.getCurrentPosition(
-    function (position) {
-      const lat = position.coords.latitude;
-      const lng = position.coords.longitude;
-      initVetMap(lat, lng);
-    },
-    function () {
-      const defaultLat = 37.7749;
-      const defaultLng = -122.4194;
-      initVetMap(defaultLat, defaultLng);
-    }
-  );
+  window.vetMapLoadFailed = function () {
+    document.getElementById('vetMapStatus').textContent='The map could not load. You can search for veterinary clinics directly in Google Maps.';
+    clinicDetailsContainer.innerHTML='<a href="https://www.google.com/maps/search/veterinary+clinics/" target="_blank" rel="noopener">Search clinics in Google Maps →</a>';
+    searchButton.disabled=true;
+  };
+  window.gm_authFailure=window.vetMapLoadFailed;
+  window.initVetMapPage = function () {
+    const fallback=()=>initVetMap(37.7749,-122.4194);
+    if(!navigator.geolocation){fallback();return;}
+    navigator.geolocation.getCurrentPosition(
+      position=>initVetMap(position.coords.latitude,position.coords.longitude),
+      fallback,{timeout:7000,maximumAge:300000}
+    );
+  };
+
 </script>
 
 <!-- Include Google Maps Script -->
 <script
-  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC9pMTMgluQR2zPuGr3vbKplafuZpf22CI&libraries=places">
+  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC9pMTMgluQR2zPuGr3vbKplafuZpf22CI&libraries=places&loading=async&callback=initVetMapPage" onerror="vetMapLoadFailed()" async>
 </script>
