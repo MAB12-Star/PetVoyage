@@ -23,6 +23,7 @@ function fields(query){
   placement:['any','cabin','hold'].includes(text('placement'))?text('placement'):'any',
   fromText:text('fromText',220)||text('departureCity',220),toText:text('toText',220)||text('destinationCity',220)||text('destination',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
  };
+ if(query.showAllAirlines==='1'){form.airline='';form.airlineText='';}
  return require('./flightTripTypes').read(form,query);
 }
 function validate(form){
@@ -114,10 +115,11 @@ async function search(form,options={}){
     direct:segments.length===legs.length};
   }).filter(journey=>journey.offers.length&&journey.segments.length)
    .filter(journey=>!form.nonstop||journey.direct)
-   .filter(journey=>!form.airline||journey.segments.every(segment=>segment.code===form.airline))
    .filter(journey=>form.placement==='any'||journey[form.placement])
    .sort((a,b)=>a.offers[0].amount-b.offers[0].amount);
-  return {journeys:all.slice(0,30),total:all.length,airlines:codes,airlineChoices:codes.map(code=>{const segment=journeys.flatMap(j=>j.segments||[]).find(s=>s.carrier?.operatingCode===code);return {value:code,label:(segment?.carrier?.operatingName||code)+' ('+code+')',detail:'Operating airline returned for this route'};})};
+  const matching=all.filter(journey=>!form.airline||journey.segments.every(segment=>segment.code===form.airline));
+  const alternatives=form.airline&&!matching.length?all:[];
+  return {journeys:matching.slice(0,30),total:matching.length,alternatives:alternatives.slice(0,30),alternativeTotal:alternatives.length,airlines:codes,airlineChoices:codes.map(code=>{const segment=journeys.flatMap(j=>j.segments||[]).find(s=>s.carrier?.operatingCode===code);return {value:code,label:(segment?.carrier?.operatingName||code)+' ('+code+')',detail:'Operating airline returned for this route'};})};
  }finally{activeSearches--;}
 }
 async function show(req,res,next){
@@ -127,6 +129,7 @@ async function show(req,res,next){
  if(req.query.nuiteeSearch==='1'&&!require('./customerTravelAccess').searchBudget(req))return res.status(429).send('Please wait a few minutes before searching again.');
  if(req.query.nuiteeSearch==='1'){
   try{result=await search(form);req.session.flightAirlineOptions={key:[form.from,form.to,form.depart,form.returnDate,form.environment].join('|'),choices:result.airlineChoices,at:Date.now()};
+if(!result.total&&result.alternativeTotal){result={...result,journeys:result.alternatives,total:result.alternativeTotal,showingAlternatives:true};}
 const routeRuleCache=new Map();
 for(const journey of result.journeys){
  const key=journey.segments.map(s=>s.from+'-'+s.to+'-'+s.depart).join('|');
@@ -136,14 +139,14 @@ for(const journey of result.journeys){
 // Nearby fares load through a bounded, cached admin endpoint after the main results.
 for(const journey of result.journeys)for(const offer of journey.offers){
  offer.selectionId=offer.offerId?await require('./productionTravelCheckout').keep(req,{
- kind:'flight',environment:form.environment,flightForm:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo,direction})=>({from,to,code,operator,key,depart,arrive,logo,direction})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
+ kind:'flight',environment:form.environment,flightForm:result.showingAlternatives?{...form,airline:'',airlineText:''}:form,flightSegments:journey.segments.map(({from,to,code,operator,key,depart,arrive,logo,direction})=>({from,to,code,operator,key,depart,arrive,logo,direction})),segmentLabels:Object.fromEntries(journey.segments.map(s=>[s.key,s.from+' → '+s.to])),offerId:offer.offerId,amount:offer.amount,currency:offer.currency,name:form.from+' → '+form.to,image:'',
  lines:[form.depart+(form.returnDate?' to '+form.returnDate:''),offer.fare||'Passenger fare',form.adults+' adult(s), '+(form.children?form.children.split(',').length:0)+' child(ren), '+form.infants+' infant(s)',...journey.segments.map(segment=>segment.from+' → '+segment.to+' · '+segment.operator),...offer.bags,...offer.terms],
  petLines:[form.pet+' · '+(form.breed||'Breed not supplied')+' · '+(form.weight||'?')+' kg including carrier · '+(form.dimensions||'Carrier dimensions not supplied'),...journey.segments.map(segment=>segment.operator+': cabin '+segment.policy.cabin+'; hold/cargo '+segment.policy.hold),'Per-leg pet space and service availability have not been confirmed.']
  }):'';
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result):[]});}
+ try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result.showingAlternatives?{journeys:[]}:result):[]});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};

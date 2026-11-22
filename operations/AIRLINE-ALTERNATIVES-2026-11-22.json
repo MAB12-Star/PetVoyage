@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-22",
+  "status": "Published and live verified",
+  "base": "ea14140",
+  "scope": "Specific-airline searches with zero matching offers",
+  "behavior": [
+    "Retain strict selected-airline result set for nearby-date comparisons and API callers.",
+    "When no selected-airline offers match, show up to 30 other-airline offers from the same provider response, sorted by passenger price.",
+    "Preserve airports, travel dates, travelers, currency, cabin, nonstop, refund, maximum price and pet-placement filters.",
+    "Clearly label alternative operating airlines and preserve existing fare, entry-rule and airline-policy dialogs.",
+    "Compare all airlines clears only airline code/name and preserves the rest of the submitted form, including multi-city legs.",
+    "Alternative checkout selections retain actual operating carrier and remove stale selected-airline filter from booking context."
+  ],
+  "verification": {
+    "automated": [
+      "test-airline-alternatives.cjs passed: one provider call; primary/no-filter/mixed-carrier/empty results; refund, budget, currency, nonstop and pet eligibility boundaries; multi-city reset; checkout context; nearby date isolation; rendered currency/policies.",
+      "test-clean-flight-search.cjs passed.",
+      "node --check passed; git diff --check passed."
+    ],
+    "knownExistingGap": "test-flight-card-layout.cjs fails because its fake document lacks getElementById, used by unchanged public/flight-card-policies.js. Neither file was modified by this release.",
+    "live": [
+      "Finnair AY SFO-PVR Dec22-29 2026: 199 other-airline offers returned; Alaska, American, United visibly present.",
+      "Desktop 1280 and mobile390 verified; mobile document width375.",
+      "Alternative fare popup displayed correct Alaska itinerary, USD amounts and Airline pet requirements.",
+      "Compare all airlines cleared airline and airlineText; dates, travelers and USD preserved; normal results displayed; nearby dates then returned real prices across airlines."
+    ]
+  },
+  "rollback": "/home/ec2-user/petvoyage-rollback/airline-alternatives-20261122/source.tar; restore two existing files and remove new partial/test before safe restart if reverting.",
+  "deployment": "Existing blue/green warm port3001 procedure; both processes drained before stopping; app online on3000.",
+  "evidence": [
+    "mobile-fallback.jpg",
+    "mobile-offers.jpg"
+  ],
+  "limits": [
+    "Provider inventory may omit airlines or routes; alternatives are only genuine returned offers.",
+    "No airport/date/price/pet-policy relaxation; if no other airline matches filters, show guidance without invented offers.",
+    "No booking or payment was made.",
+    "Marketing images left untouched."
+  ]
+}

@@ -1,0 +1,14 @@
+<% if(form.airline&&(result.showingAlternatives||!result.total)){ %>
+<section class="pv-property-section pv-airline-alternatives" aria-labelledby="airline-alternatives-title">
+  <h2 id="airline-alternatives-title">Other airlines for this trip</h2>
+  <p>No offers matched <strong><%= form.airlineText||form.airline %></strong> with your current filters.</p>
+  <% if(result.showingAlternatives){ %>
+    <p>The flights below are with other operating airlines for the same airports, dates and passengers. Your other filters still apply.</p>
+    <p><a href="#alternative-flight-results">See alternative flights ↓</a> · Review each airline’s pet policy in the flight details.</p>
+  <% }else{ %>
+    <p>No other airlines matched these filters either. You can compare all airlines, or adjust your dates and filters.</p>
+  <% } %>
+  <button type="submit" name="showAllAirlines" value="1" class="pv-shop-button pv-shop-secondary">Compare all airlines</button>
+  <% if(form.tripType!=='multicity'){ %><p class="pv-shop-muted">Nearby-date prices still use your selected airline. Compare all airlines to check dates across carriers.</p><% } %>
+</section>
+<% } %>
