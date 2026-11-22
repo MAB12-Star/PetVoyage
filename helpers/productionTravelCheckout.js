@@ -328,9 +328,11 @@ async function show(req, res, next) {
 
   try {
 
-    const item = await store.get(req.params.id, req.user._id); if (!item) return res.status(404).send('This checkout was not found. Please search again.');
+    let item = await store.get(req.params.id, req.user._id); if (!item) return res.status(404).send('This checkout was not found. Please search again.');
 
     if(item.rehearsalId)return res.redirect(303,'/admin/travel-workflow-test?id='+encodeURIComponent(item.rehearsalId));
+    item=await require('./bookingStatusSync').create().refresh(item);
+    if(item.tripId)await workspace.sync(item.owner).catch(()=>{});
     await store.touch(item.id, item.owner);
 
     let message = '';
@@ -343,7 +345,7 @@ async function show(req, res, next) {
 
 }
 
-async function list(req, res, next) { try { headers(res); return res.render('experience/travelBookings', { title: 'Your bookings | PetVoyage', robots: 'noindex, nofollow', checkouts: await store.list(req.user._id), money }); } catch (err) { next(err); } }
+async function list(req, res, next) { try { headers(res); const checkouts=await require('./bookingStatusSync').create().batch(await store.list(req.user._id)); await workspace.sync(req.user._id).catch(()=>{}); return res.render('experience/travelBookings', { title: 'Your bookings | PetVoyage', robots: 'noindex, nofollow', checkouts, money }); } catch (err) { next(err); } }
 
 async function mutate(req, res, next) {
 

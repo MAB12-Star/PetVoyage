@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('fs'),path=require('path'),ejs=require('ejs');
+const {create,due}=require('../helpers/bookingStatusSync'),{observe}=require('../helpers/bookingCancellation');
+const base=()=>({id:'test',owner:'owner',kind:'flight',environment:'production',total:517.86,currency:'USD',receipt:{id:'provider',status:'CONFIRMED'},cancellationQuote:{value:{fee:254.72}}});
+(async()=>{
+ let saved=base(),calls=0,records=0,releases=0,locked=false;
+ const store={claim:async(id,owner)=>{assert.equal(owner,'owner');return locked?null:{...structuredClone(saved),_lease:'lease'};},save:async i=>{saved=structuredClone(i);delete saved._lease;},recordBooking:async()=>records++,release:async i=>{delete i._lease;releases++;}};
+ const reconcile=async i=>{calls++;const booking={status:'CANCELLED',cancellation:{currency:'USD',cancellation_fee:0,refund_amount:517.86,refund_type:'full'}};observe(i,booking);i.receipt.status=booking.status;return true;};
+ const sync=create({store,reconcile});const i=await sync.refresh(base());
+ assert.equal(i.receipt.status,'CANCELLED');assert.equal(saved.cancellation.result.refund_amount,517.86);assert.equal(saved.cancellation.result.cancellation_fee,0);assert(!saved.cancellationQuote);assert.equal(records,1);assert.equal(releases,1);
+ await sync.refresh(saved);assert.equal(calls,1);assert(!due({...base(),rehearsalId:'practice'}));assert(!due({...base(),receipt:null}));
+ saved=base();locked=true;await sync.refresh(saved);assert.equal(calls,1);locked=false;
+ saved=base();await create({store,reconcile:async()=>{throw Error('outage');}}).refresh(saved);assert.equal(saved.receipt.status,'CONFIRMED');assert(saved.providerStatusError);assert(saved.providerStatusAttemptAt);assert.equal(records,1);
+ const template=fs.readFileSync(path.join(__dirname,'../views/partials/bookingRefundResult.ejs'),'utf8');
+ const money=(v,c)=>new Intl.NumberFormat('en-US',{style:'currency',currency:c,currencyDisplay:'code'}).format(v);
+ const html=ejs.render(template,{selection:i,money});assert(html.includes('517.86'));assert(html.includes('0.00'));assert(html.includes('Full refund reported'));assert(!html.includes('254.72'));assert(html.includes('not yet verified'));
+ const unknown=ejs.render(template,{selection:{...i,cancellation:{result:{currency:'EUR',cancellation_fee:0,refund_amount:517.86}}},money});assert(!unknown.includes('517.86'));assert(unknown.includes('not supplied verified'));
+ for(const file of ['productionTravelCheckout','travelBookings','bookingCancellation'])ejs.compile(fs.readFileSync(path.join(__dirname,'../views/experience/'+file+'.ejs'),'utf8'));
+ console.log('PASS external cancellation clears quote, persists full refund and zero fee, owner lease, throttle, failure retention, rehearsal exclusion, currency guard and EJS compilation. No live cancellation or refund.');
+})().catch(e=>{console.error(e);process.exitCode=1;});

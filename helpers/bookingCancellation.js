@@ -6,7 +6,10 @@ const amount=(v,currency)=>{const p=v?.display||v;return Number.isFinite(p?.amou
 const same=(a,b)=>{if(typeof a!=='string'||typeof b!=='string')return false;const x=Buffer.from(a),y=Buffer.from(b);return x.length===y.length&&timingSafeEqual(x,y);};
 function observe(item,booking){
  if(!booking)return;
- if(finalStatus(booking.status))item.cancellation={...item.cancellation,state:'cancelled',updatedAt:new Date().toISOString(),result:booking.cancellation||item.cancellation?.result};
+ if(finalStatus(booking.status)){
+  item.cancellation={...item.cancellation,state:'cancelled',updatedAt:new Date().toISOString(),result:booking.cancellation||item.cancellation?.result};
+  delete item.cancellationQuote;
+ }
  else if(booking.cancelIntentAt)item.cancellation={...item.cancellation,state:'pending',requestedAt:booking.cancelIntentAt};
 }
 function boundary(item,now=Date.now()){
@@ -69,12 +72,12 @@ function create(deps={}){
   try{
    const original=await store.get(req.params.id,req.user._id);if(!original)return res.sendStatus(404);
    if(req.method==='POST'&&(req.get('sec-fetch-site')==='cross-site'||req.get('origin')&&req.get('origin')!=='https://www.petvoyage.ai'||!same(req.body?.csrf,original.csrf)))return res.sendStatus(403);
-   if(req.method!=='POST'){item=original;return render();}
+   if(req.method!=='POST'){item=await require('./bookingStatusSync').create({store,reconcile:deps.reconcile}).refresh(original);return render();}
    item=await store.claim(original.id,req.user._id);if(!item)return res.status(409).send('This booking is being updated. Return to the booking and check its status.');
    if(item.rehearsalId||!item.receipt?.id)throw Error(boundary(item));
    if(!['flight','hotel'].includes(item.kind)||!['production','sandbox'].includes(item.environment))throw Error('Invalid booking.');
    if(req.body.action==='refresh'){
-    await latest(item);await store.save(item);await sync(item);message='Booking status checked. A pending or unconfirmed cancellation is not final.';
+    await latest(item);await store.save(item);await sync(item);message=finalStatus(item.receipt.status)?'The provider confirmed cancellation. Its final refund and charge are shown below.':'Booking status checked. A pending or unconfirmed cancellation is not final.';
    }else if(req.body.action==='review'){
     if(boundary(item))throw Error(boundary(item));
     delete item.cancellationQuote;

@@ -1,0 +1,8 @@
+<% const cancelled=/^CANCELLED(?:_WITH_CHARGES)?$/i.test(selection.receipt?.status||''); const refundResult=selection.cancellation?.result; if(cancelled){ %>
+<section aria-label="Cancellation and refund result"><h3>Booking cancelled</h3>
+<% if(refundResult?.currency===selection.currency){ %>
+<% if(Number.isFinite(refundResult.refund_amount)&&refundResult.refund_amount>=0){ %><div class="pv-total-line"><span><%= refundResult.refund_type==='full'?'Full refund reported by provider':'Refund reported by provider' %></span><strong><%= money(refundResult.refund_amount,selection.currency) %></strong></div><% } %>
+<% if(Number.isFinite(refundResult.cancellation_fee)&&refundResult.cancellation_fee>=0){ %><div class="pv-total-line"><span>Cancellation penalty</span><strong><%= money(refundResult.cancellation_fee,selection.currency) %></strong></div><% } %>
+<% }else{ %><p>The provider has not supplied verified refund amounts in the booking currency.</p><% } %>
+<p class="pv-small">This is the provider's completed cancellation result. Refund arrival at your payment method is not yet verified. Original fare rules do not describe the final charge for this cancellation.</p></section>
+<% } %>

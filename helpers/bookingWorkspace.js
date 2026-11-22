@@ -116,6 +116,9 @@ async function workspace(owner) {
     const items = (await Promise.all((group.checkoutIds || []).slice(0, 100).map(id => checkoutStore.get(id, owner)))).filter(item => item && item.tripId === group._id);
     if (items.length) output.push({ id: group._id, title: group.title, environment: group.environment, planId: group.planId || '', items, nightGaps: nightGaps(items) });
   }
+  const refreshed=await require('./bookingStatusSync').create().batch(output.flatMap(group=>group.items));
+  const byId=new Map(refreshed.map(item=>[item.id,item]));
+  for(const group of output){group.items=group.items.map(item=>byId.get(item.id)||item);group.nightGaps=nightGaps(group.items);}
   return output;
 }
 async function updateLists(owner, transform) {
