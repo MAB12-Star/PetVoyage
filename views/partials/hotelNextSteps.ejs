@@ -1,0 +1,7 @@
+<% const hotelNext=selection;const hotelReady=/^(CONFIRMED|BOOKED|SUCCESS|COMPLETED)$/i.test(hotelNext.receipt?.status||'');const hotelHasPets=!!hotelNext.selectedPets?.length; %>
+<section class="pv-checkout-card" id="hotel-next-steps" aria-label="Hotel next steps">
+<h2><%= hotelReady?(hotelHasPets?'Next: confirm your pets with the hotel':'Next: prepare for your stay'):'Next: wait for hotel confirmation' %></h2>
+<% if(!hotelReady){ %><p>Your booking is saved. Check its status above before making another reservation or arranging a pet stay.</p>
+<% }else if(hotelHasPets){ %><p>Ask the hotel to confirm <strong><%= hotelNext.selectedPets.map(p=>p.name+' ('+p.species+')').join(', ') %></strong> and any pet fee in writing. Paying for the room does not confirm pet acceptance.</p><p><a href="#booking-details">View saved room and pet details ↓</a></p>
+<% }else{ %><p>Review check-in arrangements and any property-payable charges in your saved room details.</p><% } %>
+</section>

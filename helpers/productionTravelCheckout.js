@@ -250,7 +250,7 @@ function receiptFrom(item, value) {
 
   const airlineReservations = (Array.isArray(booking.airlineLocators) ? booking.airlineLocators : []).filter(l => typeof l.airlineCode === 'string' && typeof l.airlinePnr === 'string' && l.airlinePnr.trim()).map(l => ({ airlineCode: l.airlineCode.slice(0,3).toUpperCase(), airlinePnr: l.airlinePnr.slice(0,40) }));
 
-  return { airlineReservations, id: booking.bookingId, reference: booking.bookingRef || booking.hotelConfirmationCode || booking.order?.reference || '', status: String(booking.status),
+  return { airlineReservations, hotelConfirmationCode:item.kind==='hotel'&&typeof booking.hotelConfirmationCode==='string'?booking.hotelConfirmationCode.trim().slice(0,100):'', id: booking.bookingId, reference: booking.bookingRef || booking.hotelConfirmationCode || booking.order?.reference || '', status: String(booking.status),
 
     paymentStatus: String(booking.paymentStatus || 'not returned'), time: new Date().toISOString() };
 
@@ -307,7 +307,7 @@ async function render(req, res, item, checkoutError = '') {
 
     petItineraryCheck:item.kind==='flight'?await require('./petItineraryCheck').check(item):null,
     petQuoteGuidance:require('./petQuoteGuidance').build(item,airlineRecords),
-    isAdmin:req.user?.role==='admin', hotelHandoff:require('./flightHotelHandoff').build(item),
+    isAdmin:req.user?.role==='admin', hotelFlightHandoff:require('./hotelFlightHandoff').build(item), hotelHandoff:require('./flightHotelHandoff').build(item),
     flightSearchReturnUrl:require('./flightSearchReturnUrl')(item),
     feeCatalog, petCostEstimate, airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)).map(policy=>({...policy,feeReferences:feeCatalog.filter(c=>c.name===policy.name)})), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 

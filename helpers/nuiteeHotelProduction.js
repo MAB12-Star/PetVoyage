@@ -427,7 +427,7 @@ async function show(req, res) {
 
   res.render('experience/productionHotels',{ isAdmin:req.user?.role==='admin',title:'Hotels | PetVoyage', robots:'noindex, nofollow',
 
-    hotelMap:require('./hotelMapData'),destinations,city,placeId,destinationLabel,scopeLabel,onlyPets,petFilter,uncertainPetCount,hotels,error,hotelSettings:settings,amenities,types,guestCountries });
+    hotelMap:require('./hotelMapData'),destinations,city,placeId,destinationLabel,scopeLabel,onlyPets,petFilter,uncertainPetCount,hotels,hotelSearchError:error,hotelSettings:settings,amenities,types,guestCountries });
 
 }
 

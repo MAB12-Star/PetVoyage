@@ -1,7 +1,7 @@
 <div class="pv-checkout-card pv-booking-organizer" id="trip-workspace">
 <h2><%= selection.tripId?'Added to My To-Do':'Add this trip to My To-Do' %></h2>
 <% if(!selection.tripId){ %><p>Keep your booking dates and pet tasks together.</p><% } %>
-<% if(selection.tripId){ %><p role="status">Pet-ticket arrangements are first in your trip’s task list.</p><p><a class="pv-pay-button" href="/toDoList?trip=<%= encodeURIComponent(selection.tripId) %>">Open this trip’s dates and tasks →</a></p><% } %>
+<% if(selection.tripId){ %><p role="status"><%= /CANCELLED|CANCELED|FAILED|REJECTED|EXPIRED/i.test(selection.receipt?.status||'')?'Review this changed booking in your trip tasks.':!/^(CONFIRMED|TICKETED|ISSUED|BOOKED|SUCCESS|COMPLETED)$/i.test(selection.receipt?.status||'')?'Your follow-up tasks will update when the booking is confirmed.':selection.kind==='hotel'?(selection.selectedPets?.length?'Hotel pet approval is highlighted in your stay’s tasks.':'Your check-in and stay reminders are saved here.'):'Pet-ticket arrangements are first in your trip’s task list.' %></p><p><a class="pv-pay-button" href="/toDoList?trip=<%= encodeURIComponent(selection.tripId) %>">Open this trip’s dates and tasks →</a></p><% } %>
 <% if(selection.tripId){ %><details><summary>Change linked trip</summary><% } %>
 <form method="post" action="/travel-checkout/<%= selection.id %>/organize">
 <input type="hidden" name="csrf" value="<%= selection.csrf %>">
