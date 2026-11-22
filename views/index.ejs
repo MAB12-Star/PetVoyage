@@ -4,6 +4,8 @@
   <figure class="pv-brand-photo"><img src="/images/petvoyage-two-dogs-beach.jpg" alt="A tan dog and a brindle-and-white dog look toward the camera on a beach" width="1440" height="1080" fetchpriority="high"><figcaption>Our dogs at the beach</figcaption></figure>
 </section>
 <nav class="pv-quick-links" aria-label="Travel resources">
+  <a href="/flights/searchFlights">Flights</a>
+  <% if (currentUser?.role === 'admin' || typeof customerHotelsEnabled!=='undefined' && customerHotelsEnabled) { %><a href="/hotels">Hotels</a><% } %>
   <a href="/regulations/airlineList">Airline rules</a>
   <a href="/getCountryRegulationList">Country requirements</a>
   <a href="/findAVet">Find a Vet</a>
