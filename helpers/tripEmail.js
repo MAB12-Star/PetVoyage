@@ -26,7 +26,7 @@ async function observe(item,deps={}){
 }
 async function deliver(config,row,fetcher=fetch){
  const store=require('./travelCheckoutStore'),decoded=await store.decrypt(row),msg=decoded.message;
- const response=await fetcher('https://api.resend.com/emails',{method:'POST',redirect:'error',signal:AbortSignal.timeout(15000),headers:{Authorization:'Bearer '+config.key,'Content-Type':'application/json','Idempotency-Key':'petvoyage/'+row._id},body:JSON.stringify({from:'PetVoyage <admin@petvoyage.ai>',to:[msg.to],reply_to:'admin@petvoyage.ai',subject:msg.subject,text:msg.text})});
+ const response=await fetcher('https://api.resend.com/emails',{method:'POST',redirect:'error',signal:AbortSignal.timeout(15000),headers:{Authorization:'Bearer '+config.key,'Content-Type':'application/json','Idempotency-Key':'petvoyage/'+row._id},body:JSON.stringify({from:'PetVoyage <admin@petvoyage.ai>',to:[msg.to],reply_to:'admin@petvoyage.ai',subject:msg.subject,text:msg.text,...(typeof msg.html==='string'?{html:msg.html}:{})})});
  if(!response.ok){const error=Error('Email service rejected request');error.status=response.status;throw error;}
  const result=await response.json();if(typeof result.id!=='string')throw Error('Email acceptance unverified');return result.id;
 }

@@ -1,0 +1,16 @@
+{
+ "release":"hotel-confirmation-email-next-steps",
+ "localDate":"2026-11-21",
+ "status":"published",
+ "baseline":"ba13f09",
+ "changes":["Confirmed hotel emails show property confirmation number when supplied","Concise hotel pet-approval action for selected pets; check-in guidance when no pet is selected","One trip-specific My To-Do link with task anchor","Same suggested destination, dates, adult count and currency as hotel confirmation flight handoff; customer still chooses airports and confirms travel details","Explicit HTML links with escaped content and plain-text fallback","Pending hotel copy does not describe a passenger ticket or offer flights","Cancelled hotel messages retain refund/status guidance without a flight offer","Hotel property-code arrival can generate a booking update; unchanged snapshots remain deduplicated"],
+ "verification":{
+  "tests":["hotel-confirmation-email","trip-email","customer-launch","hotel-mobile-handoff"],
+  "formattedDelivery":{"providerMessageId":"01a20177-bb47-7ddf-b068-838aaf0bbe6e","accepted":true,"inboxArrival":"2026-11-22T04:15:59Z","recipient":"admin@petvoyage.ai","subject":"PetVoyage · Booking confirmed · SETUP TEST HOTEL NEXT STEPS FORMATTED — no reservation","verified":"Actual admin inbox body contains pet approval, explicit My To-Do anchor and full contextual flight URL; HTML href values and transport payload verified by tests"},
+  "plainTextDelivery":{"providerMessageId":"01a20176-3eb4-76b3-9d66-83f475b63344","inboxArrival":"2026-11-22T04:14:20Z"},
+  "isolation":"Each test used a dedicated QA database, no travel bookings, only a labeled admin recipient and one deduplicated message. Production customer outbox was not used for tests."
+ },
+ "rollback":"/home/ec2-user/petvoyage-rollback/hotel-email-20261122T041707Z",
+ "preserved":["Purchaser-only customer recipients","Separate staff alerts","Domain-limited sending key","Existing retries and idempotency","No manual resend of existing customer confirmations","Previously queued text-only messages remain compatible"],
+ "limitations":["No paid hotel booking or customer email was submitted for this verification","Stay dates in flight search are suggestions and can differ from flight arrival/departure dates","Emails already sent are not retroactively changed"]
+}
