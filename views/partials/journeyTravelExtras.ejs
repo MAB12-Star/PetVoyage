@@ -1,0 +1,5 @@
+<% const hasPet=Boolean(selection.selectedPets?.length);const gear=/hold|cargo/.test(selection.petTravelMode||'')?'crates':'carriers'; %>
+<section class="pv-checkout-card" aria-label="Explore more for your trip"><h2>Prepare for the journey</h2>
+<% if(hasPet){ %><p>Compare <%= gear %> and packing essentials with your pet’s measurements and the operating airline’s requirements.</p><p><a href="https://petsvoyage.myshopify.com/search?type=product&amp;q=<%= gear==='crates'?'crate':'carrier' %>&amp;utm_source=petvoyage&amp;utm_medium=referral&amp;utm_campaign=flight_journey" target="_blank" rel="noopener noreferrer">Explore <%= gear %> &amp; current options ↗</a> · <a href="/guides/questions-before-choosing-a-pet-carrier">Carrier buying guide →</a></p><p class="pv-small">Store purchases use a separate checkout. A product listing does not confirm airline acceptance.</p><% } %>
+<p><a href="/blog">Read pet-travel stories →</a> · <a href="/guides">Explore planning guides →</a></p>
+</section>
