@@ -1,12 +1,11 @@
 <section class="pv-note pv-directory-shop" aria-label="Shop pet travel essentials">
   <h2>Shop pet travel essentials</h2>
   <div class="pv-directory-results">
-    <% for (const [handle,title,photo,variant] of [
-      ['reflective-breakaway-cat-collar-with-airtag-holder','Cat collar with AirTag holder','b54f453c29b81d44cd08daf9cb586b6b','45040965615788'],
-      ['travel-pet-organizer-bag-with-bowls','Travel organizer bag','8ccecec10039e0c2fec5271055d4dbf9','']
-    ]) { %>
-      <a class="pv-directory-product" href="https://petsvoyage.myshopify.com/products/<%= handle %>?<%= new URLSearchParams({...(variant?{variant}:{}),utm_source:'petvoyage',utm_medium:'referral',utm_campaign:placement}) %>">
-        <img src="https://cdn.shopify.com/s/files/1/0711/2654/8652/files/<%= photo %>.jpg" width="400" height="300" alt="<%= title %>" loading="lazy"><span class="pv-directory-product-name"><%= title %></span><span class="pv-directory-product-action">View options &amp; current price →</span>
+    <% const category=typeof selectedPetType==='string'?selectedPetType.toLowerCase():'';const selected=[];if(/\bdogs?\b/.test(category))selected.push('dog');if(/\bcats?\b/.test(category))selected.push('cat');if(/\bbirds?\b/.test(category))selected.push('bird');if(/ferret|reptil|rabbit|rodent|hamster|fish|turtle|amphib|other|invertebr/.test(category)||category&&!['all','all pet types'].includes(category)&&!selected.length)selected.push('other');
+    const categories=[['dog','dog-travel','Dog travel','DogTravelCollectionV2.jpg?v=1769277903'],['cat','cat-travel','Cat travel','CatTravelCollection.jpg?v=1769277907'],['bird','bird-travel','Bird travel','BirdTravelCollection_1.jpg?v=1769277920'],['other','other-animal-travel','Other animal travel','OtherTravelCollection.jpg?v=1769277913']];
+    for (const [species,handle,title,photo] of categories.filter(c=>!selected.length||selected.includes(c[0]))) { %>
+      <a class="pv-directory-product" href="https://petsvoyage.myshopify.com/collections/<%= handle %>?<%= new URLSearchParams({utm_source:'petvoyage',utm_medium:'referral',utm_campaign:placement}) %>">
+        <img src="https://cdn.shopify.com/s/files/1/0711/2654/8652/collections/<%= photo %>" width="400" height="300" alt="<%= title %> collection" loading="lazy"><span class="pv-directory-product-name"><%= title %></span><span class="pv-directory-product-action">Explore travel gear &amp; current options →</span>
       </a>
     <% } %>
   </div>
