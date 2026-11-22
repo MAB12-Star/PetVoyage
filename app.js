@@ -173,6 +173,8 @@ app.use((req, res, next) => {
 
 
 
+app.use(require('./helpers/bookingAnalytics').middleware);
+app.use(require('./helpers/bookingAnalytics').router);
 app.use(require("./helpers/petFlightConcierge").staffAlert);
 app.use(require('./helpers/customerTravelAccess').navigation);
 app.use("/admin", require("./routes/adminAgent"));

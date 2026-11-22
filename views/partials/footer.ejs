@@ -2,3 +2,5 @@
 <% if(typeof excludeVisitAnalytics==='undefined'||!excludeVisitAnalytics){ %>
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"eaac589ed7f9e8794d93ffa667fdcda9"})});</script>
 <% } %>
+
+<% if(typeof pvTracking!=='undefined'&&pvTracking.token){ %><script src="/booking-activity.js?v=20261122" defer data-pv-activity data-token="<%= pvTracking.token %>" data-kind="<%= pvTracking.kind %>"></script><% } %>
