@@ -1,10 +1,10 @@
 <% layout('layouts/boilerplate') %>
 
 <div class="container mt-2">
-  <h2 class="alert-heading text-primary-emphasis text-center"><strong>Manage Your Pet Travel Here</strong></h2>
-  <hr>
+  <h2 class="alert-heading text-primary-emphasis text-center"><strong>My To-Do</strong></h2>
+  <% if(typeof bookingTrips!=='undefined'&&bookingTrips.length){ %><p><a href="#pv-travel-tasks">Go to this trip’s tasks ↓</a></p><% } %><hr>
 
-  <%- include('../partials/bookingTripDates',{bookingTrips:typeof bookingTrips!=='undefined'?bookingTrips:[],bookingWorkspaceToken:typeof bookingWorkspaceToken!=='undefined'?bookingWorkspaceToken:''}) %>
+  <%- include('../partials/bookingTripDates',{bookingTrips:typeof bookingTrips!=='undefined'?bookingTrips:[],bookingWorkspaceToken:typeof bookingWorkspaceToken!=='undefined'?bookingWorkspaceToken:'',compact:true}) %>
   <% if(typeof workspaceWarning!=='undefined'&&workspaceWarning){ %><p class="alert alert-warning" role="status"><%= workspaceWarning %></p><% } %>
   <% if(typeof bookingTrips!=='undefined'&&bookingTrips.length){ %><div class="pv-trip-filter mb-3"><label>Show booking tasks for <select id="pv-trip-filter" data-selected="<%= selectedBookingTrip||'' %>"><option value="">All trips</option><% for(const trip of bookingTrips){ %><option value="<%= trip.id %>"><%= trip.environment==='sandbox'?'Test · ':'' %><%= trip.title %></option><% } %></select></label><p class="small">Your general tasks remain visible. Completing a task records your own progress; it does not create an airline pet reservation.</p></div><% } %>
   <%- include('../partials/tripTimeline',{travelTimeline:typeof travelTimeline!=='undefined'?travelTimeline:[]}) %>
@@ -13,7 +13,7 @@
   <% if (isAuthenticated) { %>
     <div class="alert alert-info mt-2" role="alert">
       <p class="mb-0">
-        <strong>Manage Your Tasks:</strong> Drag tasks between <strong>To-Do</strong>, <strong>In Progress</strong>, and <strong>Completed</strong>.
+        <strong>Manage Your Tasks:</strong> Use <strong>Task status</strong> to move each item between To-Do, In Progress and Completed.
         Changes save automatically.
       </p>
     </div>
@@ -49,7 +49,7 @@
 
  
 
-  <div class="row g-3">
+  <div class="row g-3" id="pv-travel-tasks" tabindex="-1">
     <!-- To-Do -->
     <div class="col-md-4">
       <div class="card border-secondary shadow-lg p-3 bg-white rounded">
@@ -233,7 +233,7 @@
   <div class="card border-secondary shadow-lg p-3 bg-white rounded">
     <h4 class="text-center text-primary-emphasis mb-3">Recommended Next Steps</h4>
     <div class="d-flex flex-wrap gap-3 justify-content-center">
-      <a href="/flights/searchFlights" class="btn btn-outline-info">Book Flights</a>
+      <a href="/flights/searchFlights" class="btn btn-outline-info"> <%= typeof bookingTrips!=='undefined'&&bookingTrips.length?'Search more flights':'Search flights' %></a>
       <a href="/blog" class="btn btn-outline-secondary">Read Pet Travel Tips</a>
       <a href="https://petsvoyage.myshopify.com/" class="btn btn-outline-success">Shop Pet Travel Gear</a>
     </div>

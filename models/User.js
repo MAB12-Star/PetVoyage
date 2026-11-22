@@ -25,7 +25,7 @@ const UploadedDocSchema = new Schema({
 }, { _id: true });
 
 const userSchema = new mongoose.Schema({
-  googleId: { type: String, unique: true, sparse: true },
+  googleId: { type: String },
   facebookId: { type: String, unique: true, sparse: true },
 
    // 🔐 For local email/password users
@@ -78,4 +78,6 @@ const userSchema = new mongoose.Schema({
 
 
 
+// Optional Google identity: email-only accounts omit this field.
+userSchema.index({googleId:1},{unique:true,sparse:true,name:'googleId_unique_guard'});
 module.exports = mongoose.model('User', userSchema);

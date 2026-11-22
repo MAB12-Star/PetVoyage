@@ -105,7 +105,7 @@ router.get('/pets',ensureAuth,(req,res)=>res.redirect('/account/profile?section=
 router.get('/pets/:id/photo',ensureAuth,require('../helpers/petProfilePhotos').show);
 router.post('/pets',ensureAuth,require('../helpers/petProfilePhotos').receive,async(req,res)=>{
   if(!require('../helpers/bookingWorkspace').sameSite(req)||!req.session.petProfileToken||req.body.token!==req.session.petProfileToken)return res.sendStatus(403);
-  const service=require('../helpers/savedPets'),back=req.user.role==='admin'&&service.validId(req.body.returnCheckout)?req.body.returnCheckout:'';
+  const service=require('../helpers/savedPets'),back=service.validId(req.body.returnCheckout)?req.body.returnCheckout:'';
   let saved=false;
   try{
     const petId=await service.save(req.user._id,req.body);saved=true;
@@ -117,3 +117,4 @@ router.post('/pets',ensureAuth,require('../helpers/petProfilePhotos').receive,as
   res.redirect(303,'/account/profile?section=pets'+(back?'&returnCheckout='+encodeURIComponent(back):'')+'#your-pets');
 });
 module.exports = router;
+

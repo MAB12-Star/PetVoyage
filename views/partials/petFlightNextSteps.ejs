@@ -21,7 +21,7 @@ const nextGuides=typeof petQuoteGuidance!=='undefined'?petQuoteGuidance:(nextIte
 <% }else{ %>
 <p class="pv-pet-next-owner"><strong><%= nextManaged?'Who handles this: PetVoyage':'Who handles this: you, with the operating airline' %></strong></p>
 <% if(nextItem.selectedPets?.length){ %><p><strong>Pets on this trip:</strong> <%= nextItem.selectedPets.map(p=>p.name+' ('+p.species+')').join(', ') %></p><% } %>
-<% if(!nextConfirmed){ %><p>Your passenger booking is awaiting confirmation. Payment alone does not confirm a ticket or pet space. <%= nextManaged?'Your setup request is saved; PetVoyage follows up after passenger confirmation.':'Refresh the booking to check for confirmation before arranging the pet service.' %></p>
+<% if(!nextConfirmed){ %><p><%= nextManaged?'Your setup request is saved. PetVoyage follows up after the passenger ticket and airline codes are confirmed.':'Your airline contact steps will appear here after the passenger ticket and airline codes are confirmed.' %></p>
 <% }else if(!nextCodes.length){ %><p>The airline reservation code has not arrived yet. <%= nextManaged?'Your setup request is saved. PetVoyage needs the airline code before reviewing arrangements.':'Refresh your booking status to check for the code, or contact PetVoyage if it remains unavailable.' %></p>
 <% }else{ %>
 <% if(nextCompact){ %><div class="pv-pet-next-codes"><% for(const code of nextCodes){ %><div><span><%= code.airlineCode %> reservation code</span><strong><%= code.airlinePnr %></strong></div><% } %></div><% } %>

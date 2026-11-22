@@ -1,0 +1,15 @@
+{
+ "release":"mobile-customer-booking-review",
+ "localDate":"2026-11-21",
+ "status":"published",
+ "baseline":"040028c",
+ "verifiedLive":["New email/password customer account created successfully after index correction","Saved a fictional pet profile in pounds","Customer selected a live fare and saved its selected pet","Editing a pet returns to the owned selected checkout with that pet selected","Logout is visible in the mobile menu","Login from a saved checkout returns to that checkout"],
+ "verifiedPreview":["Phone viewport 390x844","Pending confirmation with no airline code: wait and refresh; no premature airline contact action","Confirmed self-service: airline code, official pet instructions, phone and separate acceptance steps","Confirmed PetVoyage-managed: request saved, team follow-up, separate fee and no repeat setup request","Confirmation order: passenger status/code, pet arrangements, My To-Do, prefilled hotel handoff","My To-Do uses short pet status, expandable itinerary and first-priority per-leg pet-arrangement tasks","No horizontal overflow in confirmation or task preview"],
+ "publishedChanges":["Corrected legacy non-sparse optional Google identity index that blocked email registration; unique sparse guard remains enforced and schema now matches","Removed leftover admin-only pet-save return restriction; ownership, CSRF and editable-checkout checks remain","Smaller sign-up/sign-in logo and dashboard pet-setup entry","No pet estimate displayed before saved pets are selected","Full selected-pet rules remain expandable instead of dominating mobile checkout","Airline reservation code precedes collapsed booking/payment references","Shorter pending pet guidance; My To-Do immediately follows pet next steps","Less repeated itinerary and booking links in My To-Do; advanced reminder controls collapsed","Task status instructions suit touch screens; repaired missing task jump-link target"],
+ "tests":["mobile-customer-return","trip-task-options","trip-removal","customer-launch","checkout-clarity","booking-status-sync","checkout-steps","customer-handler-check","hotel-ux-render"],
+ "testFixtureCorrection":"Existing task-options fixture lacked an airline reservation code but expected ready-to-arrange behavior. Added a fictional code and updated the current team-follow-up wording. No production task-generation logic changed.",
+ "rollback":"/home/ec2-user/petvoyage-rollback/mobile-flow-20261122T035241Z",
+ "indexEvidence":"/home/ec2-user/petvoyage-rollback/mobile-signup-index-20261121.json",
+ "limitations":["No real ticket purchased and no card payment submitted. Payment/confirmation states reviewed with isolated fictional rendering plus existing payment and checkout regression tests.","No real customer data was changed. A labeled synthetic test account and pet were used; its unpaid offers expire normally.","No customer notifications were sent during this mobile review. Notification delivery was separately verified during the customer launch."],
+ "screenshots":["mobile-sign-in.jpg","mobile-confirmation.jpg","mobile-tasks.jpg"]
+}
