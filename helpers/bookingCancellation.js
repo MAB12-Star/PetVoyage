@@ -66,11 +66,12 @@ function create(deps={}){
  async function quote(item){const booking=await latest(item);const blocked=boundary(item);if(blocked)return {allowed:false,reason:blocked};return item.kind==='flight'?flightQuote(item,await provider.request('flight',item.environment,'bookings/'+encodeURIComponent(item.receipt.id)+'/cancellations',null,'GET')):hotelQuote(item,booking);}
  async function handle(req,res,next){
   res.set({'Cache-Control':'private, no-store','X-Robots-Tag':'noindex, nofollow','Referrer-Policy':'same-origin'});
-  if(req.user?.role!=='admin')return res.sendStatus(403);
+  if(!req.user||req.user.role!=='admin'&&req.customerTravelEnabled!==true)return res.sendStatus(403);
   let item;let message='';
   const render=()=>res.render('experience/bookingCancellation',{title:'Manage cancellation | PetVoyage',robots:'noindex, nofollow',item,blocked:boundary(item),message,quote:item.cancellationQuote?.expires<Date.now()?{allowed:false,reason:'This quote expired. Refresh cancellation options to check the current charges.'}:item.cancellationQuote?.value,csrf:item.csrf,money:(v,c)=>new Intl.NumberFormat('en',{style:'currency',currency:c}).format(v)});
   try{
    const original=await store.get(req.params.id,req.user._id);if(!original)return res.sendStatus(404);
+   if(req.user.role!=='admin'&&original.environment!=='production')return res.sendStatus(403);
    if(req.method==='POST'&&(req.get('sec-fetch-site')==='cross-site'||req.get('origin')&&req.get('origin')!=='https://www.petvoyage.ai'||!same(req.body?.csrf,original.csrf)))return res.sendStatus(403);
    if(req.method!=='POST'){item=await require('./bookingStatusSync').create({store,reconcile:deps.reconcile}).refresh(original);return render();}
    item=await store.claim(original.id,req.user._id);if(!item)return res.status(409).send('This booking is being updated. Return to the booking and check its status.');

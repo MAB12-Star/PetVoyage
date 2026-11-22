@@ -1,0 +1,23 @@
+{
+  "release":"customer-booking-and-trip-email-launch",
+  "localDate":"2026-11-21",
+  "status":"published",
+  "baseline":"4182eeb",
+  "scope":["Public production flight/hotel search and account-owned checkout","Account and saved-pet gate before flight purchase","Purchaser-only transactional trip emails","Admin pet-flight setup readiness notifications","Encrypted, idempotent email outbox with retries and staff review status","Background provider status refresh and upcoming trip reminders"],
+  "verification":{
+    "isolatedTests":"Customer ownership, public-offer expiry, sandbox exclusion, CSRF/origin, payment recovery and version guards, cancellation/refund, flight/hotel price changes and rendering passed",
+    "liveEmail":"Two clearly labeled tests passed through actual encrypted outbox in separate petvoyage_launch_email_qa_20261121 database; both arrived in admin inbox; duplicate event retained only two messages",
+    "emailIds":["01a20147-d4d3-7641-986a-1ca6ff9fb99e","01a20147-d539-7b05-b3aa-5cc54c926dd6"],
+    "publicFlightSearch":{"status":200,"checkoutLinks":56,"currency":"USD","liveLabel":true,"testBanner":false},
+    "publicHotelSearch":{"status":200,"checkoutLinks":13,"currency":"USD","displayedErrors":0},
+    "anonymousCheckout":"303 to login",
+    "anonymousAdmin":"302 to login",
+    "service":"Main app online; warm process removed; nginx restored to port 3000"
+  },
+  "rollback":"/home/ec2-user/petvoyage-rollback/customer-launch-20261122T032458Z",
+  "privateConfig":"Sending-only domain key and email settings stored outside source with mode 600; customer access flag requires valid sending setup",
+  "preserved":["Microsoft 365 receiving DNS","Existing customer bookings and payment data","Production/sandbox separation","Provider-controlled payment verification","Old cancelled booking full refund and zero penalty sync"],
+  "limitations":["No new paid flight or hotel purchased during launch checks","Email service acceptance alone is not delivery; test arrivals verified in Outlook; ongoing delivery/bounces available in Resend","Existing historical bookings are not emailed retroactively","Provider updates are polled, not real-time webhooks","Pet space remains separately confirmed with airline; setup request is not pet acceptance","Email failures exceeding safe retry window require staff review"],
+  "adminPage":"https://www.petvoyage.ai/admin/trip-notifications",
+  "safety":"Initial broad worker test was blocked by automatic review; replaced with isolated-database admin-only tests. No customer test emails sent."
+}

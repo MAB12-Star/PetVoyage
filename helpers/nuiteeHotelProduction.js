@@ -346,7 +346,7 @@ async function show(req, res) {
   const petFilter=['allowed','review','all'].includes(req.query.pets)?req.query.pets:'allowed';
   const onlyPets=petFilter==='allowed';
 
-  const settings=settingsFrom(req.query);
+  const settings=settingsFrom(req.query); if(req.user?.role!=='admin')settings.environment='production';
 
   let hotels = null, all=[], error='',uncertainPetCount=0;
 
@@ -354,6 +354,7 @@ async function show(req, res) {
 
   res.set('X-Robots-Tag','noindex, nofollow');
 
+  if(req.query.search==='1'&&!require('./customerTravelAccess').searchBudget(req))return res.status(429).send('Please wait a few minutes before searching again.');
   if(req.query.search==='1') {
 
     try {
@@ -424,7 +425,7 @@ async function show(req, res) {
 
   const types=[...new Set([settings.type,...all.map(hotel=>hotel.type)].filter(Boolean))].sort();
 
-  res.render('experience/productionHotels',{ title:'Hotels | PetVoyage', robots:'noindex, nofollow',
+  res.render('experience/productionHotels',{ isAdmin:req.user?.role==='admin',title:'Hotels | PetVoyage', robots:'noindex, nofollow',
 
     hotelMap:require('./hotelMapData'),destinations,city,placeId,destinationLabel,scopeLabel,onlyPets,petFilter,uncertainPetCount,hotels,error,hotelSettings:settings,amenities,types,guestCountries });
 

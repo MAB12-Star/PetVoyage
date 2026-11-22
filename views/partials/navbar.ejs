@@ -36,7 +36,7 @@
         </form></li></ul></li>
         <li class="nav-item"><a class="nav-link" href="/guides">Guides</a></li>
 <% if(currentUser?.role==='admin'&&typeof petSetupReadyCount!=='undefined'&&petSetupReadyCount>0){ %><li class="nav-item"><a class="nav-link" href="/admin/pet-flight-requests"><strong>Pet setup · <%= petSetupReadyCount %> ready</strong></a></li><% } %>
-        <% if (currentUser?.role === "admin") { %><li class="nav-item"><a class="nav-link" href="/hotels">Hotels</a></li><% } %>
+        <% if (currentUser?.role === "admin" || typeof customerHotelsEnabled!=='undefined'&&customerHotelsEnabled) { %><li class="nav-item"><a class="nav-link" href="/hotels">Hotels</a></li><% } %>
         <li class="nav-item"><a class="nav-link" href="/blog">Community</a></li>
         <li class="nav-item">
           <a class="nav-link" href="https://petsvoyage.myshopify.com/">Shop</a>
@@ -83,6 +83,8 @@
               </li>
 
               <li><a class="dropdown-item" href="/account/pets"><i class="fas fa-paw"></i> Pet profiles</a></li>
+              <li><a class="dropdown-item" href="/my-bookings"><i class="fas fa-ticket-alt"></i> Your bookings</a></li>
+              <% if(currentUser.role==='admin'){ %><li><a class="dropdown-item" href="/admin/trip-notifications">Trip email status</a></li><% } %>
 <li>
                 <a class="dropdown-item" href="/dashboard">
                   <i class="fas fa-heart"></i> Favorites

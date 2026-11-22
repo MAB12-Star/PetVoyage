@@ -24,19 +24,19 @@ router.get('/admin/travel-workflow-test', require('../middleware').ensureAdmin, 
 router.post('/admin/travel-workflow-test', require('../middleware').ensureAdmin, require('../helpers/sandboxTravelWorkflow').mutate);
 
 const cancellationManagement = require('../helpers/bookingCancellation').create();
-router.get('/travel-checkout/:id/cancellation', require('../helpers/flightAccountCheckpoint').account, require('../middleware').ensureAdmin, cancellationManagement.handle);
-router.post('/travel-checkout/:id/cancellation', require('../helpers/flightAccountCheckpoint').account, require('../middleware').ensureAdmin, cancellationManagement.handle);
-router.get('/travel-checkout/:id', require('../helpers/flightAccountCheckpoint').account, require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
-router.get('/travel-checkout/:id/payment-return', require('../helpers/flightAccountCheckpoint').account, require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').show);
-router.post('/travel-checkout/:id/:action', require('../helpers/flightAccountCheckpoint').account, require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').mutate);
+router.get('/travel-checkout/:id/cancellation', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, cancellationManagement.handle);
+router.post('/travel-checkout/:id/cancellation', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, cancellationManagement.handle);
+router.get('/travel-checkout/:id', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').show);
+router.get('/travel-checkout/:id/payment-return', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').show);
+router.post('/travel-checkout/:id/:action', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').mutate);
 router.get('/admin/pet-flight-requests', require('../middleware').ensureAdmin, require('../helpers/petFlightConcierge').admin);
-router.get('/my-bookings', require('../middleware').ensureAdmin, require('../helpers/productionTravelCheckout').list);
+router.get('/admin/trip-notifications',require('../middleware').ensureAdmin,require('../helpers/tripEmail').admin);router.get('/my-bookings', require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').list);
 router.get('/admin/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/adminTravelCheckout').show);
-router.get('/travel-search/:kind', require('../middleware').ensureAdmin, require('../helpers/travelLookups').handle);
-router.get('/hotel-reviews/:id', require('../middleware').ensureAdmin, require('../helpers/hotelReviews'));
+router.get('/travel-search/:kind', require('../helpers/customerTravelAccess').browse, require('../helpers/travelLookups').handle);
+router.get('/hotel-reviews/:id', require('../helpers/customerTravelAccess').browse, require('../helpers/hotelReviews'));
 router.get('/plan/hotel-discovery',require('../middleware').ensureAdmin,require('../helpers/scoutHotelDiscovery').handle);
 router.get('/plan/offers/:kind',require('../middleware').ensureAdmin,require('../helpers/scoutBookingOffers').handle);
-router.get('/hotels', require('../middleware').ensureAdmin, require('../helpers/nuiteeHotelProduction').show);
+router.get('/hotels', require('../helpers/customerTravelAccess').browse, require('../helpers/nuiteeHotelProduction').show);
 
 router.get('/plan/hotels', (req, res) => {
   const destination = typeof req.query.destination === 'string' ? req.query.destination.trim() : '';

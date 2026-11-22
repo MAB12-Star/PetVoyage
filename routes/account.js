@@ -12,7 +12,7 @@ router.get('/profile', ensureAuth, async (req, res) => {
     const dbUser = await User.findById(req.user._id).select('+passwordHash');
     const hasPassword = !!dbUser.passwordHash;
     let returnCheckout='';
-    if(req.user.role==='admin'&&require('../helpers/savedPets').validId(req.query.returnCheckout)){const checkout=await require('../helpers/travelCheckoutStore').get(req.query.returnCheckout,req.user._id);if(checkout&&checkout.stage==='review'&&!checkout.receipt)returnCheckout=checkout.id;}
+    if(require('../helpers/savedPets').validId(req.query.returnCheckout)){const checkout=await require('../helpers/travelCheckoutStore').get(req.query.returnCheckout,req.user._id);if(checkout&&checkout.stage==='review'&&!checkout.receipt)returnCheckout=checkout.id;}
 
     res.render('account/profile', {
       user: dbUser,

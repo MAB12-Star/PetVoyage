@@ -35,7 +35,7 @@ async function decrypt(doc) {
   return item;
 }
 async function create(req, selection) {
-  if (req.user?.role !== 'admin') throw Error('Admin checkout access is required.');
+  if (!req.user || req.user.role !== 'admin' && (selection.environment !== 'production' || !await require('./customerTravelAccess').enabled(selection.kind))) throw Error('Customer checkout is not available.');
   const item = { ...selection, id: randomUUID(), owner: String(req.user._id), csrf: randomUUID(), returnNonce: randomUUID(),
     stage: 'review', expires: Date.now() + 20 * 60 * 1000, createdAt: new Date().toISOString() };
   await sessions().insertOne({ _id: item.id, owner: item.owner, kind: item.kind, environment: item.environment,
@@ -73,6 +73,8 @@ async function recordBooking(item) {
   await bookings().updateOne({ _id: item.id, owner: item.owner }, { $set: { kind: item.kind, environment: item.environment,
     providerBookingId: item.receipt.id, status: item.receipt.status, payload: await encrypt(item), updatedAt: new Date() },
     $setOnInsert: { createdAt: new Date() } }, { upsert: true });
+  try { await require('./tripEmail').observe(item); }
+  catch { console.error('Trip notification could not be queued; booking remains saved.'); }
 }
 async function list(owner) {
   const docs = await sessions().find({ owner: String(owner), $or: [{ stage: { $ne: 'review' } }, { viewedAt: { $exists: true } }] }).sort({ updatedAt: -1 }).limit(30).toArray();

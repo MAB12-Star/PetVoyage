@@ -22,13 +22,13 @@ function same(a, b) { if (typeof a !== 'string' || typeof b !== 'string') return
 
 function headers(res) { res.set('Cache-Control', 'private, no-store'); res.set('X-Robots-Tag', 'noindex, nofollow'); res.set('Referrer-Policy', 'same-origin'); }
 
-function allowed(req, item) { const origin = req.get('origin'); return req.user?.role === 'admin' && req.get('sec-fetch-site') !== 'cross-site' && (!origin || origin === PUBLIC) && same(req.body?.csrf, item.csrf); }
+function allowed(req, item) { const origin = req.get('origin'); return !!req.user && (req.user.role === 'admin' || req.customerTravelEnabled === true && item.environment === 'production') && req.get('sec-fetch-site') !== 'cross-site' && (!origin || origin === PUBLIC) && same(req.body?.csrf, item.csrf); }
 
 function expired(item) { return item.expires < Date.now(); }
 
 function validateEnvironment(item) { if (!['hotel', 'flight'].includes(item.kind) || !['sandbox', 'production'].includes(item.environment)) throw Error('Invalid checkout.'); }
 
-async function keep(req, selection) { validateEnvironment(selection); return store.create(req, selection); }
+async function keep(req, selection) { validateEnvironment(selection); return req.user?store.create(req, selection):require('./publicTravelSelection').create(selection); }
 
 function countTypes(item) {
 
@@ -307,7 +307,7 @@ async function render(req, res, item, checkoutError = '') {
 
     petItineraryCheck:item.kind==='flight'?await require('./petItineraryCheck').check(item):null,
     petQuoteGuidance:require('./petQuoteGuidance').build(item,airlineRecords),
-    hotelHandoff:require('./flightHotelHandoff').build(item),
+    isAdmin:req.user?.role==='admin', hotelHandoff:require('./flightHotelHandoff').build(item),
     flightSearchReturnUrl:require('./flightSearchReturnUrl')(item),
     feeCatalog, petCostEstimate, airlineRequirements:airlineRecords.map(record=>require('./nuiteeFlightProduction').policyMatch(record,item.selectedPets?.length?[...new Set(item.selectedPets.map(p=>p.species))]:item.flightForm?.pet||'dog',(item.flightSegments||[]).find(l=>require('./airlineFeeReferences').code(l.code)===record.airlineCode)?.operator)).map(policy=>({...policy,feeReferences:feeCatalog.filter(c=>c.name===policy.name)})), routeRequirements: item.kind === 'flight' ? await require('./tripTimeline').rules({...item, receipt:item.receipt||{}}).catch(()=>[]) : [], savedPets:await require('./savedPets').list(item.owner), checkoutError, seatMapBuild:require('./flightSeatMap').build, tripChoices: await workspace.choices(item.owner).catch(() => ({groups:[],plans:[]})), countries, passengers: sample, money, expired: expired(item),
 
@@ -328,7 +328,9 @@ async function show(req, res, next) {
 
   try {
 
-    let item = await store.get(req.params.id, req.user._id); if (!item) return res.status(404).send('This checkout was not found. Please search again.');
+    let item = await store.get(req.params.id, req.user._id);
+    if(!item){const selected=await require('./publicTravelSelection').claim(req,req.params.id);if(selected)return res.redirect(303,'/travel-checkout/'+selected);return res.status(404).send('This checkout was not found or the offer expired. Please search again.');}
+    if(req.user.role!=='admin'&&item.environment!=='production')return res.sendStatus(403);
 
     if(item.rehearsalId)return res.redirect(303,'/admin/travel-workflow-test?id='+encodeURIComponent(item.rehearsalId));
     item=await require('./bookingStatusSync').create().refresh(item);
@@ -345,7 +347,7 @@ async function show(req, res, next) {
 
 }
 
-async function list(req, res, next) { try { headers(res); const checkouts=await require('./bookingStatusSync').create().batch(await store.list(req.user._id)); await workspace.sync(req.user._id).catch(()=>{}); return res.render('experience/travelBookings', { title: 'Your bookings | PetVoyage', robots: 'noindex, nofollow', checkouts, money }); } catch (err) { next(err); } }
+async function list(req, res, next) { try { headers(res); const checkouts=await require('./bookingStatusSync').create().batch(await store.list(req.user._id)); await workspace.sync(req.user._id).catch(()=>{}); return res.render('experience/travelBookings', { title: 'Your bookings | PetVoyage', robots: 'noindex, nofollow', isAdmin:req.user?.role==='admin', checkouts:checkouts.filter(i=>req.user.role==='admin'||i.environment==='production'), money }); } catch (err) { next(err); } }
 
 async function mutate(req, res, next) {
 
@@ -359,6 +361,7 @@ async function mutate(req, res, next) {
 
     if(saved.rehearsalId)return res.redirect(303,'/admin/travel-workflow-test?id='+encodeURIComponent(saved.rehearsalId));
     validateEnvironment(saved);
+    if(req.user.role!=='admin'&&!['refresh','organize','complete','back'].includes(req.params.action)&&!await require('./customerTravelAccess').enabled(saved.kind))return res.status(503).send('New booking payments are temporarily unavailable. You can still view and refresh existing bookings.');
 
     if (!['refresh','organize'].includes(req.params.action) && !await provider.enabled(saved.kind, saved.environment)) return res.status(403).send('This booking environment is not enabled.');
 

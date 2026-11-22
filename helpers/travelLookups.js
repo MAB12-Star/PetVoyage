@@ -57,7 +57,7 @@ function bounded(req, paid = false) {
   if (usage.count >= limit) throw Error('Please pause briefly before searching again.'); usage.count++; req.session[name] = usage;
 }
 async function handle(req, res) {
-  res.set('Cache-Control','private, no-store'); if (req.user?.role !== 'admin') return res.sendStatus(403);
+  res.set('Cache-Control','private, no-store'); if (req.user?.role !== 'admin' && req.customerTravelBrowsing!==true) return res.sendStatus(403);
   const kind = req.params.kind, env = environment(req.query.environment), query = typeof req.query.q === 'string' ? req.query.q.trim().slice(0,100) : '';
   try {
     bounded(req, kind === 'places' || kind === 'place');

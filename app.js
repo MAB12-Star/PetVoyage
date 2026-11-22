@@ -174,6 +174,7 @@ app.use((req, res, next) => {
 
 
 app.use(require("./helpers/petFlightConcierge").staffAlert);
+app.use(require('./helpers/customerTravelAccess').navigation);
 app.use("/admin", require("./routes/adminAgent"));
 app.use("/admin", require("./routes/adminAirlineAgent"));
 
@@ -389,6 +390,7 @@ async function startServer() {
     }
     const server = app.listen(port, host, () => {
       console.log(`Serving on port ${port}; database ready.`);
+      require('./helpers/tripEmail').start();
     });
     server.on('error', () => {
       console.error('Server could not start.');

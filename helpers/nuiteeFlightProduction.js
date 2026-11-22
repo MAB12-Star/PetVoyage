@@ -21,7 +21,7 @@ function fields(query){
   nonstop:query.nonstop==='1',refundable:query.refundable==='1',
   environment:query.environment==='production'?'production':'sandbox',
   placement:['any','cabin','hold'].includes(text('placement'))?text('placement'):'any',
-  fromText:text('fromText',220),toText:text('toText',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
+  fromText:text('fromText',220)||text('departureCity',220),toText:text('toText',220)||text('destinationCity',220)||text('destination',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
  };
  return require('./flightTripTypes').read(form,query);
 }
@@ -121,9 +121,10 @@ async function search(form,options={}){
  }finally{activeSearches--;}
 }
 async function show(req,res,next){
- const form=fields(req.query);
+ const form=fields(req.query); if(req.user?.role!=='admin')form.environment='production';
  let result=null,error='';
  res.set('Cache-Control','private, no-store');res.set('X-Robots-Tag','noindex, nofollow');
+ if(req.query.nuiteeSearch==='1'&&!require('./customerTravelAccess').searchBudget(req))return res.status(429).send('Please wait a few minutes before searching again.');
  if(req.query.nuiteeSearch==='1'){
   try{result=await search(form);req.session.flightAirlineOptions={key:[form.from,form.to,form.depart,form.returnDate,form.environment].join('|'),choices:result.airlineChoices,at:Date.now()};
 const routeRuleCache=new Map();
@@ -142,7 +143,7 @@ for(const journey of result.journeys)for(const offer of journey.offers){
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/flightShopping',{title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result):[]});}
+ try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result):[]});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};
