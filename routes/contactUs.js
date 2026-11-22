@@ -1,5 +1,6 @@
 const express = require('express');
 const router = express.Router();
+router.post('/service-request', require('../helpers/serviceAdRequests').submit);
 const OpenAI = require('openai').default;
 const Airport = require('../models/airlineRegulations');
 const Flight = require('../models/flightSchema');

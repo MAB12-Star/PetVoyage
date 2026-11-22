@@ -48,11 +48,11 @@
           <div class="row g-2">
             <div class="col-md-6">
               <label class="form-label">Name</label>
-              <input class="form-control" name="name">
+              <input class="form-control" name="name" required>
             </div>
             <div class="col-md-6">
               <label class="form-label">Email</label>
-              <input class="form-control" type="email" name="email">
+              <input class="form-control" type="email" name="email" required>
             </div>
             <div class="col-md-6">
               <label class="form-label">Phone</label>
@@ -195,7 +195,7 @@
           Thanks! We received your request and will contact you shortly.
         </div>
         <div class="alert alert-danger d-none" id="concierge-ad-error-<%= _uid %>">
-          Message failed to send. Please try again.
+          Unable to submit. Please try again or email <a href="mailto:admin@petvoyage.ai">admin@petvoyage.ai</a>.
         </div>
       </div>
 
@@ -208,69 +208,14 @@
 </div>
 
 <script>
-(function() {
-  const PUBLIC_KEY = "UHaN3VH7ImUFuXgUm";
-  const SERVICE_ID = "service_ltmu6l5";
-  const TEMPLATE_ID = "template_bag17hw";
-
-  function ensureEmailJS(callback) {
-    if (window.emailjs && window.__emailjsReady) {
-      callback();
-      return;
-    }
-    function init() {
-      if (!window.__emailjsReady) {
-        emailjs.init(PUBLIC_KEY);
-        window.__emailjsReady = true;
-      }
-      callback();
-    }
-    if (!window.emailjs) {
-      const s = document.createElement("script");
-      s.src = "https://cdn.emailjs.com/dist/email.min.js";
-      s.onload = init;
-      document.head.appendChild(s);
-    } else {
-      init();
-    }
-  }
-
-  const form = document.getElementById('concierge-ad-form-<%= _uid %>');
-  const okBox = document.getElementById('concierge-ad-success-<%= _uid %>');
-  const errBox = document.getElementById('concierge-ad-error-<%= _uid %>');
-  const tripTypeSelect = document.getElementById('trip-type-<%= _uid %>');
-  const returnWrap = document.getElementById('return-wrap-<%= _uid %>');
-
-  function toggleReturn() {
-    returnWrap.style.display = (tripTypeSelect.value === 'Round trip') ? '' : 'none';
-  }
-  tripTypeSelect.addEventListener('change', toggleReturn);
-  toggleReturn();
-
-  form.addEventListener("submit", function(event) {
-    event.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    const oldText = btn.innerHTML;
-    btn.disabled = true;
-    btn.innerHTML = "Sending…";
-
-    ensureEmailJS(function() {
-      emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form)
-        .then(() => {
-          okBox.classList.remove("d-none");
-          errBox.classList.add("d-none");
-          form.reset();
-          toggleReturn();
-        })
-        .catch(() => {
-          errBox.classList.remove("d-none");
-          okBox.classList.add("d-none");
-        })
-        .finally(() => {
-          btn.disabled = false;
-          btn.innerHTML = oldText;
-        });
-    });
-  });
+(()=>{
+ const form=document.getElementById('concierge-ad-form-<%= _uid %>'),ok=document.getElementById('concierge-ad-success-<%= _uid %>'),error=document.getElementById('concierge-ad-error-<%= _uid %>');
+ const trip=form.querySelector('[name=trip_type]'),wrap=document.getElementById('return-wrap-<%= _uid %>');
+ function toggle(){if(trip&&wrap)wrap.style.display=trip.value==='Round trip'?'':'none';}if(trip)trip.addEventListener('change',toggle);toggle();
+ form.addEventListener('submit',async event=>{
+  event.preventDefault();const button=form.querySelector('[type=submit]'),old=button.textContent;button.disabled=true;button.textContent='Sending…';ok.classList.add('d-none');error.classList.add('d-none');
+  try{const response=await fetch('/contactUs/service-request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...Object.fromEntries(new FormData(form)),service:'concierge'})});if(!response.ok)throw Error('Request failed');ok.classList.remove('d-none');form.reset();toggle();}
+  catch{error.classList.remove('d-none');}finally{button.disabled=false;button.textContent=old;}
+ });
 })();
 </script>

@@ -90,22 +90,10 @@
   </div>
 </div>
 
-<!-- EmailJS Integration -->
-<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
 <script>
-  (function(){
-    emailjs.init("UHaN3VH7ImUFuXgUm"); // Replace with your EmailJS Public Key
-  })();
-
-  document.getElementById('contact-form').addEventListener('submit', function(event) {
-    event.preventDefault();
-
-    emailjs.sendForm('service_ltmu6l5', 'template_bag17hw', this)
-      .then(function() {
-        document.getElementById('contact-form').style.display = 'none';
-        document.getElementById('success-message').style.display = 'block';
-      }, function(error) {
-        alert('Message failed to send. Please try again.');
-      });
-  });
+document.getElementById('contact-form').addEventListener('submit',async function(event){
+ event.preventDefault();const button=this.querySelector('[type=submit]');button.disabled=true;
+ try{const data=new FormData(this),response=await fetch('/contactUs/service-request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service:'concierge',name:data.get('contact_name'),email:data.get('contact_email'),message:data.get('contact_message')})});if(!response.ok)throw Error('Failed');this.style.display='none';document.getElementById('success-message').style.display='block';}
+ catch{alert('Unable to submit. Please try again or email admin@petvoyage.ai.');}finally{button.disabled=false;}
+});
 </script>
