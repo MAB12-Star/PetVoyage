@@ -3,7 +3,13 @@
  const reviews=[...document.querySelectorAll('[data-seat-review]')];
  let switcher,progress;
  const state=review=>review.querySelector('[data-seat-select]')?.value?'Seat selected':review.querySelector('[data-seat-skip]')?.checked?'No seat chosen':'Needs review';
- function show(index){reviews.forEach((r,i)=>r.hidden=i!==index);if(switcher)switcher.value=String(index);}
+ const centeredWidths=new WeakMap();
+ function centerMap(review){
+  const scroll=review?.querySelector('.pv-plane-scroll');if(!scroll||!scroll.clientWidth||centeredWidths.get(scroll)===scroll.clientWidth)return;
+  scroll.scrollLeft=Math.max(0,(scroll.scrollWidth-scroll.clientWidth)/2);
+  centeredWidths.set(scroll,scroll.clientWidth);
+ }
+ function show(index){reviews.forEach((r,i)=>r.hidden=i!==index);if(switcher)switcher.value=String(index);requestAnimationFrame(()=>centerMap(reviews[index]));}
  if(reviews.length){
   progress=document.createElement('div');progress.className='pv-seat-review-progress';progress.setAttribute('aria-live','polite');
   const heading=document.createElement('strong');heading.textContent='Review seats on every flight';
@@ -31,4 +37,8 @@
  });
  reviews[0]?.closest('form')?.addEventListener('submit',event=>{const missing=reviews.findIndex(r=>state(r)==='Needs review');if(missing>=0){event.preventDefault();show(missing);progress.querySelector('[data-seat-review-count]').textContent='Review this flight before continuing. Choose a seat or explicitly continue without one.';progress.scrollIntoView({block:'start'});switcher.focus();}});
  update();
+ if(typeof ResizeObserver!=='undefined'){
+  const observer=new ResizeObserver(()=>reviews.filter(r=>!r.hidden).forEach(centerMap));
+  reviews.forEach(r=>{const scroll=r.querySelector('.pv-plane-scroll');if(scroll)observer.observe(scroll);});
+ }
 })();
