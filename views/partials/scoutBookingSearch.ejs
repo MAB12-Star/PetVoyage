@@ -7,7 +7,7 @@
 <form class="pv-scout-search" data-scout-search="<%= kind %>">
 <label>Search mode<select name="environment"><option value="production">Production · admin preview</option><option value="sandbox">Sandbox · test inventory</option></select></label>
 <% if(flight){ %>
-<label>Trip type<select name="tripType"><option value="roundtrip" <%= plan.returnDate?'selected':'' %>>Round trip</option><option value="oneway" <%= !plan.returnDate?'selected':'' %>>One way</option></select></label>
+<label>Trip type<select name="tripType"><option value="roundtrip" <%= plan.tripType!=='oneway'?'selected':'' %>>Round trip</option><option value="oneway" <%= plan.tripType==='oneway'?'selected':'' %>>One way</option></select></label>
 <label>From<input name="fromText" data-travel-lookup="airports" data-value-field="from" value="<%= plan.departureAirport||'' %>" required placeholder="City or airport"><input type="hidden" name="from" value="<%= plan.departureAirport||'' %>"></label>
 <label>To<input name="toText" data-travel-lookup="airports" data-value-field="to" value="<%= plan.destinationAirport||'' %>" required placeholder="City or airport"><input type="hidden" name="to" value="<%= plan.destinationAirport||'' %>"></label>
 <label>Departure<input type="date" name="depart" value="<%= plan.departureDate||'' %>" required></label>

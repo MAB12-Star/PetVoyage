@@ -1,7 +1,7 @@
 'use strict';
 const text=(query,key,max=220)=>typeof query[key]==='string'?query[key].trim().slice(0,max):'';
 function read(form,query){
- form.tripType=['roundtrip','oneway','multicity'].includes(text(query,'tripType',12))?text(query,'tripType',12):(form.returnDate?'roundtrip':query.nuiteeSearch==='1'?'oneway':'roundtrip');
+ form.tripType=['roundtrip','oneway','multicity'].includes(text(query,'tripType',12))?text(query,'tripType',12):'roundtrip';
  form.multiLegs=[];
  for(let i=1;i<=3;i++){const leg={from:text(query,'multiFrom'+i,3).toUpperCase(),to:text(query,'multiTo'+i,3).toUpperCase(),date:text(query,'multiDate'+i,10),fromText:text(query,'multiFromText'+i),toText:text(query,'multiToText'+i)};if(Object.values(leg).some(Boolean))form.multiLegs.push(leg);}
  if(form.tripType!=='roundtrip')form.returnDate='';
