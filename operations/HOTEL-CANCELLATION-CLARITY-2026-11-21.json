@@ -1,0 +1,11 @@
+{
+ "date":"2026-11-21 America/Los_Angeles",
+ "status":"published",
+ "change":"Room cancellation timeline now sorts reliable deadlines, combines consecutive identical charges and conditions, shows fee intervals, and explains fees are alternatives per room rather than additive.",
+ "freeCancellation":"Free-before-first-deadline shown only for provider refundable room with fully valid timestamp/timezone, nonnegative amount policies in booking currency and no conflicting equal-time entries. Explicit zero-fee periods labelled free. Otherwise free cancellation unconfirmed.",
+ "unchanged":"Provider prices, stored policies and actual cancellation/refund logic. No reservation or cancellation performed.",
+ "verification":["hotel-cancellation-timeline: duplicate fees, unsorted input, free deadline, changed fees, zero fees, missing timezone/currency mismatch/conflicts/nonrefundable guards, distinct descriptions retained","hotel-ux-render","hotel-mobile-render with isolated fictional preview server","booking-cancellation mocked handler tests"],
+ "deployment":"Warm process with old client connections fully drained before process replacement. No active request terminated by rollout.",
+ "rollback":"/home/ec2-user/petvoyage-rollback/hotel-cancellation-clarity-20261122",
+ "limits":"Authenticated customer reservation not opened; no claim of direct live observation of this customer's private policy. Rendered actual deployed partial with screenshot-equivalent fictional inputs; tests passed."
+}

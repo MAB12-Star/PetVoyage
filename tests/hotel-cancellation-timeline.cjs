@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),ejs=require('ejs'),fs=require('node:fs');
+const policy=(date,amount,extra={})=>({cancelTime:date+' 10:00:00',amount,type:'amount',currency:'USD',timezone:'GMT',...extra});
+const render=(policies,refundable=true)=>ejs.render(fs.readFileSync('views/partials/hotelRoomTerms.ejs','utf8'),{selection:{currency:'USD',hotelTerms:[{name:'QA room',refundable,cancellation:policies}]},money:(v,c)=>v.toFixed(2)+' '+c});
+let html=render([policy('2026-12-04',84.66),policy('2026-12-03',84.66)]);
+assert.match(html,/Free cancellation before Dec 3, 2026 at 10:00 AM \(GMT\)/);assert.equal((html.match(/84\.66 USD/g)||[]).length,1);assert.doesNotMatch(html,/Dec 4/);assert.match(html,/Dec 3, 2026 at 10:00 AM onward/);
+html=render([policy('2026-12-03',84.66),policy('2026-12-04',150)]);assert.match(html,/until Dec 4/);assert.match(html,/150.00 USD/);
+html=render([policy('2026-12-01',0),policy('2026-12-03',84.66)],false);assert.match(html,/Free cancellation/);assert.doesNotMatch(html,/Free cancellation before/);
+for(const policies of [[],[policy('2026-12-03',84.66,{timezone:''})],[policy('2026-12-03',84.66,{currency:'EUR'})],[policy('2026-12-03',84.66),policy('2026-12-03',150)]])assert.doesNotMatch(render(policies),/Free cancellation before/);
+assert.doesNotMatch(render([policy('2026-12-03',84.66)],false),/Free cancellation before/);
+assert.equal((render([policy('2026-12-03',84.66),policy('2026-12-04',84.66,{description:'No-show condition'})]).match(/84\.66 USD/g)||[]).length,2);
+console.log('PASS sorted and merged identical fee periods, explicit free deadline, changed fees, zero-fee periods, unknown/nonrefundable/conflicting policies guarded and distinct conditions retained.');
