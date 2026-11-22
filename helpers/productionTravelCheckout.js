@@ -303,7 +303,7 @@ async function render(req, res, item, checkoutError = '') {
   const petCostEstimate=await require('./checkoutPetFeeDisplay').build(item,await require('./scoutPetCosts').estimate(item,{records:airlineRecords}));
   const feeCatalog=petCostEstimate?.catalog||[];
 
-  return res.render('experience/productionTravelCheckout', { title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
+  return res.render('experience/productionTravelCheckout', { airportLabel:require('./flightDestinationChoice').airportLabel,title: 'Checkout | PetVoyage', robots: 'noindex, nofollow', selection: item, test, enabled,
 
     petItineraryCheck:item.kind==='flight'?await require('./petItineraryCheck').check(item):null,
     petQuoteGuidance:require('./petQuoteGuidance').build(item,airlineRecords),

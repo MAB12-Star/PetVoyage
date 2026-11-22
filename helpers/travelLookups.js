@@ -73,7 +73,7 @@ async function handle(req, res) {
     }
     if (kind === 'airports') {
       const result = await get(env,'flights/airports',{q:query},3600000); const values=(Array.isArray(result.data)?result.data:[result.data]).flatMap(group=>group.airports||[]);
-      return res.json({ suggestions:values.filter(a=>/^[A-Z]{3}$/.test(a.iata||'')).slice(0,15).map(a=>({value:a.iata,label:[a.city,a.state,a.country].filter(Boolean).join(', ')+' · '+a.name+' ('+a.iata+')',detail:'Airport',city:a.city||'',country:a.country||''})) });
+      const selected=require('./flightDestinationChoice').country(req.query.country);return res.json({ suggestions:values.filter(a=>/^[A-Z]{3}$/.test(a.iata||'')&&(!selected||require('./flightDestinationChoice').matchesCountry(a,selected.code))).slice(0,15).map(a=>({value:a.iata,label:[a.city,a.state,a.country].filter(Boolean).join(', ')+' · '+a.name+' ('+a.iata+')',detail:/all airports/i.test(a.name||'')?'City · all airports':'Airport serving '+(a.city||'this city'),city:a.city||'',country:a.country||''})) });
     }
     if (kind === 'airlines') {
       const context=req.session.flightAirlineOptions;

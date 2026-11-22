@@ -26,8 +26,8 @@ function fields(query){
  if(query.showAllAirlines==='1'){form.airline='';form.airlineText='';}
  return require('./flightDestinationChoice').apply(require('./flightTripTypes').read(form,query),query);
 }
-function validate(form){
- require('./flightDestinationChoice').validate(form);
+function validate(form,providerVerified=false){
+ require('./flightDestinationChoice').validate(form,providerVerified);
  const validDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value;
  if(!/^[A-Z]{3}$/.test(form.from)||!/^[A-Z]{3}$/.test(form.to)||form.from===form.to)throw Error('Choose two different three-letter airport codes.');
  if(!validDate(form.depart)||form.depart<new Date().toISOString().slice(0,10))throw Error('Choose a valid future departure date.');
@@ -68,7 +68,7 @@ function policyMatch(record,pet,operator){
  };
 }
 async function search(form,options={}){
- const childAges=validate(form);
+ const childAges=validate(form,await require('./flightDestinationChoice').verifyProvider(form));
  if(activeSearches>=2)throw Error('Two searches are already running. Please try again shortly.');
  activeSearches++;
  try{
@@ -147,7 +147,7 @@ for(const journey of result.journeys)for(const offer of journey.offers){
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,destinationChoice:require('./flightDestinationChoice').choice(form),nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result.showingAlternatives?{journeys:[]}:result):[]});}
+ try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',airportLabel:require('./flightDestinationChoice').airportLabel,title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,destinationChoice:require('./flightDestinationChoice').choice(form),nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result.showingAlternatives?{journeys:[]}:result):[]});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};
