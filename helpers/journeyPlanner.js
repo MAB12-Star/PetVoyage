@@ -17,7 +17,10 @@ function speciesKey(doc, pet) {
     dog: 'Dog (personal, assistance dog, commercial)',
     cat: 'Cat (domestic, non-domestic)'
   }[pet];
-  return keys.find(k=>k.toLowerCase()===pet.toLowerCase()) ||
+  const animal = pet.toLowerCase();
+  const sharedKey=keys.find(k=>{const words=slug(k).split('-').filter(w=>w!=='and');return ['dog','cat','ferret'].includes(animal)&&words.length&&words.every(w=>['dog','dogs','cat','cats','ferret','ferrets'].includes(w))&&words.some(w=>w===animal||w===animal+'s');});
+  const alias={bird:['pet-bird','pet-birds','birds'],other:['other-pets']}[animal]||[];
+  return keys.find(k=>k.toLowerCase()===animal) || sharedKey || keys.find(k=>alias.includes(slug(k))) ||
     (canadaKey && keys.find(k=>k === canadaKey)) || (['dog','cat'].includes(pet) ? keys.find(k=>['dog-cat','dogs-cats','dog-and-cat','dogs-and-cats'].includes(slug(k))) : undefined);
 }
 function safeLinks(links) {
@@ -78,6 +81,7 @@ async function generate(context, client) {
     const message=response.choices?.[0];
     if(message?.finish_reason!=='stop' || message.message?.refusal) throw new Error('Incomplete AI response');
     const value=outputSchema.parse(JSON.parse(message.message.content));
+    value.destinationChecklist=require('./scoutDestinationRequirements').build(context);
     if(value.destination.some(s=>s.trim().length<20) || value.airline.some(s=>s.trim().length<20)) throw new Error('Incomplete policy summary');
     // No approved-origin list is supplied. Never promote a model's inferred approval/denial
     // into the trip headline, even when it sounds plausible.
@@ -114,7 +118,7 @@ async function generateItinerary(contexts, client) {
   const phases = ['Before booking', 'Veterinary preparation', 'Before departure', 'Travel day'];
   return {
     summary: locale ? origin+' → '+(arrival ? arrival+', ' : '')+destination+'. '+locale.summary : `Your trip with your dog and cat from ${origin} to ${arrival ? arrival + ', ' : ''}${destination}. Confirm entry eligibility and airline acceptance for both pets before booking.`,
-    species: species.map(({petType, destination, airline}) => ({petType, destination, airline})),
+    species: species.map(({petType, destination, airline, destinationChecklist}) => ({petType, destination, airline, destinationChecklist})),
     packing: combine('packing'),
     questions: [
       locale?.both || 'Confirm that the operating airline allows both pets on your itinerary, including its limits per traveler and carrier.',

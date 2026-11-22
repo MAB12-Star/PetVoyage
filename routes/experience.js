@@ -143,6 +143,7 @@ router.post('/ai/journey', async (req,res) => {
     const sources=[...new Map(contexts.flatMap(context=>[
       ...context.destination.sources,...(context.airline?.sources || [])
     ]).map(source=>[source.url,source])).values()];
+    const destinationChecklists=contexts.map(context=>require('../helpers/scoutDestinationRequirements').build(context));
     const evidence=contexts.length===1
       ? {country:contexts[0].destination,airline:contexts[0].airline}
       : {species:contexts.map(context=>({
@@ -150,12 +151,12 @@ router.post('/ai/journey', async (req,res) => {
       }))};
     const transportDiscovery=discoverTransport(plan);
     const key=process.env.OPENAI_API_KEY || process.env.openaiKey;
-    if(!key) return res.status(503).json({error:'Scout cannot generate an itinerary right now. Your available policy details are below; try again shortly.',evidence,sources,transportDiscovery});
+    if(!key) return res.status(503).json({error:'Scout cannot generate an itinerary right now. Your available policy details are below; try again shortly.',evidence,sources,transportDiscovery,destinationChecklists});
     const now=Date.now(),day=new Date().toISOString().slice(0,10);
     if(day!==aiDay){aiDay=day;aiCount=0;}
     const limit=req.session.journeyUsage || {start:now,count:0};
     if(now-limit.start>3600000){limit.start=now;limit.count=0;}
-    if(limit.count>=8 || aiCount>=100 || inFlight>=3) return res.status(429).json({error:'Scout is busy. Please try again later; your policy details are still available below.',evidence,sources,transportDiscovery});
+    if(limit.count>=8 || aiCount>=100 || inFlight>=3) return res.status(429).json({error:'Scout is busy. Please try again later; your policy details are still available below.',evidence,sources,transportDiscovery,destinationChecklists});
     limit.count++;req.session.journeyUsage=limit;aiCount++;inFlight++;
     let result;
     try {
@@ -163,9 +164,9 @@ router.post('/ai/journey', async (req,res) => {
       result=await journey.generateItinerary(contexts,new OpenAI({apiKey:key}));
     } catch(error) {
       console.warn('[journey] AI generation unavailable',error.status || error.name);
-      return res.status(503).json({error:'Scout could not finish your itinerary. Your policy details are available below. Try building it again shortly.',evidence,sources,transportDiscovery});
+      return res.status(503).json({error:'Scout could not finish your itinerary. Your policy details are available below. Try building it again shortly.',evidence,sources,transportDiscovery,destinationChecklists});
     } finally {inFlight--;}
-    const value={id:randomUUID(),plan:{...plan,airlineName:airline?.name || ''},result,sources,evidence,transportDiscovery,generatedAt:new Date().toISOString()};
+    const value={id:randomUUID(),plan:{...plan,airlineName:airline?.name || ''},result,sources,evidence,transportDiscovery,destinationChecklists,generatedAt:new Date().toISOString()};
     req.session.latestJourney=value;
     return res.json(value);
   } catch(error){console.warn('[journey] lookup failed',error.name);return res.status(500).json({error:'We could not load the policies for this route. Please try again.'});}

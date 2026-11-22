@@ -34,6 +34,24 @@
     const sources=el('ul');(data.sources||[]).forEach(s=>{if(!/^https?:\/\//i.test(s.url))return;const li=el('li'),a=link(s.name||'Official reference',s.url);a.target='_blank';a.rel='noopener noreferrer';li.append(a);sources.append(li);});
     d.append(sources);return d;
   }
+  function destinationCard(data){
+    const section=el('section',null,'pv-itinerary-card pv-destination-requirements');section.append(el('h2','Destination requirements'));
+    const checklists=data.destinationChecklists || (data.result?.species ? data.result.species.map(p=>p.destinationChecklist).filter(Boolean) : [data.result?.destinationChecklist].filter(Boolean));
+    if(!checklists.length){section.append(el('p','This saved plan uses an older short summary. Rebuild Scout to see the full requirements checklist; the summary does not establish whether your pet can enter.'));section.append(link('Rebuild requirements →','/plan?'+new URLSearchParams(Object.fromEntries(Object.entries(plan).filter(([,v])=>typeof v==='string'||typeof v==='boolean'))),'pv-button'));return section;}
+    for(const c of checklists){
+      section.append(el('h3',c.origin+' → '+c.destination+' · '+c.petType));
+      if(!c.speciesCategory)section.append(el('p','No matching species-specific record: entry eligibility is not established.','pv-checklist-warning'));
+      const missing=c.items.filter(item=>item.status==='not_established').length;
+      section.append(el('p',missing+' of '+c.items.length+' categories have no supplied detail. Review these gaps before deciding whether to book.','pv-checklist-warning'));
+      section.append(el('p',c.coverage,'pv-fine-print'));
+      for(const item of c.items){const block=el('div',null,'pv-requirement-category');block.append(el('h4',item.label),el('p',item.status==='not_established'?'Not established from available information':'Details in the policy record',item.status==='not_established'?'pv-checklist-warning':'pv-fine-print'));
+        if(item.gap)block.append(el('p',item.gap));
+        for(const record of item.sections){const detail=el('details');detail.open=true;detail.append(el('summary',record.title),list(record.details));block.append(detail);}section.append(block);
+      }
+      if(c.sources.length){const refs=el('details');refs.append(el('summary','Official references attached to this record'));for(const source of c.sources){if(!/^https?:\/\//i.test(source.url))continue;const a=link(source.name||'Official reference',source.url);a.target='_blank';a.rel='noopener noreferrer';const p=el('p');p.append(a);refs.append(p);}section.append(refs);}
+      section.append(el('p','Cabin, checked-hold and cargo acceptance are separate airline decisions. Border requirements, transit rules and your return journey must also be satisfied.','pv-fine-print'));
+    }return section;
+  }
   function show(data){
     status.setAttribute('aria-busy','false');
     root.replaceChildren();root.hidden=false;root.setAttribute('aria-busy','false');
@@ -53,7 +71,7 @@
       });
       return section;
     }
-    main.append(policyCard('Destination requirements','destination','pv-destination-requirements'));
+    main.append(destinationCard(data));
     const bookingActions=el('div',null,'pv-journey-actions');bookingActions.append(link('Compare & book flights →','/flights/searchFlights?'+new URLSearchParams({from:plan.departureAirport||'',to:plan.destinationAirport||'',fromText:plan.departureCity||'',toText:plan.destinationCity||plan.destination||'',destinationCountry:plan.destination||'',depart:plan.departureDate||'',returnDate:plan.returnDate||'',pet:plan.petType,environment:'production',tripType:plan.tripType==='oneway'?'oneway':'roundtrip',...(plan.departureAirport&&plan.destinationAirport&&plan.departureDate&&(plan.returnDate||plan.tripType==='oneway')?{nuiteeSearch:'1'}:{})}),'pv-button'),link('Compare pet-friendly hotels ↓','#scout-hotels','pv-button'));main.append(bookingActions);
     const hotels = document.getElementById('scout-hotels');
     if (hotels) main.append(hotels);
@@ -102,6 +120,7 @@
     const main = el('div', null, 'pv-itinerary-column pv-destination-requirements');
     const aside = el('div', null, 'pv-itinerary-column');
     if (data) {
+      if(data.destinationChecklists?.length)main.append(destinationCard(data));
       const policies = evidence(data);
       policies.open = true;
       main.append(policies);
