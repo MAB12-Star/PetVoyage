@@ -24,3 +24,7 @@ Rollback record: `/home/ec2-user/petvoyage-rollback/scout-requirements-20261122/
 ## Validation and limits
 
 Passed `tests/scout-destination-requirements.cjs`, `tests/scout-recovery.cjs`, `tests/journey-cross-promotion.cjs`, `tests/journey-shopping-photos.cjs`, JS syntax and scoped diff checks. Live Scout United States → Belgium dog plan showed the matched record, all categories, detailed vaccine/identification/document rules, unknown breed/parasite/quarantine conditions, and corrected 90-day conditional text. Mobile checked at 390px. The checklist is a coverage improvement, not a completed worldwide source audit. Belgium gaps and broader-country gaps remain explicit; no unsupported absence-of-restriction claims published.
+
+## Owner presentation refinement
+
+Owner requested hiding missing categories and gap callouts while retaining the layout. Published: destination cards render only categories with recorded details; gap counts and empty-category warnings removed. Entirely empty per-species checklists are hidden. Internal coverage metadata remains intact and no missing rule becomes a claim of no restrictions. Source links and substantive conditions retained. Browser asset version updated.

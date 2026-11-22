@@ -38,19 +38,19 @@
     const section=el('section',null,'pv-itinerary-card pv-destination-requirements');section.append(el('h2','Destination requirements'));
     const checklists=data.destinationChecklists || (data.result?.species ? data.result.species.map(p=>p.destinationChecklist).filter(Boolean) : [data.result?.destinationChecklist].filter(Boolean));
     if(!checklists.length){section.append(el('p','This saved plan uses an older short summary. Rebuild Scout to see the full requirements checklist; the summary does not establish whether your pet can enter.'));section.append(link('Rebuild requirements →','/plan?'+new URLSearchParams(Object.fromEntries(Object.entries(plan).filter(([,v])=>typeof v==='string'||typeof v==='boolean'))),'pv-button'));return section;}
+    let displayed=0;
     for(const c of checklists){
+      const available=c.items.filter(item=>item.status==='record_details'&&item.sections?.some(record=>record.details?.length));
+      if(!available.length)continue;
+      displayed++;
       section.append(el('h3',c.origin+' → '+c.destination+' · '+c.petType));
-      if(!c.speciesCategory)section.append(el('p','No matching species-specific record: entry eligibility is not established.','pv-checklist-warning'));
-      const missing=c.items.filter(item=>item.status==='not_established').length;
-      section.append(el('p',missing+' of '+c.items.length+' categories have no supplied detail. Review these gaps before deciding whether to book.','pv-checklist-warning'));
-      section.append(el('p',c.coverage,'pv-fine-print'));
-      for(const item of c.items){const block=el('div',null,'pv-requirement-category');block.append(el('h4',item.label),el('p',item.status==='not_established'?'Not established from available information':'Details in the policy record',item.status==='not_established'?'pv-checklist-warning':'pv-fine-print'));
-        if(item.gap)block.append(el('p',item.gap));
+      section.append(el('p','Requirements from the available policy sources for this route.','pv-fine-print'));
+      for(const item of available){const block=el('div',null,'pv-requirement-category');block.append(el('h4',item.label));
         for(const record of item.sections){const detail=el('details');detail.open=true;detail.append(el('summary',record.title),list(record.details));block.append(detail);}section.append(block);
       }
       if(c.sources.length){const refs=el('details');refs.append(el('summary','Official references attached to this record'));for(const source of c.sources){if(!/^https?:\/\//i.test(source.url))continue;const a=link(source.name||'Official reference',source.url);a.target='_blank';a.rel='noopener noreferrer';const p=el('p');p.append(a);refs.append(p);}section.append(refs);}
       section.append(el('p','Cabin, checked-hold and cargo acceptance are separate airline decisions. Border requirements, transit rules and your return journey must also be satisfied.','pv-fine-print'));
-    }return section;
+    }if(!displayed)section.hidden=true;return section;
   }
   function show(data){
     status.setAttribute('aria-busy','false');
