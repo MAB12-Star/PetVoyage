@@ -1,6 +1,6 @@
 'use strict';
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function label(url){const p=new URL(url).pathname;return p==='/toDoList'?'Open My To-Do':p==='/flights/searchFlights'?'Search flights':p.startsWith('/travel-checkout/')?'View booking':p.startsWith('/admin/')?'Open staff setup queue':'Open PetVoyage';}
+function label(url){const p=new URL(url).pathname;return p==='/toDoList'?'Open My To-Do':p==='/flights/searchFlights'?'Search flights for this stay':p.startsWith('/travel-checkout/')?'View booking':p.startsWith('/admin/')?'Open staff setup queue':'Open PetVoyage';}
 function render(lines){
  const title=lines[0]||'PetVoyage update';
  const content=lines.slice(1).map(line=>'<p style="margin:0 0 18px;overflow-wrap:anywhere">'+String(line).split(/(https:\/\/www\.petvoyage\.ai\/\S+)/g).map(part=>part.startsWith('https://www.petvoyage.ai/')?'<a href="'+escape(part)+'" style="color:#276c70;font-weight:bold;text-decoration:underline">'+escape(label(part))+' &rarr;</a>':escape(part).replace(/\n/g,'<br>')).join('')+'</p>').join('');

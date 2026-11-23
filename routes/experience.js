@@ -33,6 +33,7 @@ router.get('/travel-checkout/:id', require('../helpers/flightAccountCheckpoint')
 router.get('/travel-checkout/:id/payment-return', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').show);
 router.post('/travel-checkout/:id/:action', require('../helpers/flightAccountCheckpoint').account, require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').mutate);
 router.get('/admin/pet-flight-requests', require('../middleware').ensureAdmin, require('../helpers/petFlightConcierge').admin);
+router.post('/admin/pet-flight-requests/:id', require('../middleware').ensureAdmin, require('../helpers/petFlightConcierge').createUpdate());
 router.get('/admin/trip-notifications',require('../middleware').ensureAdmin,require('../helpers/tripEmail').admin);router.get('/my-bookings', require('../helpers/customerTravelAccess').account, require('../helpers/productionTravelCheckout').list);
 router.get('/admin/travel-checkout/:id', require('../middleware').ensureAdmin, require('../helpers/adminTravelCheckout').show);
 router.get('/travel-search/:kind', require('../helpers/customerTravelAccess').browse, require('../helpers/travelLookups').handle);

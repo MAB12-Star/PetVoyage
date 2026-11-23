@@ -7,6 +7,8 @@ const nextCancelPending=['pending','uncertain'].includes(nextItem.cancellation?.
 const nextConfirmed=/^(CONFIRMED|TICKETED|ISSUED)$/i.test(nextStatus);
 const nextTest=nextItem.environment==='sandbox';
 const nextManaged=!!nextItem.conciergeRequest?.selected;
+const nextProgress=nextItem.conciergeRequest?.progress;
+const progressLabels={new:'Request received',contacted:'Customer contacted',awaiting_airline:'Awaiting airline confirmation',confirmed:'Pet space confirmed',unable:'Unable to arrange — contact PetVoyage'};
 const nextCodes=(nextItem.receipt?.airlineReservations||[]).filter(r=>r.airlinePnr);
 const nextRoot='/travel-checkout/'+nextItem.id;
 const nextGuides=typeof petQuoteGuidance!=='undefined'?petQuoteGuidance:(nextItem.petBookingGuidance||[]);
@@ -25,11 +27,14 @@ const nextGuides=typeof petQuoteGuidance!=='undefined'?petQuoteGuidance:(nextIte
 <% }else if(!nextCodes.length){ %><p>The airline reservation code has not arrived yet. <%= nextManaged?'Your setup request is saved. PetVoyage needs the airline code before reviewing arrangements.':'Refresh your booking status to check for the code, or contact PetVoyage if it remains unavailable.' %></p>
 <% }else{ %>
 <% if(nextCompact){ %><div class="pv-pet-next-codes"><% for(const code of nextCodes){ %><div><span><%= code.airlineCode %> reservation code</span><strong><%= code.airlinePnr %></strong></div><% } %></div><% } %>
-<% if(nextManaged){ %><p>Request saved. PetVoyage will review your booking and contact you for any missing details. No new setup request is needed.</p>
+<% if(nextManaged){ %><p role="status"><strong>Setup progress: <%= progressLabels[nextProgress?.status]||'Request received' %></strong></p>
+<% if(nextProgress?.status==='confirmed'){ %><p>PetVoyage has recorded airline acceptance for the selected pets and all flight legs. Pet confirmation reference: <strong><%= nextProgress.reference %></strong>. Keep the airline’s written confirmation and receipt with your trip.</p>
+<% }else if(nextProgress?.status==='unable'){ %><p>We could not complete the arrangement. Contact PetVoyage to review the reason and alternatives before making further pet arrangements.</p>
+<% }else{ %><p>PetVoyage will review your booking and contact you for any missing details. No new setup request is needed.</p><% } %>
 <% }else{ %><p>Use the airline code shown above. Follow the operating airline’s pet-booking instructions below.</p><% } %>
 <% } %>
 <% if(!nextCompact&&nextConfirmed&&nextCodes.length){ %>
-<% if(nextManaged){ %><ol><li><strong>Have pet and carrier details ready.</strong> Species, breed, age, weight, carrier dimensions and travel method.</li><li><strong>Review our follow-up.</strong> We confirm eligibility, service scope and separate fees before proceeding.</li><li><strong>Keep airline confirmation.</strong> Pet space must be accepted for every flight leg.</li></ol><% } %>
+<% if(nextManaged&&!['confirmed','unable'].includes(nextProgress?.status)){ %><ol><li><strong>Have pet and carrier details ready.</strong> Species, breed, age, weight, carrier dimensions and travel method.</li><li><strong>Review our follow-up.</strong> We confirm eligibility, service scope and separate fees before proceeding.</li><li><strong>Keep airline confirmation.</strong> Pet space must be accepted for every flight leg.</li></ol><% } %>
 <% if(!nextManaged){ for(const guide of nextGuides){ %><section class="pv-pet-next-airline"><h3><%= guide.name %> · <%= guide.legs.join(' / ') %></h3><% const matchingCode=nextCodes.find(r=>r.airlineCode===guide.code); %><% if(matchingCode){ %><p><strong>Use this airline code: <%= matchingCode.airlinePnr %></strong><br>Use the passenger’s last name exactly as on the ticket.</p><% }else{ %><p><strong>This operating airline’s code has not arrived. Contact PetVoyage before attempting to add the pet for these legs.</strong></p><% } %><p><%= guide.instructions %></p>
 <% if(!nextTest){ %><p><a class="pv-pet-next-action" href="<%= guide.url %>" target="_blank" rel="noopener noreferrer"><%= guide.label %> ↗</a></p><% if(guide.phone){ %><p><a href="tel:<%= guide.phone %>">Call <%= guide.phoneLabel %></a></p><% } %><% if(guide.source&&guide.source!==guide.url){ %><p><a href="<%= guide.source %>" target="_blank" rel="noopener noreferrer">Official airline contact options ↗</a></p><% } %><% } %>
 <% if(guide.unavailable){ %><p><strong>Pet service needs an eligibility check. Do not assume this route accepts your pet.</strong></p><% } %></section><% }} %>
