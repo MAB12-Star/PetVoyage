@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-23",
+  "status": "published",
+  "beforeCommit": "a5f68910bcbbe006b741f1f7615eb9a6e15e5540",
+  "rollback": "/home/ec2-user/petvoyage-rollback/all-fare-packages-20261123-1795464754210",
+  "problem": "Three cheapest offers only retained duplicate Zero offers and Basic, hiding higher-priced Plus and provider-reported refundable options.",
+  "scope": "All valid returned offers shown per displayed itinerary; existing refund/price/airline/pet filters preserved.",
+  "changes": [
+    "Remove three-offer cap; retain each original offer ID and pricing.",
+    "Number same-name offers without renaming airline families.",
+    "Display provider-reported included baggage pieces/weight/size, structured change fee and included fare features.",
+    "No fabricated Flex package or benefits; final offer availability and conditions rechecked during checkout."
+  ],
+  "diagnostic": {
+    "route": "OAK-MEX",
+    "depart": "2026-12-09",
+    "returnDate": "2026-12-16",
+    "departure": "23:17",
+    "rawFamilies": [
+      "Zero",
+      "Zero",
+      "Basic",
+      "Basic",
+      "Plus",
+      "Plus"
+    ],
+    "rawOfferCount": 6,
+    "oldDisplayedOfferCount": 3
+  },
+  "tests": [
+    "flight-fare-packages.cjs",
+    "flight-results-render.cjs",
+    "flight-codeshare.cjs",
+    "flight-airline-choices.cjs",
+    "flight-ux-validation.cjs",
+    "travel-landing-seo.cjs"
+  ],
+  "customerDataChanged": false,
+  "ordersCreated": 0,
+  "paymentsMade": 0,
+  "imagesPreserved": true,
+  "liveVerification": {
+    "http": 200,
+    "method": "Fresh public OAK-MEX search December9-16 and first fare-dialog HTML extraction",
+    "firstPopupOfferCount": 6,
+    "fareTitles": [
+      "Zero · option 1",
+      "Zero · option 2",
+      "Basic · option 1",
+      "Basic · option 2",
+      "Plus · option 1",
+      "Plus · option 2"
+    ],
+    "refundablePlusVisible": true,
+    "reported15kgAnd25kgAllowancesVisible": true,
+    "structuredChangeFeeVisible": true,
+    "checkedAt": "2026-11-23T20:13:00.735Z"
+  }
+}

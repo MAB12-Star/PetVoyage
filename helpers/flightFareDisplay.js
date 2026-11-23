@@ -1,0 +1,6 @@
+'use strict';
+const plain=v=>String(v||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
+function baggage(bag){const pieces=Number.isInteger(bag.pieces)&&bag.pieces>0?bag.pieces:null;return [plain(bag.description)||plain(bag.bagType)||'Baggage',pieces?pieces+' piece'+(pieces===1?'':'s'):'',Number.isFinite(bag.weightKg)&&bag.weightKg>0?'reported allowance '+bag.weightKg+' kg':'',plain(bag.size)].filter(Boolean).join(' · ');}
+function terms(offer){const out=(offer.terms?.summary||[]).map(x=>plain(x.message)).filter(Boolean),fee=offer.terms?.changeFee?.pricing?.display;if(Number.isFinite(fee?.amount)&&fee.amount>=0&&/^[A-Z]{3}$/.test(fee.currency||''))out.push('Reported change fee: '+fee.amount.toFixed(2)+' '+fee.currency);return [...new Set(out)];}
+function decorate(offers){const count=new Map(),seen=new Map();for(const offer of offers){const family=offer.fare||'Passenger fare';count.set(family,(count.get(family)||0)+1);}for(const offer of offers){const family=offer.fare||'Passenger fare',n=(seen.get(family)||0)+1;seen.set(family,n);offer.displayFare=count.get(family)>1?family+' · option '+n:family;offer.familyOptionCount=count.get(family);}}
+module.exports={baggage,terms,decorate};

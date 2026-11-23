@@ -103,11 +103,12 @@ async function search(form,options={}){
    const offers=(journey.offers||[]).filter(offer=>Number.isFinite(offer.pricing?.display?.total)&&offer.pricing.display.currency===form.currency)
     .filter(offer=>!form.refundable||offer.terms?.refundable===true)
     .filter(offer=>!form.maxPrice||Number(offer.pricing.display.total)<=Number(form.maxPrice))
-    .sort((a,b)=>a.pricing.display.total-b.pricing.display.total).slice(0,3)
+    .sort((a,b)=>a.pricing.display.total-b.pricing.display.total)
     .map(offer=>({offerId:offer.offerId,amount:offer.pricing.display.total,currency:form.currency,fare:plain(offer.fare?.family),refundable:offer.terms?.refundable===true,
-      terms:(offer.terms?.summary||[]).map(item=>plain(item.message)),bags:(offer.baggage?.included||[]).map(item=>plain(item.description)),
+      terms:require('./flightFareDisplay').terms(offer),bags:(offer.baggage?.included||[]).map(require('./flightFareDisplay').baggage),features:(offer.fare?.features||[]).filter(feature=>feature.status==='included').map(feature=>plain(feature.description)).filter(Boolean),
       petServices:(offer.servicesAttachable?.groups||[]).filter(group=>group.category==='pet').flatMap(group=>group.services||[])
        .map(service=>({name:plain(service.name),amount:service.pricing?.display?.amount,currency:service.pricing?.display?.currency,segment:service.segmentKey}))}));
+   require('./flightFareDisplay').decorate(offers);
    const itineraryCheck=require('./petItineraryCheck').assess({flightSegments:segments,flightForm:form,petTravelMode:form.placement==='hold'?'hold':'cabin'},records);
    const holdCheck=require('./petItineraryCheck').assess({flightSegments:segments,flightForm:form,petTravelMode:'hold'},records);
    return {itineraryCheck,segments,offers,duration:journey.totalDuration?.minutes||null,
