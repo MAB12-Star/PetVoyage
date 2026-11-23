@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-23",
+  "automationId": "petvoyage-daily-operations-review",
+  "triggeredAt": "2026-11-23T17:01:05.084Z",
+  "productionCommitBefore": "7b20f50fb7803d00c1e4bdfd7af41b572551fb2c",
+  "workingTree": "Only unrelated public/images/marketing/features-20261122 untracked; preserved",
+  "process": "app online; duplicate legacy process stopped",
+  "inventory": {
+    "countries": 131,
+    "airlines": 164,
+    "coverageIncomplete": true
+  },
+  "store": {
+    "verifiedDomain": "petsvoyage.myshopify.com",
+    "totalOrders": 13,
+    "openOrders": 6,
+    "unfulfilledOrders": 8,
+    "newOrUpdatedSince": "2026-11-22T17:04:25Z",
+    "newOrUpdatedCount": 0,
+    "productsCompared": 50,
+    "totalProducts": 122,
+    "productDeltas": 0,
+    "knownCollarMismatch": "Unchanged, already recorded; no new escalation",
+    "supplierFulfillment": "Not verified",
+    "mutations": false
+  },
+  "travel": {
+    "priority": "US-Mexico dogs/cats in both directions; screwworm and CDC six-month history",
+    "liveUrls": [
+      "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "https://www.petvoyage.ai/country/United%20States?petType=cat"
+    ],
+    "sources": [
+      "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs",
+      "https://www.cdc.gov/importation/dogs/rabies-free-low-risk-countries.html",
+      "https://www.cdc.gov/importation/dogs/high-risk-countries.html"
+    ],
+    "result": "No new discrepancy in bounded US-Mexico sample; existing August3 dog inspection timing/cat distinction and CDC history pathways retained",
+    "gaps": [
+      "SENASICA direct source returned403; APHIS accessible",
+      "Not a full high-risk/foreign-vaccination document audit",
+      "Bird/other-species and complete inventory review remain incomplete"
+    ],
+    "published": [
+      {
+        "airline": "Aer Lingus EI",
+        "scope": "Ordinary pet cabin eligibility only",
+        "effectiveDate": null,
+        "sourceCheckedDate": "2026-11-23",
+        "evidence": "operations/AER-LINGUS-CABIN-2026-11-23.json",
+        "rollback": "/home/ec2-user/petvoyage-rollback/aer-lingus-cabin-20261123",
+        "liveVerification": {
+          "url": "https://www.petvoyage.ai/airlines/aer-lingus",
+          "http": 200,
+          "ordinaryExclusion": true,
+          "serviceDogDistinction": true,
+          "officialSourcePresent": true,
+          "oldFerretClaim": false,
+          "oldGovernmentPermission": false,
+          "checkedAt": "2026-11-23T17:05:00Z"
+        }
+      }
+    ]
+  },
+  "seo": {
+    "method": "Fresh direct public HTTP and initial HTML parsing",
+    "checkedAt": "2026-11-23T17:02:00Z",
+    "pages": [
+      {
+        "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+        "canonical": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+        "canonical": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Mexico?petType=dog",
+        "canonical": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Japan?petType=cat",
+        "canonical": "https://www.petvoyage.ai/country/Japan?petType=dog-cat",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/japan-airlines",
+        "canonical": "https://www.petvoyage.ai/airlines/japan-airlines",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+        "canonical": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/singapore-airlines",
+        "canonical": "https://www.petvoyage.ai/airlines/singapore-airlines",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Belgium?petType=dog",
+        "canonical": "https://www.petvoyage.ai/country/Belgium?petType=dog-cat-ferret",
+        "http": 200,
+        "h1": 1,
+        "robots": "index, follow, max-image-preview:large",
+        "sitemapListed": true,
+        "jsonLdSyntaxValid": true,
+        "jsonLdBlocks": 2
+      }
+    ],
+    "sitemapUrls": 743,
+    "robots": "Broadly permits Googlebot, Bingbot and OAI-SearchBot",
+    "result": "No verified regression in bounded sample; schema semantics not fully audited",
+    "indexing": "Authoritative inspection unavailable; Google/Bing public Belgium/JAL/AerLingus checks inconclusive, no non-indexing inference. Submission unverified.",
+    "priorDirectChatRelease": "Flight/hotel SEO commit7b20f50 already notified; not duplicated as automation change"
+  },
+  "publicationMethod": "Four-field database compare-and-set; unrelated airline fields verified unchanged; app deployment not required",
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY",
+  "reason": "Verified Aer Lingus ordinary-pet cabin correction published and verified live"
+}

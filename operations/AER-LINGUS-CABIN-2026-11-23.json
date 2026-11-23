@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-23",
+  "status": "published",
+  "airline": "Aer Lingus",
+  "airlineCode": "EI",
+  "scope": "Ordinary pets in cabin only; all routes on Aer Lingus aircraft. Operating partners require their own rules.",
+  "species": [
+    "dog",
+    "cat",
+    "ferret"
+  ],
+  "originTransitHistory": "Not a destination or history-specific rule; no destination requirements changed.",
+  "effectiveDate": null,
+  "sourceCheckedDate": "2026-11-23",
+  "sources": [
+    "https://www.aerlingus.com/support/special-assistance/disability-assistance/"
+  ],
+  "before": {
+    "inCompartment": "yes",
+    "inCompartmentAnimals": [
+      "Dogs",
+      "Cats",
+      "Ferret"
+    ],
+    "inCompartmentDetails": "Other animals mentioned (cabin): Ferret",
+    "carrierCompartmentDetails": "<section class=\"container my-4\">\n  <h2 class=\"mb-3\">In-Cabin Carrier Details</h2>\n  <p>The Department of Agriculture, Food and the Marine permits pets (cats or dogs) to travel in the cabin or as excess baggage when accompanied by their owners.</p>\n  <ul>\n    <li>The airline has the final decision on where the animal travels on the plane.</li>\n    <li>There is no ban or embargo on pets entering Ireland.</li>\n    <li>Your pet must arrive in Ireland with you, or within five days before or after your travel if accompanied by an authorized person.</li>\n    <li>Original paperwork must accompany your pet at all times.</li>\n  </ul>\n</section>"
+  },
+  "after": {
+    "inCompartment": "no",
+    "inCompartmentAnimals": [],
+    "inCompartmentDetails": "Ordinary pets are not accepted in the cabin on Aer Lingus aircraft. Trained service dogs are handled under separate assistance rules; emotional support animals and service animals in training are not accepted for cabin travel. Official Aer Lingus disability-assistance policy checked 2026-11-23; effective date not stated.",
+    "carrierCompartmentDetails": "<section><h2>In-Cabin Carrier Details</h2><p>Ordinary pets cannot travel in the cabin on Aer Lingus aircraft. Irish entry permission does not establish airline cabin acceptance. Trained service dogs follow separate airline assistance requirements.</p><p><a href=\"https://www.aerlingus.com/support/special-assistance/disability-assistance/\" target=\"_blank\" rel=\"noopener noreferrer\">Official Aer Lingus cabin and service-dog policy</a> · Checked November 23, 2026. Effective date not stated.</p></section>"
+  },
+  "rollback": "/home/ec2-user/petvoyage-rollback/aer-lingus-cabin-20261123",
+  "fieldsChanged": [
+    "inCompartment",
+    "inCompartmentAnimals",
+    "inCompartmentDetails",
+    "carrierCompartmentDetails"
+  ],
+  "holdCargoChanged": false,
+  "customerDataChanged": false,
+  "unrelatedFieldsVerifiedUnchanged": true,
+  "publishedAt": "2026-11-23T17:05:06.718Z",
+  "liveVerification": {
+    "url": "https://www.petvoyage.ai/airlines/aer-lingus",
+    "http": 200,
+    "ordinaryExclusion": true,
+    "serviceDogDistinction": true,
+    "officialSourcePresent": true,
+    "oldFerretClaim": false,
+    "oldGovernmentPermission": false,
+    "checkedAt": "2026-11-23T17:05:00Z"
+  },
+  "indexing": {
+    "authoritativeInspection": "Unavailable; no authorized Search Console/Bing connector",
+    "checks": [
+      {
+        "engine": "Google",
+        "url": "https://www.google.com/search?q=site%3Apetvoyage.ai%2Fairlines%2Faer-lingus",
+        "http": 200,
+        "checkedAt": "2026-11-23T17:05:32Z"
+      },
+      {
+        "engine": "Bing",
+        "url": "https://www.bing.com/search?q=site%3Apetvoyage.ai%2Fairlines%2Faer-lingus",
+        "http": 200,
+        "checkedAt": "2026-11-23T17:05:32Z"
+      }
+    ],
+    "result": "Inconclusive public checks; actual indexing, recrawl and sitemap submission unverified. No missing-result inference."
+  }
+}
