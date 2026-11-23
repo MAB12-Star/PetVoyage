@@ -91,6 +91,7 @@ async function buildSitemapData(req) {
 
     { loc: `${origin}/getCountryRegulationList`, changefreq: 'weekly', priority: '0.9' },
     { loc: `${origin}/flights/searchFlights`, changefreq: 'weekly', priority: '0.9' },
+    { loc: `${origin}/hotels`, changefreq: 'weekly', priority: '0.9' },
     { loc: `${origin}/regulations/airlineList`, changefreq: 'weekly', priority: '0.8' },
 
     { loc: `${origin}/tips`, changefreq: 'monthly', priority: '0.7' },

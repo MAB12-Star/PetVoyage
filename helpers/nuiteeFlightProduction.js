@@ -126,7 +126,7 @@ async function search(form,options={}){
 async function show(req,res,next){
  const form=fields(req.query); if(req.user?.role!=='admin')form.environment='production';
  let result=null,error='';
- res.set('Cache-Control','private, no-store');res.set('X-Robots-Tag','noindex, nofollow');
+ res.set('Cache-Control','private, no-store');const landingSeo=require('./publicTravelSeo').build(req,'flight');res.set('X-Robots-Tag',landingSeo.robots);
  if(req.query.nuiteeSearch==='1'&&!require('./customerTravelAccess').searchBudget(req))return res.status(429).send('Please wait a few minutes before searching again.');
  if(req.query.nuiteeSearch==='1'){
   try{result=await search(form);req.session.flightAirlineOptions={key:[form.from,form.to,form.depart,form.returnDate,form.environment].join('|'),choices:result.airlineChoices,at:Date.now()};
@@ -147,7 +147,7 @@ for(const journey of result.journeys)for(const offer of journey.offers){
 }
 }catch(err){error=err.message;}
  }
- try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',airportLabel:require('./flightDestinationChoice').airportLabel,title:'Flight search | PetVoyage',robots:'noindex, nofollow',form,result,error,guestCountries,destinationChoice:require('./flightDestinationChoice').choice(form),nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result.showingAlternatives?{journeys:[]}:result):[]});}
+ try{res.render('regulations/flightShopping',{isAdmin:req.user?.role==='admin',airportLabel:require('./flightDestinationChoice').airportLabel,...landingSeo,form,result,error,guestCountries,destinationChoice:require('./flightDestinationChoice').choice(form),nearbyTiles:result&&form.tripType!=='multicity'?require('./flightNearbyDates').tiles(form,result.showingAlternatives?{journeys:[]}:result):[]});}
  catch(err){next(err);}
 }
 module.exports={show,search,fields,validate,policyMatch};

@@ -352,7 +352,7 @@ async function show(req, res) {
 
   res.set('Cache-Control','private, no-store');
 
-  res.set('X-Robots-Tag','noindex, nofollow');
+  const landingSeo=require('./publicTravelSeo').build(req,'hotel');res.set('X-Robots-Tag',landingSeo.robots);
 
   if(req.query.search==='1'&&!require('./customerTravelAccess').searchBudget(req))return res.status(429).send('Please wait a few minutes before searching again.');
   if(req.query.search==='1') {
@@ -425,7 +425,7 @@ async function show(req, res) {
 
   const types=[...new Set([settings.type,...all.map(hotel=>hotel.type)].filter(Boolean))].sort();
 
-  res.render('experience/productionHotels',{ isAdmin:req.user?.role==='admin',title:'Hotels | PetVoyage', robots:'noindex, nofollow',
+  res.render('experience/productionHotels',{ isAdmin:req.user?.role==='admin',...landingSeo,
 
     hotelMap:require('./hotelMapData'),destinations,city,placeId,destinationLabel,scopeLabel,onlyPets,petFilter,uncertainPetCount,hotels,hotelSearchError:error,hotelSettings:settings,amenities,types,guestCountries });
 

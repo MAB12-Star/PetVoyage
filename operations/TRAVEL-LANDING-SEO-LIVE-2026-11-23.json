@@ -1,0 +1,97 @@
+{
+  "checkedAt": "2026-11-23T15:40:22.0683436Z",
+  "sitemap": {
+    "hotelListed": true,
+    "flightListed": true,
+    "count": 743
+  },
+  "agents": [
+    {
+      "http": 200,
+      "userAgent": "Googlebot",
+      "usefulHtml": true,
+      "headerRobots": "index, follow"
+    },
+    {
+      "http": 200,
+      "userAgent": "bingbot",
+      "usefulHtml": true,
+      "headerRobots": "index, follow"
+    },
+    {
+      "http": 200,
+      "userAgent": "OAI-SearchBot",
+      "usefulHtml": true,
+      "headerRobots": "index, follow"
+    }
+  ],
+  "indexing": "Not verified; crawl access and sitemap listing do not establish Google/Bing indexing or AI citations.",
+  "pages": [
+    {
+      "url": "https://www.petvoyage.ai/flights/searchFlights",
+      "schemaCount": 2,
+      "canonical": "https://www.petvoyage.ai/flights/searchFlights",
+      "title": "Compare Flights &amp; Airline Pet Policies | PetVoyage",
+      "h1Count": 1,
+      "headerRobots": "index, follow",
+      "landingGuide": true,
+      "metaRobots": "index, follow",
+      "http": 200
+    },
+    {
+      "url": "https://www.petvoyage.ai/hotels",
+      "schemaCount": 2,
+      "canonical": "https://www.petvoyage.ai/hotels",
+      "title": "Find Hotels &amp; Compare Pet Policies | PetVoyage",
+      "h1Count": 1,
+      "headerRobots": "index, follow",
+      "landingGuide": true,
+      "metaRobots": "index, follow",
+      "http": 200
+    },
+    {
+      "url": "https://www.petvoyage.ai/flights/searchFlights?utm_source=seo_check",
+      "schemaCount": 2,
+      "canonical": "https://www.petvoyage.ai/flights/searchFlights",
+      "title": "Compare Flights &amp; Airline Pet Policies | PetVoyage",
+      "h1Count": 1,
+      "headerRobots": "index, follow",
+      "landingGuide": true,
+      "metaRobots": "index, follow",
+      "http": 200
+    },
+    {
+      "url": "https://www.petvoyage.ai/hotels?utm_source=seo_check",
+      "schemaCount": 2,
+      "canonical": "https://www.petvoyage.ai/hotels",
+      "title": "Find Hotels &amp; Compare Pet Policies | PetVoyage",
+      "h1Count": 1,
+      "headerRobots": "index, follow",
+      "landingGuide": true,
+      "metaRobots": "index, follow",
+      "http": 200
+    },
+    {
+      "url": "https://www.petvoyage.ai/flights/searchFlights?nuiteeSearch=0",
+      "schemaCount": 1,
+      "canonical": "https://www.petvoyage.ai/flights/searchFlights",
+      "title": "Compare Flights &amp; Airline Pet Policies | PetVoyage",
+      "h1Count": 1,
+      "headerRobots": "noindex, nofollow",
+      "landingGuide": false,
+      "metaRobots": "noindex, nofollow",
+      "http": 200
+    },
+    {
+      "url": "https://www.petvoyage.ai/hotels?search=0",
+      "schemaCount": 1,
+      "canonical": "https://www.petvoyage.ai/hotels",
+      "title": "Find Hotels &amp; Compare Pet Policies | PetVoyage",
+      "h1Count": 1,
+      "headerRobots": "noindex, nofollow",
+      "landingGuide": false,
+      "metaRobots": "noindex, nofollow",
+      "http": 200
+    }
+  ]
+}
