@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-23",
+  "status": "published",
+  "beforeCommit": "dc040b6cff105f81df6138da121c5f25e07dc4c1",
+  "rollback": "/home/ec2-user/petvoyage-rollback/airline-choices-20261123-1795463634622",
+  "problem": "All-airline search had222matching options but rendered first30cheapest; Volaris/Frontier partner itineraries not in displayed30, while selectedVolaris search returned6.",
+  "change": "Visible airline choices and counts built from the complete filtered result set before first30 truncation. Choosing a carrier performs a new narrowed search and retains route/dates/travelers/other filters. Actual operators and pet checks unchanged.",
+  "evidence": {
+    "publicSelectedAirlineBeforeChange": {
+      "http": 200,
+      "cards": 6,
+      "Frontier": true,
+      "Volaris": true,
+      "noMatches": false
+    },
+    "publicAllAirlinesBeforeChange": {
+      "http": 200,
+      "total": 222,
+      "cards": 30,
+      "Frontier": false,
+      "Volaris": false
+    }
+  },
+  "tests": [
+    "flight-airline-choices.cjs",
+    "flight-codeshare.cjs",
+    "flight-results-render.cjs",
+    "flight-ux-validation.cjs",
+    "travel-landing-seo.cjs"
+  ],
+  "noPurchasesOrReservations": true,
+  "customerDataChanged": false,
+  "imagesPreserved": true,
+  "liveVerification": {
+    "allAirlines": {
+      "http": 200,
+      "first30Cards": 30,
+      "visibleVolarisChoice": "Volaris (Y4) · 6 options"
+    },
+    "selectedVolaris": {
+      "http": 200,
+      "cards": 6,
+      "Frontier": true,
+      "Volaris": true,
+      "partnerNotice": true
+    },
+    "method": "Fresh public results-page requests and exact generated airline-choice URL; no purchase or reservation",
+    "checkedAt": "2026-11-23T19:54:49.875Z"
+  }
+}

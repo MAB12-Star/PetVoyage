@@ -1,0 +1,9 @@
+<% if(result?.airlineChoices?.length){ %>
+<section class="pv-result-airlines" aria-label="Choose an airline from the full search">
+<h2>Choose an airline from all matching flights</h2>
+<p>The list below covers the full search, including airlines outside the first 30 displayed options. Select an airline to see its fares. Partner-operated legs are clearly identified.</p>
+<div class="pv-result-airline-links"><a href="<%= result.allAirlinesHref %>" class="pv-shop-button pv-shop-secondary" <%- !form.airline?'aria-current="true"':'' %>>All airlines</a><% for(const carrier of result.airlineChoices){ %><a href="<%= carrier.href %>" class="pv-shop-button pv-shop-secondary" <%- form.airline===carrier.value?'aria-current="true"':'' %> data-result-carrier="<%= carrier.value %>"><%= carrier.label %> · <%= carrier.count %> option<%= carrier.count===1?'':'s' %></a><% } %></div>
+<p class="pv-shop-muted">Airline pet rules and space must be checked for every operating airline, including connections. Other search filters stay in place.</p>
+</section>
+<style>.pv-result-airlines{min-width:0;padding:20px;margin:0 0 24px;background:#fff;border:1px solid #bddbd9;border-radius:16px;color:#19323d}.pv-result-airlines h2{font-size:24px}.pv-result-airlines p{line-height:1.55}.pv-result-airline-links{display:flex;flex-wrap:wrap;gap:10px}.pv-result-airline-links a{max-width:100%;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;margin:0;text-align:center;min-height:44px}.pv-result-airline-links a[aria-current="true"]{background:#176b70!important;color:white!important}@media(max-width:600px){.pv-result-airline-links{display:grid;grid-template-columns:minmax(0,1fr)}.pv-result-airlines{padding:16px}}</style>
+<% } %>

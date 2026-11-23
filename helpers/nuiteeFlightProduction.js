@@ -120,7 +120,7 @@ async function search(form,options={}){
    .sort((a,b)=>a.offers[0].amount-b.offers[0].amount);
   const matching=all.filter(journey=>require('./flightAirlineFilter').matches(journey,form.airline));
   const alternatives=form.airline&&!matching.length?all:[];
-  return {journeys:matching.slice(0,30),total:matching.length,alternatives:alternatives.slice(0,30),alternativeTotal:alternatives.length,airlines:codes,airlineChoices:codes.map(code=>{const segment=journeys.flatMap(j=>j.segments||[]).find(s=>s.carrier?.operatingCode===code);return {value:code,label:(segment?.carrier?.operatingName||code)+' ('+code+')',detail:'Operating airline returned for this route'};})};
+  return {journeys:matching.slice(0,30),total:matching.length,alternatives:alternatives.slice(0,30),alternativeTotal:alternatives.length,airlines:codes,airlineChoices:require('./flightAirlineFilter').choices(all,form),allAirlinesHref:require('./flightSearchReturnUrl')({flightForm:{...form,airline:'',airlineText:''}})};
  }finally{activeSearches--;}
 }
 async function show(req,res,next){
