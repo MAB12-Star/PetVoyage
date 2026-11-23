@@ -95,7 +95,7 @@ async function search(form,options={}){
    const segments=(journey.segments||[]).map(segment=>({
     direction:segment.direction,from:segment.originCode,to:segment.destinationCode,depart:segment.departureTime,arrive:segment.arrivalTime,
     operator:segment.carrier?.operatingName||'Operating airline unavailable',code:String(segment.carrier?.operatingCode||'').trim().toUpperCase(),
-    marketing:segment.carrier?.marketingName||'',number:segment.flight?.operatingNumber||'',
+    marketing:segment.carrier?.marketingName||'',marketingCode:String(segment.carrier?.marketingCode||'').trim().toUpperCase(),number:segment.flight?.operatingNumber||'',
     logo:/^https:\/\//.test(segment.carrier?.operatingLogo||'')?segment.carrier.operatingLogo:'',
     key:segment.segmentKey,policy:policyMatch(policies.get(String(segment.carrier?.operatingCode||'').toUpperCase()),form.pet,segment.carrier?.operatingName)
    }));
@@ -118,7 +118,7 @@ async function search(form,options={}){
    .filter(journey=>!form.nonstop||journey.direct)
    .filter(journey=>form.placement==='any'||journey[form.placement])
    .sort((a,b)=>a.offers[0].amount-b.offers[0].amount);
-  const matching=all.filter(journey=>!form.airline||journey.segments.every(segment=>segment.code===form.airline));
+  const matching=all.filter(journey=>require('./flightAirlineFilter').matches(journey,form.airline));
   const alternatives=form.airline&&!matching.length?all:[];
   return {journeys:matching.slice(0,30),total:matching.length,alternatives:alternatives.slice(0,30),alternativeTotal:alternatives.length,airlines:codes,airlineChoices:codes.map(code=>{const segment=journeys.flatMap(j=>j.segments||[]).find(s=>s.carrier?.operatingCode===code);return {value:code,label:(segment?.carrier?.operatingName||code)+' ('+code+')',detail:'Operating airline returned for this route'};})};
  }finally{activeSearches--;}

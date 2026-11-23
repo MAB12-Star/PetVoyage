@@ -1,5 +1,6 @@
 <details class="pv-flight-filters" open data-flight-filter-panel><summary>Filter flights</summary><div class="pv-flight-filter-fields">
-<label>Operating airline<input type="hidden" name="airline" value="<%= form.airline %>"><input name="airlineText" value="<%= form.airlineText||form.airline %>" data-travel-lookup="airlines" data-value-field="airline" placeholder="Any airline · type a name"></label>
+<label>Airline (including partner flights)<input type="hidden" name="airline" value="<%= form.airline %>"><input name="airlineText" value="<%= form.airlineText||form.airline %>" data-travel-lookup="airlines" data-value-field="airline" placeholder="Any airline · type a name"></label>
+<p class="pv-shop-muted">Includes flights sold by your selected airline and flown by its partners. The operating airline is shown for every leg; check each operator’s pet policy.</p>
 <label>Maximum passenger total (<%= form.currency %>)<input type="number" min="1" name="maxPrice" value="<%= form.maxPrice %>"></label>
 <label class="pv-flight-check"><input type="checkbox" name="refundable" value="1" <%= form.refundable?'checked':'' %>> Refundable fares</label>
 <details class="pv-flight-filter-group"><summary>Pet travel preferences</summary><div class="pv-flight-filter-fields">

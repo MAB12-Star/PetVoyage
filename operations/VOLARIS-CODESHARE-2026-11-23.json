@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-23",
+  "status": "published",
+  "beforeCommit": "ece5695dc27fbf46b5417ba4b64a2398dc17ffa4",
+  "rollback": "/home/ec2-user/petvoyage-rollback/volaris-codeshare-20261123-1795456835112",
+  "problem": "Selected airline required every leg to be operated by Y4, excluding codeshares marketed by Y4 but partly operated by F9.",
+  "diagnostic": {
+    "route": "SFO-MEX",
+    "depart": "2026-12-09",
+    "returnDate": "2026-12-16",
+    "adults": 1,
+    "currency": "USD",
+    "nonstop": false,
+    "refundable": false,
+    "placement": "any",
+    "rawJourneys": 239,
+    "rawVolarisInvolvingJourneys": 6,
+    "beforeMatching": 0,
+    "afterMatching": 6,
+    "lowestObservedRoundTripUSD": 785.32,
+    "operators": [
+      "Frontier Airlines",
+      "Volaris"
+    ],
+    "sampleDeparture": "2026-12-09T06:30:00",
+    "priceIsLiveSnapshotNotGuarantee": true
+  },
+  "changes": [
+    "Selected carrier may be operating or marketing carrier for each leg; unrelated mixed legs remain excluded.",
+    "Partner-operated flight notice identifies selling airline and retains actual operators.",
+    "Actual operating-airline identity and pet checks unchanged; no passenger or pet booking created.",
+    "Nearby prices call the same corrected search helper."
+  ],
+  "tests": [
+    "flight-codeshare.cjs mocked provider and airline data; operating policies preserved; non-stop, refund, max price and pet filters retained",
+    "flight-results-render.cjs",
+    "flight-ux-validation.cjs",
+    "travel-landing-seo.cjs",
+    "Fresh isolated production rates search returned six matches"
+  ],
+  "customerDataChanged": false,
+  "providerCredentialsChanged": false,
+  "imagesRemoved": false
+}
