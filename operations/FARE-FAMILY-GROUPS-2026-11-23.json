@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-23",
+  "status": "published",
+  "beforeCommit": "8f3537a4caf56f236e26ef319cfc422be42e132d",
+  "rollback": "/home/ec2-user/petvoyage-rollback/fare-family-groups-20261123-1795468543475",
+  "ownerRequest": "Group duplicate fare families into one primary card with alternatives inside.",
+  "changes": [
+    "One primary card per normalized fare family; lowest-priced eligible offer featured.",
+    "All other offers available in initially collapsed Other options details, with exact added cost and reported benefit/condition differences.",
+    "Original fare names, prices, conditions and checkout offer identities preserved. Group references reflect checkout link assignment after search.",
+    "No automatic replacement, renamed Flex package or inferred refundability. Unconfirmed cabin allowance scope called out.",
+    "Primary refund and baggage details visible; full fare conditions disclosed on demand."
+  ],
+  "tests": [
+    "flight-fare-groups.cjs",
+    "flight-fare-packages.cjs",
+    "flight-results-render.cjs",
+    "flight-codeshare.cjs",
+    "flight-airline-choices.cjs",
+    "flight-ux-validation.cjs",
+    "travel-landing-seo.cjs"
+  ],
+  "customerDataChanged": false,
+  "imagesPreserved": true,
+  "ordersCreated": 0,
+  "paymentsMade": 0,
+  "liveVerification": {
+    "method": "Fresh public OAK-MEX Dec9-16 results and first fare-dialog HTML extraction",
+    "http": 200,
+    "families": [
+      "Zero",
+      "Basic",
+      "Plus"
+    ],
+    "mainCards": 3,
+    "retainedOffers": 6,
+    "alternativeGroups": 3,
+    "alternativesInitiallyClosed": true,
+    "checkoutLinks": 6,
+    "duplicateNumberHeadings": false,
+    "refundablePlusPresent": true,
+    "checkedAt": "2026-11-23T21:16:19.036Z",
+    "visualBrowserCheck": "Not performed; rendered HTML and automated layout-related structure verified"
+  }
+}

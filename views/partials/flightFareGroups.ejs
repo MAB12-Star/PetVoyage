@@ -1,0 +1,11 @@
+<% const groups=flight.fareGroups||flight.offers.map(offer=>({name:offer.fare||'Passenger fare',primary:offer,alternatives:[]})); %>
+<p class="pv-shop-muted">Choose a package, then review its offer conditions. Package names and benefits may differ from booking directly with the airline. Prices and availability are checked before payment.</p>
+<div class="pv-fare-grid"><% for(const group of groups){ %><article class="pv-fare-option" data-fare-family="<%= group.name %>">
+<h3><%= group.name %></h3><p class="pv-shop-muted">Lowest-priced offer in this package</p>
+<%- include('flightFareOffer',{offer:group.primary,form,price}) %>
+<% if(group.alternatives.length){ %><details class="pv-family-alternatives"><summary>Other options in <%= group.name %> (<%= group.alternatives.length %>)</summary>
+<% for(const alternative of group.alternatives){ %><section class="pv-family-alternative"><h4>Alternative offer · <%= alternative.extra>0?'+'+price(alternative.extra):'Same price' %></h4>
+<p><%= alternative.differences.length?alternative.differences.join(' · '):'No additional benefits are specified in the displayed provider details.' %></p>
+<%- include('flightFareOffer',{offer:alternative.offer,form,price}) %></section><% } %></details><% } %>
+</article><% } %></div>
+<style>.pv-family-alternatives{border-top:1px solid #bddbd9;margin-top:20px;padding-top:16px}.pv-family-alternatives>summary,.pv-fare-conditions>summary{cursor:pointer;font-weight:700;padding:8px 0;color:#245d64}.pv-family-alternative{margin-top:18px;padding-top:12px;border-top:1px solid #d5e5e1;min-width:0;overflow-wrap:anywhere}.pv-family-alternative .pv-shop-price{font-size:26px}.pv-fare-offer-details{min-width:0;overflow-wrap:anywhere}.pv-fare-offer-details ul{padding-left:20px}.pv-fare-offer-details li{margin:8px 0;line-height:1.5}.pv-fare-offer-details .pv-shop-button{max-width:100%;box-sizing:border-box;white-space:normal;text-align:center}.pv-fare-option{min-width:0}</style>

@@ -111,7 +111,7 @@ async function search(form,options={}){
    require('./flightFareDisplay').decorate(offers);
    const itineraryCheck=require('./petItineraryCheck').assess({flightSegments:segments,flightForm:form,petTravelMode:form.placement==='hold'?'hold':'cabin'},records);
    const holdCheck=require('./petItineraryCheck').assess({flightSegments:segments,flightForm:form,petTravelMode:'hold'},records);
-   return {itineraryCheck,segments,offers,duration:journey.totalDuration?.minutes||null,
+   return {itineraryCheck,segments,offers,fareGroups:require('./flightFareDisplay').groups(offers),duration:journey.totalDuration?.minutes||null,
     cabin:segments.length>0&&segments.every(segment=>segment.policy.cabin==='Listed for your pet type'),
     hold:holdCheck.status!=='restricted'&&segments.length>0&&segments.every(segment=>segment.policy.hold==='Listed for your pet type'),
     direct:segments.length===legs.length};

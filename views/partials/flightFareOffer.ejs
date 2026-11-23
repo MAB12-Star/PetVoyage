@@ -1,0 +1,11 @@
+<div class="pv-fare-offer-details" data-fare-offer>
+<% if(form.environment==='sandbox'){ %><p class="pv-test-fare-label">TEST PRICE</p><% } %>
+<p class="pv-shop-price"><%= price(offer.amount) %></p><p><%= form.tripType==='multicity'?'Multi-city':form.returnDate?'Round-trip':'One-way' %> total for all searched passengers</p>
+<p><strong><%= offer.refundable?'Refundable · review conditions':(offer.terms||[]).some(term=>/non-refundable/i.test(term))?'Non-refundable':'Refundability needs confirmation' %></strong></p>
+<h4>Included baggage</h4><ul><% for(const bag of offer.bags||[]){ %><li><%= bag %></li><% } %><% if(!offer.bags?.length){ %><li>Included baggage not supplied</li><% } %></ul>
+<% if((offer.bags||[]).some(b=>/cabin|carry.on/i.test(b))){ %><p class="pv-shop-muted">Cabin allowances are provider-reported. Confirm whether the weight limit includes your personal item; do not assume it is per bag.</p><% } %>
+<% for(const feature of offer.features||[]){ %><p><%= feature %></p><% } %>
+<details class="pv-fare-conditions"><summary>Fare conditions</summary><% for(const term of offer.terms||[]){ %><p><%= term %></p><% } %></details>
+<p class="pv-shop-muted">Seats and extra bags are checked after traveler details. Pet space and pet fees are separate.</p>
+<% if(offer.selectionId){ %><a class="pv-shop-button" href="/travel-checkout/<%= offer.selectionId %>">Review this offer →</a><% } %>
+</div>
