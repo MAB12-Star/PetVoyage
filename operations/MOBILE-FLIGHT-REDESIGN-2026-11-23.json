@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-23",
+  "status": "published_browser_verified",
+  "beforeCommit": "a9cc967e468b1d9fa66dbbdb5c089f745cd43c62",
+  "rollback": "/home/ec2-user/petvoyage-rollback/mobile-flight-20261123-1795477601013",
+  "scope": "Mobile flight search inspired by owner screenshots; PetVoyage branding and existing fare/checkout/pet-policy flow retained.",
+  "changes": [
+    "Compact editable trip summary after results",
+    "Swipeable filter/date/airline strips and mobile filter dialog using existing single set of form fields",
+    "Real included-bag filters, excluding paid add-ons",
+    "Full-result Best/Cheapest ranking with explicit price/stops/duration explanation",
+    "Compact cards with real logo/operator, arrival-day offset, duration from provider, airport names and total/currency",
+    "Grouped fare-family comparison and partner operating-airline pet rules retained"
+  ],
+  "ranking": {
+    "default": "best",
+    "priceWeight": 1,
+    "perStopWeight": 0.2,
+    "durationWeight": 0.25,
+    "missingDuration": "Omitted from Best duration term; sorted last in duration-only view",
+    "notPetConfirmation": true
+  },
+  "tests": [
+    "flight-search-experience.cjs",
+    "flight-results-render.cjs",
+    "flight-ux-validation.cjs",
+    "flight-codeshare.cjs",
+    "flight-airline-choices.cjs",
+    "flight-fare-packages.cjs",
+    "flight-fare-groups.cjs",
+    "travel-landing-seo.cjs"
+  ],
+  "ordersCreated": 0,
+  "paymentsMade": 0,
+  "customerDataChanged": false,
+  "imagesPreserved": true,
+  "browserVerification": {
+    "date": "2026-11-23",
+    "browser": "Chrome",
+    "widths": [
+      360,
+      390,
+      1280,
+      1707
+    ],
+    "horizontalPageOverflow": false,
+    "checks": [
+      "Live OAK/MEX production results",
+      "Best places nonstop first; Cheapest puts lower connecting total first",
+      "Checked-bag filter retains route, airline and dates",
+      "Departure to matched return to grouped fare-family comparison",
+      "Alternate Mexico City airports retain correct OUTBOUND/INBOUND boundary",
+      "Desktop restores source filter panel and expanded trip editor"
+    ],
+    "paymentNotTested": true
+  },
+  "referenceReview": {
+    "google": "Owner screenshot; live page returned unsupported browser",
+    "expedia": "Owner screenshot and official Flights page"
+  }
+}

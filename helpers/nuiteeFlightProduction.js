@@ -20,6 +20,7 @@ function fields(query){
   cabin:['Economy','PremiumEconomy','Business','First'].includes(text('cabin'))?text('cabin'):'Economy',
   nonstop:query.nonstop==='1',refundable:query.refundable==='1',
   environment:query.environment==='production'?'production':'sandbox',
+  sort:['best','price','stops','duration'].includes(text('sort'))?text('sort'):'best',bags:['any','cabin','checked','cabin_checked'].includes(text('bags'))?text('bags'):'any',
   placement:['any','cabin','hold'].includes(text('placement'))?text('placement'):'any',
   fromText:text('fromText',220)||text('departureCity',220),toText:text('toText',220)||text('destinationCity',220)||text('destination',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
  };
@@ -93,6 +94,7 @@ async function search(form,options={}){
   const policies=new Map(records.map(record=>[String(record.airlineCode).toUpperCase(),record]));
   const all=journeys.map(journey=>{
    const segments=(journey.segments||[]).map(segment=>({
+    durationMinutes:Number.isFinite(segment.duration?.minutes)?segment.duration.minutes:null,stopCount:Number(segment.stopCount)||0,
     direction:segment.direction,from:segment.originCode,to:segment.destinationCode,depart:segment.departureTime,arrive:segment.arrivalTime,
     operator:segment.carrier?.operatingName||'Operating airline unavailable',code:String(segment.carrier?.operatingCode||'').trim().toUpperCase(),
     marketing:segment.carrier?.marketingName||'',marketingCode:String(segment.carrier?.marketingCode||'').trim().toUpperCase(),number:segment.flight?.operatingNumber||'',
@@ -103,6 +105,7 @@ async function search(form,options={}){
    const offers=(journey.offers||[]).filter(offer=>Number.isFinite(offer.pricing?.display?.total)&&offer.pricing.display.currency===form.currency)
     .filter(offer=>!form.refundable||offer.terms?.refundable===true)
     .filter(offer=>!form.maxPrice||Number(offer.pricing.display.total)<=Number(form.maxPrice))
+    .filter(offer=>require('./flightSearchExperience').baggageMatches(offer,form.bags))
     .sort((a,b)=>a.pricing.display.total-b.pricing.display.total)
     .map(offer=>({offerId:offer.offerId,amount:offer.pricing.display.total,currency:form.currency,fare:plain(offer.fare?.family),refundable:offer.terms?.refundable===true,
       terms:require('./flightFareDisplay').terms(offer),bags:(offer.baggage?.included||[]).map(require('./flightFareDisplay').baggage),features:(offer.fare?.features||[]).filter(feature=>feature.status==='included').map(feature=>plain(feature.description)).filter(Boolean),
@@ -119,9 +122,9 @@ async function search(form,options={}){
    .filter(journey=>!form.nonstop||journey.direct)
    .filter(journey=>form.placement==='any'||journey[form.placement])
    .sort((a,b)=>a.offers[0].amount-b.offers[0].amount);
-  const matching=all.filter(journey=>require('./flightAirlineFilter').matches(journey,form.airline));
-  const alternatives=form.airline&&!matching.length?all:[];
-  return {journeys:matching.slice(0,30),total:matching.length,alternatives:alternatives.slice(0,30),alternativeTotal:alternatives.length,airlines:codes,airlineChoices:require('./flightAirlineFilter').choices(all,form),allAirlinesHref:require('./flightSearchReturnUrl')({flightForm:{...form,airline:'',airlineText:''}})};
+  const matching=require('./flightSearchExperience').rank(all.filter(journey=>require('./flightAirlineFilter').matches(journey,form.airline)),form,legs.length);
+  const alternatives=form.airline&&!matching.length?require('./flightSearchExperience').rank(all,form,legs.length):[];
+  return {searchTabs:require('./flightSearchExperience').tabs(matching.length?matching:alternatives,form),journeys:matching.slice(0,30),total:matching.length,alternatives:alternatives.slice(0,30),alternativeTotal:alternatives.length,airlines:codes,airlineChoices:require('./flightAirlineFilter').choices(all,form),allAirlinesHref:require('./flightSearchReturnUrl')({flightForm:{...form,airline:'',airlineText:''}})};
  }finally{activeSearches--;}
 }
 async function show(req,res,next){
