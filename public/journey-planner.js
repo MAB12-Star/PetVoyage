@@ -52,17 +52,6 @@
       section.append(el('p','Cabin, checked-hold and cargo acceptance are separate airline decisions. Border requirements, transit rules and your return journey must also be satisfied.','pv-fine-print'));
     }if(!displayed)section.hidden=true;return section;
   }
-  function overview(data){
-    const model=PVJourneyOverview.build(plan,data),section=el('section',null,'pv-trip-overview pv-itinerary-card');
-    section.append(el('h2','Start here'),el('p','This plan organises policy information; entry and airline pet acceptance still need confirmation.','pv-fine-print'));
-    const actions=el('nav',null,'pv-journey-actions');actions.setAttribute('aria-label','Trip preparation shortcuts');
-    actions.append(link('Review requirements ↓','#trip-requirements','pv-text-link'));
-    if(model.hasTimeline)actions.append(link('See preparation steps ↓','#trip-preparation','pv-text-link'));
-    const refine=link('Add trip details ↓','#edit-journey','pv-text-link');refine.onclick=()=>{if(edit){edit.hidden=false;edit.open=true;}};actions.append(refine);section.append(actions);
-    if(model.missing.length){const missing=el('details');missing.open=true;missing.append(el('summary','Details still to confirm ('+model.missing.length+')'),list(model.missing));section.append(missing);}
-    if(!model.hasRequirements)section.append(el('p','Full destination checklist coverage is not established here. Review the policy sources and any gaps below.','pv-fine-print'));
-    return section;
-  }
   function show(data){
     status.setAttribute('aria-busy','false');
     root.replaceChildren();root.hidden=false;root.setAttribute('aria-busy','false');
@@ -70,8 +59,8 @@
       showFallback('Your policy details are available', data.error || 'Scout is temporarily unavailable.', data);
       return;
     }
-    status.replaceChildren(el('span','✦','pv-scout-orb'),el('div',(saved?'Saved itinerary · ':'AI itinerary ready · ')+(data.plan.airlineName||'Airline not chosen')));
-    const intro=el('section',null,'pv-journey-intro');intro.append(el('p','YOUR TRIP AT A GLANCE','pv-eyebrow'),el('p',data.result.summary,'pv-lead'));const photo=el('img',null,'pv-journey-pet-photo');photo.src='/images/'+({dog:'emma.jpg',cat:'backpack_cat.jpg',bird:'Bird.png'}[plan.petType]||'family.jpg');photo.alt='A companion from the PetVoyage photo and illustration collection';photo.loading='lazy';intro.append(photo);root.append(intro,overview(data));
+    status.replaceChildren(el('span','✦','pv-scout-orb'),el('div',saved?'Saved requirements':'Your pet travel requirements'));
+    const intro=el('section',null,'pv-journey-intro');const photo=el('img',null,'pv-journey-pet-photo');photo.src='/images/'+({dog:'emma.jpg',cat:'backpack_cat.jpg',bird:'Bird.png'}[plan.petType]||'family.jpg');photo.alt='A companion from the PetVoyage photo and illustration collection';photo.loading='lazy';intro.append(photo);
     const grid=el('div',null,'pv-itinerary-layout pv-itinerary-columns'+(data.plan.airlineName?' pv-itinerary-has-airline':'')),main=el('div',null,'pv-itinerary-column'),aside=el('div',null,'pv-itinerary-column');
     function policyCard(title, field, cls) {
       if (!data.result.species) return card(title, data.result[field], cls);
@@ -83,6 +72,9 @@
       return section;
     }
     const requirements=destinationCard(data);requirements.id='trip-requirements';main.append(requirements);
+    const questions=[...new Set([...(data.result.questions||[]),...(data.result.species||[]).flatMap(p=>p.questions||[])].filter(q=>typeof q==='string'&&q.trim()))];
+    if(questions.length){const more=el('details',null,'pv-itinerary-card pv-requirement-questions');more.append(el('summary','Questions that may affect your requirements'));if(data.result.summary)more.append(el('p',data.result.summary));more.append(list(questions));main.append(more);}
+    aside.append(intro);
     const bookingActions=el('div',null,'pv-journey-actions');bookingActions.append(link('Compare & book flights →','/flights/searchFlights?'+new URLSearchParams({from:plan.departureAirport||'',to:plan.destinationAirport||'',fromText:plan.departureCity||'',toText:plan.destinationCity||plan.destination||'',destinationCountry:plan.destination||'',depart:plan.departureDate||'',returnDate:plan.returnDate||'',pet:plan.petType,environment:'production',tripType:plan.tripType==='oneway'?'oneway':'roundtrip',...(plan.departureAirport&&plan.destinationAirport&&plan.departureDate&&(plan.returnDate||plan.tripType==='oneway')?{nuiteeSearch:'1'}:{})}),'pv-button'),link('Compare pet-friendly hotels ↓','#scout-hotels','pv-button'));main.append(bookingActions);
     const hotels = document.getElementById('scout-hotels');
     if (hotels) main.append(hotels);
