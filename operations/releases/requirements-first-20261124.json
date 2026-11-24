@@ -1,0 +1,20 @@
+{
+  "status": "published",
+  "commit": "c4cc2a4117e623544291340128707d383aa5397d",
+  "rollback": "0cfbd0b",
+  "verifiedAt": "2026-11-24T21:50:51.350Z",
+  "changes": [
+    "Removed Start here overview and introductory AI summary above requirements",
+    "Animal/country heading and destination requirements first",
+    "Questions and route notes in closed disclosure below requirements",
+    "Photos retained in side column"
+  ],
+  "tests": [
+    "scout-recovery including first-child order and closed disclosure",
+    "scout-destination-requirements",
+    "journey-cross-promotion",
+    "journey-shopping-photos"
+  ],
+  "liveAssetStatus": 200,
+  "limits": "Live asset check and simulated DOM regression, physical device visual review not performed"
+}

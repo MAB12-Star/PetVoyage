@@ -43,3 +43,6 @@ Published 2034f89: compact Start here overview, existing requirements/preparatio
 
 ### November 24 checklist timing release
 Published d313ea6. New saved/rebuilt plans use append-only stable task identifiers, preserving completed and in-progress tasks; legacy exact-text dedup retained. First verified timing increment: GOL dog/cat certificate suggested issuance window, Brazil domestic and Brazil–Mexico only, sourced to the August 2026 official guide checked November 24. Missing date/airline information and unsupported timing are explicit. Materially changed AI task wording may produce additional tasks. No customer migration. Tests passed and live /plan and JS verified HTTP 200; live customer save and physical device review not performed. Rollback f7a7407. Broader route deadlines remain pending.
+
+### Owner correction: requirements first
+November 24: removed Start here panel after owner feedback. Animal/country requirements now lead, follow-up questions are closed below them, and photos remain. This supersedes the prior overview design; future enhancements must not place generic planning instructions above the requested requirements. Published c4cc2a4.
