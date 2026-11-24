@@ -1,5 +1,5 @@
 {
-  "status": "database-published-page-release-pending",
+  "status": "published-live-verified",
   "publishedAt": "2026-11-24T22:31:04.196Z",
   "recordId": "67219a910310a8a5f22929fe",
   "sources": [
@@ -24,5 +24,22 @@
     "Cargo station acceptance and current prices require carrier confirmation",
     "Four-hour fee boundary varies between official page descriptions; confirm borderline itineraries"
   ],
-  "rollback": "rollback.json contains prior public airline record; restore touched fields only with current-version verification"
+  "rollback": "rollback.json contains prior public airline record; restore touched fields only with current-version verification",
+  "commit": "5166181f835fd55f49f2925598701d10d66d77e6",
+  "sourceRollback": "02724788f4364234b8cb90a421731554241586d8",
+  "verifiedAt": "2026-11-24T22:31:23.773Z",
+  "liveChecks": {
+    "url": "https://www.petvoyage.ai/airlines/american-airlines",
+    "status": 200,
+    "destinations": true,
+    "restrictedCheckedFees": true,
+    "certificateTiming": true,
+    "petEmbarkSourceLink": true
+  },
+  "tests": [
+    "american-policy-expansion",
+    "airline-policy-page renders all 131 airline records",
+    "journey-answers"
+  ],
+  "limits": "Live HTML verified; physical device/browser visual review not performed. No booking or customer mutation."
 }
