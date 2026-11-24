@@ -1,0 +1,6 @@
+{
+  "status": "prepared",
+  "rollback": "e2207cd573d2ae04cb4b4b3662fd4dccf7e59e9e",
+  "scope": "Trip result overview, missing details and navigation; homepage unchanged",
+  "limits": "No new eligibility decisions or deadline calculations; existing sources and fallback retained."
+}

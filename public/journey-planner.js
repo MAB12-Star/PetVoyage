@@ -52,6 +52,17 @@
       section.append(el('p','Cabin, checked-hold and cargo acceptance are separate airline decisions. Border requirements, transit rules and your return journey must also be satisfied.','pv-fine-print'));
     }if(!displayed)section.hidden=true;return section;
   }
+  function overview(data){
+    const model=PVJourneyOverview.build(plan,data),section=el('section',null,'pv-trip-overview pv-itinerary-card');
+    section.append(el('h2','Start here'),el('p','This plan organises policy information; entry and airline pet acceptance still need confirmation.','pv-fine-print'));
+    const actions=el('nav',null,'pv-journey-actions');actions.setAttribute('aria-label','Trip preparation shortcuts');
+    actions.append(link('Review requirements ↓','#trip-requirements','pv-text-link'));
+    if(model.hasTimeline)actions.append(link('See preparation steps ↓','#trip-preparation','pv-text-link'));
+    const refine=link('Add trip details ↓','#edit-journey','pv-text-link');refine.onclick=()=>{if(edit){edit.hidden=false;edit.open=true;}};actions.append(refine);section.append(actions);
+    if(model.missing.length){const missing=el('details');missing.open=true;missing.append(el('summary','Details still to confirm ('+model.missing.length+')'),list(model.missing));section.append(missing);}
+    if(!model.hasRequirements)section.append(el('p','Full destination checklist coverage is not established here. Review the policy sources and any gaps below.','pv-fine-print'));
+    return section;
+  }
   function show(data){
     status.setAttribute('aria-busy','false');
     root.replaceChildren();root.hidden=false;root.setAttribute('aria-busy','false');
@@ -60,7 +71,7 @@
       return;
     }
     status.replaceChildren(el('span','✦','pv-scout-orb'),el('div',(saved?'Saved itinerary · ':'AI itinerary ready · ')+(data.plan.airlineName||'Airline not chosen')));
-    const intro=el('section',null,'pv-journey-intro');intro.append(el('p','YOUR TRIP AT A GLANCE','pv-eyebrow'),el('p',data.result.summary,'pv-lead'));const photo=el('img',null,'pv-journey-pet-photo');photo.src='/images/'+({dog:'emma.jpg',cat:'backpack_cat.jpg',bird:'Bird.png'}[plan.petType]||'family.jpg');photo.alt='A companion from the PetVoyage photo and illustration collection';photo.loading='lazy';intro.append(photo);root.append(intro);
+    const intro=el('section',null,'pv-journey-intro');intro.append(el('p','YOUR TRIP AT A GLANCE','pv-eyebrow'),el('p',data.result.summary,'pv-lead'));const photo=el('img',null,'pv-journey-pet-photo');photo.src='/images/'+({dog:'emma.jpg',cat:'backpack_cat.jpg',bird:'Bird.png'}[plan.petType]||'family.jpg');photo.alt='A companion from the PetVoyage photo and illustration collection';photo.loading='lazy';intro.append(photo);root.append(intro,overview(data));
     const grid=el('div',null,'pv-itinerary-layout pv-itinerary-columns'+(data.plan.airlineName?' pv-itinerary-has-airline':'')),main=el('div',null,'pv-itinerary-column'),aside=el('div',null,'pv-itinerary-column');
     function policyCard(title, field, cls) {
       if (!data.result.species) return card(title, data.result[field], cls);
@@ -71,7 +82,7 @@
       });
       return section;
     }
-    main.append(destinationCard(data));
+    const requirements=destinationCard(data);requirements.id='trip-requirements';main.append(requirements);
     const bookingActions=el('div',null,'pv-journey-actions');bookingActions.append(link('Compare & book flights →','/flights/searchFlights?'+new URLSearchParams({from:plan.departureAirport||'',to:plan.destinationAirport||'',fromText:plan.departureCity||'',toText:plan.destinationCity||plan.destination||'',destinationCountry:plan.destination||'',depart:plan.departureDate||'',returnDate:plan.returnDate||'',pet:plan.petType,environment:'production',tripType:plan.tripType==='oneway'?'oneway':'roundtrip',...(plan.departureAirport&&plan.destinationAirport&&plan.departureDate&&(plan.returnDate||plan.tripType==='oneway')?{nuiteeSearch:'1'}:{})}),'pv-button'),link('Compare pet-friendly hotels ↓','#scout-hotels','pv-button'));main.append(bookingActions);
     const hotels = document.getElementById('scout-hotels');
     if (hotels) main.append(hotels);
@@ -96,8 +107,8 @@
       selection.append(el('p','Optional store suggestions. Check fit, delivery and your airline’s rules before purchase.','pv-fine-print'));
     }).catch(()=>{}); // Move the existing node; retain async results/listeners without refetching.
     const timeline=el('section',null,'pv-itinerary-card pv-timeline-section');timeline.append(el('p','FROM NOW TO DEPARTURE','pv-eyebrow'),el('h2','Your preparation timeline'));
-    const ol=el('ol',null,'pv-journey-timeline');data.result.timeline.forEach(t=>{const li=el('li');li.append(el('h3',t.when),el('p',t.action));ol.append(li)});timeline.append(ol);main.append(timeline);
-    aside.append(card('Details still to confirm',data.result.questions,'pv-open-questions'));
+    const ol=el('ol',null,'pv-journey-timeline');data.result.timeline.forEach(t=>{const li=el('li');li.append(el('h3',t.when),el('p',t.action));ol.append(li)});timeline.id='trip-preparation';timeline.append(ol);main.append(timeline);
+
     const vet=el('section',null,'pv-itinerary-card pv-vet-section');vet.append(el('h2','Plan your vet visit'),el('p','Find nearby clinics on our vet map, then confirm they provide the certificates and appointments your trip needs.'),link('Find nearby vets & health certificates','/findAVet','pv-button'));aside.append(vet);
     const tools=el('section',null,'pv-itinerary-card pv-trip-tools');tools.append(el('h2','Your next steps'));
     const actions=el('div',null,'pv-journey-actions');
