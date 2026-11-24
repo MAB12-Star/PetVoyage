@@ -14,10 +14,10 @@ async function submit(req,res){
  res.set('Cache-Control','no-store');
  if(!['https://www.petvoyage.ai','https://petvoyage.ai'].includes(req.get('origin')))return res.status(403).json({error:'Please submit this form from PetVoyage.'});
  const now=Date.now();for(const [key,value] of limits)if(value.until<now)limits.delete(key);
- const key=req.ip,limit=limits.get(key)||{count:0,until:now+600000};
- if(limit.count>=5||limits.size>10000)return res.status(429).json({error:'Please wait before sending another request.'});
- limit.count++;limits.set(key,limit);
  let msg;try{msg=message(req.body||{});}catch(e){return res.status(400).json({error:e.message});}
+ const key=req.ip+'|'+req.body.service,limit=limits.get(key)||{count:0,until:now+600000};
+ if(limit.count>=5||limits.size>10000){res.set('Retry-After',String(Math.max(1,Math.ceil((limit.until-now)/1000))));return res.status(429).json({error:'You have sent several requests. Please wait up to 10 minutes before trying again, or email admin@petvoyage.ai.'});}
+ limit.count++;limits.set(key,limit);
  try{
   if(!await require('./tripEmail').configuration())return res.status(503).json({error:'Please email admin@petvoyage.ai directly.'});
   const id=randomUUID(),payload=await require('./travelCheckoutStore').encrypt({id,owner:'website-service-request',environment:'production',kind:'service',message:msg});
