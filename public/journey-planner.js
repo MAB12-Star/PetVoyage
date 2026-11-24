@@ -59,8 +59,8 @@
       showFallback('Your policy details are available', data.error || 'Scout is temporarily unavailable.', data);
       return;
     }
-    status.replaceChildren(el('span','✦','pv-scout-orb'),el('div',saved?'Saved requirements':'Your pet travel requirements'));
-    const intro=el('section',null,'pv-journey-intro');const photo=el('img',null,'pv-journey-pet-photo');photo.src='/images/'+({dog:'emma.jpg',cat:'backpack_cat.jpg',bird:'Bird.png'}[plan.petType]||'family.jpg');photo.alt='A companion from the PetVoyage photo and illustration collection';photo.loading='lazy';intro.append(photo);
+    status.replaceChildren(el('span','✦','pv-scout-orb'),el('div',(saved?'Saved itinerary · ':'AI itinerary ready · ')+(data.plan.airlineName||'Airline not chosen')));
+    const intro=el('section',null,'pv-journey-intro');intro.append(el('p','YOUR TRIP AT A GLANCE','pv-eyebrow'),el('p',data.result.summary,'pv-lead'));const photo=el('img',null,'pv-journey-pet-photo');photo.src='/images/'+({dog:'emma.jpg',cat:'backpack_cat.jpg',bird:'Bird.png'}[plan.petType]||'family.jpg');photo.alt='A companion from the PetVoyage photo and illustration collection';photo.loading='lazy';intro.append(photo);root.append(intro);
     const grid=el('div',null,'pv-itinerary-layout pv-itinerary-columns'+(data.plan.airlineName?' pv-itinerary-has-airline':'')),main=el('div',null,'pv-itinerary-column'),aside=el('div',null,'pv-itinerary-column');
     function policyCard(title, field, cls) {
       if (!data.result.species) return card(title, data.result[field], cls);
@@ -71,10 +71,7 @@
       });
       return section;
     }
-    const requirements=destinationCard(data);requirements.id='trip-requirements';main.append(requirements);
-    const questions=[...new Set([...(data.result.questions||[]),...(data.result.species||[]).flatMap(p=>p.questions||[])].filter(q=>typeof q==='string'&&q.trim()))];
-    if(questions.length){const more=el('details',null,'pv-itinerary-card pv-requirement-questions');more.append(el('summary','Questions that may affect your requirements'));if(data.result.summary)more.append(el('p',data.result.summary));more.append(list(questions));main.append(more);}
-    aside.append(intro);
+    main.append(destinationCard(data));
     const bookingActions=el('div',null,'pv-journey-actions');bookingActions.append(link('Compare & book flights →','/flights/searchFlights?'+new URLSearchParams({from:plan.departureAirport||'',to:plan.destinationAirport||'',fromText:plan.departureCity||'',toText:plan.destinationCity||plan.destination||'',destinationCountry:plan.destination||'',depart:plan.departureDate||'',returnDate:plan.returnDate||'',pet:plan.petType,environment:'production',tripType:plan.tripType==='oneway'?'oneway':'roundtrip',...(plan.departureAirport&&plan.destinationAirport&&plan.departureDate&&(plan.returnDate||plan.tripType==='oneway')?{nuiteeSearch:'1'}:{})}),'pv-button'),link('Compare pet-friendly hotels ↓','#scout-hotels','pv-button'));main.append(bookingActions);
     const hotels = document.getElementById('scout-hotels');
     if (hotels) main.append(hotels);
@@ -99,9 +96,8 @@
       selection.append(el('p','Optional store suggestions. Check fit, delivery and your airline’s rules before purchase.','pv-fine-print'));
     }).catch(()=>{}); // Move the existing node; retain async results/listeners without refetching.
     const timeline=el('section',null,'pv-itinerary-card pv-timeline-section');timeline.append(el('p','FROM NOW TO DEPARTURE','pv-eyebrow'),el('h2','Your preparation timeline'));
-    if(data.preparation){const timing=el('section',null,'pv-itinerary-card');timing.append(el('h2','Preparation dates & gaps'));for(const task of data.preparation.tasks||[]){timing.append(el('h3',task.title),el('p','Planning window: '+task.windowStart+' through '+task.due),el('p',task.detail));const source=link('Official timing source · checked '+task.checkedAt,task.sourceUrl,'pv-text-link');source.target='_blank';source.rel='noopener noreferrer';timing.append(source);}if(data.preparation.missing?.length)timing.append(list(data.preparation.missing));timing.append(el('p',data.preparation.notice,'pv-fine-print'));main.append(timing);}
-    const ol=el('ol',null,'pv-journey-timeline');data.result.timeline.forEach(t=>{const li=el('li');li.append(el('h3',t.when),el('p',t.action));ol.append(li)});timeline.id='trip-preparation';timeline.append(ol);main.append(timeline);
-
+    const ol=el('ol',null,'pv-journey-timeline');data.result.timeline.forEach(t=>{const li=el('li');li.append(el('h3',t.when),el('p',t.action));ol.append(li)});timeline.append(ol);main.append(timeline);
+    aside.append(card('Details still to confirm',data.result.questions,'pv-open-questions'));
     const vet=el('section',null,'pv-itinerary-card pv-vet-section');vet.append(el('h2','Plan your vet visit'),el('p','Find nearby clinics on our vet map, then confirm they provide the certificates and appointments your trip needs.'),link('Find nearby vets & health certificates','/findAVet','pv-button'));aside.append(vet);
     const tools=el('section',null,'pv-itinerary-card pv-trip-tools');tools.append(el('h2','Your next steps'));
     const actions=el('div',null,'pv-journey-actions');

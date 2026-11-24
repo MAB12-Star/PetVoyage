@@ -16,5 +16,5 @@ const missing=checklist.build(planner.contextFor({origin:'United States',destina
 assert.ok(!JSON.stringify(missing).includes('Rabies vaccination required'));
 const both=planner.contextsFor({origin:'United States',destination:'Belgium',petType:'dog-and-cat'},doc,null);assert.deepEqual(both.map(c=>checklist.build(c).petType),['dog','cat']);
 const client=fs.readFileSync(require('node:path').join(__dirname,'../public/journey-planner.js'),'utf8');
-assert.ok(client.includes('const requirements=destinationCard(data)'));assert.ok(!client.includes("main.append(policyCard('Destination requirements'"));assert.ok(client.includes('older short summary'));assert.ok(client.includes('data.destinationChecklists?.length'));
+assert.ok(client.includes('main.append(destinationCard(data))'));assert.ok(!client.includes("main.append(policyCard('Destination requirements'"));assert.ok(client.includes('older short summary'));assert.ok(client.includes('data.destinationChecklists?.length'));
 console.log('PASS grouped species matching, hybrid exclusion, all 12 categories, full source details, unknown versus none, dog/cat separation, legacy saved plans and AI-failure checklist');
