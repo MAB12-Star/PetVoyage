@@ -22,7 +22,7 @@ function fields(query){
   environment:'production',
   sort:['best','price','stops','duration'].includes(text('sort'))?text('sort'):'best',bags:['any','cabin','checked','cabin_checked'].includes(text('bags'))?text('bags'):'any',
   placement:['any','cabin','hold'].includes(text('placement'))?text('placement'):'any',
-  fromText:text('fromText',220)||text('departureCity',220),toText:text('toText',220)||text('destinationCity',220)||text('destination',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
+  fromText:text('fromText',220)||text('departureCity',220),toText:text('toText',220)||text('destinationCity',220)||text('destination',220),airlineText:text('airlineText',160),airline:[...new Set(text('airline',220).toUpperCase().split(',').filter(v=>/^[A-Z0-9]{2,3}$/.test(v)))].join(','),maxPrice:text('maxPrice',10)
  };
  if(query.showAllAirlines==='1'){form.airline='';form.airlineText='';}
  return require('./flightDestinationChoice').apply(require('./flightTripTypes').read(form,query),query);
