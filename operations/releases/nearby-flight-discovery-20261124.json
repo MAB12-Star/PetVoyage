@@ -1,5 +1,5 @@
 {
-  "status": "tested-ready-to-deploy",
+  "status": "published",
   "rollback": "d905a9b1b2b6bd9daf9bfd963e54cea55858d704",
   "changes": [
     "Six nearby dates requested individually with two workers and progressive tile updates",
@@ -18,5 +18,22 @@
     "Provider coverage and pet-space confirmation remain separate",
     "Multicity excluded",
     "At most two nearby airports per endpoint and two paired combinations; not exhaustive airport coverage"
-  ]
+  ],
+  "commit": "a2e831e46c47f8b311c548f047f03ae7ad7d1a40",
+  "verifiedAt": "2026-11-24T21:01:35.327Z",
+  "liveChecks": [
+    {
+      "path": "/flights/searchFlights",
+      "status": 200
+    },
+    {
+      "path": "/js/flight-search-controls.js?v=20261124-progressive",
+      "status": 200
+    },
+    {
+      "path": "/js/flight-nearby-airports.js?v=20261124",
+      "status": 200
+    }
+  ],
+  "deviceVerification": "Simulated browser loading passed; actual browser/device and live rate results not verified."
 }
