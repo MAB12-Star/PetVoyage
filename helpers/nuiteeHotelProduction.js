@@ -71,6 +71,8 @@ function policyFor(item, details) {
 
     address: details.address || item.address || '',
 
+    phone: typeof details.phone==='string'?details.phone:typeof details.telephone==='string'?details.telephone:'',
+    website: typeof details.website==='string'&&/^https:\/\//i.test(details.website)?details.website:'',
     type: details.hotelType || '',
 
     conflict,
