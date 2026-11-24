@@ -124,7 +124,7 @@ async function search(form,options={}){
    .sort((a,b)=>a.offers[0].amount-b.offers[0].amount);
   const matching=require('./flightSearchExperience').rank(all.filter(journey=>require('./flightAirlineFilter').matches(journey,form.airline)),form,legs.length);
   const alternatives=form.airline&&!matching.length?require('./flightSearchExperience').rank(all,form,legs.length):[];
-  return {searchTabs:require('./flightSearchExperience').tabs(matching.length?matching:alternatives,form),journeys:matching.slice(0,30),total:matching.length,alternatives:alternatives.slice(0,30),alternativeTotal:alternatives.length,airlines:codes,airlineChoices:require('./flightAirlineFilter').choices(all,form),allAirlinesHref:require('./flightSearchReturnUrl')({flightForm:{...form,airline:'',airlineText:''}})};
+  return {searchTabs:require('./flightSearchExperience').tabs(matching.length?matching:alternatives,form),journeys:matching,total:matching.length,alternatives:alternatives,alternativeTotal:alternatives.length,airlines:codes,airlineChoices:require('./flightAirlineFilter').choices(all,form),allAirlinesHref:require('./flightSearchReturnUrl')({flightForm:{...form,airline:'',airlineText:''}})};
  }finally{activeSearches--;}
 }
 async function show(req,res,next){

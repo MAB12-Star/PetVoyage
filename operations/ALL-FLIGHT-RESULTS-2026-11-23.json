@@ -1,0 +1,6 @@
+{
+  "date": "2026-11-23",
+  "rollback": "/home/ec2-user/petvoyage-rollback/all-flights-20261123-1795492030305",
+  "change": "Remove 30 itinerary cap for matching and alternative results; count visible unique departures separately from full combinations; retain all matching returns",
+  "tests": "Five focused suites and syntax check passed"
+}
