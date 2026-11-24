@@ -1,5 +1,5 @@
 {
-  "status": "tested-ready-to-deploy",
+  "status": "published",
   "rollback": "f7a7407dd6ddf20cc4e77198c34dd8f7647a7de0",
   "scope": [
     "Append-only stable task IDs for new/rebuilt saved plans; legacy exact-text dedup retained",
@@ -22,5 +22,18 @@
     "No generated deadlines for unsupported airlines or routes; GOL passport/document exceptions require confirmation",
     "If AI materially changes task wording, it can create a new task; edits that remove task IDs cannot be reliably matched",
     "Date changes create separate scoped tasks; prior completed work is not removed"
-  ]
+  ],
+  "commit": "d313ea677f09d56bf49579b550e8859a9e580f1f",
+  "verifiedAt": "2026-11-24T21:28:36.897Z",
+  "liveChecks": [
+    {
+      "path": "/plan",
+      "status": 200
+    },
+    {
+      "path": "/journey-planner.js?v=checklist-20261124",
+      "status": 200
+    }
+  ],
+  "verificationLimit": "Isolated checklist and simulated DOM tests; live page/assets HTTP checked. No live customer save or AI generation invoked; device visual review pending."
 }

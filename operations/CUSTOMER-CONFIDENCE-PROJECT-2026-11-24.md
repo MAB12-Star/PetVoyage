@@ -40,3 +40,6 @@ Use /admin/booking-analytics for aggregate event counts. Planner-submit measures
 
 ### November 24 trip-results release
 Published 2034f89: compact Start here overview, existing requirements/preparation shortcuts and missing date/airline plus Scout questions. Existing official sources, To-Do handoff, photos and AI-failure fallback retained. Tests passed; live homepage, /plan and new assets HTTP 200. Visual/device review pending. Rollback e2207cd. Rule-derived deadlines and further AI improvements remain pending.
+
+### November 24 checklist timing release
+Published d313ea6. New saved/rebuilt plans use append-only stable task identifiers, preserving completed and in-progress tasks; legacy exact-text dedup retained. First verified timing increment: GOL dog/cat certificate suggested issuance window, Brazil domestic and Brazil–Mexico only, sourced to the August 2026 official guide checked November 24. Missing date/airline information and unsupported timing are explicit. Materially changed AI task wording may produce additional tasks. No customer migration. Tests passed and live /plan and JS verified HTTP 200; live customer save and physical device review not performed. Rollback f7a7407. Broader route deadlines remain pending.
