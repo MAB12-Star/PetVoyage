@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-23",
+  "rollback": "/home/ec2-user/petvoyage-rollback/stacked-airline-policy-20261123-1795491758323",
+  "change": "Restore expanded full-width vertical mobile airline pet-policy cards with logos and policy links, matching owner screenshot",
+  "status": "published",
+  "tests": [
+    "flight-search-experience",
+    "flight-results-render"
+  ]
+}
