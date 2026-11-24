@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-23",
+  "change": "Remove admin flight-search sandbox default and selector; force live search including nearby-price endpoint and stale links",
+  "rollback": "/home/ec2-user/petvoyage-rollback/live-flight-search-20261123-1795490372811",
+  "separateWorkflowTestingUnchanged": true,
+  "tests": "Six focused regression suites passed",
+  "status": "published",
+  "liveVerification": "HTTP 200 on stale environment=sandbox URL; rendered Flights · Live search and data-price-environment=production; no test-inventory label. Admin production hidden field verified by rendered-template regression test."
+}

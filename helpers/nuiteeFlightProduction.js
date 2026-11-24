@@ -19,7 +19,7 @@ function fields(query){
   breed:text('breed'),weight:text('weight',8),dimensions:text('dimensions',40),
   cabin:['Economy','PremiumEconomy','Business','First'].includes(text('cabin'))?text('cabin'):'Economy',
   nonstop:query.nonstop==='1',refundable:query.refundable==='1',
-  environment:query.environment==='production'?'production':'sandbox',
+  environment:'production',
   sort:['best','price','stops','duration'].includes(text('sort'))?text('sort'):'best',bags:['any','cabin','checked','cabin_checked'].includes(text('bags'))?text('bags'):'any',
   placement:['any','cabin','hold'].includes(text('placement'))?text('placement'):'any',
   fromText:text('fromText',220)||text('departureCity',220),toText:text('toText',220)||text('destinationCity',220)||text('destination',220),airlineText:text('airlineText',160),airline:text('airline',3).toUpperCase(),maxPrice:text('maxPrice',10)
@@ -128,7 +128,7 @@ async function search(form,options={}){
  }finally{activeSearches--;}
 }
 async function show(req,res,next){
- const form=fields(req.query); if(req.user?.role!=='admin')form.environment='production';
+ const form=fields(req.query);
  let result=null,error='';
  res.set('Cache-Control','private, no-store');const landingSeo=require('./publicTravelSeo').build(req,'flight');res.set('X-Robots-Tag',landingSeo.robots);
  if(req.query.nuiteeSearch==='1'&&!require('./customerTravelAccess').searchBudget(req))return res.status(429).send('Please wait a few minutes before searching again.');

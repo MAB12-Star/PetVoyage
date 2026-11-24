@@ -3,7 +3,7 @@ const cache=new Map(),pending=new Map();
 async function handle(req,res,next){
  res.set('Cache-Control','private, no-store');
  try{
-  const api=require('./nuiteeFlightProduction'),form=api.fields(req.query);if(req.user?.role!=='admin')form.environment='production';api.validate(form);
+  const api=require('./nuiteeFlightProduction'),form=api.fields(req.query);api.validate(form);
   if(form.tripType==='multicity')return res.status(400).json({error:'Nearby-date comparison is for one-way or round-trip searches.'});
   const key=JSON.stringify(form),entry=cache.get(key);if(entry&&entry.until>Date.now())return res.json(entry.value);
   let job=pending.get(key);

@@ -13,7 +13,7 @@
 <label>Carrier dimensions (cm)<input name="dimensions" value="<%= form.dimensions %>" placeholder="Length × width × height" maxlength="40"></label>
 <p class="pv-shop-muted">Policy filters help narrow flights; they do not confirm your pet’s eligibility or space. Cargo quotes are arranged separately.</p>
 </div></details>
-<% if(typeof isAdmin!=='undefined'&&isAdmin){ %><details class="pv-flight-filter-group"><summary>Search settings · admin</summary><div class="pv-flight-filter-fields"><label>Search inventory<select name="environment"><option value="sandbox" <%= form.environment==='sandbox'?'selected':'' %>>Test inventory</option><option value="production" <%= form.environment==='production'?'selected':'' %>>Live fares</option></select></label>
+<% if(typeof isAdmin!=='undefined'&&isAdmin){ %><details class="pv-flight-filter-group"><summary>Search settings · admin</summary><div class="pv-flight-filter-fields"><input type="hidden" name="environment" value="production">
 <label>Booking market (optional)<select name="country"><option value="">Provider default</option><% for(const c of guestCountries){ %><option value="<%= c.code %>" <%= form.country===c.code?'selected':'' %>><%= c.name %></option><% } %></select></label><p class="pv-shop-muted">Leave the market blank to use the provider default.</p></div></details><% } %>
 <button type="submit" class="pv-button">Apply filters</button>
 </div></details>

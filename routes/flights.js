@@ -111,7 +111,7 @@ router.post('/discover',(req,res)=>{try{if(/^[a-f0-9]{24}$/i.test(String(req.bod
 router.get('/nearby-prices',require('../helpers/customerTravelAccess').browse,require('../helpers/flightNearbyPrices').handle);
 router.get('/searchFlights', async (req, res, next) => {
   if (req.query.legacy === '1' || req.user?.role !== 'admin' && !await require('../helpers/customerTravelAccess').enabled('flight')) return next();
-  if(req.user?.role!=='admin')req.query.environment='production';
+  req.query.environment='production';
   return require('../helpers/nuiteeFlightProduction').show(req, res, next);
 });
 router.get('/searchFlights', (req, res) => {
