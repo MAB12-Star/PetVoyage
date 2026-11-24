@@ -9,7 +9,7 @@
 
     
 
-    <label>Maximum stay total<input type="number" name="maxTotal" min="1" max="1000000" step="0.01" placeholder="Any budget" value="<%= hotelSettings.maxTotal %>"></label>
+    <fieldset class="pv-hotel-price-range" data-hotel-price-range><legend>Total stay price (<%= hotelSettings.currency %>)</legend><input type="hidden" name="minTotal" value="<%= hotelSettings.minTotal||'' %>"><input type="hidden" name="maxTotal" value="<%= hotelSettings.maxTotal %>"><% const priceCap=Math.max(1000,Math.ceil(Math.max(hotelSettings.maxTotal||0,hotelSettings.minTotal||0,...(hotels||[]).map(h=>Number(h.rate?.total)||0))/100)*100); %><div class="pv-price-range-values"><output data-budget-low><%= hotelSettings.minTotal||0 %></output><output data-budget-high><%= hotelSettings.maxTotal||'Any price' %></output></div><div class="pv-price-range-track"><input type="range" min="0" max="<%= priceCap %>" step="1" value="<%= hotelSettings.minTotal||0 %>" data-budget-min aria-label="Minimum total stay price"><input type="range" min="0" max="<%= priceCap %>" step="1" value="<%= hotelSettings.maxTotal||priceCap %>" data-budget-max aria-label="Maximum total stay price"></div><button type="button" data-clear-hotel-budget>Any price</button></fieldset>
 
     <label>Guest rating<select name="rating"><option value="">Any rating</option><% for(const r of ['7','8','9']){ %><option value="<%= r %>" <%= hotelSettings.rating===r?'selected':'' %>><%= r %>+</option><% } %></select></label>
 

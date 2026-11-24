@@ -231,6 +231,7 @@ function settingsFrom(query) {
 
     type: typeof query.type === 'string' ? query.type : '',
 
+    minTotal: Number(query.minTotal)>0 && Number(query.minTotal)<=1000000?Number(query.minTotal):'',
     maxTotal: Number(query.maxTotal) > 0 && Number(query.maxTotal) <= 1000000 ? Number(query.maxTotal) : '',
 
     sort: ['price','rating','name'].includes(query.sort) ? query.sort : 'name'
@@ -325,7 +326,7 @@ async function ratesFor(hotels, settings) {
 
     const total=totals.reduce((sum,value)=>sum+value,0);
 
-    if(settings.maxTotal&&total>settings.maxTotal)return [];
+    if(settings.minTotal&&total<settings.minTotal||settings.maxTotal&&total>settings.maxTotal)return [];
 
     return [{mappedRoomId:rates.every(r=>r.mappedRoomId===rates[0].mappedRoomId)?rates[0].mappedRoomId:undefined,offerId:room.offerId,total,refundable,breakfast,room:rates.map(rate=>rate.name).join(' + '),meal:rates.map(rate=>rate.boardName).join(' + ')}];
 
@@ -411,7 +412,7 @@ async function show(req, res) {
 
 }));
 
-      if((settings.refundable||settings.breakfast||settings.maxTotal))hotels=hotels.filter(hotel=>hotel.rate);
+      if((settings.refundable||settings.breakfast||settings.minTotal||settings.maxTotal))hotels=hotels.filter(hotel=>hotel.rate);
 
       hotels.sort((a,b)=>settings.sort==='price'?(a.rate?.total??Infinity)-(b.rate?.total??Infinity):
 
