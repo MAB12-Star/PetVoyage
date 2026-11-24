@@ -28,7 +28,7 @@
 
 <!-- Modal -->
 <div class="modal fade" id="taxiAdModal-<%= _uid %>" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog">
+  <div class="modal-dialog modal-dialog-scrollable pv-service-request-dialog">
     <form class="modal-content" id="taxi-ad-form-<%= _uid %>">
       <div class="modal-header">
         <h5 class="modal-title">Request Airport Taxi</h5>
@@ -104,3 +104,5 @@
 </script>
 
 <style>.taxi-ad{width:100%;max-width:360px;margin-inline:auto}.taxi-ad>.card-body{padding:16px}.taxi-ad .card-body>img{display:block;width:100%;height:140px;max-height:140px!important;object-fit:contain;margin:0 auto 12px}.taxi-ad .card-title{font-size:20px;line-height:1.3;margin:0 0 8px}.taxi-ad .card-text{font-size:14px;line-height:1.45;margin:0 0 14px}.taxi-ad .btn-warning{background:#176b70;border-color:#176b70;color:white;border-radius:12px;padding:10px 14px;font-size:15px;min-height:44px}.taxi-ad .btn-warning:hover{background:#104e54;border-color:#104e54;color:white}</style>
+
+<style>.pv-service-request-dialog{width:calc(100% - 32px);max-width:760px;margin:16px auto;height:calc(100dvh - 32px)}.pv-service-request-dialog .modal-content{display:flex;flex-direction:column;max-height:100%;overflow:hidden;border-radius:16px}.pv-service-request-dialog .modal-header,.pv-service-request-dialog .modal-footer{flex-shrink:0;padding:12px 18px;background:white}.pv-service-request-dialog .modal-header{display:flex;align-items:center;gap:16px}.pv-service-request-dialog .modal-title{font-size:20px;line-height:1.3;margin:0;min-width:0}.pv-service-request-dialog .btn-close{flex:0 0 auto}.pv-service-request-dialog .modal-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:14px 18px}.pv-service-request-dialog .form-label{font-size:14px;margin-bottom:4px}.pv-service-request-dialog .form-control,.pv-service-request-dialog .form-select{font-size:16px;min-height:40px;padding:7px 10px}.pv-service-request-dialog fieldset{margin-bottom:14px!important}.pv-service-request-dialog legend{font-size:16px;margin-bottom:8px}.pv-service-request-dialog .modal-footer .btn{min-height:40px;font-size:14px;padding:8px 16px}@media(max-width:600px){.pv-service-request-dialog{width:calc(100% - 16px);height:calc(100dvh - 16px);margin:8px auto}.pv-service-request-dialog .modal-body{padding:12px 14px}}</style>
