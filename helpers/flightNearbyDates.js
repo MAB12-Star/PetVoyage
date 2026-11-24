@@ -9,8 +9,8 @@ function link(form){
  }
  return '/flights/searchFlights?'+query.toString();
 }
-async function compare(form,current,search){
- return boundedMap(offsets,async offset=>{
+async function compare(form,current,search,selectedOffsets=offsets){
+ return boundedMap(selectedOffsets,async offset=>{
   const candidate={...form,depart:shift(form.depart,offset),returnDate:form.returnDate?shift(form.returnDate,offset):''};
   const row={depart:candidate.depart,returnDate:candidate.returnDate,selected:offset===0,amount:null,notice:'No matching offers',href:link(candidate)};
   if(candidate.depart<new Date().toISOString().slice(0,10)){row.notice='Past date';return row;}

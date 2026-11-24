@@ -1,0 +1,22 @@
+{
+  "status": "tested-ready-to-deploy",
+  "rollback": "d905a9b1b2b6bd9daf9bfd963e54cea55858d704",
+  "changes": [
+    "Six nearby dates requested individually with two workers and progressive tile updates",
+    "Empty main results automatically check up to six nearby airport combinations after date comparisons",
+    "Airport candidates within 100 km straight-line and same country; actual airport codes retained in links; original search unchanged"
+  ],
+  "tests": [
+    "flight-nearby-progressive",
+    "flight-nearby-week",
+    "flight-nearby-city-code",
+    "flight-ux-validation",
+    "flight-results-render"
+  ],
+  "limits": [
+    "No live date-specific rate requests performed in verification",
+    "Provider coverage and pet-space confirmation remain separate",
+    "Multicity excluded",
+    "At most two nearby airports per endpoint and two paired combinations; not exhaustive airport coverage"
+  ]
+}
