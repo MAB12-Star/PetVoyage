@@ -109,7 +109,7 @@ router.get('/country/:country', mw.attachAds, async (req, res) => {
     // Resolve requested pet; fall back to first
     const defaultPetKey = petEntries[0][0];
     const requestedSlug = slugKey(selectedPetTypeRaw) || slugKey(defaultPetKey);
-    const petKey = petSlugToKey[requestedSlug] || defaultPetKey;
+    const petKey = require('../helpers/countryPetSelection').resolve(regulations, selectedPetTypeRaw) || defaultPetKey;
 
     const petLabel = allPets ? 'All pet types' : String(petKey || '').trim();
 
