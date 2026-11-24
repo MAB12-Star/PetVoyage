@@ -1,5 +1,5 @@
 {
-  "status": "tested-ready-to-deploy",
+  "status": "published",
   "rollback": "ce75d5719eceef37bf947d9eda70ec390e27c8af",
   "scope": [
     "One optional text area per existing requirements question",
@@ -22,5 +22,13 @@
     "scout-recovery",
     "scout-destination-requirements",
     "journey-cross-promotion"
-  ]
+  ],
+  "commit": "ca45d4c69d9facf7496778839e579367f40ac5f7",
+  "verifiedAt": "2026-11-24T22:01:18.080Z",
+  "liveChecks": {
+    "script": 200,
+    "missingTrip": 400,
+    "crossOrigin": 403
+  },
+  "verificationLimit": "Mocked AI response and simulated DOM end-to-end; deployed script and endpoint rejection paths verified. Live model output, customer saves and physical device visuals not exercised."
 }
