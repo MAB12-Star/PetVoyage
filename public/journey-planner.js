@@ -72,6 +72,9 @@
       return section;
     }
     main.append(destinationCard(data));
+    const questions=[...new Set([...(data.result.questions||[]),...(data.result.species||[]).flatMap(p=>p.questions||[])].filter(q=>typeof q==='string'&&q.trim()))];
+    if(questions.length){const followUp=el('details',null,'pv-itinerary-card pv-requirement-questions');followUp.open=true;followUp.append(el('summary','Questions that may affect your requirements'),list(questions));main.append(followUp);}
+
     const bookingActions=el('div',null,'pv-journey-actions');bookingActions.append(link('Compare & book flights →','/flights/searchFlights?'+new URLSearchParams({from:plan.departureAirport||'',to:plan.destinationAirport||'',fromText:plan.departureCity||'',toText:plan.destinationCity||plan.destination||'',destinationCountry:plan.destination||'',depart:plan.departureDate||'',returnDate:plan.returnDate||'',pet:plan.petType,environment:'production',tripType:plan.tripType==='oneway'?'oneway':'roundtrip',...(plan.departureAirport&&plan.destinationAirport&&plan.departureDate&&(plan.returnDate||plan.tripType==='oneway')?{nuiteeSearch:'1'}:{})}),'pv-button'),link('Compare pet-friendly hotels ↓','#scout-hotels','pv-button'));main.append(bookingActions);
     const hotels = document.getElementById('scout-hotels');
     if (hotels) main.append(hotels);
@@ -97,7 +100,7 @@
     }).catch(()=>{}); // Move the existing node; retain async results/listeners without refetching.
     const timeline=el('section',null,'pv-itinerary-card pv-timeline-section');timeline.append(el('p','FROM NOW TO DEPARTURE','pv-eyebrow'),el('h2','Your preparation timeline'));
     const ol=el('ol',null,'pv-journey-timeline');data.result.timeline.forEach(t=>{const li=el('li');li.append(el('h3',t.when),el('p',t.action));ol.append(li)});timeline.append(ol);main.append(timeline);
-    aside.append(card('Details still to confirm',data.result.questions,'pv-open-questions'));
+
     const vet=el('section',null,'pv-itinerary-card pv-vet-section');vet.append(el('h2','Plan your vet visit'),el('p','Find nearby clinics on our vet map, then confirm they provide the certificates and appointments your trip needs.'),link('Find nearby vets & health certificates','/findAVet','pv-button'));aside.append(vet);
     const tools=el('section',null,'pv-itinerary-card pv-trip-tools');tools.append(el('h2','Your next steps'));
     const actions=el('div',null,'pv-journey-actions');

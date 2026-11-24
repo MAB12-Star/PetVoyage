@@ -25,7 +25,7 @@
   <% if(plan.airlineId){ %></details><% } %>
   <script id="journey-input" type="application/json"><%- JSON.stringify({plan,saved:savedJourney || null,signedIn:!!currentUser}).replace(/</g,'\\u003c') %></script>
   <script id="scout-booking-airlines" type="application/json"><%- JSON.stringify(airlines.map(a=>({_id:String(a._id),airlineCode:a.airlineCode,name:a.name}))).replace(/</g,'\\u003c') %></script>
-  <script src="/journey-planner.js?v=restored-original-20261124" defer></script>
+  <script src="/journey-planner.js?v=open-questions-20261124" defer></script>
   <script src="/js/travel-typeahead.js" defer></script>
   <script src="/js/scout-booking.js?v=1" defer></script>
 <script src="/js/scout-hotel-discovery.js?v=3" defer></script>
