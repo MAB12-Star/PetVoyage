@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-24",
+  "status": "published",
+  "rollback": "/home/ec2-user/petvoyage-rollback/top-other-flights-20261124-1795535633112",
+  "changes": [
+    "Factual current-search minimum and range, with no historical high/low claims",
+    "First three ranked departures followed by Other departing flights",
+    "Eight departures initially, View more adds ten at a time; all provider results retained",
+    "All matching return combinations available after departure selection"
+  ],
+  "tests": [
+    "flight-progressive-results",
+    "flight-results-render",
+    "flight-search-experience",
+    "flight-fare-groups",
+    "Browser script syntax"
+  ],
+  "browserVerification": "Blocked by Chrome navigation timeout; interactive live verification incomplete"
+}
