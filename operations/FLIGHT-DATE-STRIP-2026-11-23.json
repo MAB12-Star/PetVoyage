@@ -1,0 +1,6 @@
+{
+  "date": "2026-11-23",
+  "rollback": "/home/ec2-user/petvoyage-rollback/date-strip-20261123-1795490982934",
+  "changes": "Seven compact dates; same round-trip length; cached nearby comparisons limited to two simultaneous provider searches",
+  "tests": "Four suites passed"
+}
