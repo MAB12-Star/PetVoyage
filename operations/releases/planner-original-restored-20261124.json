@@ -1,0 +1,10 @@
+{
+  "status": "published",
+  "commit": "8e2951400fe98c278e24011eba235a2db8352f78",
+  "layoutBaseline": "e2207cd",
+  "rollback": "f386d60",
+  "verifiedAt": "2026-11-24T21:54:59.700Z",
+  "verification": "Live planner JS matches pre-Start here baseline byte for byte; /plan HTTP 200; existing recovery, requirement, cross-promotion and photo tests passed.",
+  "scope": "Original heading, introductory summary/photo placement and columns restored; no Start here or later preparation panel. Backend checklist and policy records unchanged.",
+  "limits": "Physical browser/device screenshot review not performed."
+}

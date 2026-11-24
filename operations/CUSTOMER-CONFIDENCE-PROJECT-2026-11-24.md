@@ -46,3 +46,6 @@ Published d313ea6. New saved/rebuilt plans use append-only stable task identifie
 
 ### Owner correction: requirements first
 November 24: removed Start here panel after owner feedback. Animal/country requirements now lead, follow-up questions are closed below them, and photos remain. This supersedes the prior overview design; future enhancements must not place generic planning instructions above the requested requirements. Published c4cc2a4.
+
+### Owner-requested exact layout restoration
+Published 8e29514: restore planner JS, CSS and template from e2207cd, before Start here; only script cache version changed. This supersedes the requirements-first layout experiment. Preserve this original heading, summary, photo placement and columns. Backend checklist deduplication and policy database corrections remain. The new preparation-date display is no longer on this restored page. Live JS verified byte-for-byte against baseline; broader device visual review not performed.
