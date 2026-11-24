@@ -1,0 +1,47 @@
+{
+  "status": "published-live-verified",
+  "publishedAt": "2026-11-24T21:06:37.764Z",
+  "inserted": [
+    {
+      "code": "AD",
+      "id": "6b05fc4c418ba604036d3bf4"
+    },
+    {
+      "code": "CM",
+      "id": "6b05fc4c418ba604036d3bf2"
+    }
+  ],
+  "liveChecks": [
+    {
+      "code": "AD",
+      "url": "https://www.petvoyage.ai/airlines/azul-brazilian-airlines",
+      "status": 200,
+      "checkedDateVisible": true,
+      "sourceLink": true
+    },
+    {
+      "code": "CM",
+      "url": "https://www.petvoyage.ai/airlines/copa-airlines",
+      "status": 200,
+      "checkedDateVisible": true,
+      "sourceLink": true
+    },
+    {
+      "code": "G3",
+      "url": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+      "status": 200,
+      "checkedDateVisible": true,
+      "sourceLink": true
+    }
+  ],
+  "effectiveDate": "Current sources do not state policy effective dates; checked November 24, 2026",
+  "scope": "Ordinary dog/cat cabin and checked baggage. Government requirements unchanged.",
+  "uncertainty": [
+    "GOL international fee conflicts withheld",
+    "GOLLOG cargo availability not established",
+    "Copa older contract age differs; current pet page used",
+    "Azul Brazil-to-US dog restriction is airline policy, not a blanket CDC rule"
+  ],
+  "rollback": "rollback.json preserves full prior G3 public record and records CM/AD absent; rollback must compare current versions",
+  "validationNote": "Initial post-write check matched historical airline name in internal provenance notes; corrected check validates public policy text and live output."
+}

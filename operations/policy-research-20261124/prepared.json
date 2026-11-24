@@ -1,0 +1,85 @@
+{
+  "status": "prepared",
+  "checkedAt": "2026-11-24",
+  "docs": [
+    {
+      "airlineCode": "CM",
+      "name": "Copa Airlines",
+      "slug": "copa-airlines",
+      "airlineURL": "https://www.copaair.com/",
+      "petPolicyURL": "https://www.copaair.com/en-us/travel-information/special-assistance/traveling-with-pets/",
+      "inCompartment": "yes",
+      "inCompartmentAnimals": [
+        "Dog",
+        "Cat"
+      ],
+      "inCargo": "no",
+      "healthCertificate": "yes",
+      "ImprovedPetPolicySummary": "<p>Dogs and cats may travel in cabin with their carrier, up to 10 kg combined. Reserve pet space at least 48 hours ahead; one pet per passenger. The soft-sided carrier limit is 45.7 × 28 × 28 cm and it stays under the seat. Ordinary pets must be at least 16 weeks old; the airline specifies 24 weeks for US travel. Connections involving another airline are not accepted for this service. A vaccination record, health certificate and cabin transport form are required. Pets are not accepted as checked baggage; contact Copa Mascotas separately for cargo assessment. Confirm route, transit, return requirements and pet space before buying.</p><p>Checked November 24, 2026. Effective date not stated. <a href=\"https://www.copaair.com/en-us/travel-information/special-assistance/traveling-with-pets/\" target=\"_blank\" rel=\"noopener noreferrer\">Official pet policy</a></p>",
+      "identityReview": {
+        "status": "verified",
+        "policyNeedsReview": false,
+        "checkedAt": "2026-11-24",
+        "sourceUrls": [
+          "https://www.copaair.com/en-us/travel-information/special-assistance/traveling-with-pets/",
+          "https://www.iata.org/en/about/members/airline-list/copa-airlines/70/",
+          "https://www.copaair.com/assets/contrato-de-transporte-en-jun-2025.pdf"
+        ],
+        "coverageGaps": [
+          "Cargo eligibility requires separate assessment.",
+          "Older contract has different minimum age; current passenger pet page used for age."
+        ],
+        "effectiveDate": null
+      }
+    },
+    {
+      "airlineCode": "AD",
+      "name": "Azul Brazilian Airlines",
+      "slug": "azul-brazilian-airlines",
+      "airlineURL": "https://www.voeazul.com.br/",
+      "petPolicyURL": "https://www.voeazul.com.br/us/en/your-trip/pet-in-the-cabin",
+      "inCompartment": "yes",
+      "inCompartmentAnimals": [
+        "Dog",
+        "Cat"
+      ],
+      "inCargo": "no",
+      "ImprovedPetPolicySummary": "<p>Azul-operated flights accept cabin dogs and cats up to 10 kg including the carrier. Carrier maximum: 43 cm long × 31.5 cm wide × 20 cm high. Minimum age is four months; US travel requires six months. The pet stays in its carrier under the seat. Azul does not offer this pet service in the hold or on partner-operated flights. Azul’s published policy excludes ordinary dogs from Brazil-to-US travel; US-to-Brazil dogs may use the service subject to acceptance. Cats may travel in either direction subject to the required documents. Confirm each operating carrier, itinerary and available pet space before booking. Azul Conecta is a separate carrier; these rules do not establish acceptance on Conecta. Government entry rules must be checked separately.</p><p>Checked November 24, 2026. Effective date not stated. <a href=\"https://www.voeazul.com.br/us/en/your-trip/pet-in-the-cabin\" target=\"_blank\" rel=\"noopener noreferrer\">Official pet policy</a></p>",
+      "identityReview": {
+        "status": "verified",
+        "policyNeedsReview": false,
+        "checkedAt": "2026-11-24",
+        "sourceUrls": [
+          "https://www.voeazul.com.br/us/en/your-trip/pet-in-the-cabin",
+          "https://www.iata.org/en/about/members/airline-list/azul-brazilian-airlines/440/"
+        ],
+        "coverageGaps": [
+          "Airline US dog restriction recorded as carrier policy, not a statement that CDC universally prohibits Brazil-origin dogs.",
+          "Government requirements and service-animal exceptions not independently reviewed in this batch."
+        ],
+        "effectiveDate": null
+      }
+    }
+  ],
+  "gol": {
+    "inCompartment": "yes",
+    "inCompartmentAnimals": [
+      "Dog",
+      "Cat"
+    ],
+    "inCargo": "no",
+    "inCargoAnimals": [],
+    "healthCertificate": "yes",
+    "healthVaccinations": [
+      "Rabies"
+    ],
+    "esAnimals": "no",
+    "ImprovedPetPolicySummary": "<p>GOL Dog&Cat Cabine accepts dogs and cats up to 12 kg including the carrier; Caracas flights have a 6 kg limit. This service is unavailable to or from the United States, Europe and Fernando de Noronha. The pet remains in its carrier beneath the seat. Dog&Cat + Espaço is suspended. GOLLOG cargo availability must be confirmed separately; conflicting or older service descriptions do not establish availability. International prices on the current page conflict, so no definitive international fee is quoted here. The August 2026 documentation guide requires pets to be at least six months old, a veterinary health certificate valid for ten days, and valid rabies documentation. Reservations involving another airline are excluded. Check the complete guide and confirm pet space before booking.</p><p>Checked November 24, 2026. Effective date not stated. <a href=\"https://www.voegol.com.br/servicos-gol/viajando-com-animais\" target=\"_blank\" rel=\"noopener noreferrer\">Official pet policy</a> · <a href=\"https://www.voegol.com.br/documents/d/guest/gol_regras-e-documentacao-viajando-com-animais_ago-2026-pdf\">Official documentation guide</a></p>"
+  },
+  "urls": {
+    "copa": "https://www.copaair.com/en-us/travel-information/special-assistance/traveling-with-pets/",
+    "azul": "https://www.voeazul.com.br/us/en/your-trip/pet-in-the-cabin",
+    "gol": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+    "golGuide": "https://www.voegol.com.br/documents/d/guest/gol_regras-e-documentacao-viajando-com-animais_ago-2026-pdf"
+  }
+}

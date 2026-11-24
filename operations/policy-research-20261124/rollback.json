@@ -1,0 +1,160 @@
+{
+  "before": [
+    {
+      "_id": "677345dae3fb062cac41ef96",
+      "airlineCode": "G3",
+      "__v": 0,
+      "author": null,
+      "reviews": [],
+      "name": "Gol Transportes Aéreos",
+      "ImprovedPetPolicySummary": "<h3>Air New Zealand Pet Travel Policy Summary:</h3>\n<ul>\n<li>Cats and dogs are allowed as checked-in baggage on domestic flights.</li>\n<li>International pet travel requirements vary by destination.</li>\n<li>Pets in cabin must be in IATA-approved carriers permitting natural movement.</li>\n<li>The pet and carrier must adhere to weight and size limits.</li>\n<li>Service animals are welcomed on all flights, provided they are accredited.</li>\n<li>Extra requirements may apply based on destination.</li>\n<li>Prior reservation is necessary for all pet travel.</li>\n<li>Passengers must comply with documentation and carrier specifications.</li>\n<li>For further details, visit <a href=\"https://www.airnewzealand.com/pets\">Air New Zealand's pet travel page</a> or consult <a href=\"https://www.iata.org/en/programs/cargo/live-animals/pets/\">IATA Live Animal Regulations</a>.</li>\n</ul>",
+      "PetPolicySummary": "Traveling with Pets: Cats and dogs can travel as checked-in baggage on Air New Zealand domestic flights. International pet travel requirements vary by destination. Pets in the cabin must be in IATA-approved carriers that allow the animal to stand, turn around, and lie down naturally. The pet and carrier must not exceed weight and size limits. Service animals are welcomed on both domestic and international flights, provided they are accredited. Additional requirements may apply based on the destination. Prior reservation is required for all pet travel, and passengers must adhere to documentation and carrier specifications. For more details, visit Air New Zealand's pet travel page or consult IATA Live Animal Regulations.",
+      "website": "www.airnewzealand.com",
+      "petPolicyURL": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+      "slug": "gol-transportes-areos",
+      "brachycephalic": "Yes",
+      "dangerousBreeds": "No",
+      "esAnimals": "No",
+      "healthCertificate": "No",
+      "healthVaccinations": [
+        "Rabies"
+      ],
+      "microchip": "No",
+      "petShipping": "Yes",
+      "serviceAnimals": "Yes",
+      "inCargoAnimals": [],
+      "inCompartmentAnimals": [],
+      "brachycephalicBreedList": "Dogs: Affenpinscher (all breeds)\nBoston Terrier\nBoxer (all breeds)\nBrussels Griffon\nBulldog (all breeds)\nCane Corso\nChow Chow\nDogue de Bordeaux\nEnglish Toy Spaniel\nJapanese Chin\nLhasa Apso\nMastiff (all breeds)\nPit Bull\nPresa Canario\nPug (all breeds)\nPekingese\nShih Tzu\nCats: Burmese\nHimalayan\nPersian",
+      "dangerousBreedList": "American Pit Bull Terrier\nDogo Argentino\nJapanese Tosa\nBrazilian Fila",
+      "inCargo": "Yes",
+      "inCompartment": "Yes",
+      "brachycephalicBreedsList": "Dogs: Affenpinscher (all breeds),\nBoston Terrier,\nBoxer (all breeds),\nBrussels Griffon,\nBulldog (all breeds),\nCane Corso,\nChow Chow,\nDogue de Bordeaux,\nEnglish Toy Spaniel,\nJapanese Chin,\nLhasa Apso,\nMastiff (all breeds),\nPit Bull,\nPresa Canario,\nPug (all breeds),\nPekingese,\nShih Tzu,\nCats: Burmese,\nHimalayan,\nPersian",
+      "cargoPlane": "Yes",
+      "dangerousBreedsList": "American Pit Bull Terrier,\nDogo Argentino,\nJapanese Tosa,\nBrazilian Fila,",
+      "Name": "Gol Transportes Aéreos",
+      "Pet Link Page": "https://www.airnewzealand.co.nz/travelling-with-pets",
+      "healthDocumentationDetails": "Do not need to provide vaccination or vet information for your pet's travel on domestic flights around New Zealand. The New Zealand Ministry for Primary Industries (MPI) does not permit the use of sedation for pets travelling by air.  As all pets must pass MPI Certification prior to export by air, pets cannot be under the influence of sedation for any domestic or international flights.",
+      "inCargoDetails": "Air New Zealand carries animals in accordance with the current standards published in the IATA Live Animal Regulations.\nConstruction of cat or dog carrier:  Fibreglass, metal, rigid plastic, welded metal mesh, solid wood, and plywood carriers;  Ventilation holes are only permitted on the upper half of three sides, excluding the door; The door must be open and covered with welded mesh, bars etc., nose and paw-proof; The door must form the whole of one end of the carrier (can be sliding or hinged) and can't be accidentally opened; The floor must be solid and leak-proof and the interior must be smooth with nothing sticking out;Spacer bar must be fitted in the middle on three sides (not the door). Handles should allow easy carriage of the carrier; Wheels are permitted but must be removed or inoperable when carried;  Water container must be fitted in the carrier Door locking and latching: The top and bottom of a plastic carrier must be fixed together using either 'bolt tightened' or another 2-step method e.g. screw & dial; Minimum fasteners include one at each corner and at least 1 down each side, carriers longer than 60cm must have minimum of 2 fasteners each side; Door hinge & locking pins on rigid plastic carriers must engage the carrier by at least 1.6cm beyond the horizontal extrusion above and below the door opening; Cable ties must be attached to all four corners of the carrier's door to prevent it from being prised open by the animal; Inside the carrier: You must include appropriate and proportionate absorbent material e.g. paper, shredded newspaper or puppy pee pad; You can include a blanket in the carrier; Please ensure your pet has had food and water prior to travelling. Use of cable ties:Airport staff may use a cable tie. as a secondary means of securing a cage and preventing accidental opening. Size: Adequate ventilation on the upper section of three sides (not including the door)\nTop and bottom fixed together e.g. tightened bolt and screw at each corner. Minimum of 1 fixing on sides for carriers under 60 cm; minimum of 2 if carrier exceeds 60 cm\nSpace bar fitted on three sides\nLeak-proof floor; Locking pins must extend a minimum of 1.6 cm into the top and bottom lips; Water container",
+      "inCompartmentDetails": "Air New Zealand carries animals in accordance with the current standards published in the IATA Live Animal Regulations.\nConstruction of cat or dog carrier:  Fibreglass, metal, rigid plastic, welded metal mesh, solid wood, and plywood carriers;  Ventilation holes are only permitted on the upper half of three sides, excluding the door; The door must be open and covered with welded mesh, bars etc., nose and paw-proof; The door must form the whole of one end of the carrier (can be sliding or hinged) and can't be accidentally opened; The floor must be solid and leak-proof and the interior must be smooth with nothing sticking out;Spacer bar must be fitted in the middle on three sides (not the door). Handles should allow easy carriage of the carrier; Wheels are permitted but must be removed or inoperable when carried;  Water container must be fitted in the carrier Door locking and latching: The top and bottom of a plastic carrier must be fixed together using either 'bolt tightened' or another 2-step method e.g. screw & dial; Minimum fasteners include one at each corner and at least 1 down each side, carriers longer than 60cm must have minimum of 2 fasteners each side; Door hinge & locking pins on rigid plastic carriers must engage the carrier by at least 1.6cm beyond the horizontal extrusion above and below the door opening; Cable ties must be attached to all four corners of the carrier's door to prevent it from being prised open by the animal; Inside the carrier: You must include appropriate and proportionate absorbent material e.g. paper, shredded newspaper or puppy pee pad; You can include a blanket in the carrier; Please ensure your pet has had food and water prior to travelling. Use of cable ties:Airport staff may use a cable tie. as a secondary means of securing a cage and preventing accidental opening. Size: Adequate ventilation on the upper section of three sides (not including the door)\nTop and bottom fixed together e.g. tightened bolt and screw at each corner. Minimum of 1 fixing on sides for carriers under 60 cm; minimum of 2 if carrier exceeds 60 cm\nSpace bar fitted on three sides\nLeak-proof floor; Locking pins must extend a minimum of 1.6 cm into the top and bottom lips; Water container",
+      "serviceAnimalDetails": "<section class=\"container my-4\">\n  <h2 class=\"mb-3\">Service Animals (In-Cabin & Support)</h2>\n  <p>Only certified service dogs are permitted in the cabins of Air New Zealand domestic and international aircraft when accompanying and assisting their handler.</p>\n  <ul>\n    <li>Dogs undertaking recognised service dog training may be allowed in the cabin on domestic New Zealand flights at Air New Zealand's discretion if the flight is part of the dog's active training.</li>\n    <li>A minimum of 48 hours notice is required prior to your intended flight.</li>\n    <li>Check-in must be completed 1 hour before the standard check-in time.</li>\n  </ul>\n  <p>To prepare for travel:</p>\n  <ul>\n    <li>The dog must wear an identification tag with the owner's name, address, and telephone number.</li>\n    <li>Upon request, provide current proof that your dog is a certified service dog.</li>\n    <li>During the flight, the dog must be restrained by its lead and seated on an absorbent mat provided by the airline.</li>\n    <li>Exercise your dog and limit its fluid intake for several hours before boarding.</li>\n  </ul>\n  <p>All service dogs travelling to New Zealand must have an import permit issued by the New Zealand Ministry for Primary Industries (MPI) indicating certification.</p>\n  <p>If a standard import permit is issued without an assistance dog endorsement, the dog must travel as cargo via an approved pet transporter, and applicable costs will apply.</p>\n</section>",
+      "petFeeSchedule": {
+        "version": 1,
+        "status": "partial",
+        "checkedAt": "2026-11-18",
+        "sourceUrls": [
+          "https://www.voegol.com.br/servicos-gol/viajando-com-animais"
+        ],
+        "notes": [
+          "Domestic cabin rates corroborated by page FAQ. International page sections conflict (topSouthAmericaBRL1000/1050 vs comparisonBRL800/850); do not import conflicting international figures. Dog&Cat+Espaco is suspended; no hold-price import."
+        ],
+        "fees": [
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "BRL",
+            "amount": 200,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "More than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "USD",
+            "amount": 45,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "More than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "BRL",
+            "amount": 250,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Less than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          },
+          {
+            "mode": "cabin",
+            "priceType": "fixed",
+            "currency": "USD",
+            "amount": 50,
+            "basis": "per_pet_per_segment",
+            "routeScope": "Domestic Brazil",
+            "species": [
+              "dog",
+              "cat"
+            ],
+            "conditions": [
+              "Less than48hours before departure",
+              "Combined pet/carrier<=12kg",
+              "Caracas weight exception6kg",
+              "Not available Fernando de Noronha,US,Europe",
+              "USD prices apply sales outside Brazil and convert to purchase currency",
+              "Local tax may apply"
+            ],
+            "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+            "evidenceNote": "Domestic prices appear consistently in main price list and FAQ;international conflict withheld."
+          }
+        ]
+      },
+      "identityReview": {
+        "status": "verified",
+        "policyNeedsReview": true,
+        "checkedAt": "2026-11-18",
+        "sourceUrls": [
+          "https://static.voegol.com.br/voegol/2025-10-16/Passenger%20Air%20Transportation%20Agreement%20_%20GOL%20Airlines_OTHER.pdf",
+          "https://www.voegol.com.br/servicos-gol/viajando-com-animais"
+        ],
+        "notes": "Prior five verified corrections retained. Current returned data agrees with previously verified primary-source evidence; do not repeat legacy mutation.",
+        "workbook": "PetVoyage-airline-fee-research-final.xlsx",
+        "identityRow": 25
+      }
+    }
+  ],
+  "absentCodes": [
+    "CM",
+    "AD"
+  ],
+  "createdAt": "2026-11-24T21:06:20.574Z"
+}
