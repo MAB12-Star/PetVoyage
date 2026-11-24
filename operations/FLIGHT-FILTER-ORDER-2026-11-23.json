@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-23",
+  "rollback": "/home/ec2-user/petvoyage-rollback/filter-order-20261123-1795490921262",
+  "changes": [
+    "Mobile filters after nearby dates",
+    "Full-set airline choices inside shared airline filter panel",
+    "Airline pet-policy links expanded and visible"
+  ],
+  "tests": "Four regression suites passed"
+}
