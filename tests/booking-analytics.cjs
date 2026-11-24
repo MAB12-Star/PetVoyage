@@ -22,16 +22,22 @@ async function main(){
   assert.equal((await post({token:ctx.token,event:'room_select'},'https://attacker.invalid')).status,403);
   assert.equal((await post({token:'invalid',event:'room_select'})).status,400);
   assert.equal((await post({token:ctx.token,event:'email'})).status,400);
+  assert.equal((await post({token:ctx.token,event:'planner_submit'})).status,204);
   r=await fetch(base+'/travel-checkout/test');assert.equal((await r.json()).mode,'test');
   assert.ok(writes.some(w=>w[0].event==='booking_confirmed_view'&&w[0].mode==='test'));
   assert.ok(writes.some(w=>w[0].event==='search_results_view'&&w[0].kind==='hotel'));
   assert.ok(!JSON.stringify(writes).includes('PRIVATEPNR'));assert.ok(!JSON.stringify(writes).includes('private-booking'));assert.ok(!JSON.stringify(writes).includes('do-not-store'));
   const listeners={},sent=[];const script={dataset:{token:'test-token',kind:'hotel'}};
+  class TestForm{constructor(){this.action='https://www.petvoyage.ai/plan/start';}matches(){return false;}}
   const document={querySelector:()=>script,addEventListener:(event,fn)=>listeners[event]=fn};
-  vm.runInNewContext(fs.readFileSync(require('node:path').join(__dirname,'../public/booking-activity.js'),'utf8'),{document,location:{href:'https://www.petvoyage.ai/hotels',origin:'https://www.petvoyage.ai',pathname:'/hotels'},URL,HTMLFormElement:class{},fetch:(_url,options)=>{sent.push(JSON.parse(options.body));return Promise.resolve();}});
+  vm.runInNewContext(fs.readFileSync(require('node:path').join(__dirname,'../public/booking-activity.js'),'utf8'),{document,location:{href:'https://www.petvoyage.ai/hotels',origin:'https://www.petvoyage.ai',pathname:'/hotels'},URL,HTMLFormElement:TestForm,fetch:(_url,options)=>{sent.push(JSON.parse(options.body));return Promise.resolve();}});
   const link=href=>({getAttribute:()=>href,matches:()=>false});
   for(const href of ['/travel-checkout/private-id','/airlines/delta-air-lines','/country/mexico','/toDoList','https://petsvoyage.myshopify.com/products/cat'])listeners.click({target:{closest:()=>link(href)}});
   assert.deepEqual(sent.map(s=>s.event),['room_select','airline_policy_click','country_policy_click','todo_click','shop_click']);
+  listeners.submit({target:new TestForm()});
+  assert.equal(sent.at(-1).event,'planner_submit');
+  listeners.click({target:{closest:()=>({matches:s=>s==='[data-pet-setup]',getAttribute:()=>null})}});
+  assert.equal(sent.at(-1).event,'pet_setup_click');
   assert.ok(!JSON.stringify(sent).includes('private-id'));console.log('PASS: allowed events, context separation, same-origin/token checks, confirmation status, privacy, and client link tracking');
  }finally{server.close();}
 }

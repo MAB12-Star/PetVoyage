@@ -1,7 +1,7 @@
  'use strict';
 const crypto=require('node:crypto');
 const mongoose=require('mongoose');
-const EVENTS=new Set(['page_view','search_submit','search_results_view','flight_select','room_options_open','room_select','checkout_view','checkout_step_view','payment_step_view','payment_completed_view','checkout_continue','booking_confirmed_view','booking_pending_view','todo_view','todo_click','airline_policy_click','country_policy_click','shop_click','pet_setup_click']);
+const EVENTS=new Set(['page_view','planner_submit','search_submit','search_results_view','flight_select','room_options_open','room_select','checkout_view','checkout_step_view','payment_step_view','payment_completed_view','checkout_continue','booking_confirmed_view','booking_pending_view','todo_view','todo_click','airline_policy_click','country_policy_click','shop_click','pet_setup_click']);
 const KINDS=new Set(['flight','hotel','site']);
 const STAGES=new Set(['review','services','extras','pets','final','payment','complete','confirmation','needs-review','payment-review','booked','preparing','updating','finalizing','other']);
 const schema=new mongoose.Schema({day:{type:Date,required:true},event:String,kind:String,mode:String,stage:String,count:{type:Number,default:0},sessions:{type:Number,default:0},expiresAt:Date},{versionKey:false});

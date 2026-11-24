@@ -1,0 +1,16 @@
+{
+  "status": "tested-ready-to-deploy",
+  "rollback": "0bff03687386fb86f7ec678569d47e3f47858fa5",
+  "scope": [
+    "hotel directions",
+    "planner submission measurement",
+    "pet setup button measurement"
+  ],
+  "homepage": "unchanged",
+  "tests": [
+    "booking-analytics",
+    "hotel-directions",
+    "hotel-ux-render",
+    "service-ad-submission"
+  ]
+}
