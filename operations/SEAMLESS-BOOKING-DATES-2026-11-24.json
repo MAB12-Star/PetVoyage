@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-24",
+  "status": "published",
+  "rollback": "/home/ec2-user/petvoyage-rollback/date-range-20261124-1795534330704",
+  "changes": "Shared calendar for flights, hotels and Scout booking search; first date advances immediately to second date, second closes without OK; native fields retained for submission and validation",
+  "verification": [
+    "Live Chrome flight departure Nov25 advances to Return; Nov27 closes and both fields retained",
+    "Live Chrome hotel check-in Nov25 advances to Check-out; same-day checkout disabled; Nov27 closes and both fields retained",
+    "390px phone calendar screenshot captured",
+    "Script syntax and flight result rendering passed"
+  ],
+  "limitations": "Verified responsive Chrome; physical iPhone Safari not directly tested",
+  "ordersCreated": 0
+}
