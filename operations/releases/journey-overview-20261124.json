@@ -1,6 +1,38 @@
 {
-  "status": "prepared",
+  "status": "published",
   "rollback": "e2207cd573d2ae04cb4b4b3662fd4dccf7e59e9e",
   "scope": "Trip result overview, missing details and navigation; homepage unchanged",
-  "limits": "No new eligibility decisions or deadline calculations; existing sources and fallback retained."
+  "limits": "No new eligibility decisions or deadline calculations; existing sources and fallback retained.",
+  "commit": "2034f89752926f303db345890d114d6807c8cc51",
+  "verifiedAt": "2026-11-24T20:55:11.998Z",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/plan",
+      "status": 200
+    },
+    {
+      "path": "/journey-overview.js?v=20261124",
+      "status": 200
+    },
+    {
+      "path": "/journey-planner.js?v=overview-20261124",
+      "status": 200
+    },
+    {
+      "path": "/css/scout-requirements.css?v=1",
+      "status": 200
+    }
+  ],
+  "tests": [
+    "journey-overview",
+    "scout-recovery including success render",
+    "scout-destination-requirements",
+    "journey-cross-promotion",
+    "journey-shopping-photos"
+  ],
+  "verificationLimit": "Live HTTP and asset verification, simulated DOM success/fallback tests; visual browser/device review pending."
 }

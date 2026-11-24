@@ -11,7 +11,7 @@ Help customers understand whether a trip needs further checks, complete preparat
 - Run isolated request, analytics and hotel-render regression checks. No customer requests, emails or bookings created by tests.
 - Preserve the homepage exactly. Source ed5c708; rollback 0bff036. Homepage, hotels, flights and tracking asset verified HTTP 200. Hotel directions verified with rendered fixtures; no real booking or customer request created.
 
-## Phase 2 — trip result clarity (next release)
+## Phase 2 — trip result clarity (first increment published)
 Deliver a concise route/pet/date summary with three explicit sections: known requirements, missing details and next actions. Each policy assertion must retain its official source and checked date. Show uncertainty; never generate an eligibility guarantee.
 Acceptance: dog, cat, mixed-pet, missing-date and transit fixtures; official-source links; usable mobile layout; failed AI requests still expose existing researched guidance.
 Dependencies: inspect current Scout output and stored source schema before changing it. Avoid duplicating existing features.
@@ -37,3 +37,6 @@ One application writer per release. First complete Phase 2, then Phase 3; releas
 
 ## Measurement and limits
 Use /admin/booking-analytics for aggregate event counts. Planner-submit measures an attempt, not a completed or successful plan. Add result-ready/error events only after the real asynchronous generation lifecycle is inspected. Track request delivery separately from form success. No baseline conversion claims until collection is validated. Search Console/Bing indexing and physical Safari testing remain separate access/device checks.
+
+### November 24 trip-results release
+Published 2034f89: compact Start here overview, existing requirements/preparation shortcuts and missing date/airline plus Scout questions. Existing official sources, To-Do handoff, photos and AI-failure fallback retained. Tests passed; live homepage, /plan and new assets HTTP 200. Visual/device review pending. Rollback e2207cd. Rule-derived deadlines and further AI improvements remain pending.
