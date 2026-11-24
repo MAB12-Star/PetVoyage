@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-24",
+  "change": "Swipeable hotel filter chips with compact anchored dropdowns, original form fields retained, two-column mobile check-in and check-out",
+  "checks": [
+    "hotel-ux-render",
+    "hotel-start-regression",
+    "Browser script syntax"
+  ],
+  "testLimitation": "hotel-mobile-render requires unavailable 127.0.0.1:3002 preview server; full suite not completed"
+}
