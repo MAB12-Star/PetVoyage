@@ -1,5 +1,14 @@
 {
-  "status": "prepared",
+  "status": "published",
   "rollback": "70b244d1655124b2d08c6e25719a9ca794b61e22",
-  "scope": "Open Questions that may affect your requirements immediately below destination requirements; remove duplicate sidebar question list. Restored heading, top summary, photos and columns retained."
+  "scope": "Open Questions that may affect your requirements immediately below destination requirements; remove duplicate sidebar question list. Restored heading, top summary, photos and columns retained.",
+  "commit": "d427375b52dabf9c0a2a481d7ee5a4bc257a3c37",
+  "verifiedAt": "2026-11-24T21:55:46.683Z",
+  "liveAsset": 200,
+  "tests": [
+    "scout-recovery",
+    "scout-destination-requirements",
+    "journey-shopping-photos"
+  ],
+  "limit": "Live script and regression checks; device visual review not performed."
 }
