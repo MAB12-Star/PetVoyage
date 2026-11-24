@@ -129,6 +129,13 @@ router.get('/plan', async (req,res,next) => { try {
   ]);
   res.render('experience/plan',{ pageLanguage, translatePlanner, countries:rows, airlines:plannerAirlines, plannerStories, plan, savedJourney, requireIdeas:plan?require('../helpers/scoutDestinationIdeas').ideas(plan):[], transportDiscovery: plan ? discoverTransport(plan) : null, validationError: departureDetails.check(req.query).error, autoSearchId: plan ? require('../helpers/flightSearchIntent').match(req,plan) : null, title:'Your AI pet travel itinerary | PetVoyage', robots:'noindex, follow' });
 } catch(e) { next(e); } });
+router.post('/ai/journey/answers',require('../helpers/journeyAnswers').create({
+ sameSite:allowedPlannerRequest,
+ load:async req=>{if(req.session.latestJourney?.id===req.body.resultId)return JSON.parse(JSON.stringify(req.session.latestJourney));if(!req.user)return null;const user=await User.findById(req.user._id).select('researchPlans').lean();const saved=user?.researchPlans?.find(p=>!p.deletedAt&&p.generatedPlan?.id===req.body.resultId);return saved?.generatedPlan||null;},
+ context:async value=>{const destination=await Country.findOne({destinationCountry:value.plan.destination}).lean();if(!destination)throw Error('Missing country');let airline=value.plan.airlineId?await Airline.findById(value.plan.airlineId).lean():null;if(airline?.identityReview?.policyNeedsReview||['blocked','archived'].includes(airline?.identityReview?.status))airline=null;const contexts=journey.contextsFor(value.plan,destination,airline),sources=[...new Map(contexts.flatMap(c=>[...c.destination.sources,...(c.airline?.sources||[])]).map(s=>[s.url,s])).values()];return {contexts,sources};},
+ reserve:req=>{const now=Date.now(),day=new Date().toISOString().slice(0,10);if(day!==aiDay){aiDay=day;aiCount=0;}const usage=req.session.questionUsage||{start:now,count:0};if(now-usage.start>3600000){usage.start=now;usage.count=0;}if(usage.count>=4||aiCount>=100||inFlight>=3)return null;usage.count++;req.session.questionUsage=usage;aiCount++;inFlight++;return ()=>{inFlight--;};},
+ client:()=>new(require('openai'))({apiKey:process.env.OPENAI_API_KEY||process.env.openaiKey,maxRetries:0})
+}));
 router.post('/ai/journey', async (req,res) => {
   res.set('Cache-Control','no-store');
   // Only the same-site planner may generate paid requests or overwrite the session result.

@@ -1,0 +1,26 @@
+{
+  "status": "tested-ready-to-deploy",
+  "rollback": "ce75d5719eceef37bf947d9eda70ec390e27c8af",
+  "scope": [
+    "One optional text area per existing requirements question",
+    "Ask Scout returns source-linked replies inline under answered questions",
+    "Current-session or owned saved-trip scope",
+    "Save updated plan stores answers/replies in the generated-plan snapshot; no automatic customer writes",
+    "Original intro/photo/layout preserved"
+  ],
+  "limits": [
+    "Replies use current database policy records; no live web research",
+    "Free text does not change selected airline, route, dates or official requirement records; use trip editor for those changes",
+    "Four answer requests per session/hour within existing shared daily AI cap",
+    "No live AI generation or real customer save used in testing",
+    "Up to 25 questions; 1000 characters per answer, 8000 combined"
+  ],
+  "tests": [
+    "journey-answers",
+    "journey-answer-ui",
+    "itinerary-checklist",
+    "scout-recovery",
+    "scout-destination-requirements",
+    "journey-cross-promotion"
+  ]
+}
