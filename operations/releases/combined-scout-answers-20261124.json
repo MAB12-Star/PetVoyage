@@ -1,0 +1,14 @@
+{
+  "status": "published",
+  "commit": "217ad209eb967c96089a2a966e4b7b5880b44615",
+  "rollback": "8c21db7",
+  "verifiedAt": "2026-11-24T22:05:50.619Z",
+  "scope": "Existing questions followed by one combined textarea and Ask Scout; inline replies retained; legacy answers preserved",
+  "tests": [
+    "journey-answer-ui verifies exactly one textarea and full question list",
+    "journey-answers combined answer parsing and input bounds",
+    "scout-recovery"
+  ],
+  "liveScript": 200,
+  "limits": "Simulated AI/UI tests; live model response not exercised."
+}

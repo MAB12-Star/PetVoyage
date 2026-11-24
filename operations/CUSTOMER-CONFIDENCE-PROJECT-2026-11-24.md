@@ -55,3 +55,5 @@ Published d427375: Questions that may affect your requirements restored below re
 
 ### Interactive requirements answers
 Published 80e0f2a plus ca45d4c validation: optional textarea under each existing question, Ask Scout, inline replies with available policy sources, explicit save for signed-in users. Existing header/photo/layout retained. Replies do not overwrite the selected route/airline or official checklist. Mocked AI and simulated UI tests passed; deployed script and 400/403 guards verified. Live model output and actual customer saves were not exercised.
+
+Owner correction: published 217ad20, one shared answer box below the existing questions instead of per-question inputs. All answers submitted together to Scout; inline replies and original top/photo layout retained.
