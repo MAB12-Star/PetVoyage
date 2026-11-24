@@ -1,0 +1,26 @@
+{
+  "status": "tested-ready-to-deploy",
+  "rollback": "f7a7407dd6ddf20cc4e77198c34dd8f7647a7de0",
+  "scope": [
+    "Append-only stable task IDs for new/rebuilt saved plans; legacy exact-text dedup retained",
+    "Completed and in-progress task content preserved",
+    "GOL dog/cat health certificate suggested window on Brazil domestic and Brazil-Mexico routes only",
+    "Missing-date/airline prompts and explicit unsupported timing coverage"
+  ],
+  "sourceUrl": "https://www.voegol.com.br/documents/d/guest/gol_regras-e-documentacao-viajando-com-animais_ago-2026-pdf",
+  "sourceChecked": "2026-11-24",
+  "dateBasis": "Conservative inclusive ten-calendar-day planning display, not an appointment instruction or government clearance",
+  "tests": [
+    "itinerary-checklist",
+    "scout-recovery with timing rendering",
+    "journey-overview",
+    "journey-cross-promotion"
+  ],
+  "customerData": "No customer records migrated or test requests submitted",
+  "limits": [
+    "Existing saved snapshots unchanged; rebuild and save to use new preparation metadata",
+    "No generated deadlines for unsupported airlines or routes; GOL passport/document exceptions require confirmation",
+    "If AI materially changes task wording, it can create a new task; edits that remove task IDs cannot be reliably matched",
+    "Date changes create separate scoped tasks; prior completed work is not removed"
+  ]
+}

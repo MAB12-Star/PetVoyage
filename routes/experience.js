@@ -167,7 +167,7 @@ router.post('/ai/journey', async (req,res) => {
       console.warn('[journey] AI generation unavailable',error.status || error.name);
       return res.status(503).json({error:'Scout could not finish your itinerary. Your policy details are available below. Try building it again shortly.',evidence,sources,transportDiscovery,destinationChecklists});
     } finally {inFlight--;}
-    const value={id:randomUUID(),plan:{...plan,airlineName:airline?.name || ''},result,sources,evidence,transportDiscovery,destinationChecklists,generatedAt:new Date().toISOString()};
+    const value={id:randomUUID(),plan:{...plan,airlineName:airline?.name || ''},result,sources,evidence,transportDiscovery,destinationChecklists,preparation:require('../helpers/itineraryDeadlines').build(plan,airline),generatedAt:new Date().toISOString()};
     req.session.latestJourney=value;
     return res.json(value);
   } catch(error){console.warn('[journey] lookup failed',error.name);return res.status(500).json({error:'We could not load the policies for this route. Please try again.'});}
