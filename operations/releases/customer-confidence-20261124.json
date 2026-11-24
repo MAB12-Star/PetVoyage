@@ -1,5 +1,5 @@
 {
-  "status": "tested-ready-to-deploy",
+  "status": "published",
   "rollback": "0bff03687386fb86f7ec678569d47e3f47858fa5",
   "scope": [
     "hotel directions",
@@ -12,5 +12,29 @@
     "hotel-directions",
     "hotel-ux-render",
     "service-ad-submission"
+  ],
+  "deployedCommit": "ed5c708f1340f9a38e747a8a1af40e2e4690adcc",
+  "verifiedAt": "2026-11-24T18:21:03.648Z",
+  "liveChecks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/hotels",
+      "status": 200
+    },
+    {
+      "path": "/flights/searchFlights",
+      "status": 200
+    },
+    {
+      "path": "/booking-activity.js?v=20261124-planner",
+      "status": 200
+    }
+  ],
+  "limits": [
+    "Hotel directions verified with rendered coordinate/address fixtures; no real hotel booking performed.",
+    "Live HTTP/asset checks; physical Safari and end-to-end customer event persistence not verified."
   ]
 }

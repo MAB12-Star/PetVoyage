@@ -4,12 +4,12 @@ Updated November 24, 2026. Owner approved implementation; preserve the simple ho
 ## Outcome
 Help customers understand whether a trip needs further checks, complete preparation and confidently choose paid assistance or a booking. Do not imply that flight availability confirms pet space or that AI grants entry.
 
-## Release 1 — foundation (prepared; deployment verification pending)
+## Release 1 — foundation (published — ed5c708; live pages and tracking asset HTTP 200)
 - Correct hotel Directions links to include both coordinates; retain address fallback.
 - Measure planner submissions through the existing token-protected aggregate activity endpoint; no route, pet, contact or form values in event payloads.
 - Fix tracking of pet-assistance buttons without links.
 - Run isolated request, analytics and hotel-render regression checks. No customer requests, emails or bookings created by tests.
-- Preserve the homepage exactly. Record source commit, rollback revision and live asset checks.
+- Preserve the homepage exactly. Source ed5c708; rollback 0bff036. Homepage, hotels, flights and tracking asset verified HTTP 200. Hotel directions verified with rendered fixtures; no real booking or customer request created.
 
 ## Phase 2 — trip result clarity (next release)
 Deliver a concise route/pet/date summary with three explicit sections: known requirements, missing details and next actions. Each policy assertion must retain its official source and checked date. Show uncertainty; never generate an eligibility guarantee.
