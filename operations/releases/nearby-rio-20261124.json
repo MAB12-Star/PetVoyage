@@ -1,0 +1,14 @@
+{
+  "status": "published",
+  "commit": "1115477",
+  "rollback": "a4855cd",
+  "checkedAt": "2026-11-24T20:58:09.737Z",
+  "liveFlightPage": 200,
+  "providerLookupRIOBrazil": true,
+  "tests": [
+    "flight-nearby-city-code",
+    "flight-nearby-week",
+    "flight-ux-validation"
+  ],
+  "limitation": "No date-specific rates or booking requested; availability for screenshot dates not established."
+}
