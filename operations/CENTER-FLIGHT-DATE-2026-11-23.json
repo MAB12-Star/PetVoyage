@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-23",
+  "rollback": "/home/ec2-user/petvoyage-rollback/center-flight-date-20261123-1795491975379",
+  "change": "Center selected date within horizontal strip after layout loads; preserve manual swiping and page vertical position",
+  "checks": [
+    "Browser script syntax",
+    "Flight result render regression"
+  ]
+}
