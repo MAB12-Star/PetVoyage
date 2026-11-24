@@ -1,0 +1,6 @@
+{
+  "date": "2026-11-24",
+  "rollback": "/home/ec2-user/petvoyage-rollback/filter-dropdowns-20261124-1795535385929",
+  "change": "Anchored non-modal filter dropdowns; outside click and Escape close; multi-select airlines retained",
+  "tests": "Script syntax and three regression suites passed"
+}
