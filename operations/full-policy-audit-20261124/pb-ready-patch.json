@@ -1,0 +1,34 @@
+{
+  "airlineCode": "PB",
+  "name": "PAL Airlines (Provincial Airlines record)",
+  "checkedAt": "2026-11-24",
+  "status": "researched_not_published",
+  "sources": [
+    "https://palairlines.ca/travel-hub/travelling-with-pets/",
+    "https://cargo.palairlines.ca/WebContent/EN/PALAirlinesLiveAnimals",
+    "https://airborealis.ca/travel-hub/travelling-with-pets/"
+  ],
+  "oldFinding": "No holiday embargo recorded; stored source URL obsolete and public detailed cargo field empty.",
+  "set": {
+    "petPolicyURL": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+    "petPolicyCheckedAt": "2026-11-24",
+    "inCompartmentDetails": "PAL scheduled-service cabin pets are cats and small dogs at least 10 weeks old and fully weaned. Confirm space; this cabin policy does not apply to Air Borealis.",
+    "inCargoDetails": "PAL scheduled flights do not accept pets as checked baggage from December 18, 2026 through January 1, 2027. Outside that suspension, eligible cats and dogs must be at least 10 weeks old and fully weaned; combined pet/kennel maximum 45 kg.",
+    "petCargoDetails": "Separate PAL Cargo arrangements for unaccompanied animals require at least 48 hours' notice. Cats and dogs under 8 weeks are not accepted. Animals departing Montreal can be shipped only when their owner travels on the same flight.",
+    "destinationRestrictions": "Air Borealis does not accept ordinary cabin pets. Its checked-pet season is April 15–October 15; animals needing travel October 15–April 15 may be able to use separately arranged Air Borealis cargo flights. Confirm availability and boundary dates with the connecting carrier."
+  },
+  "appendRules": [
+    {
+      "id": "pal-holiday-hold-2026-12-18",
+      "mode": "hold",
+      "startDate": "2026-12-18",
+      "endDate": "2027-01-01",
+      "message": "PAL scheduled flights suspend checked pets December 18, 2026–January 1, 2027. This is not a cabin or separately booked cargo embargo.",
+      "source": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+      "checkedAt": "2026-11-24",
+      "informationalOnly": true
+    }
+  ],
+  "preserve": "Preserve independently verified fee rows and unrelated rules; append by id rather than replacing arrays. Do not infer blanket microchip/vaccine rules.",
+  "limits": "Government entry, treatment, quarantine, service/commercial and vaccination-age requirements remain incomplete. PAL specialty-dog form says four months; applicability not independently reconciled."
+}

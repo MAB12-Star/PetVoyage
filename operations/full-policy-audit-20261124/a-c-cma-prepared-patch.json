@@ -1,0 +1,27 @@
+{
+  "status": "prepared_research_only",
+  "airline": "Central Mountain Air",
+  "match": {
+    "name": "Central Mountain Air"
+  },
+  "source": {
+    "url": "https://www.flycma.com/terms-conditions",
+    "checkedAt": "2026-11-24",
+    "effectiveDate": "not stated; recurring embargo Dec15–Jan6"
+  },
+  "priorIssues": [
+    "inCargo was No despite official checked-baggage/cargo service",
+    "carrierCargoDetails used stale checked $105, cargo $144.50/$173.25",
+    "cabin limit incorrectly described as per-passenger rather than flight capacity"
+  ],
+  "set": {
+    "inCargo": "yes",
+    "carrierCargoDetails": "<section><h2>Checked pets and cargo</h2><p>Pre-register with CMA. Checked baggage: $110–133 each direction. Cargo: $152–183 per kennel nonstop/one connection; $182–219 with two connections. Cargo requires 24 hours notice; arrive 90 minutes before departure.</p><p>No checked/cargo kennels December 15–January 6. Dogs cannot travel to Port Menier except service animals. Puppies/kittens must be ten weeks or older and weaned.</p><p>Rigid, ventilated, leakproof kennel: checked maximum 36×26×28 inches and 45 kg combined, with aircraft-specific limits. Maximum two connections and ten hours transit. No transfers to another airline. Winter hold temperatures may fall below freezing.</p></section>",
+    "carrierCompartmentDetails": "<section><h2>Cabin pets</h2><p>Cats/small dogs: maximum pet/carrier 10 kg; carrier 44×39×22 cm, under-seat, leakproof and ventilated. Hard carriers preferred; soft accepted. Pet stays enclosed. CMA states only one small dog or cat can travel in the cabin; confirm flight capacity. Fee $55–66 each direction.</p></section>"
+  },
+  "unset": [],
+  "coverageGaps": [
+    "Government vaccinations/rabies, parasite treatments, import permits/passports, quarantine, commercial/service purpose branches not independently verified",
+    "Full source includes additional co-housed animals, pregnancy/sedation and operational conditions; this scoped patch does not certify the whole policy"
+  ]
+}

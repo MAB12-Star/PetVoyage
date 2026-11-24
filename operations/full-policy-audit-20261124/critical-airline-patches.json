@@ -1,0 +1,395 @@
+{
+  "status": "prepared",
+  "checkedAt": "2026-11-24",
+  "patches": [
+    {
+      "code": "AI",
+      "sources": [
+        "https://www.airindia.com/in/en/travel-information/travelling-with-pets.html"
+      ],
+      "scope": "Cabin/hold weight, minimum age, advance booking, carrier, country restrictions and health documents; remaining government conditions separate.",
+      "set": {
+        "petPolicyURL": "https://www.airindia.com/in/en/travel-information/travelling-with-pets.html",
+        "petPolicyCheckedAt": "2026-11-24",
+        "ImprovedPetPolicySummary": "Domesticated dogs and cats may travel subject to route, documents and aircraft acceptance. Check the separate cabin, checked-baggage and cargo rules below.",
+        "inCompartmentDetails": "Economy only; one pet per passenger, combined pet/carrier up to 10 kg. Book at least 48 hours ahead. Pets must be eight weeks or older. Pregnant or sedated pets are refused. Wheelchair-assistance customers and passengers with infants cannot carry cabin pets.",
+        "carrierCompartmentDetails": "Soft carrier: 17 × 10 × 9 inches; secure, leakproof, ventilated on three sides, without wheels, and fitting under the seat.",
+        "inCargoDetails": "Above 10 kg through 32 kg combined: separately booked checked baggage or cargo, depending on aircraft. Above 32 kg: cargo. Snub-nosed breeds cannot travel in the cargo compartment.",
+        "carrierCargoDetails": "Hard IATA-compliant carrier required for checked baggage; confirm aircraft compatibility.",
+        "destinationRestrictions": "U.S., Canada and Australia: direction wording conflicts within the current policy; obtain written route acceptance. U.K.: cargo only at LHR/LGW, unavailable at BHX. India-to-UAE pets prohibited; UAE departures depend on destination rules. Air India connections only; no inbound interline pet transfer.",
+        "healthDocumentationDetails": "Domestic health certificate within seven days before departure, or destination rules. Bring vaccination/rabies records, originals and indemnity forms. Check international entry/transit permits and quarantine separately.",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "serviceAnimalDetails"
+      ]
+    },
+    {
+      "code": "LF",
+      "sources": [
+        "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets"
+      ],
+      "effectiveFrom": "2026-07-01",
+      "scope": "Contradictory cabin fee and capacity corrected; government-route requirements still separate.",
+      "set": {
+        "inCompartmentDetails": "<p>Domestic dogs and cats may travel in cabin, subject to advance telephone reservation and available pet space. Effective July 1, 2026, the nonrefundable fee is USD 150 each way. At most three pet containers per flight and one per passenger. Carriers must fit under the seat, permit natural standing/turning/lying, and measure no more than 24 × 16 × 10 inches. The animal stays in its carrier; exit-row seating is excluded. Check partner-airline rules separately.</p>",
+        "petPolicyCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body"
+      ]
+    },
+    {
+      "code": "EY",
+      "sources": [
+        "https://www.etihad.com/en-us/plan/travel-companion/travelling-with-pets"
+      ],
+      "scope": "Current cabin fee, age, document timing and directional route exclusions; government parasite/quarantine requirements not fully reviewed.",
+      "set": {
+        "petPolicyURL": "https://www.etihad.com/en-us/plan/travel-companion/travelling-with-pets",
+        "petPolicyCheckedAt": "2026-11-24",
+        "ImprovedPetPolicySummary": "Cats and dogs may use eligible Etihad-operated cabin service from 16 weeks, up to 8 kg including the carrier. Confirm route and breed eligibility before booking.",
+        "inCompartmentDetails": "Economy: USD 399 per flight. Business: an extra seat plus USD 399. Submit the form seven days ahead and documents no later than 72 hours ahead. Carrier maximum: 40 × 40 × 22 cm under-seat, or 50 × 43 × 50 cm with an additional seat. Animals must fit naturally.",
+        "destinationRestrictions": "Ordinary pets excluded: to Melbourne; both directions Sydney; to Shanghai, Hong Kong and Taipei; both directions Ahmedabad, Kozhikode, Jaipur, Thiruvananthapuram, Bali, Male, Johannesburg, Krabi and Hanoi; to London, Manchester and the United States. Service dogs and falcons have separate lists. Only Etihad-operated connections qualify.",
+        "healthDocumentationDetails": "Abu Dhabi requires the applicable import permit/release, UAE health certificate or accepted government equivalent, and Customs Bill of Entry. Check the complete destination, origin and transit conditions.",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "carrierCargoDetails",
+        "carrierCompartmentDetails"
+      ]
+    },
+    {
+      "code": "VS",
+      "sources": [
+        "https://www.virginatlanticcargo.com/gb/en/book/pets2.html"
+      ],
+      "scope": "Current ordinary-pet cargo availability only; service-dog requirements remain separate.",
+      "set": {
+        "petPolicyCheckedAt": "2026-11-24",
+        "ImprovedPetPolicySummary": "Virgin Atlantic Cargo currently states that its pet product is unavailable. No restart date is stated. Service-dog requirements are separate; this notice is not a ban on qualifying assistance dogs.",
+        "petCargoDetails": "<p>The pet cargo product is currently unavailable. Historical cargo documents do not establish a current booking offer. Confirm any restart directly with Virgin Atlantic Cargo.</p><p><a href=\"https://www.virginatlanticcargo.com/gb/en/book/pets2.html\">Official cargo availability notice</a></p>",
+        "petShipping": "no"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "inCargo",
+        "inCargoDetails",
+        "carrierCargoDetails"
+      ],
+      "appendRules": [
+        {
+          "id": "vs-cargo-currently-unavailable-20261124",
+          "mode": "cargo",
+          "ordinaryPetsProhibited": true,
+          "message": "Virgin Atlantic Cargo currently lists its pet product as unavailable; no restart date is stated. Qualified assistance-dog travel has separate rules.",
+          "source": "https://www.virginatlanticcargo.com/gb/en/book/pets2.html",
+          "checkedAt": "2026-11-24"
+        }
+      ],
+      "removeCargoFees": true
+    },
+    {
+      "code": "B6",
+      "sources": [
+        "https://www.jetblue.com/traveling-together/traveling-with-pets"
+      ],
+      "scope": "Suppress AI refusal and unrelated airline template; official source retrieval incomplete. Not a completed verification.",
+      "set": {
+        "identityReview.policyNeedsReview": true,
+        "identityReview.checkedAt": "2026-11-24",
+        "identityReview.notes": "Public summary contained AI refusal and unrelated Southwind template. Current official policy requires further verification; no acceptance or numeric fee should be inferred from legacy content."
+      },
+      "unset": [
+        "ImprovedPetPolicySummary",
+        "PetPolicySummary",
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "dangerousBreedList",
+        "brachycephalicBreedList"
+      ],
+      "withholdFees": true
+    },
+    {
+      "code": "Q4",
+      "sources": [],
+      "scope": "Suppress unsupported requirements and acceptance; no official pet source established.",
+      "set": {
+        "identityReview.policyNeedsReview": true,
+        "identityReview.checkedAt": "2026-11-24",
+        "identityReview.notes": "No verified official pet policy source. Legacy affirmative vaccine, parasite, microchip and certificate claims are not established."
+      },
+      "unset": [
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "dangerousBreeds",
+        "brachycephalic",
+        "serviceAnimals",
+        "esAnimals"
+      ],
+      "withholdFees": true
+    },
+    {
+      "code": "GB",
+      "sources": [
+        "https://www.abxair.com/"
+      ],
+      "scope": "No verified public pet policy; unsupported vaccine/parasite and document claims withheld.",
+      "set": {
+        "identityReview.policyNeedsReview": true,
+        "identityReview.checkedAt": "2026-11-24",
+        "identityReview.notes": "Freight operator identity does not establish ordinary pet transport or vaccination/parasite requirements. No official public pet policy verified."
+      },
+      "unset": [
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "brachycephalic",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalicBreedList"
+      ],
+      "withholdFees": true
+    },
+    {
+      "code": "VA",
+      "sources": [
+        "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/",
+        "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/cargo/pet-transport/",
+        "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/terms-and-conditions/"
+      ],
+      "scope": "Do not infer every pair of listed ports is eligible. Postpartum source conflict unresolved; no relaxed permission proposed. Government state-specific treatment detail and commercial/service-animal age checks remain pending. Linked terms require 8–16-week certificates and exclude >3h scheduled flights; main-page FAQ conflicts recorded, no relaxed permission published.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Pets in Cabin is operating on selected Australian domestic routes. Confirm the exact flight with Virgin Australia. Assistance animals follow separate rules.</p>",
+        "inCompartment": "yes",
+        "inCompartmentAnimals": [
+          "Dogs",
+          "Cats"
+        ],
+        "inCompartmentDetails": "One dog or cat per guest; at most 8 kg with carrier. Minimum eight weeks and not weaned within five days of travel. Under the linked terms, ages 8–16 weeks inclusive cannot use scheduled flights longer than three hours. Book at least 72 hours ahead; check in 75 minutes before departure. Confirm the exact flight and route booking window.",
+        "carrierCompartmentDetails": "Soft carrier maximum 44 cm long × 28 cm wide × 28 cm high; pet must fit comfortably under the seat and remain enclosed.",
+        "healthDocumentationDetails": "The linked terms require a vet certificate dated within two weeks for ages 8–16 weeks inclusive, over 12 years, specified illness, recent surgery, pregnancy or sedation. Brachycephalic pets require the specified fit-to-fly assessment. Vaccinations must be current. Travel within seven days after giving birth is prohibited under those terms. The main-page FAQ differs on young-age and postpartum wording; obtain airline confirmation and do not use the FAQ to bypass the linked terms.",
+        "petCargoDetails": "Freight is booked separately, preferably through a pet transport specialist. Direct cargo bookings cannot share the owner's flight. Check Tasmania and Western Australia biosecurity, including transit; this is not a universal quarantine rule.",
+        "petPolicyCheckedAt": "2026-11-24",
+        "destinationRestrictions": "Selected Australian domestic flights only, not codeshares or other carriers. Current page booking windows: Melbourne through January 31, 2027; Adelaide through March 23, 2027. Other listed ports follow standard booking windows. Listed ports do not establish every possible city pair; confirm exact eligibility.",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "inCargo",
+        "inCargoAnimals",
+        "inCargoDetails",
+        "carrierCargoDetails",
+        "healthCertificate",
+        "microchip",
+        "healthVaccinations",
+        "PetPolicySummary",
+        "body"
+      ],
+      "removeVirginTrialFee": true,
+      "appendRules": []
+    },
+    {
+      "code": "WS",
+      "sources": [
+        "https://www.westjet.com/en-ca/pets"
+      ],
+      "scope": "Government entry documents, quarantine, vaccination/parasite timing, origin-history and personal-versus-commercial requirements remain to be independently checked. Full airport heat list is not replicated; link the complete official table. Breed/age particulars should not be inferred from generic stored lists.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Eligible pets may travel in cabin or checked baggage, subject to route, aircraft and seasonal restrictions. Service dogs and separate cargo follow different rules.</p>",
+        "inCompartmentAnimals": [
+          "Birds",
+          "Cats",
+          "Dogs"
+        ],
+        "inCargoAnimals": [
+          "Birds",
+          "Cats",
+          "Chinchillas",
+          "Dogs",
+          "Guinea pigs",
+          "Hedgehogs",
+          "Rabbits"
+        ],
+        "inCargoDetails": "Checked pets are not accepted December 18–January 4 inclusive, domestically or internationally. December 15–17 and January 5–7 have reduced aircraft-specific kennel limits. These holiday limits concern checked baggage, not cabin travel.",
+        "destinationRestrictions": "Cabin/checked pets: no travel to/from Barbados, Hawaii, Dublin, Jamaica, Iceland or the UK; no codeshare/interline itineraries. Checked pets: year-round embargo for Aruba, Belize, Bonaire, Curaçao, Cuba, Honduras, Nicaragua, Trinidad/Tobago, Liberia (Costa Rica), La Romana and Mexico's Huatulco, Ixtapa/Zihuatanejo and Mérida. Other Mexico destinations have May 15–October 31 checked-pet embargo except Mexico City. Additional hot-weather destinations have seasonal restrictions; check the official table. WestJet also lists Iceland as unavailable for service animals. Separate cargo acceptance is not established by this passenger-baggage table.",
+        "petPolicyCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body"
+      ],
+      "removeVirginTrialFee": false,
+      "appendRules": [
+        {
+          "id": "westjet-holiday-checked-20261124",
+          "mode": "hold",
+          "message": "No checked pets December 18 through January 4 inclusive. Reduced aircraft-specific quotas December 15–17 and January 5–7. Cabin travel is not covered by this holiday hold restriction.",
+          "source": "https://www.westjet.com/en-ca/pets",
+          "checkedAt": "2026-11-24",
+          "reviewLimitation": "Recurring dates; adoption date not stated. Recheck full airport and seasonal restrictions."
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "sources": [
+        "https://www.airchina.us/US/GB/info/assistance/pets.html"
+      ],
+      "scope": "Verified US-bound dog suspension; ordinary cabin acceptance not established by checked-pet page.",
+      "set": {
+        "destinationRestrictions": "Air China states that dog transport to the United States is suspended from February 1, 2025, including checked pets and guide/hearing dogs in the cabin. Confirm any resumption directly with Air China; CDC compliance alone does not establish airline acceptance.",
+        "petPolicyCheckedAt": "2026-11-24",
+        "inCompartmentDetails": "The linked source describes pets as checked baggage. It does not establish ordinary-pet cabin acceptance. Confirm the exact service and flight with Air China; guide/hearing dogs have separate rules.",
+        "ImprovedPetPolicySummary": "Air China describes pets as checked baggage on eligible flights. Its published notice suspends dog transport to the United States from February 1, 2025, including checked dogs and cabin guide/hearing dogs, until resumption. Confirm current route acceptance directly with Air China."
+      },
+      "unset": [
+        "inCompartment",
+        "inCompartmentAnimals",
+        "carrierCompartmentDetails",
+        "PetPolicySummary",
+        "body"
+      ],
+      "appendRules": []
+    },
+    {
+      "code": "G4",
+      "sources": [
+        "https://www.allegiantair.com/traveling-with-pets"
+      ],
+      "scope": "Cabin carrier measurements, eight-week minimum and no ordinary hold service; route government rules separate.",
+      "set": {
+        "petPolicyCheckedAt": "2026-11-24",
+        "inCargo": "no",
+        "ImprovedPetPolicySummary": "Domestic dogs and cats may travel in cabin within the contiguous 48 U.S. states, from eight weeks. Up to two pets in one carrier; one carrier per paid traveler. Confirm pet space and under-seat fit.",
+        "carrierCompartmentDetails": "Soft carrier: maximum 18 × 12 × 11 inches (L/W/H). Hard carrier: 17 × 11 × 10.5 inches. The pets must stand, turn, fit comfortably and stay fully contained beneath the seat. Fee: USD 50 per carrier per segment. One personal item OR paid carry-on may accompany the carrier, not both. No exit/bulkhead seating or Boeing aisle seats. Agent check-in at least one hour before departure.",
+        "inCargoDetails": "Ordinary pets are not transported in the cargo bin.",
+        "healthDocumentationDetails": "Allegiant does not require a health certificate for this pet service. Government and destination requirements remain separate.",
+        "healthDocumentationCheckedAt": "2026-11-24",
+        "healthCertificate": "no"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "inCargoAnimals",
+        "carrierCargoDetails",
+        "healthVaccinations",
+        "microchip"
+      ]
+    },
+    {
+      "code": "PB",
+      "sources": [
+        "https://palairlines.ca/travel-hub/travelling-with-pets/",
+        "https://cargo.palairlines.ca/WebContent/EN/PALAirlinesLiveAnimals",
+        "https://airborealis.ca/travel-hub/travelling-with-pets/"
+      ],
+      "scope": "Government entry, treatment, quarantine, service/commercial and vaccination-age requirements remain incomplete. PAL specialty-dog form says four months; applicability not independently reconciled.",
+      "set": {
+        "petPolicyURL": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+        "petPolicyCheckedAt": "2026-11-24",
+        "inCompartmentDetails": "PAL scheduled-service cabin pets are cats and small dogs at least 10 weeks old and fully weaned. Confirm space; this cabin policy does not apply to Air Borealis.",
+        "inCargoDetails": "PAL scheduled flights do not accept pets as checked baggage from December 18, 2026 through January 1, 2027. Outside that suspension, eligible cats and dogs must be at least 10 weeks old and fully weaned; combined pet/kennel maximum 45 kg.",
+        "petCargoDetails": "Separate PAL Cargo arrangements for unaccompanied animals require at least 48 hours' notice. Cats and dogs under 8 weeks are not accepted. Animals departing Montreal can be shipped only when their owner travels on the same flight.",
+        "destinationRestrictions": "Air Borealis does not accept ordinary cabin pets. Its checked-pet season is April 15–October 15; animals needing travel October 15–April 15 may be able to use separately arranged Air Borealis cargo flights. Confirm availability and boundary dates with the connecting carrier.",
+        "ImprovedPetPolicySummary": "PAL scheduled cabin and checked pets must be at least ten weeks old and fully weaned; separate cargo has its own eight-week minimum and booking rules. Confirm exact route and pet space."
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body"
+      ],
+      "appendRules": [
+        {
+          "id": "pal-holiday-hold-2026-12-18",
+          "mode": "hold",
+          "startDate": "2026-12-18",
+          "endDate": "2027-01-01",
+          "message": "PAL scheduled flights suspend checked pets December 18, 2026–January 1, 2027. This is not a cabin or separately booked cargo embargo.",
+          "source": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+          "checkedAt": "2026-11-24",
+          "informationalOnly": true
+        }
+      ]
+    },
+    {
+      "code": "9M",
+      "sources": [
+        "https://www.flycma.com/terms-conditions"
+      ],
+      "scope": "Government vaccinations/rabies, parasite treatments, import permits/passports, quarantine, commercial/service purpose branches not independently verified Full source includes additional co-housed animals, pregnancy/sedation and operational conditions; this scoped patch does not certify the whole policy",
+      "set": {
+        "inCargo": "yes",
+        "carrierCargoDetails": "<section><h2>Checked pets and cargo</h2><p>Pre-register with CMA. Confirm the current route price, currency and taxes with CMA. Cargo requires 24 hours notice; arrive 90 minutes before departure.</p><p>No checked/cargo kennels December 15–January 6. Dogs cannot travel to Port Menier except service animals. Puppies/kittens must be ten weeks or older and weaned.</p><p>Rigid, ventilated, leakproof kennel: checked maximum 36×26×28 inches and 45 kg combined, with aircraft-specific limits. Maximum two connections and ten hours transit. No transfers to another airline. Winter hold temperatures may fall below freezing.</p></section>",
+        "carrierCompartmentDetails": "<section><h2>Cabin pets</h2><p>Cats/small dogs: maximum pet/carrier 10 kg; carrier 44×39×22 cm, under-seat, leakproof and ventilated. Hard carriers preferred; soft accepted. Pet stays enclosed. CMA states only one small dog or cat can travel in the cabin; confirm flight capacity. The published cabin fee is $55–66 each direction; confirm currency and taxes.</p></section>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "ImprovedPetPolicySummary": "Central Mountain Air offers eligible cabin, checked-baggage and cargo animal services with advance approval. Puppies and kittens must be at least ten weeks old and fully weaned. Checked/cargo service has a December 15–January 6 embargo."
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "inCargoDetails"
+      ]
+    },
+    {
+      "code": "F9",
+      "sources": [
+        "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true"
+      ],
+      "scope": "Current directional pet fee not verified from linked fee page. Country/service-animal entry requirements, parasites, permits and quarantine need route-specific government review.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Frontier accepts eligible cabin pets on domestic flights; each passenger may bring one pet. Dogs and cats must be at least eight weeks old. Domestic cabin species also include rabbits, guinea pigs, hamsters and small household birds. Checked pets are not accepted. Frontier currently accepts no new ordinary-pet bookings for international travel; trained service animals follow separate rules.</p><p>Hard carriers: maximum 18 × 14 × 8 inches; soft carriers: 18 × 14 × 11 inches. The animal must fit naturally under the seat and remain inside. No first-row or exit-row seats. Frontier does not require a cabin health certificate within the U.S., but destination state requirements still apply.</p>",
+        "destinationRestrictions": "<p>No new ordinary-pet bookings for international travel. Domestic pet acceptance does not establish compliance with state entry requirements. International trained service animals have a separate process.</p>",
+        "petPolicyCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "microchip",
+        "healthCertificate",
+        "PetPolicySummary",
+        "body",
+        "healthVaccinations"
+      ]
+    },
+    {
+      "code": "KQ",
+      "sources": [
+        "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+        "https://www.cdc.gov/importation/dogs/index.html"
+      ],
+      "scope": "Official page U.S. import section still quotes temporary2021 CDC rules. Do not reproduce it; use current CDC. Full KQ Cargo breed/age/fee/permit protocol not verified; existing cargo narrative needs its own cargo primary source. Replaced obsolete 2021 CDC/no-paperwork advice with current primary-source referral.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Kenya Airways does not accept ordinary pets in passenger cabin or as checked baggage. Live animals must be booked separately as cargo. Individually trained service dogs assisting a person with a disability have a cabin exception and travel without a fee, subject to advance arrangements and documentation. Emotional support dogs do not qualify as service dogs.</p><p>Service dogs must be harnessed, remain at the passenger's feet, avoid exit rows and keep aisles clear. For segments of eight hours or more, additional relief/sanitation documentation is requested. Confirm cargo availability, documents and route restrictions directly with KQ Cargo.</p>",
+        "inCompartment": "no",
+        "inCargo": "no",
+        "petShipping": "yes",
+        "petPolicyCheckedAt": "2026-11-24",
+        "serviceAnimalDetails": "<p>Individually trained service dogs may travel without a cabin fee, with advance arrangements. They must be harnessed at the passenger’s feet, clear of aisles and exit rows. Eight-hour segments require relief/sanitation documentation. Emotional support animals do not qualify.</p><p>The airline page includes outdated 2021 U.S. entry text. Use <a href=\"https://www.cdc.gov/importation/dogs/index.html\">current CDC dog-import requirements</a>, which depend on vaccination and six-month travel history, alongside airline acceptance.</p>"
+      },
+      "unset": [
+        "microchip",
+        "PetPolicySummary",
+        "body",
+        "inCompartmentDetails",
+        "inCompartmentAnimals",
+        "carrierCompartmentDetails",
+        "inCargoDetails",
+        "inCargoAnimals",
+        "carrierCargoDetails",
+        "healthVaccinations",
+        "healthCertificate"
+      ]
+    }
+  ]
+}

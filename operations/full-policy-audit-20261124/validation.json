@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "date": "2026-11-24T23:51:26.236Z",
+  "airlines": [
+    {
+      "code": "AI",
+      "rendered": true,
+      "fields": 13
+    },
+    {
+      "code": "LF",
+      "rendered": true,
+      "fields": 4
+    },
+    {
+      "code": "EY",
+      "rendered": true,
+      "fields": 11
+    },
+    {
+      "code": "VS",
+      "rendered": true,
+      "fields": 11
+    },
+    {
+      "code": "B6",
+      "rendered": true,
+      "fields": 11
+    },
+    {
+      "code": "Q4",
+      "rendered": true,
+      "fields": 14
+    },
+    {
+      "code": "GB",
+      "rendered": true,
+      "fields": 14
+    },
+    {
+      "code": "VA",
+      "rendered": true,
+      "fields": 20
+    },
+    {
+      "code": "WS",
+      "rendered": true,
+      "fields": 9
+    },
+    {
+      "code": "CA",
+      "rendered": true,
+      "fields": 9
+    },
+    {
+      "code": "G4",
+      "rendered": true,
+      "fields": 14
+    },
+    {
+      "code": "PB",
+      "rendered": true,
+      "fields": 10
+    },
+    {
+      "code": "9M",
+      "rendered": true,
+      "fields": 8
+    },
+    {
+      "code": "F9",
+      "rendered": true,
+      "fields": 8
+    },
+    {
+      "code": "KQ",
+      "rendered": true,
+      "fields": 17
+    }
+  ],
+  "country": "Canada dog/cat age branches included in Scout context; species isolation checked",
+  "seasonalRules": "No blanket year-round prohibitions added for seasonal rules",
+  "databaseWrites": false
+}

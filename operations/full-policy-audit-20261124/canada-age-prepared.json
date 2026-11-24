@@ -1,0 +1,111 @@
+{
+  "status": "prepared",
+  "country": "Canada",
+  "id": "68c7581807a1d38e16c11eba",
+  "before": {
+    "regulationsByPetType.Dog (personal, assistance dog, commercial).moreInfo.Age and accompaniment": {
+      "absent": true
+    },
+    "regulationsByPetType.Dog (personal, assistance dog, commercial).certifications.Young personal dogs without owner": {
+      "absent": true
+    },
+    "regulationsByPetType.Cat (domestic, non-domestic).moreInfo.Age-specific domestic cat requirements": {
+      "absent": true
+    },
+    "officialLinks": {
+      "value": [
+        {
+          "name": "CFIA – Importing & travelling with pets (start here)",
+          "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
+        },
+        {
+          "name": "CFIA – Importing terrestrial animals to Canada",
+          "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports"
+        },
+        {
+          "name": "CFIA -Countries at high-risk for dog rabies",
+          "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/rabies/countries-high-risk-dog"
+        },
+        {
+          "name": "Import Reference Document (incorporated by reference into the Health of Animals Regulations)",
+          "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document"
+        },
+        {
+          "name": "Countries recognized as rabies free for domestic cats and dogs",
+          "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets/rabies-free"
+        },
+        {
+          "name": "Information for travellers: restrictions on poultry and birds from the United States (HPAI)",
+          "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/information-travellers"
+        },
+        {
+          "name": "Aquatic animal imports",
+          "url": "https://inspection.canada.ca/en/animal-health/aquatic-animals/imports"
+        },
+        {
+          "name": "Health of Animals Regulations, Part XII (Transport of Animals) – CFIA interpretive guidance",
+          "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/humane-transport/health-animals-regulations-part-xii"
+        }
+      ]
+    }
+  },
+  "patch": {
+    "regulationsByPetType.Dog (personal, assistance dog, commercial).moreInfo.Age and accompaniment": {
+      "description": "<p>Personal dogs under three months: carry veterinary proof of age; rabies vaccination certification is not required for this age branch. For dogs under eight months, travelling with someone other than their owner is an unaccompanied-owner pathway, even with an authorized companion.</p><p>From three months, the applicable rabies documentation depends on origin. Commercial import, fostering, adoption, breeding and assistance-dog pathways must be assessed separately. Provincial, airline and return-country rules may differ.</p><p>Checked November 24, 2026. <a href=\"https://active.inspection.gc.ca/english/fieldflow/anima/pet-import-tool-content-e.aspx\">CFIA age/purpose tool</a>.</p>",
+      "requirements": []
+    },
+    "regulationsByPetType.Dog (personal, assistance dog, commercial).certifications.Young personal dogs without owner": {
+      "description": "<p>Ordinary personal dogs under eight months travelling without their owner need a signed veterinary health certificate with legible veterinarian identification. It must identify the dog, record the examination date/time and confirm it is healthy, fit for transport and at least eight weeks old at examination. Vaccines against distemper, hepatitis, parvovirus and parainfluenza must have been given at six weeks or older, with vaccine dates, trade name and serial number documented. Import into Canada must occur within 72 hours of examination. Rabies documents are separate; under-three-month dogs are exempt from rabies certification. Temporary recognized show/trial, commercial and assistance imports use separate pathways.</p><p><a href=\"https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document\">CFIA domestic dogs §2(4)</a>; checked November 24, 2026, reference amended October 8, 2025.</p>",
+      "requirements": []
+    },
+    "regulationsByPetType.Cat (domestic, non-domestic).moreInfo.Age-specific domestic cat requirements": {
+      "description": "<p>Domestic cats under three months: bring proof of age; this federal age branch does not require rabies certification. From three months, follow the origin-specific rabies document pathway. An EU pet passport may substitute for a rabies certificate only when it contains all required details. Hybrid/non-domestic cats have separate classification rules.</p><p>Checked November 24, 2026. <a href=\"https://active.inspection.gc.ca/english/fieldflow/anima/pet-import-tool-content-e.aspx\">CFIA cat age and origin requirements</a>.</p>",
+      "requirements": []
+    },
+    "officialLinks": [
+      {
+        "name": "CFIA – Importing & travelling with pets (start here)",
+        "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets"
+      },
+      {
+        "name": "CFIA – Importing terrestrial animals to Canada",
+        "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports"
+      },
+      {
+        "name": "CFIA -Countries at high-risk for dog rabies",
+        "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/rabies/countries-high-risk-dog"
+      },
+      {
+        "name": "Import Reference Document (incorporated by reference into the Health of Animals Regulations)",
+        "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document"
+      },
+      {
+        "name": "Countries recognized as rabies free for domestic cats and dogs",
+        "url": "https://inspection.canada.ca/en/importing-food-plants-animals/pets/rabies-free"
+      },
+      {
+        "name": "Information for travellers: restrictions on poultry and birds from the United States (HPAI)",
+        "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/reportable/avian-influenza/information-travellers"
+      },
+      {
+        "name": "Aquatic animal imports",
+        "url": "https://inspection.canada.ca/en/animal-health/aquatic-animals/imports"
+      },
+      {
+        "name": "Health of Animals Regulations, Part XII (Transport of Animals) – CFIA interpretive guidance",
+        "url": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/humane-transport/health-animals-regulations-part-xii"
+      },
+      {
+        "name": "CFIA pet import tool — species, age, purpose and owner accompaniment",
+        "url": "https://active.inspection.gc.ca/english/fieldflow/anima/pet-import-tool-content-e.aspx"
+      }
+    ]
+  },
+  "sources": [
+    "https://active.inspection.gc.ca/english/fieldflow/anima/pet-import-tool-content-e.aspx",
+    "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document"
+  ],
+  "scope": "Personal dog/cat age and owner accompaniment branches only. Does not establish completed Canada/AIRS/commercial/assistance audit.",
+  "checkedAt": "2026-11-24",
+  "effectiveDate": "Tool current; reference last amended2025-10-08. No universal new effective date asserted."
+}

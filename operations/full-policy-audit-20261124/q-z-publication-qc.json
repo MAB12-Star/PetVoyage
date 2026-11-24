@@ -1,0 +1,63 @@
+{
+  "status": "research_quality_checked_not_published",
+  "checkedAt": "2026-11-24",
+  "productionMutations": false,
+  "requiredCorrections": [
+    {
+      "airlineCode": "VA",
+      "priority": "before_publication",
+      "sourceUrl": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/terms-and-conditions/",
+      "finding": "Linked terms require certification for 8–16 weeks inclusive, not only the 8–12 weeks stated in the main FAQ. They also prohibit these ages on scheduled flights over three hours, and require animals not recently weaned within five days.",
+      "postpartumResolution": "Terms section2.4 and top eligibility agree on no travel within seven days after giving birth. FAQ48-hour wording must not be presented as permission or a veterinary override.",
+      "sourceRisk": "Version1.5 is dated13October2025 but remains linked from the current page. Phrase stricter rules as published terms; record mismatches rather than silently making a new exception."
+    },
+    {
+      "airlineCode": "VA",
+      "priority": "scope_qualification",
+      "sourceUrl": "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/",
+      "finding": "Current footnote: Melbourne bookings through31January2027; Adelaide through23March2027; other listed ports standard booking windows.",
+      "sourceRisk": "These are published booking windows, not independently verified service-ending dates. No every-port-pair eligibility. Booking currency is country-of-origin dependent."
+    },
+    {
+      "airlineCode": "WS",
+      "priority": "before_publication",
+      "sourceUrl": "https://www.westjet.com/en-ca/pets",
+      "finding": "Add Iceland to ordinary-pet exclusion list. Seasonal dates confirmed: checked baggage December18–January4 inclusive across Canadian, US and international flights; reduced kennel limits December15–17 and January5–7.",
+      "sourceRisk": "Table contains month/day, no year or adoption date. Do not convert recurring checked limits into year-round pet bans; MexicoCity heat exemption does not exempt holiday restrictions. All geographic directions use to/from. Service dogs and cargo separate."
+    },
+    {
+      "airlineCode": "PB",
+      "priority": "before_publication",
+      "sourceUrl": "https://airborealis.ca/travel-hub/travelling-with-pets/",
+      "finding": "Replace broad AirBorealis animals-prohibited wording: ordinary cabin pets unavailable; checked season April15–October15, with possible separate cargo during October15–April15.",
+      "sourceRisk": "Boundary dates overlap in source phrasing. Keep informational, request exact-day confirmation. Do not prohibit cargo."
+    },
+    {
+      "airlineCode": "PB",
+      "priority": "confirmed",
+      "sourceUrl": "https://palairlines.ca/travel-hub/travelling-with-pets/",
+      "finding": "PAL scheduled checked-pet suspension December18,2026–January1,2027 confirmed; cabin and checked cats/dogs at least10weeks and fullyweaned.",
+      "sourceRisk": "No universal cabin/cargo suspension; do not apply to every later holiday season without review."
+    },
+    {
+      "airlineCode": "PB",
+      "priority": "confirmed",
+      "sourceUrl": "https://cargo.palairlines.ca/WebContent/EN/PALAirlinesLiveAnimals",
+      "finding": "Separatecargo minimum8weeks for cats/dogs; unaccompanied arrangement48hours; Montreal departures owner sameflight.",
+      "sourceRisk": "Cargo page has an application error banner but full public policy body remains readable. Holidayonekennel notice has no dates; not imported as precisely dated rule."
+    },
+    {
+      "airlineCode": "VS",
+      "priority": "confirmed",
+      "sourceUrl": "https://www.virginatlanticcargo.com/gb/en/book/pets2.html",
+      "finding": "Current ordinary-pet cargo product unavailable; no restart or adoption date stated.",
+      "sourceRisk": "Do not turn this cargo finding into a cabin/assistance-dog prohibition or claim permanent closure. inCargo is checked-baggage field, so unset conflation rather than reuse as cargo availability."
+    }
+  ],
+  "localArtifactsUpdated": [
+    "q-z-ready-patches.json",
+    "pb-ready-patch.json",
+    "q-z-research.json"
+  ],
+  "remainingCoverage": "These targeted corrections do not complete all route/species/government categories."
+}

@@ -1,0 +1,133 @@
+{
+  "checkedAt": "2026-11-24",
+  "researchOnly": true,
+  "publicationStatus": "prepared-unpublished-by-this-specialist",
+  "patches": [
+    {
+      "code": "F9",
+      "source": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+      "old": "Summary blank; affirmative microchip and health-certificate flags lack route context.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Frontier accepts eligible cabin pets on domestic flights; each passenger may bring one pet. Dogs and cats must be at least eight weeks old. Domestic cabin species also include rabbits, guinea pigs, hamsters and small household birds. Checked pets are not accepted. Frontier currently accepts no new ordinary-pet bookings for international travel; trained service animals follow separate rules.</p><p>Hard carriers: maximum 18 × 14 × 8 inches; soft carriers: 18 × 14 × 11 inches. The animal must fit naturally under the seat and remain inside. No first-row or exit-row seats. Frontier does not require a cabin health certificate within the U.S., but destination state requirements still apply.</p>",
+        "destinationRestrictions": "<p>No new ordinary-pet bookings for international travel. Domestic pet acceptance does not establish compliance with state entry requirements. International trained service animals have a separate process.</p>"
+      },
+      "unsetSuggested": ["microchip", "healthCertificate"],
+      "effectiveDate": "Source says effective immediately; dated onset not stated.",
+      "remainingGaps": ["Current directional pet fee not verified from linked fee page.", "Country/service-animal entry requirements, parasites, permits and quarantine need route-specific government review."]
+    },
+    {
+      "code": "AZ",
+      "sources": [
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-in-cabin",
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-as-cargo",
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-travel-documents"
+      ],
+      "old": "Summary blank; cabin detail still advertises rabbits and hamsters without grandfathering limit.",
+      "set": {
+        "petPolicyURL": "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets",
+        "ImprovedPetPolicySummary": "<p>New ITA pet bookings are limited to dogs and cats from December 1, 2025; earlier confirmed bookings for other species have limited grandfathering. Minimum age is three months. Standard cabin totals including carrier/food are 12 kg domestically and 8 kg elsewhere; maximum soft carrier 55 × 40 × 23 cm. A separate Large Dog On Board service exists only on selected domestic flights and requires its own approval.</p><p>New checked-hold bookings for all listed brachycephalic dog/cat breeds stopped October 26, 2025. Reservations confirmed by October 25 retain specified grandfathering. Eligible cabin transport remains possible within cabin limits. Ordinary pets cannot be transported to the UK; recognized assistance dogs follow a separate process.</p>",
+        "inCompartmentDetails": "<p>Dogs/cats only for new bookings; minimum three months. Standard combined carrier/food limit: domestic 12 kg, other flights 8 kg. Soft carrier maximum 55 × 40 × 23 cm; up to two same-species animals within the combined limit. Reserve at least 48 hours ahead. Other-species bookings confirmed before December 1, 2025 have limited grandfathering.</p>",
+        "destinationRestrictions": "<p>ITA does not transport ordinary pets to the UK. U.S. dog entry/return requires age six months, microchip and CDC receipt, with additional rules determined by six-month history. The airline requests Brazil CZI documentation; Israel has separate official requirements.</p>"
+      },
+      "remainingGaps": ["Selected Large Dog service details, complete breed list and fee table require separate capture.", "Government corroboration needed for route-specific document claims before treating as border-law authority."]
+    },
+    {
+      "code": "KL",
+      "source": "https://www.klm.nl/en/information/pets/reservation",
+      "method": "Official indexed full-page search extraction; direct open returns 403.",
+      "old": "Generic summary omits age, cabin-class limits, direction and aircraft/transfer restrictions.",
+      "set": {
+        "petPolicyURL": "https://www.klm.nl/en/information/pets/reservation",
+        "ImprovedPetPolicySummary": "<p>KLM accepts dogs/cats from 15 weeks on the passenger's flight, subject to approval at least 48 hours ahead. Cabin: one pet, 8 kg including carrier, maximum 46 × 28 × 24 cm; unavailable in intercontinental Premium Comfort and Business. Hold: maximum 75 kg combined, with aircraft-specific kennel limits and snub-nosed breed exclusions.</p><p>Hold transport is unavailable on Boeing 787-9/10, Airbus A321neo and German Airways; KLM Cityhopper flights over two hours are excluded. Transfers of three hours or more require cargo arrangements. Paris CDG/ORY requires collecting and rechecking the pet. Pets cannot enter the UK as passenger cabin/hold baggage; departing the UK is allowed subject to other rules. U.S.-bound dogs require age six months, microchip and CDC paperwork. Published pet fees range EUR70–500 each way.</p>",
+        "destinationRestrictions": "<p>To the UK: no ordinary-pet cabin/hold passenger baggage. From the UK: permitted subject to eligibility. U.S.-bound dogs require additional CDC documentation. Country-specific cargo-only entry rules may require a shipper.</p>"
+      },
+      "remainingGaps": ["Hold snub-nosed list not fully reproduced.", "Airline page's 6–12-month CDC form 15-day wording should be checked against current CDC before a government-rule claim.", "Parasites, permits, passports and quarantine remain route-specific."]
+    },
+    {
+      "code": "AY",
+      "source": "https://www.finnair.com/en/pets-on-finnair-flights",
+      "old": "Summary implies 75 kg for all operators, omits EU-origin species limits and ferry entry requirements.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Finnair accepts dogs/cats in cabin or hold. Rabbits, tortoises and hedgehogs qualify only when departing EU countries; ferrets travel in hold. Jettime cabin service permits dogs/cats only. Cabin total maximum is 8 kg; hold totals are 75 kg on Finnair and 50 kg on Norra. Puppies must be eight weeks, weaned and eating independently, while destination age rules may be stricter.</p><p>To/via certain countries including Great Britain, Hong Kong, UAE and Australia, use cargo. Unaccompanied animals and animals brought by a third person from outside the EU require cargo. Helsinki hold connections require at least three hours, collection/recheck and Finland entry documents. Hold tickets cannot include operators other than Finnair/Norra. EU travel requires pet passports for dogs/cats/ferrets; other documents, vaccinations and quarantine depend on the route.</p>"
+      },
+      "remainingGaps": ["Fee table verified but not duplicated here; root should compare current numeric schedule separately.", "Detailed country-specific age, vaccination waits, parasites and permits need government review."]
+    },
+    {
+      "code": "EK",
+      "sources": [
+        "https://www.emirates.com/us/english/before-you-fly/baggage/unusual-baggage-and-special-allowances/",
+        "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/"
+      ],
+      "old": "Wrong Africa baggage source; summary empty; generic cabin baggage text and species vaccination list unsubstantiated by cited page.",
+      "set": {
+        "petPolicyURL": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+        "ImprovedPetPolicySummary": "<p>Ordinary pets do not travel in Emirates cabin. Itineraries ending in Dubai require cargo. Eligible dogs/cats/pet birds/falcons starting in Dubai may travel as checked baggage only where destination rules allow, with a journey under 17 hours. Journeys over 17 hours or Dubai transfers over six hours require cargo. Emirates does not arrange pets across other airlines. CITES animals require cargo.</p><p>Birds except eligible falcons cannot transit Dubai May1–September30. Animals over one-third gestation or within 48 hours after birth are refused. Import permits, health certificates and applicable vaccine records are required. Confirm destination rules before booking.</p>",
+        "destinationRestrictions": "<p>Dubai final destination: cargo only. Dubai transit over six hours: cargo. Portugal noncommercial pets arriving from non-EU countries, directly or in transit, need advance arrival approval; Emirates specifies at least 48 hours. Pakistan requires an additional animal-import form. Check official destination authorities.</p>"
+      },
+      "unsetSuggested": ["inCompartmentDetails", "healthVaccinations", "microchip"],
+      "remainingGaps": ["Guide/service-dog exceptions must use Accessible Travel source; main baggage page has an obsolete-looking guide-dog hold statement conflicting with FAQ cabin exception.", "No minimum animal age established in reviewed source.", "Stored USD500/650/800 plus CAD700/900/1150 fee tiers match current source."]
+    },
+    {
+      "code": "KQ",
+      "source": "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+      "old": "inCompartment=yes and microchip=no can be misread as ordinary-pet cabin permission and generic exemption. Public improved summary blank.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Kenya Airways does not accept ordinary pets in passenger cabin or as checked baggage. Live animals must be booked separately as cargo. Individually trained service dogs assisting a person with a disability have a cabin exception and travel without a fee, subject to advance arrangements and documentation. Emotional support dogs do not qualify as service dogs.</p><p>Service dogs must be harnessed, remain at the passenger's feet, avoid exit rows and keep aisles clear. For segments of eight hours or more, additional relief/sanitation documentation is requested. Confirm cargo availability, documents and route restrictions directly with KQ Cargo.</p>",
+        "inCompartment": "no",
+        "inCargo": "no",
+        "petShipping": "yes"
+      },
+      "unsetSuggested": ["microchip"],
+      "remainingGaps": ["Official page U.S. import section still quotes temporary2021 CDC rules. Do not reproduce it; use current CDC.", "Full KQ Cargo breed/age/fee/permit protocol not verified; existing cargo narrative needs its own cargo primary source."]
+    },
+    {
+      "code": "N8",
+      "source": "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf",
+      "old": "Old summary states USD50 without support in current contract and omits different checked-pet age.",
+      "set": {
+        "ImprovedPetPolicySummary": "<p>National's current passenger contract accepts cabin dogs/cats from ten weeks, subject to a four-pet flight limit, under-seat carrier and notice at least 48 hours ahead. One pet per cabin carrier; it remains inside and counts as a personal item. Checked dogs/cats must be over eight weeks, with advance booking and maximum 100 lb combined kennel weight. Generally three checked kennels are accepted; two same-species puppies/kittens under six months and under20lb each may share. Extreme weather may prevent hold carriage. International destination rules can prevent travel.</p><p>The current reviewed contract does not establish a pet fee; confirm it directly rather than rely on an older USD50 estimate.</p>"
+      },
+      "remainingGaps": ["Current fees, breeds, vaccines, parasites, permits/passports and quarantine unresolved.", "Identity/actual service availability must be confirmed separately from contract permission."]
+    },
+    {
+      "code": "NE",
+      "source": "https://www.nesmaairlines.com/pets-in-cabin",
+      "old": "Generic identity placeholder; no usable pet requirements.",
+      "proposedVerifiedText": "Nesma Airlines Egypt accepts only dogs/cats in cabin: maximum7kg including carrier,55×40×25cm,one animal/carrier/passenger and two pets perflight. Larger/extra animals cannot use the hold. Charged at applicable excess-baggage weight rate. Health/vaccination certificates and applicable embassy approval required; transit/destination customs rules apply.",
+      "keepReviewFlag": true,
+      "remainingGaps": ["Source explicitly identifies Egypt operator. Confirm record's operating entity before unlocking.", "Minimum age, breed exclusions, exact fee and route-specific government rules not established."]
+    },
+    {
+      "code": "JB",
+      "sources": ["https://helijet.com/scheduled-airline/travel-information/", "https://helijet.com/wp-content/uploads/2019/06/Tariff-Domestic-Scheduled-Service_ii.pdf"],
+      "old": "Summary rejects assistance animals categorically; source URL is third-party Airhex.",
+      "set": {"petPolicyURL": "https://helijet.com/scheduled-airline/travel-information/"},
+      "proposedVerifiedText": "Helijet's current travel-information page does not accept ordinary pets in cabin or hold, including animals destined for sale and laboratory/medical use. Assistance-dog treatment requires direct confirmation because its2019 tariff allows service animals while current web copy rejects special assistance animals.",
+      "keepReviewFlag": true,
+      "remainingGaps": ["Conflicting official service-animal statements unresolved; do not publish a categorical assistance-dog ban.", "Charter versus scheduled applicability must be checked."]
+    },
+    {
+      "code": "BR",
+      "source": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+      "old": "Summary says A321 and all B787 do not accept checked pets; generic route restrictions omit direction.",
+      "proposedVerifiedText": "EVA does not accept checked pets on A321. B787 long-haul Europe/NorthAmerica/Oceania routes are excluded; short-haul B787 allows up to two pet cages. Ordinary pets cannot travel TO Brisbane, UK or HongKong as checked baggage; FROM those points may qualify. Snub-nosed mixes face northern April1–November30 and southern October1–March31 embargoes and year-round exclusions on specified routes. Dangerous breeds/mixes are excluded. Minimum pet age remains four months.",
+      "remainingGaps": ["Capture complete route-specific snub-nosed list and exceptions before broadening beyond these verified excerpts.", "Official China quarantine subsection requires current customs corroboration.", "inCompartment=yes should be reviewed because cabin exception is trained service dogs, not ordinary pets."]
+    },
+    {
+      "code": "CI",
+      "source": "https://www.china-airlines.com/it/en/prepare-for-the-fly/information/baggage/pet-transport",
+      "old": "Useful summary lacks Taiwan–HongKong, Taipei–Phoenix heat and aircraft restrictions.",
+      "proposedVerifiedText": "China Airlines accepts household dogs/cats as checked pets on eligible China/Mandarin-operated segments, not immediate interline transfers. No checked pets between Taiwan and HongKong, on B738/32C, or Taipei–Phoenix April1–October31. Minimum age ten weeks; pregnancy over40days and birth within7days excluded. Confirm48hours ahead; two cages/passenger and eight/flight maximum.",
+      "remainingGaps": ["Source/current breed lists, six-hour brachycephalic restriction and government CDC/China rules need separate complete review.", "inCompartment=yes should be reviewed because ordinary pets use checked service and service-dog exception is separate."]
+    },
+    {
+      "code": "KZ",
+      "source": "https://www.nca.aero/e/service/transport/nca_avi.html",
+      "old": "ANA passenger-pet summary attached to Nippon Cargo Airlines.",
+      "proposedVerifiedText": "Nippon Cargo's PRIO LIVE ANIMALS is a freight service requiring reservation and local-sales confirmation of space and conditions. The published page describes selected cargo stations and a tariff formula, not passenger cabin/checked pet eligibility. Do not apply ANA passenger ages, seasonal rules or phone numbers to NCA.",
+      "unsetSuggested": ["ImprovedPetPolicySummary", "PetPolicySummary", "inCompartmentDetails", "carrierCargoDetails", "healthVaccinations", "healthCertificate", "microchip", "dangerousBreedList", "brachycephalicBreedList"],
+      "keepReviewFlag": true,
+      "remainingGaps": ["Freight animal age, species/breeds, documents and destination restrictions need direct NCA cargo protocol."]
+    }
+  ]
+}

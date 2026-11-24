@@ -27,13 +27,15 @@ function safeLinks(links) {
   return (links || []).filter(l=>{try{return ['https:','http:'].includes(new URL(l.url).protocol)}catch{return false}}).slice(0,12).map(l=>({name:text(l.name),url:l.url}));
 }
 function contextFor(plan, destination, airline) {
+  const policyBlocked=airline?.identityReview?.policyNeedsReview || ['archived','blocked'].includes(airline?.identityReview?.status);
+  if(policyBlocked) airline={name:airline.name,airlineCode:airline.airlineCode,petPolicyURL:airline.petPolicyURL,ImprovedPetPolicySummary:'This airline policy is not verified. Do not infer acceptance, requirements, exemptions or prices from missing fields.'};
   const key=speciesKey(destination,plan.petType);
   const regs=key ? destination.regulationsByPetType[key] : null;
-  const airlineFields=['destinationRestrictions','petCargoDetails','petPolicyCheckedAt','name','airlineCode','ImprovedPetPolicySummary','PetPolicySummary','inCompartment','inCompartmentAnimals','inCompartmentDetails','carrierCompartmentDetails','inCargo','inCargoAnimals','inCargoDetails','carrierCargoDetails','microchip','healthCertificate','dangerousBreeds','dangerousBreedList','brachycephalic','brachycephalicBreedList','serviceAnimalDetails','healthVaccinations'];
+  const airlineFields=['healthDocumentationDetails','destinationRestrictions','petCargoDetails','petPolicyCheckedAt','name','airlineCode','ImprovedPetPolicySummary','PetPolicySummary','inCompartment','inCompartmentAnimals','inCompartmentDetails','carrierCompartmentDetails','inCargo','inCargoAnimals','inCargoDetails','carrierCargoDetails','microchip','healthCertificate','dangerousBreeds','dangerousBreedList','brachycephalic','brachycephalicBreedList','serviceAnimalDetails','healthVaccinations'];
   return {
     route:plan,
     destination: {name:destination.destinationCountry,speciesCategory:key || null,requirements:plain(regs),originRequirements:plain(destination.originRequirements || {}),sources:safeLinks([...(destination.officialLinks || []),...(regs?.links || [])]),recordUpdatedAt:destination.updatedAt || null},
-    airline:airline ? {...plain(Object.fromEntries(airlineFields.map(k=>[k,airline[k] ?? null]))),sources:safeLinks([{name:airline.name+' pet policy',url:airline.petPolicyURL}]),recordUpdatedAt:airline.updatedAt || null} : null,
+    airline:airline ? {...plain(Object.fromEntries(airlineFields.map(k=>[k,k==='healthDocumentationDetails' && !airline.healthDocumentationCheckedAt ? null : airline[k] ?? null]))),sources:safeLinks([{name:airline.name+' pet policy',url:airline.petPolicyURL}]),recordUpdatedAt:airline.updatedAt || null} : null,
     unknowns:[plan.transit ? 'Transit is user-supplied; no transit-country policy records are included. Confirm each transit requirement separately.' : 'Transit countries have not been supplied.','Recent residence/travel history, pet age, breed, weight, carrier measurements and operating flight/aircraft are not supplied.','Database update dates are not proof that the official source was checked today.']
   };
 }
