@@ -18,6 +18,9 @@ const airlineSchema = new mongoose.Schema({
 
   petFeeSchedule: { type: require('./airlinePetFees'), default: undefined },
 
+  destinationRestrictions: { type: String, default: '' },
+  petCargoDetails: { type: String, default: '' },
+  petPolicyCheckedAt: { type: String, default: '' },
   petPolicyURL: { type: String, default: "" },
   airlineURL: { type: String, default: "" },
 

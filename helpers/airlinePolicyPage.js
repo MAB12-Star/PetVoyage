@@ -18,10 +18,10 @@ function build(airline,requestedCurrency){
   });
   const groups=[];
   for(const row of rows){const key=[row.routeScope,row.price,row.basisLabel,row.conditions.join('|')].join('::');const existing=groups.find(g=>g.key===key);if(existing)continue;groups.push({...row,key});}
-  const blocked=guide?.unavailable;
+  const blocked=guide?.unavailable;const restrictedReference=!!blocked&&airline.airlineCode==='AA'&&mode==='hold';
   return {mode,id:mode==='hold'?'checked-pets':mode==='cargo'?'pet-cargo':'cabin-pets',title:mode==='hold'?'Checked pets':mode==='cargo'?'Separate pet cargo':'Pets in the cabin',description:mode==='hold'?'Your pet travels in the aircraft hold as checked baggage on your passenger flight.':mode==='cargo'?'A separate live-animal shipment, arranged with the airline’s cargo team or an approved pet shipper.':'Your pet travels with you in a carrier that fits under the seat.',guide,blocked,
-   details:mode==='cabin'?airline.inCompartmentDetails:mode==='hold'?airline.inCargoDetails:'',carrier:mode==='cabin'?airline.carrierCompartmentDetails:mode==='hold'?airline.carrierCargoDetails:'',
-   animals:[].concat((mode==='cabin'?airline.inCompartmentAnimals:mode==='hold'?airline.inCargoAnimals:[])||[]),fees:blocked?[]:groups,currency:selectedCurrency,currencyFallback:rows.some(f=>currency(f)!==displayCurrency),
+   details:mode==='cabin'?airline.inCompartmentDetails:mode==='hold'?airline.inCargoDetails:airline.petCargoDetails||'',carrier:mode==='cabin'?airline.carrierCompartmentDetails:mode==='hold'?airline.carrierCargoDetails:'',
+   animals:[].concat((mode==='cabin'?airline.inCompartmentAnimals:mode==='hold'?airline.inCargoAnimals:[])||[]),restrictedReference,fees:blocked&&!restrictedReference?[]:groups,currency:selectedCurrency,currencyFallback:rows.some(f=>currency(f)!==displayCurrency),
    status:blocked?'Unavailable for ordinary pet travel':rows.length?'Saved fee references':mode==='cargo'?'Request a cargo quote':'Confirm availability and price',
    notes:require('./petServiceEligibility').conditions(airline,mode)};
  });

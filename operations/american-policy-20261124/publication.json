@@ -1,0 +1,28 @@
+{
+  "status": "database-published-page-release-pending",
+  "publishedAt": "2026-11-24T22:31:04.196Z",
+  "recordId": "67219a910310a8a5f22929fe",
+  "sources": [
+    "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html",
+    "https://www.aacargo.com/learn/animals.html",
+    "https://www.aacargo.com/learn/animals-policy-and-restrictions.html",
+    "https://www.aacargo.com/learn/animals-kennel-guidelines.html",
+    "https://www.aa.com/web/i18n/customer-service/support/optional-service-fees.html?from=comp_footer"
+  ],
+  "checkedAt": "2026-11-24",
+  "effectiveDate": "Current page effective dates not stated; do not confuse check date with effective date",
+  "changes": [
+    "Destination restrictions section",
+    "Checked-pet eligibility and return certificate timing",
+    "PetEmbark separate cargo guidance and handling-charge component",
+    "Brazil restricted checked-fee exception",
+    "A321T distinguished from other A321 checked restrictions",
+    "New policy fields supplied to Scout context"
+  ],
+  "uncertainty": [
+    "Government import requirements must be checked separately; legacy AA high-risk dog age wording not promoted",
+    "Cargo station acceptance and current prices require carrier confirmation",
+    "Four-hour fee boundary varies between official page descriptions; confirm borderline itineraries"
+  ],
+  "rollback": "rollback.json contains prior public airline record; restore touched fields only with current-version verification"
+}
