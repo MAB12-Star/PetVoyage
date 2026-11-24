@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-24",
+  "productionCommitBefore": "231320a84fe03589bc1a17965c5dbad29d311ba1",
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "orders": 13,
+    "open": 6,
+    "unfulfilled": 8,
+    "newActionableDelta": false,
+    "theme": "159927009452",
+    "enhancedEvaLive": true,
+    "coverage": "Aggregates, public homepage, two known product issues; not complete catalog/fulfillment audit"
+  },
+  "published": [
+    "CALIFORNIA-MEXICO-NWS-2026-11-24.json",
+    "CATHAY-CABIN-2026-11-24.json"
+  ],
+  "travelCoverage": "Bounded US-Mexico dog/cat and Cathay review; full inventory incomplete",
+  "seo": {
+    "sampledEndpoints": 8,
+    "httpStatus": 200,
+    "sitemapUrls": 743,
+    "actualIndexing": "Unverified; authorized Google/Bing inspection unavailable, public engine evidence inconclusive",
+    "baselineGap": "October28 release document absent on deployed source"
+  },
+  "proposedWebsiteFix": {
+    "file": "views/partials/hotelQuickActions.ejs",
+    "problem": "Directions uses mapDestination.lng but map point returns lon, yielding missing longitude",
+    "fix": "Use mapDestination.lon",
+    "status": "PROPOSED_UNPUBLISHED under heartbeat unrelated website read-only boundary"
+  },
+  "appDeployment": false,
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY"
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-24",
+  "status": "published_live_verified",
+  "slug": "cathay-pacific",
+  "source": "https://www.cathaypacific.com/cx/en_HK/faqs/baggage/cabin-baggage-allowance/are-pets-allowed-in-the-cabin.html",
+  "effectiveDate": null,
+  "prior": {
+    "inCompartment": "yes",
+    "inCompartmentAnimals": [
+      "Service Animals"
+    ]
+  },
+  "corrected": {
+    "inCompartment": "no",
+    "inCompartmentAnimals": [],
+    "inCompartmentDetails": "Ordinary pets are not accepted in Cathay Pacific passenger cabins. Service dogs follow separate assistance rules. Arrange pets through cargo. Official Cathay policy checked November 24, 2026; effective date not stated.",
+    "carrierCompartmentDetails": "<p>Ordinary pets are not accepted in Cathay Pacific passenger cabins. Service dogs follow separate assistance rules. Arrange pets through cargo. Official Cathay policy checked November 24, 2026; effective date not stated.</p><p><a href=\"https://www.cathaypacific.com/cx/en_HK/faqs/baggage/cabin-baggage-allowance/are-pets-allowed-in-the-cabin.html\">Official Cathay cabin-pet policy</a></p>"
+  },
+  "rollback": "/home/ec2-user/petvoyage-rollback/cathay-cabin-20261124/before.json",
+  "method": "Four-field cabin-only compare-and-set; service-animal/cargo fields preserved",
+  "liveVerification": {
+    "date": "2026-11-24",
+    "httpStatus": 200,
+    "correctedWordingPresent": true
+  }
+}

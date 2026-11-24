@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-24",
+  "status": "published_live_verified",
+  "effectiveDate": "2026-06-12",
+  "sourceRevision": "2026-06-29",
+  "sources": [
+    "https://www.cdfa.ca.gov/AHFSS/Animal_Health/screwworm/docs/cdfa_statewide_quarantine.pdf",
+    "https://www.cdfa.ca.gov/AHFSS/Animal_Health/FAQS.html"
+  ],
+  "record": "United States",
+  "species": [
+    "dog",
+    "cat"
+  ],
+  "direction": "Mexico to California",
+  "prior": "No state-specific California certificate/permit entry",
+  "correction": {
+    "description": "<p>California-specific rule: dogs and cats entering California from Mexico need individual New World screwworm inspection within five days before U.S. entry and a Certificate of Veterinary Inspection issued within that period. The certificate must establish inspection and freedom from screwworm, or quarantine and treatment until free. Dogs must also meet USDA certification requirements. Obtain a California Entry Permit within five days before California entry. These state requirements are additional to federal rules; they do not apply to every U.S. destination.</p><p>Inspect pets within 12 hours after California arrival and report suspected screwworm to CDFA within 24 hours. For transit exemptions or unusual origin/history, confirm applicability with CDFA. Effective June 12, 2026; quarantine attachment revised June 29. Checked November 24, 2026. <a href=\"https://www.cdfa.ca.gov/AHFSS/Animal_Health/screwworm/docs/cdfa_statewide_quarantine.pdf\">Official CDFA requirements</a> · <a href=\"https://www.cdfa.ca.gov/AHFSS/Animal_Health/screwworm/docs/NWS_Entry_Requirements_for_Cats_and_Dogs_FAQ.pdf\">November 17 clarification</a>.</p>",
+    "requirements": [
+      "California entry from Mexico only: five-day inspection, certificate and state entry permit.",
+      "Federal import and other state requirements remain separate."
+    ]
+  },
+  "rollback": "/home/ec2-user/petvoyage-rollback/california-mexico-nws-20261124/before.json",
+  "method": "Compare-and-set two absent certification keys; federal baseline preserved",
+  "coverageIncomplete": true,
+  "liveVerification": {
+    "date": "2026-11-24",
+    "httpStatus": 200,
+    "correctedWordingPresent": true
+  }
+}
