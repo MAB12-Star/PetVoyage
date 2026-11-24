@@ -35,11 +35,11 @@
 <% } %>
 <section class="pv-pet-concierge-offer" id="pet-concierge" aria-label="Choose who arranges your pet's flight">
 <% if(!selection.receipt&&['review','extras','payment-review'].includes(selection.stage)){ %>
-<h3>Who will arrange your pet’s flight?</h3>
-<p>Choose PetVoyage assistance or arrange it yourself. Airline pet fees are extra in either case.</p>
+<h3>Want help arranging your pet’s flight?</h3>
+<p>Optional PetVoyage assistance is US$20 per booking, billed separately after we confirm we can help. Airline pet fees are extra.</p>
 <form method="post" action="<%= root %>/pet-concierge" class="pv-pet-service-choices"><input type="hidden" name="csrf" value="<%= csrf %>">
 <button class="pv-pay-button <%= selection.conciergeRequest?.selected?'':'pv-pet-outline' %>" type="submit" name="concierge" value="yes" aria-pressed="<%= !!selection.conciergeRequest?.selected %>" <%= typeof petItineraryCheck!=='undefined'&&petItineraryCheck?.status==='restricted'?'disabled':'' %>>PetVoyage, arrange it for me · US$20 per booking</button>
-<button class="pv-pay-button <%= selection.conciergeRequest?.selected?'pv-pet-outline':'' %>" type="submit" name="concierge" value="no" aria-pressed="<%= !selection.conciergeRequest?.selected %>">I’ll arrange it myself · no PetVoyage setup fee</button></form>
+<% if(selection.conciergeRequest?.selected){ %><button type="submit" name="concierge" value="no" class="pv-remove-setup-request">Remove setup request</button><% } %></form>
 <p role="status"><strong><%= selection.conciergeRequest?.selected?'PetVoyage pet-flight setup requested.':'You’ll arrange the pet reservation with the airline.' %></strong></p>
 <p class="pv-small">If you choose PetVoyage, we follow up after passenger confirmation and airline codes arrive. We confirm we can help before billing the US$20 separately. It is not charged in this checkout.</p>
 <% }else if(selection.conciergeRequest?.selected){ %><p><strong>PetVoyage pet-flight setup requested.</strong> See your setup progress above. The US$20 service fee is billed separately after we confirm we can help; airline pet fees are extra.</p>
