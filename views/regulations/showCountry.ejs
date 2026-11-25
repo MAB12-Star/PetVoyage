@@ -397,7 +397,17 @@
   <%- include('../partials/directoryShop',{placement:'country_policy'}) %>
   </div>
   <aside class="pv-directory-rail" aria-label="PetVoyage stories, reviews and travel tips">
-    <% if (headerAd) { %><div class="pv-country-service-ad"><%- include('../partials/ads/ad-image',{ad:headerAd}) %></div><% } %>
+    <% if (headerAd) { %>
+      <div class="pv-country-service-ad">
+        <% if (headerAd.adType === 'html' && String(headerAd.content || '').includes('js-concierge-open')) { %>
+          <div class="my-3 w-100 pv-concierge-slot">
+            <%- include('../partials/ads/conciergeAd', {uid:'country-rail',placement:'country-policy'}) %>
+          </div>
+        <% } else { %>
+          <%- include('../partials/ads/ad-image',{ad:headerAd}) %>
+        <% } %>
+      </div>
+    <% } %>
     <%- include('../partials/petPhotoAccent',{photo:'eva.jpg',photoAlt:'Eva looking toward the city',photoWidth:1600,photoHeight:1200,message:'The dogs behind PetVoyage',photoNote:'Eva, from our family album.'}) %>
     <%- include('../partials/favBlog') %>
     <%- include('../partials/favReview') %>

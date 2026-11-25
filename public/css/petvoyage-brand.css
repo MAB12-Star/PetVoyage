@@ -142,27 +142,22 @@ body.pv-site { background: linear-gradient(155deg, #e8f7f4, #f7fcfb 450px, #fff)
 /* Show entry requirements before booking options when itinerary columns stack. */
 @media(max-width:760px){.pv-journey-page .pv-itinerary-columns .pv-destination-requirements{order:-2}.pv-journey-page .pv-itinerary-column>.pv-journey-actions{order:-1}.pv-journey-page .pv-itinerary-columns #scout-hotels{order:1}}
 
-/* Keep the concierge banner readable inside narrow directory sidebars. */
-.pv-directory-rail .pv-concierge-slot>.card>.row{
+/* Keep the concierge promotion readable inside narrow directory sidebars. */
+.pv-directory-rail .pv-concierge-slot>.concierge-ad>.card-body{
   display:grid;grid-template-columns:56px minmax(0,1fr);align-items:center;
-  gap:12px;padding:16px!important
+  gap:8px 12px;padding:16px!important;text-align:left!important
 }
-.pv-directory-rail .pv-concierge-slot>.card>.row>div{
-  width:auto!important;max-width:100%;min-width:0;flex:none;padding:0!important
+.pv-directory-rail .pv-concierge-slot>.concierge-ad>.card-body>*{min-width:0;max-width:100%;margin:0!important}
+.pv-directory-rail .pv-concierge-slot>.concierge-ad>.card-body>div:first-child{grid-column:1/-1}
+.pv-directory-rail .pv-concierge-slot>.concierge-ad>.card-body>img{
+  grid-column:1;grid-row:2/4;width:56px;height:72px;max-height:72px!important;object-fit:contain
 }
-.pv-directory-rail .pv-concierge-slot>.card>.row>div:nth-child(2){text-align:left!important}
-.pv-directory-rail .pv-concierge-slot>.card>.row>div:last-child{
-  grid-column:1/-1;display:block!important;margin-top:0!important
+.pv-directory-rail .pv-concierge-slot>.concierge-ad h5{
+  grid-column:2;font-size:20px;line-height:1.25;word-break:normal;overflow-wrap:normal
 }
-.pv-directory-rail .pv-concierge-slot>.card>.row img{
-  width:56px;height:72px;max-height:72px!important;object-fit:contain
-}
-.pv-directory-rail .pv-concierge-slot h5{
-  font-size:20px;line-height:1.25;word-break:normal;overflow-wrap:normal
-}
-.pv-directory-rail .pv-concierge-slot p{font-size:14px;line-height:1.5}
-.pv-directory-rail .pv-concierge-slot .js-concierge-open{
-  display:block;width:100%;min-height:44px;padding:10px 14px!important;
+.pv-directory-rail .pv-concierge-slot>.concierge-ad p{grid-column:2;font-size:14px;line-height:1.5}
+.pv-directory-rail .pv-concierge-slot>.concierge-ad .btn{
+  grid-column:1/-1;display:block;width:100%;min-height:44px;padding:10px 12px!important;
   font-size:15px;line-height:1.3;white-space:nowrap;word-break:normal;
   overflow-wrap:normal;border-radius:10px!important
 }
