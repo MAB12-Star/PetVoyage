@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-25",
+  "automationId": "petvoyage-daily-operations-review",
+  "scope": "Bounded daily specialist review; not a full country/airline inventory audit",
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "readOnly": true,
+    "orders": {
+      "total": 13,
+      "open": 6,
+      "unfulfilled": 8,
+      "createdOrUpdatedSince20261123T1700Z": 0
+    },
+    "productSample": {
+      "reviewed": 50,
+      "total": 122,
+      "baseline": "2026-11-22 persisted sample; Nov23 comparison also unchanged",
+      "newTitleStatusInventoryMinPriceDeltas": 0
+    },
+    "targetedFollowups": "Previously recorded collar mismatch and backpack/litter-box counts unchanged",
+    "limits": "Supplier availability, all variants, fulfillment readiness and shipping terms not reverified",
+    "newActionableChanges": 0
+  },
+  "website": {
+    "readOnlyReview": true,
+    "checkedAt": "2026-11-25T17:02:25Z",
+    "method": "Fresh direct HTTPS initial HTML; JSON-LD syntax only",
+    "priorityPaths": [
+      "/airlines/american-airlines",
+      "/airlines/gol-transportes-areos",
+      "/airlines/cathay-pacific",
+      "/airlines/air-canada",
+      "/country/Mexico?petType=dog-cat",
+      "/country/United%20States?petType=dog",
+      "/country/United%20States?petType=cat",
+      "/country/Canada?petType=dog-personal-assistance-dog-commercial"
+    ],
+    "allEight": {
+      "status": 200,
+      "selfCanonical": true,
+      "sitemapListed": true,
+      "h1": 1,
+      "jsonLdBlocks": 2,
+      "jsonLdSyntaxValid": true,
+      "indexable": true
+    },
+    "sitemapUrls": 745,
+    "robots": "HTTP200 unchanged wildcard public access; no verified crawler/IP requests established",
+    "flightHotel": "Clean pages remain indexable; safe non-search query variants remain noindex",
+    "newRegressions": 0,
+    "actualIndexing": "Unverified; no authorized Search Console/Bing Inspection newly available; existing access gap unchanged",
+    "publicEvidence": "Direct Google/Bing AA site queries inconclusive; missing reliably extracted results does not establish non-indexing"
+  },
+  "travel": {
+    "priorityReview": "U.S.–Mexico dog/cat in both directions; no newly found discrepancy in bounded live sample",
+    "officialSources": [
+      "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+      "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs",
+      "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/cats",
+      "https://www.cdc.gov/importation/dogs/rabies-free-low-risk-countries.html"
+    ],
+    "additionalAirline": "Aerolíneas Argentinas cabin age: newly verified correction published in three fields",
+    "publishedEvidence": "operations/daily-2026-11-25/ar-cabin-age.json",
+    "limits": "Full high-risk/foreign-vaccination pathways, state-by-state requirements, birds/other species and complete inventory remain incomplete"
+  },
+  "ownerWorkPreserved": "Earlier owner-directed SEO, UI and photo releases are prior work, not new daily-automation publications. Existing marketing media and untracked audit files preserved.",
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY",
+  "notificationReason": "One newly verified airline age exception corrected and live verified",
+  "recordedAt": "2026-11-25T17:06:38.727Z",
+  "productionCommit": "eb12c91e6a1968e0247ee3bec15c3dd35517cb65"
+}

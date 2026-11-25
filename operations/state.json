@@ -5,31 +5,24 @@
   "historyVerified": false,
   "notes": "Historical coverage, metrics, approvals and campaign progress are unknown. Consult recovered evidence; do not assume completion.",
   "latestReview": {
-    "date": "2026-11-10",
-    "productionCommit": "a2d8967a97d37b2c7455654a53cb9d4a8209ddcf",
-    "productionGitMatchesGithub": true,
-    "productionWorkingTreeClean": true,
-    "processStatus": "online",
-    "store": "petsvoyage.myshopify.com",
-    "storeCoverage": "10 most recent of 13 orders; no new actionable delta; known owner test #1013 retained on hold",
-    "sitemapUrls": 749,
-    "websiteChecks": "7 endpoints HTTP 200; limited public crawlability checks passed",
-    "actualIndexing": "Not verified; Search Console/Bing URL Inspection unavailable",
-    "travelCoverage": "Bounded U.S.–Mexico dog/cat policy review; broader inventory incomplete",
-    "publishedChanges": [
+    "date": "2026-11-25",
+    "productionCommit": "eb12c91e6a1968e0247ee3bec15c3dd35517cb65",
+    "store": "13 orders; zero new/updated sinceNov23; 50/122 product sample unchanged",
+    "website": "8 priority pages passed; sitemap745; actual indexing unverified",
+    "published": [
       {
-        "record": "United States / cat / Health Certificate",
-        "status": "PUBLISHED",
-        "change": "Qualify APHIS federal baseline and distinguish state/territory health certificate requirements",
-        "sourceCheckedDate": "2026-11-10",
-        "effectiveDate": null,
-        "liveHttpStatus": 200,
-        "rollback": "/home/ec2-user/petvoyage-rollback/us-cat-certification-2026-11-10"
+        "airline": "Aerolíneas Argentinas",
+        "change": "Cabin minimum12weeks generally;16weeks to/fromUSA; distinguish CDC6months for entering dogs",
+        "fields": 3,
+        "status": "published and live verified",
+        "evidence": "operations/daily-2026-11-25/ar-cabin-age.json"
       }
     ],
+    "coverageIncomplete": true,
     "customerDataChanged": false,
-    "adSpend": 0,
-    "evidenceDirectory": "operations/daily-2026-11-10"
+    "spend": 0,
+    "notificationDecision": "NOTIFY",
+    "evidence": "operations/daily-2026-11-25/review.json"
   },
   "review20261111": {
     "date": "2026-11-11",
@@ -194,5 +187,25 @@
     "responsiveAssets": 14,
     "originalsPreserved": true,
     "evidence": "operations/airline-layout-20261125/enhanced-photo-assets.json"
+  },
+  "review20261125": {
+    "date": "2026-11-25",
+    "productionCommit": "eb12c91e6a1968e0247ee3bec15c3dd35517cb65",
+    "store": "13 orders; zero new/updated sinceNov23; 50/122 product sample unchanged",
+    "website": "8 priority pages passed; sitemap745; actual indexing unverified",
+    "published": [
+      {
+        "airline": "Aerolíneas Argentinas",
+        "change": "Cabin minimum12weeks generally;16weeks to/fromUSA; distinguish CDC6months for entering dogs",
+        "fields": 3,
+        "status": "published and live verified",
+        "evidence": "operations/daily-2026-11-25/ar-cabin-age.json"
+      }
+    ],
+    "coverageIncomplete": true,
+    "customerDataChanged": false,
+    "spend": 0,
+    "notificationDecision": "NOTIFY",
+    "evidence": "operations/daily-2026-11-25/review.json"
   }
 }

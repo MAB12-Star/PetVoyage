@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-25T17:04:53.867Z",
+  "status": "published and live verified",
+  "record": "aerolneas-argentinas",
+  "scope": "Cabin age only in three existing fields; checked/cargo and fees unchanged",
+  "before": {
+    "ImprovedPetPolicySummary": "<h2>Summary of Aerolíneas Argentinas Pet Policy</h2>\n\n<ul>\n<li>Dogs and cats over 12 weeks old are allowed in the cabin.</li>\n<li>Reservations for pets must be made 72 hours in advance through WhatsApp or the Call Center.</li>\n<li>The combined weight of the pet and carrier must not exceed 9 kg.</li>\n<li>Only one pet per passenger is allowed in a soft, ventilated carrier. Maximum carrier dimensions are 44x30x23 cm.</li>\n<li>Hard-sided crates will not be permitted from April 1, 2024, except for certain return flights.</li>\n<li>Pets must stay in their carrier, which should be placed under the seat, for the entire flight.</li>\n<li>Brachycephalic breeds are accepted in the cabin with some restrictions. Certain breeds may require cargo transport.</li>\n<li>Pet service is non-refundable and subject to availability.</li>\n<li>In the hold, pets must be in carriers made of rigid material with adequate ventilation.</li>\n<li>For domestic flights, a Health Certificate and anti-rabies vaccination record are required. International flights require additional permits from SENASA.</li>\n<li>For specific route details, charges, or restrictions, contact Aerolíneas Argentinas customer service.</li>\n</ul>",
+    "PetPolicySummary": "Carriage of pets in the cabin: Aerolíneas Argentinas carries dogs and cats at least 12 weeks old. Reservations must be made 72 hours in advance through WhatsApp or the Call Center. The pet's weight, including the carrier, cannot exceed 9 kg. Passengers may carry one pet in a soft, ventilated carrier with maximum dimensions of 44x30x23 cm (soft-sided). Hard-sided crates will not be allowed starting April 1, 2024, except for certain return flights. Pets must remain in their carrier under the seat for the entire flight. Brachycephalic breeds are accepted in the cabin with restrictions for some breeds requiring cargo transport. The pet service is non-refundable and subject to availability. In the hold, pets must meet specific carrier requirements, including being made of rigid material with adequate ventilation. Documentation requirements for flights within Argentina include a Health Certificate and anti-rabies vaccination record, while international flights require additional permits from SENASA. For more details about specific routes, charges, or restrictions, contact Aerolíneas Argentinas customer service.",
+    "carrierCompartmentDetails": "<section class=\"container my-4\">\n<h2 class=\"mb-3\">In-Cabin Pet Carrier Rules</h2>\n<ul>\n<li>Only dogs and cats at least 12 weeks old are accepted in the cabin.</li>\n<li>Booking must be made at least 72 hours before departure via WhatsApp or Call Center.</li>\n<li>Maximum pet weight including carrier: 9 kg.</li>\n<li>Only one pet per passenger and one pet per carrier allowed.</li>\n<li>Pets must be carried inside a waterproof, durable, ventilated, and safe carrier that prevents escape.</li>\n<li>From April 1, 2024, only soft/flexible crates or carriers are allowed in the cabin.</li>\n<li>Carrier must fit under the seat in front of the passenger.</li>\n<li>Maximum carrier dimensions:\n  <ul>\n    <li>Soft-sided crates: 44 cm long x 30 cm wide x 23 cm tall</li>\n    <li>Hard-sided crates (allowed only for trips started before April 1, 2024): 44 cm long x 30 cm wide x 17 cm tall</li>\n  </ul>\n</li>\n<li>Pets must remain inside the carrier at all times during the flight and pre/post boarding areas.</li>\n<li>Food and drinks are not allowed during the flight.</li>\n<li>Business class carriage of pets is not allowed on Airbus A330 operated flights.</li>\n<li>Passengers traveling with minors under 2 years old cannot carry pets in the cabin.</li>\n</ul>\n<p class=\"alert alert-warning\">If the carrier does not meet acceptance conditions, boarding will be denied and fees are non-refundable.</p>\n</section>"
+  },
+  "after": {
+    "ImprovedPetPolicySummary": "<h2>Summary of Aerolíneas Argentinas Pet Policy</h2>\n\n<ul>\n<li>Dogs and cats must be at least 12 weeks old for cabin travel, or at least 16 weeks for flights to/from the United States. Dogs entering or returning to the United States must also meet CDC’s stricter minimum age of 6 months.</li>\n<li>Reservations for pets must be made 72 hours in advance through WhatsApp or the Call Center.</li>\n<li>The combined weight of the pet and carrier must not exceed 9 kg.</li>\n<li>Only one pet per passenger is allowed in a soft, ventilated carrier. Maximum carrier dimensions are 44x30x23 cm.</li>\n<li>Hard-sided crates will not be permitted from April 1, 2024, except for certain return flights.</li>\n<li>Pets must stay in their carrier, which should be placed under the seat, for the entire flight.</li>\n<li>Brachycephalic breeds are accepted in the cabin with some restrictions. Certain breeds may require cargo transport.</li>\n<li>Pet service is non-refundable and subject to availability.</li>\n<li>In the hold, pets must be in carriers made of rigid material with adequate ventilation.</li>\n<li>For domestic flights, a Health Certificate and anti-rabies vaccination record are required. International flights require additional permits from SENASA.</li>\n<li>For specific route details, charges, or restrictions, contact Aerolíneas Argentinas customer service.</li>\n</ul>",
+    "PetPolicySummary": "Dogs and cats must be at least 12 weeks old for cabin travel, or at least 16 weeks for flights to/from the United States. Dogs entering or returning to the United States must also meet CDC’s stricter minimum age of 6 months. Reservations must be made 72 hours in advance through WhatsApp or the Call Center. The pet's weight, including the carrier, cannot exceed 9 kg. Passengers may carry one pet in a soft, ventilated carrier with maximum dimensions of 44x30x23 cm (soft-sided). Hard-sided crates will not be allowed starting April 1, 2024, except for certain return flights. Pets must remain in their carrier under the seat for the entire flight. Brachycephalic breeds are accepted in the cabin with restrictions for some breeds requiring cargo transport. The pet service is non-refundable and subject to availability. In the hold, pets must meet specific carrier requirements, including being made of rigid material with adequate ventilation. Documentation requirements for flights within Argentina include a Health Certificate and anti-rabies vaccination record, while international flights require additional permits from SENASA. For more details about specific routes, charges, or restrictions, contact Aerolíneas Argentinas customer service.",
+    "carrierCompartmentDetails": "<section class=\"container my-4\">\n<h2 class=\"mb-3\">In-Cabin Pet Carrier Rules</h2>\n<ul>\n<li>Dogs and cats must be at least 12 weeks old for cabin travel, or at least 16 weeks for flights to/from the United States. Dogs entering or returning to the United States must also meet CDC’s stricter minimum age of 6 months.</li>\n<li>Booking must be made at least 72 hours before departure via WhatsApp or Call Center.</li>\n<li>Maximum pet weight including carrier: 9 kg.</li>\n<li>Only one pet per passenger and one pet per carrier allowed.</li>\n<li>Pets must be carried inside a waterproof, durable, ventilated, and safe carrier that prevents escape.</li>\n<li>From April 1, 2024, only soft/flexible crates or carriers are allowed in the cabin.</li>\n<li>Carrier must fit under the seat in front of the passenger.</li>\n<li>Maximum carrier dimensions:\n  <ul>\n    <li>Soft-sided crates: 44 cm long x 30 cm wide x 23 cm tall</li>\n    <li>Hard-sided crates (allowed only for trips started before April 1, 2024): 44 cm long x 30 cm wide x 17 cm tall</li>\n  </ul>\n</li>\n<li>Pets must remain inside the carrier at all times during the flight and pre/post boarding areas.</li>\n<li>Food and drinks are not allowed during the flight.</li>\n<li>Business class carriage of pets is not allowed on Airbus A330 operated flights.</li>\n<li>Passengers traveling with minors under 2 years old cannot carry pets in the cabin.</li>\n</ul>\n<p class=\"alert alert-warning\">If the carrier does not meet acceptance conditions, boarding will be denied and fees are non-refundable.</p>\n<p>Cabin age rules checked November 25, 2026. Airline effective date not stated. <a href=\"https://www.aerolineas.com.ar/adicionales/mascota-a-bordo\" target=\"_blank\" rel=\"noopener noreferrer\">Official airline cabin requirements</a> · <a href=\"https://www.cdc.gov/importation/dogs/rabies-free-low-risk-countries.html\" target=\"_blank\" rel=\"noopener noreferrer\">CDC dog entry requirements</a>. Entry eligibility also depends on vaccination and travel history.</p></section>"
+  },
+  "updatedAt": "2026-11-25T17:04:53.867Z",
+  "rollback": "/home/ec2-user/petvoyage-rollback/ar-cabin-age-20261125.json",
+  "sources": [
+    {
+      "url": "https://www.aerolineas.com.ar/adicionales/mascota-a-bordo",
+      "checked": "2026-11-25",
+      "effectiveDate": null,
+      "method": "Fresh official HTTP200 escaped policy HTML; root independently confirmed age exception"
+    },
+    {
+      "url": "https://www.cdc.gov/importation/dogs/rabies-free-low-risk-countries.html",
+      "checked": "2026-11-25",
+      "effectiveDate": "2024-08-01",
+      "method": "Fresh CDC primary source; dog minimum6months"
+    }
+  ],
+  "species": [
+    "dog",
+    "cat"
+  ],
+  "directions": [
+    "general cabin12weeks",
+    "to/fromUSA airline16weeks",
+    "entry/returnUSA dog CDC6months"
+  ],
+  "originHistory": "CDC history/vaccination pathways remain separate; not a full high-risk eligibility review",
+  "sourceCommit": "eb12c91e6a1968e0247ee3bec15c3dd35517cb65",
+  "customerDataChanged": false,
+  "live": {
+    "checkedAt": "2026-11-25T17:05:41.718Z",
+    "url": "https://www.petvoyage.ai/airlines/aerolneas-argentinas",
+    "status": 200,
+    "canonical": "https://www.petvoyage.ai/airlines/aerolneas-argentinas",
+    "cabin16weeks": true,
+    "cdc6months": true,
+    "overview16weeks": true,
+    "sitemapLastmod": "2026-11-25T17:04:53.867Z",
+    "articleDateModified": "2026-11-25T17:04:53.867Z",
+    "method": "Direct deployed HTTPS HTML and sitemap parsing"
+  },
+  "validation": "131 airline template regression passed; DB cargo/fee equality asserted",
+  "indexnow": {
+    "submittedAt": "2026-11-25T17:05:42.187Z",
+    "engine": "IndexNow participating engines",
+    "status": 200,
+    "accepted": true,
+    "ownershipValidation": "see status",
+    "urls": [
+      "https://www.petvoyage.ai/airlines/aerolneas-argentinas"
+    ],
+    "indexing": "unverified; acceptance is not indexing"
+  },
+  "indexingEvidence": {
+    "checkedAt": "2026-11-25T17:06:38.736Z",
+    "liveAccessibility": "HTTP200; self canonical; sitemap lastmod and Article date reflect actual update",
+    "crawlability": "indexfollow and listed; engine crawling unverified",
+    "indexnow": "Newly changed URL accepted HTTP200; submission is not indexing",
+    "publicSearch": {
+      "method": "Public web search site:petvoyage.ai/airlines/aerolneas-argentinas",
+      "found": true,
+      "evidence": "Result surfaced older cached page labeled crawled3weeksago. Does not verify updated content recrawl or Google/Bing-specific indexing."
+    },
+    "google": "unverified; authorized Inspection unavailable",
+    "bing": "unverified; authorized Inspection unavailable"
+  }
+}
