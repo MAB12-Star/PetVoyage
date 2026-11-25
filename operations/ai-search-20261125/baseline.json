@@ -1,0 +1,180 @@
+{
+  "checkedAt": "2026-11-25T14:47:09.042Z",
+  "scope": "8 valid priority policy URLs plus one mistaken GOL shorthand URL checked during discovery",
+  "sitemapUrls": 745,
+  "robots": "User-agent: *\nDisallow: /admin/\nDisallow: /account/\nDisallow: /auth/\nDisallow: /dashboard\nDisallow: /favorites/\n\nSitemap: https://www.petvoyage.ai/sitemap.xml\n\n",
+  "pages": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/american-airlines",
+      "finalUrl": "https://www.petvoyage.ai/airlines/american-airlines",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/american-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "xRobotsTag": null,
+      "title": "American Airlines Pet Policy | PetVoyage",
+      "description": "Review the pet travel policy for American Airlines. See if your pet can fly in the cabin, cargo, or as a service animal.",
+      "h1": [
+        "American Airlines pet policy"
+      ],
+      "mainTextWords": 4493,
+      "inSitemap": true,
+      "structuredDataValid": true,
+      "articleDate": "2026-11-24T22:31:04.176Z",
+      "hasDirectQuestions": 0,
+      "officialLinks": 12
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/gol",
+      "finalUrl": "https://www.petvoyage.ai/airlines/gol",
+      "status": 404,
+      "xRobotsTag": null,
+      "title": "",
+      "h1": [],
+      "mainTextWords": 1,
+      "inSitemap": false,
+      "structuredDataValid": true,
+      "hasDirectQuestions": 0,
+      "officialLinks": 0
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/cathay-pacific",
+      "finalUrl": "https://www.petvoyage.ai/airlines/cathay-pacific",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/cathay-pacific",
+      "robots": "index, follow, max-image-preview:large",
+      "xRobotsTag": null,
+      "title": "Cathay Pacific Pet Policy | PetVoyage",
+      "description": "Review the pet travel policy for Cathay Pacific. See if your pet can fly in the cabin, cargo, or as a service animal.",
+      "h1": [
+        "Cathay Pacific pet policy"
+      ],
+      "mainTextWords": 2392,
+      "inSitemap": true,
+      "structuredDataValid": true,
+      "articleDate": "2026-11-25T14:47:08.460Z",
+      "hasDirectQuestions": 0,
+      "officialLinks": 5
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/air-canada",
+      "finalUrl": "https://www.petvoyage.ai/airlines/air-canada",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/air-canada",
+      "robots": "index, follow, max-image-preview:large",
+      "xRobotsTag": null,
+      "title": "Air Canada Pet Policy | PetVoyage",
+      "description": "Review the pet travel policy for Air Canada. See if your pet can fly in the cabin, cargo, or as a service animal.",
+      "h1": [
+        "Air Canada pet policy"
+      ],
+      "mainTextWords": 3293,
+      "inSitemap": true,
+      "structuredDataValid": true,
+      "articleDate": "2026-11-25T14:47:08.469Z",
+      "hasDirectQuestions": 0,
+      "officialLinks": 4
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "finalUrl": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "robots": "index, follow, max-image-preview:large",
+      "xRobotsTag": null,
+      "title": "Pet Travel Requirements for Mexico - Dog & Cat",
+      "description": "Explore Dog & Cat travel requirements for Mexico, including import rules, documentation, and vaccination policies.",
+      "h1": [
+        "Pet travel requirements for Mexico"
+      ],
+      "mainTextWords": 3563,
+      "inSitemap": true,
+      "structuredDataValid": true,
+      "articleDate": "2026-10-28T15:29:08.651Z",
+      "hasDirectQuestions": 0,
+      "officialLinks": 14
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "robots": "index, follow, max-image-preview:large",
+      "xRobotsTag": null,
+      "title": "Pet Travel Requirements for United States - dog",
+      "description": "Explore dog travel requirements for United States, including import rules, documentation, and vaccination policies.",
+      "h1": [
+        "Pet travel requirements for United States"
+      ],
+      "mainTextWords": 3790,
+      "inSitemap": true,
+      "structuredDataValid": true,
+      "articleDate": "2026-11-24T17:08:16.993Z",
+      "hasDirectQuestions": 0,
+      "officialLinks": 11
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "robots": "index, follow, max-image-preview:large",
+      "xRobotsTag": null,
+      "title": "Pet Travel Requirements for United States - cat",
+      "description": "Explore cat travel requirements for United States, including import rules, documentation, and vaccination policies.",
+      "h1": [
+        "Pet travel requirements for United States"
+      ],
+      "mainTextWords": 3352,
+      "inSitemap": true,
+      "structuredDataValid": true,
+      "articleDate": "2026-11-24T17:08:16.993Z",
+      "hasDirectQuestions": 0,
+      "officialLinks": 10
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+      "finalUrl": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+      "robots": "index, follow, max-image-preview:large",
+      "xRobotsTag": null,
+      "title": "Pet Travel Requirements for Canada - Dog (personal, assistance dog, commercial)",
+      "description": "Explore Dog (personal, assistance dog, commercial) travel requirements for Canada, including import rules, documentation, and vaccination policies.",
+      "h1": [
+        "Pet travel requirements for Canada"
+      ],
+      "mainTextWords": 3509,
+      "inSitemap": true,
+      "structuredDataValid": true,
+      "articleDate": "2026-11-24T23:52:14.329Z",
+      "hasDirectQuestions": 0,
+      "officialLinks": 16
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+      "finalUrl": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+      "robots": "index, follow, max-image-preview:large",
+      "title": "Gol Transportes Aéreos Pet Policy | PetVoyage",
+      "description": "Review the pet travel policy for Gol Transportes Aéreos. See if your pet can fly in the cabin, cargo, or as a service animal.",
+      "checkedAt": "2026-11-25T14:49:39.266Z"
+    }
+  ],
+  "actualGoogleIndexing": "unverified; Search Console sign-in required",
+  "actualBingIndexing": "unverified; Bing Webmaster sign-in required",
+  "sitemapSubmission": "unverified",
+  "publicSearchEvidence": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/american-airlines",
+      "method": "public web search",
+      "evidence": "Search result found; not engine-specific URL Inspection"
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+      "method": "public web search",
+      "evidence": "Legacy Canada raw petType URL surfaced; normalized URL tested separately here"
+    }
+  ],
+  "discoveryNote": "/airlines/gol is not the published GOL URL; it is a discovery URL error, not missing canonical content."
+}

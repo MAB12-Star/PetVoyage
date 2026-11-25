@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-25",
+  "status": "published; actual indexing unverified",
+  "sourceCommit": "b5cb5490270bd95aa4578f1d614bf7af0290b020",
+  "rollbackCommit": "2b4b02798ac080862ae30e209851e87df82ec2c0",
+  "published": [
+    "131 public airline detail pages use clearer policy descriptions and no longer manufacture an Article modification date when saved dates are absent.",
+    "American Airlines has four visible source-linked questions and answers, dated from the reviewed official source, plus useful country/guide links.",
+    "Sitemap uses the AA answer content update timestamp when newer than the database record.",
+    "Scoped IndexNow submission helper and public ownership proof are deployed; private and search/query URLs are rejected."
+  ],
+  "validation": {
+    "existingTests": [
+      "airline-policy-page.cjs: 131 pages",
+      "all-airline-modes.cjs: 166 records",
+      "travel-landing-seo.cjs"
+    ],
+    "otherChecks": [
+      "JavaScript syntax; EJS compilation; git diff --check",
+      "IndexNow URL allowlist, private/query rejection and deduplication",
+      "8 live priority URLs: HTTP 200, self canonical, indexable directives, sitemap, valid JSON-LD",
+      "AA four answers rendered; stable Article modification date matches sitemap",
+      "Legacy Canada petType URL resolves to normalized canonical URL",
+      "Desktop and 390px mobile browser checks; no horizontal overflow in mobile audit"
+    ]
+  },
+  "evidence": {
+    "baseline": "operations/ai-search-20261125/baseline.json",
+    "live": "operations/ai-search-20261125/live.json",
+    "indexnow": "operations/ai-search-20261125/indexnow-submission.json",
+    "localScreenshots": [
+      "published-aa-answers.jpg",
+      "published-aa-answers-mobile.jpg"
+    ]
+  },
+  "indexing": {
+    "liveAccessibility": "verified for 8 priority URLs",
+    "crawlability": "robots rules allow public pages and sampled pages are indexable; verified engine/IP crawling not established",
+    "sitemap": "745 URLs served and declared in robots; account-level sitemap submission is unverified",
+    "indexnow": "135 URLs received with HTTP 202 on 2026-11-25; ownership validation pending; not proof of indexing",
+    "google": "unverified; Search Console is signed out in available browser",
+    "bing": "unverified; Bing Webmaster Tools is signed out in available browser",
+    "publicSearch": "AA and a legacy Canada URL surfaced in a public search tool. This is limited evidence, not engine-specific URL Inspection. Missing search results do not prove non-indexing.",
+    "aiCitations": "No newly verified AI citation or referral increase; no ranking or inclusion guarantee."
+  },
+  "nextActions": [
+    {
+      "priority": 1,
+      "action": "Sign into Search Console and Bing Webmaster Tools in an accessible session; inspect the 8 priority canonical URLs and record indexing state, chosen canonical, last crawl, and exclusion reasons. Verify property/sitemap ownership and submission status first.",
+      "dependency": "Owner-authenticated property access"
+    },
+    {
+      "priority": 2,
+      "action": "Recheck IndexNow ownership validation on the next substantive policy release and retain submission response separately from indexing evidence.",
+      "dependency": "No repeated bulk submission solely to imply indexing"
+    },
+    {
+      "priority": 2,
+      "action": "Expand concise source-backed answers to GOL, Air Canada and Cathay Pacific, then route-specific U.S.–Mexico and Canada age scenarios. Revalidate current official policies before publishing each addition.",
+      "dependency": "Primary source review; only AA question coverage completed in this release"
+    },
+    {
+      "priority": 3,
+      "action": "Establish Search Console/Bing impressions and clicks and analytics AI-referral/conversion baseline before claiming visibility improvements.",
+      "dependency": "Authorized analytics and webmaster account access"
+    }
+  ],
+  "preservation": "No customer records, booking data, layouts above the policy content, marketing schedules or store configuration changed. Existing untracked marketing media retained.",
+  "recordedAt": "2026-11-25T14:53:15.635Z"
+}

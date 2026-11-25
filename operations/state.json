@@ -15,7 +15,7 @@
     "sitemapUrls": 749,
     "websiteChecks": "7 endpoints HTTP 200; limited public crawlability checks passed",
     "actualIndexing": "Not verified; Search Console/Bing URL Inspection unavailable",
-    "travelCoverage": "Bounded U.S.\u2013Mexico dog/cat policy review; broader inventory incomplete",
+    "travelCoverage": "Bounded U.S.–Mexico dog/cat policy review; broader inventory incomplete",
     "publishedChanges": [
       {
         "record": "United States / cat / Health Certificate",
@@ -116,5 +116,50 @@
     "appDeploymentRequired": false,
     "publicationMethod": "Scoped database compare-and-set with owner-onlyrollback; app source unchanged",
     "evidence": "daily-2026-11-20/review.json"
+  },
+  "aiSearchVisibility20261125": {
+    "status": "published; actual indexing unverified",
+    "sourceCommit": "b5cb5490270bd95aa4578f1d614bf7af0290b020",
+    "evidence": {
+      "baseline": "operations/ai-search-20261125/baseline.json",
+      "live": "operations/ai-search-20261125/live.json",
+      "indexnow": "operations/ai-search-20261125/indexnow-submission.json",
+      "localScreenshots": [
+        "published-aa-answers.jpg",
+        "published-aa-answers-mobile.jpg"
+      ]
+    },
+    "indexing": {
+      "liveAccessibility": "verified for 8 priority URLs",
+      "crawlability": "robots rules allow public pages and sampled pages are indexable; verified engine/IP crawling not established",
+      "sitemap": "745 URLs served and declared in robots; account-level sitemap submission is unverified",
+      "indexnow": "135 URLs received with HTTP 202 on 2026-11-25; ownership validation pending; not proof of indexing",
+      "google": "unverified; Search Console is signed out in available browser",
+      "bing": "unverified; Bing Webmaster Tools is signed out in available browser",
+      "publicSearch": "AA and a legacy Canada URL surfaced in a public search tool. This is limited evidence, not engine-specific URL Inspection. Missing search results do not prove non-indexing.",
+      "aiCitations": "No newly verified AI citation or referral increase; no ranking or inclusion guarantee."
+    },
+    "nextActions": [
+      {
+        "priority": 1,
+        "action": "Sign into Search Console and Bing Webmaster Tools in an accessible session; inspect the 8 priority canonical URLs and record indexing state, chosen canonical, last crawl, and exclusion reasons. Verify property/sitemap ownership and submission status first.",
+        "dependency": "Owner-authenticated property access"
+      },
+      {
+        "priority": 2,
+        "action": "Recheck IndexNow ownership validation on the next substantive policy release and retain submission response separately from indexing evidence.",
+        "dependency": "No repeated bulk submission solely to imply indexing"
+      },
+      {
+        "priority": 2,
+        "action": "Expand concise source-backed answers to GOL, Air Canada and Cathay Pacific, then route-specific U.S.–Mexico and Canada age scenarios. Revalidate current official policies before publishing each addition.",
+        "dependency": "Primary source review; only AA question coverage completed in this release"
+      },
+      {
+        "priority": 3,
+        "action": "Establish Search Console/Bing impressions and clicks and analytics AI-referral/conversion baseline before claiming visibility improvements.",
+        "dependency": "Authorized analytics and webmaster account access"
+      }
+    ]
   }
 }
