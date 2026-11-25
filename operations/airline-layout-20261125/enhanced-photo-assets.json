@@ -1,5 +1,5 @@
 {
-  "status": "prepared",
+  "status": "published and verified",
   "date": "2026-11-25T16:53:48.248Z",
   "method": "Built-in image editing tool; exposure, shadows, highlights and natural color retouching. Sharp used only for responsive resize/WebP export.",
   "originalsPreserved": true,
@@ -53,5 +53,47 @@
       "width": 960,
       "height": 720
     }
-  ]
+  ],
+  "sourceCommit": "1f98e56bdf118b5639a2d353b093dda573fe7286",
+  "verifiedAt": "2026-11-25T16:54:25.897Z",
+  "liveAssets": [
+    {
+      "name": "dogs-bandana",
+      "status": 200
+    },
+    {
+      "name": "dog-lake",
+      "status": 200
+    },
+    {
+      "name": "traveler-dog-beach",
+      "status": 200
+    },
+    {
+      "name": "tan-dog-beach-rocks",
+      "status": 200
+    },
+    {
+      "name": "traveler-tan-dog-outdoors",
+      "status": 200
+    },
+    {
+      "name": "traveler-tan-dog-beach",
+      "status": 200
+    },
+    {
+      "name": "traveler-two-dogs-beach",
+      "status": 200
+    }
+  ],
+  "liveRandomSamples": [
+    "/images/family/enhanced-20261125/traveler-two-dogs-beach.webp",
+    "/images/family/enhanced-20261125/dog-lake.webp",
+    "/images/family/enhanced-20261125/traveler-tan-dog-outdoors.webp",
+    "/images/family/enhanced-20261125/traveler-tan-dog-outdoors.webp"
+  ],
+  "browserVerification": {
+    "desktop": "1280x720: enhanced lake photo displayed in header",
+    "mobile": "390x844: enhanced beach photo displayed, image width314.67px, document375px, object-fit contain, no horizontal overflow"
+  }
 }

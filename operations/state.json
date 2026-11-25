@@ -186,5 +186,13 @@
       "Reduce duplicated archive prose and improve Scout save/action placement"
     ],
     "verificationLimits": "Airline page verified desktop and actual390px mobile by root; other live samples desktop only; generated Scout plan reviewed in source without paid generation."
+  },
+  "enhancedAirlinePhotos20261125": {
+    "status": "published and verified",
+    "sourceCommit": "1f98e56bdf118b5639a2d353b093dda573fe7286",
+    "photoCount": 7,
+    "responsiveAssets": 14,
+    "originalsPreserved": true,
+    "evidence": "operations/airline-layout-20261125/enhanced-photo-assets.json"
   }
 }
