@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('fs'),assert=require('node:assert/strict'),mongoose=require('mongoose'),{EJSON}=require('bson');require('dotenv').config({quiet:true});
+const dir=__dirname,rollback='/home/ec2-user/petvoyage-rollback/gol-visible-details-20261124',get=(o,p)=>p.split('.').reduce((v,k)=>v?.[k],o);
+(async()=>{const b=EJSON.parse(fs.readFileSync(rollback+'/tested.ejson'));assert.equal(b.status,'tested-prepared-unpublished');assert(!fs.existsSync(rollback+'/PUBLISHED.json'),'Already published; inspect status before another write');await mongoose.connect(process.env.mongoKey);
+try{
+ const col=mongoose.connection.collection('airlines'),r=await col.findOne({_id:b.id},{projection:Object.fromEntries([...Object.keys(b.before),'airlineCode'].map(k=>[k,1]))});assert.equal(r.airlineCode,'G3');
+ for(const [k,old]of Object.entries(b.before))assert.equal(EJSON.stringify(get(r,k)),EJSON.stringify(old.absent?undefined:old.value),'Concurrent policy change: '+k);
+ const filter={_id:b.id,$and:Object.entries(b.before).map(([k,v])=>v.absent?{[k]:{$exists:false}}:{[k]:{$eq:v.value}})};
+ const result=await col.updateOne(filter,{$set:{...b.set,updatedAt:new Date()},$unset:Object.fromEntries(b.unset.map(k=>[k,'']))});assert.equal(result.matchedCount,1,'CAS failed');assert.equal(result.modifiedCount,1);
+ const out={status:'PUBLISHED-awaiting-live-verification',airline:'G3',name:b.name,publicUrl:'https://www.petvoyage.ai/airlines/'+b.slug,publishedAt:new Date().toISOString(),checkedAt:'2026-11-24',effectiveDate:null,sourceCommit:b.sourceCommit,publicationMethod:'One-record scoped compare-and-set; source/templates unchanged, application reload not needed',rollback:rollback+'/tested.ejson',customerDataChanged:false,fields:[...Object.keys(b.set),...b.unset],sources:b.sources,changes:['Restored detailed visible cabin, carrier, health, route and assistance sections','Added current visible domestic/SouthAmerica/other international fee bands inBRL/USD','Resolved older hidden comparison-table conflict through live browser visibility','Marked Dog&Cat+Espaco checked suspension and current GOLLOG dog/cat cargo suspension, preserving other-species scope'],coverage:'Selected GOL operational policy/source expansion; not a complete government country-rule audit',actualIndexing:'Unverified; no Search Console/Bing URL Inspection access'};
+ fs.writeFileSync(rollback+'/PUBLISHED.json',JSON.stringify(out,null,2),{mode:0o600});fs.writeFileSync(dir+'/publication.json',JSON.stringify(out,null,2)+'\n');console.log('PUBLISHED G3 cabin details,12 fee rows,documents and exact suspensions; live checks pending. No app-source changes or customer writes.');
+}finally{await mongoose.disconnect();}
+})().catch(e=>{console.error(e.message);process.exit(1)});

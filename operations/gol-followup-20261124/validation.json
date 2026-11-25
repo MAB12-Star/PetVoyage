@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-11-25T00:37:18.450Z",
+  "record": "G3",
+  "renderedCurrencies": [
+    "USD",
+    "BRL"
+  ],
+  "feeRowsPerCurrency": 6,
+  "transportModes": "Checked service unavailable; cargo dog/cat suspension scoped without blocking other species",
+  "details": "Cabin, carrier, health and route sections populated; Scout receives verified document guidance",
+  "databaseWrites": false
+}

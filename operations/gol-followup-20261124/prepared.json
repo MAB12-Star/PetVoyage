@@ -1,0 +1,386 @@
+{
+  "status": "prepared-not-published",
+  "airline": "G3",
+  "checkedAt": "2026-11-24",
+  "timeZone": "America/Los_Angeles",
+  "effectiveDate": null,
+  "sources": [
+    "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+    "https://www.voegol.com.br/dog-cat-cabine",
+    "https://www.voegol.com.br/documents/d/guest/gol_regras-e-documentacao-viajando-com-animais_ago-2026-pdf",
+    "https://www.gollog.com.br/solucoes-gollog/gollog-animais",
+    "https://www.gollog.com.br/informacoes/transporte-de-animais",
+    "https://www.voegol.com.br/gol-informa-noticia/servico-de-transporte-de-caes-e-gatos"
+  ],
+  "evidence": {
+    "priceConflictResolved": "Live browser AX shows current 3-region fee block; conflicting legacy comparison table has a display:none ancestor, class lfr-layout-structure-item-tabela-3-colunas-com-imagem lfr-layout-structure-item-e0cd8a03-2cbb-5816-4f8c-21395c35fdcb. Current visible fees match user photo.",
+    "carrierEvidence": "Current embedded dog-cat-cabine Regras Gerais expanded in browser: rigid22H32W43L, soft24H32W43L cm; not inferred from old guide.",
+    "cargoConflictResolved": "Current cargo and animal-transport pages explicitly suspend dogs/cats; historical notice dated May23,2024 corroborates but is not the sole current evidence.",
+    "guideVersion": "August2026 filename; effective commencement not stated."
+  },
+  "set": {
+    "petPolicyCheckedAt": "2026-11-24",
+    "ImprovedPetPolicySummary": "GOL ordinary passenger pets use Dog&Cat Cabine. Check the route, age, carrier and document requirements below. Dog&Cat + Espaço and GOLLOG dog/cat cargo are currently suspended.",
+    "inCompartment": "yes",
+    "inCompartmentAnimals": [
+      "Dogs",
+      "Cats"
+    ],
+    "inCompartmentDetails": "<p>Dogs and cats must be at least six months old. Combined pet/carrier maximum: 12 kg; Caracas routes: 6 kg. One pet per passenger; traveler must be at least 16 and not accompanying a child or infant. GOL excludes wheelchair users from ordinary pet service; guide/hearing-dog arrangements are separate. An extra pet seat is not permitted.</p><p>Counter check-in: two hours before domestic or three hours before international departure. Submit documents through My Trips and bring the originals.</p>",
+    "carrierCompartmentDetails": "<p>Maximum carrier dimensions (length × width × height): <strong>hard 43 × 32 × 22 cm; soft 43 × 32 × 24 cm.</strong> Use a clean, leakproof, ventilated carrier with secure fasteners, absorbent lining and room for natural movement.</p><p>Keep it closed under the window seat throughout the journey. No first row, exit row or two pets in one row. The carrier counts as one of two cabin items; Basic permits the carrier plus a bag/backpack, while other fares may require checking another item.</p>",
+    "destinationRestrictions": "<p>Dog&Cat Cabine is unavailable <strong>to or from the United States, Europe and Fernando de Noronha</strong>. Caracas has a 6 kg combined limit in either direction. Dog&Cat reservations involving another airline are excluded.</p><p>Government entry permission does not establish GOL pet-service availability. Check destination, transit and return requirements separately.</p>",
+    "inCargo": "no",
+    "inCargoAnimals": [],
+    "inCargoDetails": "<p><strong>Dog&Cat + Espaço is suspended.</strong> Old checked-pet prices do not establish an available service.</p>",
+    "carrierCargoDetails": "",
+    "petCargoDetails": "<p><strong>GOLLOG currently suspends transport of dogs and cats.</strong> Its current service notice takes precedence over general marketing about animals of any weight.</p><p>Other species require separate GOLLOG approval, species-specific documents, a suitable rigid crate and advance arrangements. This is freight, not accompanied checked baggage. <a href=\"https://www.gollog.com.br/solucoes-gollog/gollog-animais\" target=\"_blank\" rel=\"noopener noreferrer\">Check GOLLOG’s current notice and species requirements ↗</a></p>",
+    "healthDocumentationCheckedAt": "2026-11-24",
+    "healthDocumentationDetails": "<p>GOL’s August 2026 guide requires original documents, a veterinary fitness certificate issued within ten calendar days and a valid rabies record. The certificate must identify the owner and pet, including name, breed, age, origin and pedigree when applicable. The first rabies dose must precede travel by at least 30 days; that wait is waived for boosters. The guide also uses within-one-year vaccination wording: confirm acceptance of any longer licensed validity with GOL.</p><p>An accepted Brazilian dog/cat passport can replace the certificate/vaccine record: domestic clinical-exam entry is valid for 30 days; international veterinary entry must be within ten days and accepted by the destination. International CVI, permit, testing and treatment requirements depend on the route. <a href=\"https://www.voegol.com.br/documents/d/guest/gol_regras-e-documentacao-viajando-com-animais_ago-2026-pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Read GOL’s documentation and country checklists ↗</a>.</p>",
+    "healthCertificate": "yes",
+    "healthVaccinations": [
+      "Rabies"
+    ],
+    "brachycephalicBreedList": "<p>GOL’s Mexico checklist mentions an owner responsibility letter for brachycephalic pets. Confirm its application with GOL and the destination authority. This does not establish a complete airline-wide breed list.</p>",
+    "serviceAnimals": "yes",
+    "serviceAnimalDetails": "<p>GOL provides separate, free guide-dog and hearing-dog services on domestic and international flights, subject to its assistance requirements. Ordinary pet fees and limits do not establish assistance-dog eligibility. <a href=\"https://www.voegol.com.br/pessoa-com-defici%C3%AAncia-visual-cego\">Guide dogs ↗</a> · <a href=\"https://www.voegol.com.br/pessoa-com-deficiencia-auditiva-surdo\">Hearing dogs ↗</a>.</p>",
+    "esAnimals": "no",
+    "esaDetails": "<p>GOL does not offer ESAN emotional-support-animal service. Consult its ordinary Dog&Cat Cabine rules rather than assuming a service-animal exemption.</p>"
+  },
+  "unset": [
+    "PetPolicySummary",
+    "body",
+    "petShipping"
+  ],
+  "rules": [
+    {
+      "id": "gol-checked-dog-cat-suspended-20261124",
+      "mode": "hold",
+      "ordinaryPetsProhibited": true,
+      "message": "GOL’s Dog&Cat + Espaço accompanied checked-pet service is suspended. Historical prices are not a current booking offer. Qualifying guide/hearing dogs have separate cabin arrangements.",
+      "source": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+      "checkedAt": "2026-11-24"
+    },
+    {
+      "id": "gol-cargo-dog-cat-suspended-20261124",
+      "mode": "cargo",
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "message": "GOLLOG transport of dogs and cats is currently suspended. Other species require separate direct approval; this is not a universal cargo closure.",
+      "source": "https://www.gollog.com.br/solucoes-gollog/gollog-animais",
+      "checkedAt": "2026-11-24"
+    },
+    {
+      "id": "gol-cabin-directional-restrictions-20261124",
+      "mode": "cabin",
+      "excludedCountries": [
+        "United States",
+        "Europe"
+      ],
+      "message": "Dog&Cat Cabine unavailable to/from United States, Europe or Fernando de Noronha. Caracas limit is 6 kg combined in either direction. No other-airline segments.",
+      "source": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+      "checkedAt": "2026-11-24"
+    }
+  ],
+  "feeSchedule": {
+    "version": 2,
+    "status": "verified",
+    "checkedAt": "2026-11-24",
+    "reviewMethod": "official_source",
+    "researchBatch": "gol-visible-policy-followup-20261124",
+    "sourceUrls": [
+      "https://www.voegol.com.br/servicos-gol/viajando-com-animais"
+    ],
+    "notes": [
+      "Current visible price block verified in the browser; contradictory hidden legacy table excluded.",
+      "Per pet and segment. USD rates apply at points of sale outside Brazil and convert to the purchase currency; local taxes may apply. These are published reference rates, not a currency conversion.",
+      "GOL labels the timing bands more than48h and less than48h; confirm the exact48-hour boundary with the airline."
+    ],
+    "fees": [
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 200,
+        "currency": "BRL",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Domestic Brazil",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "More than 48 hours before departure",
+          "Confirm sale-market currency and applicable taxes",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 45,
+        "currency": "USD",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Domestic Brazil",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "More than 48 hours before departure",
+          "For points of sale outside Brazil; converted to purchase currency",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 250,
+        "currency": "BRL",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Domestic Brazil",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "Less than 48 hours before departure",
+          "Confirm sale-market currency and applicable taxes",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 50,
+        "currency": "USD",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Domestic Brazil",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "Less than 48 hours before departure",
+          "For points of sale outside Brazil; converted to purchase currency",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 1000,
+        "currency": "BRL",
+        "basis": "per_pet_per_segment",
+        "routeScope": "South America",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "More than 48 hours before departure",
+          "Confirm sale-market currency and applicable taxes",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 200,
+        "currency": "USD",
+        "basis": "per_pet_per_segment",
+        "routeScope": "South America",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "More than 48 hours before departure",
+          "For points of sale outside Brazil; converted to purchase currency",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 1050,
+        "currency": "BRL",
+        "basis": "per_pet_per_segment",
+        "routeScope": "South America",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "Less than 48 hours before departure",
+          "Confirm sale-market currency and applicable taxes",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 210,
+        "currency": "USD",
+        "basis": "per_pet_per_segment",
+        "routeScope": "South America",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "Less than 48 hours before departure",
+          "For points of sale outside Brazil; converted to purchase currency",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 1100,
+        "currency": "BRL",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Other international destinations",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "More than 48 hours before departure",
+          "Confirm sale-market currency and applicable taxes",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 220,
+        "currency": "USD",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Other international destinations",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "More than 48 hours before departure",
+          "For points of sale outside Brazil; converted to purchase currency",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 1250,
+        "currency": "BRL",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Other international destinations",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "Less than 48 hours before departure",
+          "Confirm sale-market currency and applicable taxes",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      },
+      {
+        "mode": "cabin",
+        "priceType": "fixed",
+        "amount": 250,
+        "currency": "USD",
+        "basis": "per_pet_per_segment",
+        "routeScope": "Other international destinations",
+        "species": [
+          "dog",
+          "cat"
+        ],
+        "conditions": [
+          "Less than 48 hours before departure",
+          "For points of sale outside Brazil; converted to purchase currency",
+          "Local taxes may apply; confirm eligible route and pet space."
+        ],
+        "sourceUrl": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "evidenceNote": "Current rendered price block; hidden comparison excluded.",
+        "provenance": {
+          "method": "official_source_visible_browser",
+          "checkedAt": "2026-11-24"
+        }
+      }
+    ]
+  },
+  "remainingGaps": [
+    "Government country checklist claims not independently reverified; not a complete route-entry-law audit.",
+    "Exact48-hour purchase boundary not stated.",
+    "Acceptance of rabies records with longer licensed validity requires confirmation.",
+    "No weaning condition or resumption date established.",
+    "Other-species GOLLOG protocol remains species/route dependent."
+  ]
+}

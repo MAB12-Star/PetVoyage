@@ -22,7 +22,7 @@ function build(airline,requestedCurrency){
   return {mode,id:mode==='hold'?'checked-pets':mode==='cargo'?'pet-cargo':'cabin-pets',title:mode==='hold'?'Checked pets':mode==='cargo'?'Separate pet cargo':'Pets in the cabin',description:mode==='hold'?'Your pet travels in the aircraft hold as checked baggage on your passenger flight.':mode==='cargo'?'A separate live-animal shipment, arranged with the airline’s cargo team or an approved pet shipper.':'Your pet travels with you in a carrier that fits under the seat.',guide,blocked,
    details:mode==='cabin'?airline.inCompartmentDetails:mode==='hold'?airline.inCargoDetails:airline.petCargoDetails||'',carrier:mode==='cabin'?airline.carrierCompartmentDetails:mode==='hold'?airline.carrierCargoDetails:'',
    animals:[].concat((mode==='cabin'?airline.inCompartmentAnimals:mode==='hold'?airline.inCargoAnimals:[])||[]),restrictedReference,fees:blocked&&!restrictedReference?[]:groups,currency:selectedCurrency,currencyFallback:rows.some(f=>currency(f)!==displayCurrency),
-   status:blocked?'Unavailable for ordinary pet travel':rows.length?'Saved fee references':mode==='cargo'?'Request a cargo quote':'Confirm availability and price',
+   status:blocked?'Unavailable for ordinary pet travel':(guide?.availabilityLabel || (rows.length?'Saved fee references':mode==='cargo'?'Request a cargo quote':'Confirm availability and price')),
    notes:require('./petServiceEligibility').conditions(airline,mode)};
  });
  return {modes,displayCurrency,supported,checkedAt:schedule.checkedAt||'',summary:plain(airline.ImprovedPetPolicySummary||airline.PetPolicySummary),official:safe(airline.petPolicyURL),scheduleNotes:schedule.notes||[]};

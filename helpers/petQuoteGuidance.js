@@ -40,7 +40,7 @@ function build(item,records=[]){
   return {code:group.code,name:group.name,legs:group.legs,mode,url,label:specific?.label||(mode==='cargo'?(modeSource?'Review cargo quote and contact instructions':official?'Ask airline about cargo transport':local?'Find airline cargo contact':'Ask PetVoyage for the cargo contact'):official?'Open airline pet instructions':local?'Review airline details and contact instructions':'Ask PetVoyage to find the correct pet-booking contact'),
    eligibilityNotes:notes,instructions:blocked.length?blocked.map(n=>n.message).join(' '):(specific?.instructions||(mode==='cargo'?'Ask the operating airline to direct you to its live-animal cargo office or approved pet shipper. Request a written route-specific quote, including crate, handling, transfer and destination charges.':'Use the airline pet instructions to reach its reservations team or regional contact page. Ask whether your pet can travel on each flight, how to add it to the booking and what the complete fee will be.')),
    phone:specific?.phone||'',phoneLabel:specific?.phoneLabel||'',source:safe(specific?.source)||safe(specific?.url)||official,
-   checkedAt:specific?(specific.checkedAt||checkedAt):'',unavailable:!!specific?.unavailable||blocked.length>0,contactUnverified:!specific&&(mode==='cargo'?!modeSource:!official)};
+   availabilityLabel:specific?.availabilityLabel||'',checkedAt:specific?(specific.checkedAt||checkedAt):'',unavailable:!!specific?.unavailable||blocked.length>0,contactUnverified:!specific&&(mode==='cargo'?!modeSource:!official)};
  });
 }
 module.exports={build,safe,CONTACTS};

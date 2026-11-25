@@ -19,3 +19,6 @@ module.exports=Object.fromEntries(Object.entries(entries).map(([code,[url,detail
 
 // Additional official-source cargo contacts from the continuing research pass.
 for(const entry of require('./airlineCargoResearch.json').records){module.exports[entry.code]={modes:['cargo'],checkedAt:'2026-11-19',unavailable:!!entry.unavailable,url:entry.url,label:entry.label||'Contact '+entry.code+' Cargo for a pet quote',instructions:entry.instructions+(entry.confidence==='official_indexed_only'?' If the linked page is unavailable, contact the airline cargo office.':''),source:entry.sourceURL||entry.policyURL||entry.url};}
+
+// Current species-specific suspension; other live animals require GOLLOG approval.
+module.exports.G3={modes:['cargo'],checkedAt:'2026-11-24',url:'https://www.gollog.com.br/solucoes-gollog/gollog-animais',source:'https://www.gollog.com.br/solucoes-gollog/gollog-animais',label:'Check GOLLOG species eligibility',availabilityLabel:'Dogs/cats suspended; other species require approval',instructions:'GOLLOG dog and cat cargo transport is suspended. For another species, contact GOLLOG for current route acceptance, required documents and a complete shipment quote. Confirm requirements before booking or ordering a carrier.'};
