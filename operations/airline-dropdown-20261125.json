@@ -1,0 +1,41 @@
+{
+  "status": "published",
+  "verifiedAtUTC": "2026-11-25 14:32:49 UTC",
+  "request": "Searchable airline dropdown with matching names sorted to the top while typing",
+  "url": "https://www.petvoyage.ai/regulations/airlineList",
+  "baseline": "af43079544c25bc45bcc5e7d376b967b9e7638ed",
+  "sourceCommit": "2983615606700322c0e1e121c9da144e1790ecb4",
+  "files": [
+    "views/regulations/airlineList.ejs",
+    "public/js/airline-picker.js",
+    "public/css/airline-picker.css"
+  ],
+  "behavior": {
+    "inventory": 131,
+    "ranking": "Exact match, name prefix, word prefix, substring, remaining names alphabetically",
+    "selection": "Touch/mouse or Arrow keys plus Enter; Escape/outside/Tab closes; Search airlines submits current filters",
+    "fallback": "Native datalist remains when JavaScript is unavailable"
+  },
+  "validation": [
+    "JavaScript syntax and EJS compilation passed",
+    "Exact, prefix, word and accent-insensitive ranking assertions passed",
+    "Live viva query ranks Viva Aerobus first with all 131 options retained",
+    "Live air query ranks Air Canada family first",
+    "Keyboard selection, mobile option click, show-all button and Escape confirmed",
+    "Submitting Viva Aerobus with In cabin and 24/page preserved filters and returned Viva Aerobus",
+    "1280px desktop and 390px mobile layouts checked; no horizontal mobile page overflow",
+    "Viewport override reset"
+  ],
+  "screenshots": {
+    "desktop": "airline-dropdown-20261125/desktop.jpg",
+    "mobile": "airline-dropdown-20261125/mobile.jpg"
+  },
+  "deployment": "PM2 app reloaded from verified production checkout",
+  "customerDataChanged": false,
+  "policyDataChanged": false,
+  "rollback": "Baseline and source commit preserved in Git; revert only the scoped source commit if needed",
+  "preservedWork": [
+    "public/images/marketing/features-20261122/",
+    "public/images/marketing/reels-20261130/"
+  ]
+}
