@@ -18,8 +18,8 @@ function speciesKey(doc, pet) {
     cat: 'Cat (domestic, non-domestic)'
   }[pet];
   const animal = pet.toLowerCase();
-  const sharedKey=keys.find(k=>{const words=slug(k).split('-').filter(w=>w!=='and');return ['dog','cat','ferret'].includes(animal)&&words.length&&words.every(w=>['dog','dogs','cat','cats','ferret','ferrets'].includes(w))&&words.some(w=>w===animal||w===animal+'s');});
-  const alias={bird:['pet-bird','pet-birds','birds'],other:['other-pets']}[animal]||[];
+  const sharedKey=keys.find(k=>{const words=slug(k).split('-').filter(w=>!['and','domestic'].includes(w));return ['dog','cat','ferret'].includes(animal)&&words.length&&words.every(w=>['dog','dogs','cat','cats','ferret','ferrets'].includes(w))&&words.some(w=>w===animal||w===animal+'s');});
+  const alias={dog:['dogs-companion'],cat:['cats-companion'],bird:['pet-bird','pet-birds','birds'],other:['other-pets']}[animal]||[];
   return keys.find(k=>k.toLowerCase()===animal) || sharedKey || keys.find(k=>alias.includes(slug(k))) ||
     (canadaKey && keys.find(k=>k === canadaKey)) || (['dog','cat'].includes(pet) ? keys.find(k=>['dog-cat','dogs-cats','dog-and-cat','dogs-and-cats'].includes(slug(k))) : undefined);
 }

@@ -1,0 +1,1377 @@
+{
+  "date": "2026-11-24T23:57:12.798Z",
+  "count": 131,
+  "coverage": "Names and species keys inventoried; not a verification of every requirement",
+  "countries": [
+    {
+      "country": "Albania",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Birds (all birds except specified poultry: chicken, turkey, ducks, geese, quail, pigeons, pheasants, partridges raised/kept for production)",
+        "Reptiles",
+        "Amphibians",
+        "Tropical ornamental fish",
+        "Rodents & Domestic rabbits",
+        "Invertebrates (excluding bees and crustaceans)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Algeria",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Other pets (unspecified)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Anguilla",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Birds",
+        "Pigs, Sheep & Goats",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Argentina",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Armenia",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Aruba",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Birds (non-parrot)",
+        "Parrots",
+        "Reptiles",
+        "Iguanas",
+        "Sea Turtles",
+        "Queen Conch",
+        "Coral"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Australia",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Assistance dog"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Austria",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Birds",
+        "Other pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Bahamas",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Birds",
+        "Bees"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Bahrain",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Barbados",
+      "speciesCategories": [
+        "Dogs and Cats",
+        "Birds & Pet Birds",
+        "Horses",
+        "Cattle",
+        "Sheep and Goats",
+        "Pigs",
+        "Poultry",
+        "Exotics",
+        "Rabbits and Pocket Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Belarus",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Ferret",
+        "Rabbit",
+        "Foxes, Arctic Foxes & Minks",
+        "Nutrias",
+        "Fur-bearing animals"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Belgium",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Pet Bird",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Belize",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Pet Birds (Non-poultry)",
+        "Wildlife/Exotic Pets (e.g., snakes, turtles, ferrets)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Bermuda",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Birds",
+        "Horses/ponies/equines",
+        "Fish",
+        "Marine fish",
+        "Lobsters",
+        "Seashells",
+        "Service animals",
+        "Emotional-support animals"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Bolivia",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Botswana",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Wildlife & Game animals & CITES-controlled species",
+        "Exotic species"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Brazil",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Pet birds",
+        "Hedgehogs (erinaceids)",
+        "Ornamental aquatic animals",
+        "Wild animals"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "British Virgin Islands",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Animals"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Bulgaria",
+      "speciesCategories": [
+        "Dogs, Cats, and Ferrets",
+        "Birds",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Burkina Faso",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Canada",
+      "speciesCategories": [
+        "Dog (personal, assistance dog, commercial)",
+        "Cat (domestic, non-domestic)",
+        "Hybrid dog/cat",
+        "Ferret",
+        "Amphibians",
+        "Reptiles other than turtles/tortoises",
+        "Turtles and tortoises",
+        "Bird",
+        "Fish or aquatic pet",
+        "Fox",
+        "Horse",
+        "Pigs",
+        "Poultry",
+        "Primates",
+        "Rabbit",
+        "Raccoons",
+        "Rodents (guinea pigs, hamsters, mice, chinchillas)",
+        "Sheep and goats",
+        "Skunk",
+        "Other organisms (scorpions, spiders, butterflies, insects)"
+      ],
+      "reviewStatus": "age-subsections-published-other-categories-unreviewed"
+    },
+    {
+      "country": "Canary Islands",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Pet birds (non-poultry)",
+        "Rabbits",
+        "Reptiles & Amphibians",
+        "Rodents",
+        "Invertebrates",
+        "Ornamental fish"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Cayman Islands",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Captive Cage Birds",
+        "Pet Rabbits, Hamsters, Gerbils, Guinea Pigs & Chinchillas",
+        "Aquarium Fish & Other Aquatic Animal Species"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Chile",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Ferrets",
+        "Pet/companion birds",
+        "Rabbits/Hares",
+        "Rodents (hamsters, mice, gerbils, guinea pigs, chinchillas)",
+        "Hedgehogs",
+        "Reptiles (incl. Tortoises/Turtles)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "China",
+      "speciesCategories": [
+        "dog",
+        "cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Colombia",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Pet Birds",
+        "Ferrets",
+        "Rabbits, Chinchillas, Hamsters, Guinea Pigs & Gerbils"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Congo (Brazzaville)",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Costa Rica",
+      "speciesCategories": [
+        "Dogs",
+        "Cats",
+        "Rabbits",
+        "Guinea Pigs",
+        "Birds"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Croatia",
+      "speciesCategories": [
+        "Dog & Cat & Ferret"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Curacao",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Pet birds (non-poultry)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Cyprus",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Birds (non-poultry)",
+        "Invertebrates (except bees, bumble bees, molluscs, crustaceans)",
+        "Ornamental aquatic animals",
+        "Amphibians",
+        "Reptiles",
+        "Rodents",
+        "Domestic rabbits"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Czech Republic",
+      "speciesCategories": [
+        "Dogs, Cats & Ferrets",
+        "Birds (except poultry)",
+        "Rodents (non-food)",
+        "Rabbits (non-food)",
+        "Reptiles",
+        "Amphibians",
+        "Ornamental aquatic animals (for non-commercial aquariums)",
+        "Invertebrates (except bees, bumblebees, molluscs, crustaceans)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Denmark",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Birds"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Dominica",
+      "speciesCategories": [
+        "Birds",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Dominican Republic",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Ecuador",
+      "speciesCategories": [
+        "Dogs (companion)",
+        "Cats (companion)",
+        "Ferrets (non-commercial pets)",
+        "Ornamental/pet birds (non-poultry)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Egypt",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "El Salvador",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "England (Great Britain)",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "ferret",
+        "bird",
+        "other"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Estonia",
+      "speciesCategories": [
+        "Dogs, Cats & Ferrets",
+        "Invertebrates (except bees and bumble bees, molluscs and crustaceans)",
+        "Tropical ornamental fish",
+        "Amphibia (e.g., frogs, newts)",
+        "Reptiles (e.g., snakes, lizards, turtles, dragon lizards, chameleons)",
+        "Rodents",
+        "Domestic rabbits",
+        "Some bird species"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Fiji",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Finland",
+      "speciesCategories": [
+        "Dogs, Cats & Ferrets",
+        "Pet birds",
+        "Rodents, Rabbits & Hares, Reptiles, Amphibians, Invertebrates & Ornamental aquatic animals"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "France",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Reptiles & Amphibians",
+        "Invertebrates (except bees and crustaceans)",
+        "Rodents and domestic rabbits",
+        "Ornamental fish",
+        "All species of birds except chickens, turkeys, guinea fowl, ducks, geese, quails, pigeons, pheasants, partridges, and ratites"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "French Guyana",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Pet Birds (non-poultry)",
+        "Rodents",
+        "Domestic Rabbits",
+        "Reptiles",
+        "Amphibians",
+        "Ornamental Fish",
+        "Invertebrates (except bees and crustaceans)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Georgia",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "invertebrates (with listed exceptions)",
+        "mollusks",
+        "crustaceans",
+        "ornamental aquatic animals",
+        "amphibians",
+        "reptiles",
+        "certain birds (excluding listed poultry/game species)",
+        "rodents (not kept for food production)",
+        "rabbits (not kept for food production)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Great Britain",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "ferret",
+        "bird",
+        "other"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Great Britain (England, Scotland, Wales)",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "ferret"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Greece",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Birds",
+        "Spiders and other invertebrates (except bees and crustaceans)",
+        "Ornamental tropical fish",
+        "Amphibians",
+        "Reptiles",
+        "Rodents",
+        "Domestic rabbits"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Grenada",
+      "speciesCategories": [
+        "Dogs",
+        "Cats"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Guadeloupe",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Pet birds",
+        "Rodents",
+        "Rabbits (lagomorphs)",
+        "Reptiles",
+        "Amphibians",
+        "Tropical ornamental fish",
+        "Invertebrates (except bees and crustaceans)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Guatemala",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Guinea",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Rabbits",
+        "Rodents",
+        "Hedgehogs/Tenrecs",
+        "Reptiles",
+        "Amphibians",
+        "Certain Birds"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Honduras",
+      "speciesCategories": [
+        "Dogs",
+        "Cats"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Hong Kong",
+      "speciesCategories": [
+        "Dogs and Cats",
+        "Chinchillas",
+        "Turtles and Reptiles",
+        "Birds",
+        "Pet Rabbits",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Hungary",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Pet Birds (non-poultry)",
+        "Rabbits, Rodents, Reptiles, Amphibians & Ornamental Fish"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Iceland",
+      "speciesCategories": [
+        "Dogs",
+        "Cats",
+        "Certified assistance/service dogs",
+        "Pet rabbits",
+        "Guinea pigs, Hamsters, Gerbils & Degus",
+        "Pet birds (cage birds)",
+        "Ornamental fish",
+        "Aquatic animals"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "India",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Indonesia",
+      "speciesCategories": [
+        "Dogs & Cats",
+        "Rabbits",
+        "Primates"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Iraq",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Ireland",
+      "speciesCategories": [
+        "Dog",
+        "Cat & Ferret",
+        "Pet Bird",
+        "Rabbit & Rodent",
+        "Reptile & Amphibian"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Isle of Man (UK)",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Birds",
+        "Salamanders",
+        "Rodents",
+        "Rabbits",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates (except bees)",
+        "Ornamental fish"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Israel",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Birds",
+        "Horses",
+        "Fish",
+        "Invertebrates",
+        "Laboratory animals",
+        "Zoo wildlife",
+        "Bees",
+        "Rabbits",
+        "Reptiles",
+        "Chinchillas"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Italy",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Pet Birds (captive birds)",
+        "Invertebrates (excluding bees and crustaceans)",
+        "Ornamental tropical fish",
+        "Amphibians",
+        "Reptiles",
+        "Rodents & Domestic Rabbits",
+        "Other companion animals (unspecified on current page)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Ivory Coast (Cote d'Ivoire)",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Jamaica",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Service Dogs",
+        "Pet Birds"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Japan",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Rabbits",
+        "Poultry (birds requiring AQS quarantine)",
+        "Pet birds (non-poultry)",
+        "Ferrets",
+        "Rats/Mice",
+        "Squirrels"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Kazakhstan",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Ferret",
+        "Rabbit",
+        "Bird"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Kenya",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Parrots",
+        "Rabbits"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Korea",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Ferrets",
+        "Rabbits",
+        "Pet birds",
+        "Guinea pigs",
+        "Hamsters"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Kuwait",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Turtle",
+        "Birds & Falcons",
+        "CITES-listed wildlife"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Kyrgyzstan",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Rabbits",
+        "Fur-bearing animals",
+        "Ferrets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Latvia",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Pet birds",
+        "Rodents",
+        "Reptiles",
+        "Amphibians"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Lithuania",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Bird"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Luxembourg",
+      "speciesCategories": [
+        "Dogs",
+        "Cats",
+        "Ferrets",
+        "Rodents",
+        "Rabbits",
+        "Ornamental birds",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates",
+        "Ornamental fish"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Malaysia",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Pet birds",
+        "Rabbits"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Mali",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Other Domestic Animals"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Malta",
+      "speciesCategories": [
+        "Dog",
+        "Cat & Ferret",
+        "Other (specify)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Marshall Islands",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Birds",
+        "Day-old chicks/poultry",
+        "Hatching eggs",
+        "Rabbits & Domestic rodents"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Martinique",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Birds (non-poultry)",
+        "Rodents & Domestic rabbits",
+        "Reptiles & Amphibians & Invertebrates (excluding bees and crustaceans)",
+        "Ornamental tropical fish"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Mauritius",
+      "speciesCategories": [
+        "Dogs",
+        "Cats",
+        "Birds (non-poultry)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Mexico",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Pet Birds (non-raptorial; e.g., canaries, budgerigars)",
+        "Reptiles",
+        "Turtles",
+        "Ferrets",
+        "Hamsters",
+        "Rodents",
+        "Rabbits"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Moldova",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Invertebrates (except bees and bumblebees)",
+        "Ornamental aquatic animals",
+        "Amphibians",
+        "Reptiles",
+        "Rodents (not intended for food)",
+        "Rabbits (not intended for food)",
+        "Companion birds (not poultry)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Montenegro",
+      "speciesCategories": [
+        "Dog, Cat & Domestic Ferret",
+        "Mustelids (including domestic ferret)",
+        "Invertebrates (except bees and crustaceans)",
+        "Ornamental tropical fish",
+        "Amphibians",
+        "Reptiles",
+        "Birds (except poultry)",
+        "Mammals (rodents and rabbits)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Morocco",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Ferret",
+        "Rabbit"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Mozambique",
+      "speciesCategories": [
+        "Dogs",
+        "Cats",
+        "Birds",
+        "Reptiles",
+        "Primates"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Namibia",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Netherlands",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Pet Bird"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "New Zealand",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Assistance dogs",
+        "Rabbits",
+        "Guinea pigs",
+        "Chinchillas",
+        "Live birds",
+        "Ferrets",
+        "Mice",
+        "Rats",
+        "Snakes",
+        "Reptiles",
+        "Ornamental fish",
+        "Aquatic animals",
+        "Horses",
+        "Donkeys"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Nicaragua",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Other pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Nigeria",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Pet Birds"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "North Macedonia",
+      "speciesCategories": [
+        "Dog, Cat & Ferret",
+        "Birds (all species except chicken, turkey, guinea fowl, ducks, geese, quail, pigeons, pheasants, partridges, ostriches)",
+        "invertebrates (except bees and arthropods)",
+        "ornamental tropical fish",
+        "amphibians",
+        "reptiles",
+        "rodents",
+        "domestic rabbits"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Northern Ireland",
+      "speciesCategories": [
+        "Dogs, Cats & Ferrets",
+        "Birds",
+        "Rabbits & Rodents",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates (other than bees/bumble bees)",
+        "Ornamental aquatic fish"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Norway",
+      "speciesCategories": [
+        "Dog",
+        "Cat & Ferret",
+        "Caged birds",
+        "Rabbit & Rodent",
+        "Reptile & Amphibian"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Pakistan",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Bird"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Panama",
+      "speciesCategories": [
+        "Dog & Cat & Ferret"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Paraguay",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Birds",
+        "Other species (exotic/wildlife)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Peru",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Bird & Rodent & Primate & Reptile",
+        "Rabbit"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Philippines",
+      "speciesCategories": [
+        "Dog & Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Portugal",
+      "speciesCategories": [
+        "Dogs, Cats & Ferrets",
+        "Pet birds",
+        "Other companion animals",
+        "Dangerous/potentially dangerous dog breeds"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Romania",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Pet Bird",
+        "Rabbit",
+        "Rodent",
+        "Small Mammal",
+        "Reptile",
+        "Amphibian"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Russian Federation",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Ferrets",
+        "Fur-bearing animals (incl. Mink, Foxes, Arctic foxes) & Rabbits",
+        "Birds",
+        "Reptiles",
+        "Amphibians",
+        "Hydrobionts"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Saudi Arabia",
+      "speciesCategories": [
+        "Dog",
+        "Cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Scotland (Great Britain)",
+      "speciesCategories": [
+        "Dog & Cat & Ferret",
+        "Birds (non-poultry pet birds)",
+        "Rabbits",
+        "Rodents",
+        "Salamanders",
+        "Fish (ornamental/aquarium)",
+        "Reptiles",
+        "Amphibians",
+        "Invertebrates (except bees)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Senegal",
+      "speciesCategories": [
+        "Dog & Cat",
+        "Companion Animals (unspecified)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Serbia",
+      "speciesCategories": [
+        "Dogs, Cats, and Ferrets",
+        "Birds",
+        "Rodents, Rabbits, Reptiles, and Amphibians",
+        "Invertebrates (except bees and crustaceans)"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Singapore",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Small Mammal"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Slovakia",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Slovenia",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird",
+        "Other"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "South Africa",
+      "speciesCategories": [
+        "Cats",
+        "Dogs",
+        "Birds",
+        "Lagomorphs",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Spain",
+      "speciesCategories": [
+        "Dogs, Cats & Ferrets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Sri Lanka",
+      "speciesCategories": [
+        "dog",
+        "cat"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "St. Kitts and Nevis",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "St. Lucia",
+      "speciesCategories": [
+        "dogs",
+        "cats",
+        "otherPets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "St. Maarten",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "St. Vincent and the Grenadines",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Sweden",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "ferret"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Switzerland",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Taiwan",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Reptile",
+        "Rabbit",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Tanzania",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Thailand",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Rabbit",
+        "Rodentia",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Ferret",
+        "Hamster",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Turkey",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Bird",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Turks and Caicos Islands",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Ukraine",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Ferret",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "United Arab Emirates",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Rabbit",
+        "Bird",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "United States",
+      "speciesCategories": [
+        "cat",
+        "dog",
+        "bird",
+        "Amphibian",
+        "Ferret",
+        "Hedgehog",
+        "Rabbit",
+        "Reptile",
+        "Rodent"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Uruguay",
+      "speciesCategories": [
+        "dog",
+        "cat",
+        "otherPets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Venezuela",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    },
+    {
+      "country": "Vietnam",
+      "speciesCategories": [
+        "Dog",
+        "Cat",
+        "Bird",
+        "Other Pets"
+      ],
+      "reviewStatus": "unreviewed-in-current-pass"
+    }
+  ]
+}

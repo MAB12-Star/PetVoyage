@@ -1,0 +1,60 @@
+{
+  "status": "prepared_research_only_not_published",
+  "checkedAt": "2026-11-24",
+  "publicationOwner": "root",
+  "reviewRule": "Re-read current public fields and apply scoped compare-and-set. Do not mark the complete airline or all government branches verified.",
+  "code": "NH",
+  "name": "All Nippon Airways",
+  "sources": [
+    {
+      "url": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+      "checkedAt": "2026-11-24",
+      "sections": "Pets we can transport; Please Note; reservation; cage; letter of consent",
+      "effectiveDate": "not stated except dated notices"
+    },
+    {
+      "url": "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/",
+      "checkedAt": "2026-11-24",
+      "effectiveDate": "2026-04-01",
+      "sections": "Notice and clearance procedures"
+    }
+  ],
+  "priorIssues": [
+    "Generic summary omits minimum age and checked-baggage distinction",
+    "carrierCargoDetails describes only recently born puppies and conflates accompanied checked travel with separate freight",
+    "Missing route and Changi clearance restrictions"
+  ],
+  "set": {
+    "ImprovedPetPolicySummary": "<p>Ordinary pets travel as accompanied checked baggage on ANA-operated flights with ANA flight numbers. Assistance dogs and unaccompanied freight have separate policies.</p>",
+    "inCargoDetails": "<p>Minimum age four months. No commercial/industrial animals, pregnancy, sedation, heart or respiratory disease. Listed short-nosed dogs are refused May 1–October 31. Reserve by phone; confirm capacity. UK, Hong Kong and Australia entries require cargo arrangements; no pets entering or departing Perth.</p>",
+    "carrierCargoDetails": "<p>Use a rigid, ventilated, lockable, leakproof IATA-compliant cage with space to stand, sit, lie and turn; maximum combined weight 45 kg. Normally one animal per cage, or two birds. Provide a nozzle water dispenser. Confirm cage dimensions with ANA. No cage covers or nested cages May 1–October 31.</p>",
+    "healthDocumentationDetails": "<p>Carry required origin, transit and destination documents plus ANA's signed consent. ANA requires a health certificate for Japanese-airport connections.</p><p>Changi arrivals require an AVS-recognised pet agent for import clearance from April 1, 2026. Confirm clearance hours and inspection arrangements with AVS.</p>"
+  },
+  "unset": [
+    "PetPolicySummary"
+  ],
+  "retainAlreadyCorrect": {
+    "inCompartment": "no",
+    "carrierCompartmentDetails": "No ordinary-pet cabin service"
+  },
+  "unresolvedFields": [
+    {
+      "field": "serviceAnimalDetails",
+      "issue": "Existing detailed route/form claims not reverified; do not certify during this patch"
+    },
+    {
+      "field": "feeSchedule",
+      "issue": "No field returned. Official page says Japan domestic JPY6000 or specified routes4000 after2026-05-19; retain international/route-specific fee verification for separate scoped entry"
+    },
+    {
+      "field": "government Japan vaccination/quarantine",
+      "issue": "Do not copy airline's simplified Japan 12h/180day or one-year-rabies descriptions as complete government rules",
+      "authority": "https://www.maff.go.jp/aqs/english/animal/dog/import-other.html"
+    }
+  ],
+  "applicability": {
+    "purpose": "personal accompanied pets only; government and carrier restrictions cumulative",
+    "transit": "Japan health certificate is airline-stated; Changi agent rule verified directly with AVS",
+    "age": "four months is airline minimum; stricter destination ages still apply"
+  }
+}

@@ -38,6 +38,8 @@ router.get('/airlines/:slug', redirectOldAirlineLinks, async (req, res) => {
       for(const field of ['body','PetPolicySummary','destinationRestrictions','petCargoDetails','healthDocumentationDetails','inCompartmentDetails','inCargoDetails','carrierCompartmentDetails','carrierCargoDetails','dangerousBreedList','brachycephalicBreedList','serviceAnimalDetails','esaDetails'])airline[field]='';
       for(const field of ['microchip','healthCertificate','inCompartment','inCargo','dangerousBreeds','brachycephalic','serviceAnimals','esAnimals','petShipping'])airline[field]=undefined;
       airline.healthVaccinations=[];
+      airline.inCompartmentAnimals=[];
+      airline.inCargoAnimals=[];
       airline.ImprovedPetPolicySummary='This airline identity or full pet policy is being verified. Source-linked fee references in Scout are not confirmation that a pet can travel on a particular itinerary. Please confirm the operating airline, route and transport method.';
     }
     const airlineName = airline.name || 'This Airline';

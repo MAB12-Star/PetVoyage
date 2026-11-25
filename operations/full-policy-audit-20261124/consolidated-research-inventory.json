@@ -314,8 +314,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "a-c-research.json",
       "originalResearchRecord": {
         "index": 0,
@@ -346,7 +346,8 @@
         },
         "finding": "Official homepage confirms freight operator only; no public pet acceptance policy established. Stored specific health, parasite and breed requirements lack verified source.",
         "publicationStatus": "research_only_root_to_reconcile"
-      }
+      },
+      "publishedScope": "No verified public pet policy; unsupported vaccine/parasite and document claims withheld."
     },
     {
       "inventoryIndex": 1,
@@ -1997,8 +1998,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "a-c-research.json",
       "originalResearchRecord": {
         "index": 11,
@@ -2029,7 +2030,8 @@
         },
         "finding": "Critical missing U.S.-bound dog suspension effectiveFeb1,2025 includes guide/hearing dogs. Ordinary source is checked baggage; cabin field mislabels import text. Government China exemptions not independently revalidated.",
         "publicationStatus": "research_only_root_to_reconcile"
-      }
+      },
+      "publishedScope": "Verified US-bound dog suspension; ordinary cabin acceptance not established by checked-pet page."
     },
     {
       "inventoryIndex": 12,
@@ -2456,8 +2458,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "a-c-research.json",
       "originalResearchRecord": {
         "index": 14,
@@ -2488,7 +2490,8 @@
         },
         "finding": "Critical stale7kg/72h data versus10kg/48h/current8weekminimum. Same official page conflicts on one-way versus both-direction U.S./Canada/Australia bans; root publishing verified subset and flagging conflict.",
         "publicationStatus": "research_only_root_to_reconcile"
-      }
+      },
+      "publishedScope": "Cabin/hold weight, minimum age, advance booking, carrier, country restrictions and health documents; remaining government conditions separate."
     },
     {
       "inventoryIndex": 15,
@@ -3527,8 +3530,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "a-c-research.json",
       "originalResearchRecord": {
         "index": 21,
@@ -3559,7 +3562,8 @@
         },
         "finding": "Critical wrong cargo flag and inconsistent stale carrier sizes. Current soft18×12×11in,hard17×11×10.5in,8weeks,$50/segment. Airline healthcertificate not required; government restrictions unverified.",
         "publicationStatus": "research_only_root_to_reconcile"
-      }
+      },
+      "publishedScope": "Cabin carrier measurements, eight-week minimum and no ordinary hold service; route government rules separate."
     },
     {
       "inventoryIndex": 22,
@@ -6740,8 +6744,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "a-c-research.json",
       "originalResearchRecord": {
         "index": 42,
@@ -6772,7 +6776,8 @@
         },
         "finding": "Criticalcargo=nocontradiction;stalechecked105/cargo144.50fees. Currentcabin55–66,checked110–133,cargo152–183or182–219. Puppies/kittens10weeks/weaned; Dec15–Jan6checked/cargoembargo.",
         "publicationStatus": "research_only_root_to_reconcile"
-      }
+      },
+      "publishedScope": "Government vaccinations/rabies, parasite treatments, import permits/passports, quarantine, commercial/service purpose branches not independently verified Full source includes additional co-housed animals, pregnancy/sedation and operational conditions; this scoped patch does not certify the whole policy"
     },
     {
       "inventoryIndex": 43,
@@ -7649,8 +7654,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "c-p-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 48,
@@ -7678,7 +7683,8 @@
         },
         "note": "Verified old free/two-container narrative wrong; USD150 and three containers effective2026-07-01. Prepared patch in c-p-high-risk-patches.json.",
         "publicationStatus": "research-only-root-sole-writer"
-      }
+      },
+      "publishedScope": "Contradictory cabin fee and capacity corrected; government-route requirements still separate."
     },
     {
       "inventoryIndex": 49,
@@ -8555,8 +8561,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "c-p-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 54,
@@ -8584,7 +8590,8 @@
         },
         "note": "Precise ordinary-pet route matrix, age and currentUSD399 verified; obsoleteUSD1500 remains in legacy narrative. Prepared source-limited patch. Service/falcon exclusions must stay separate.",
         "publicationStatus": "research-only-root-sole-writer"
-      }
+      },
+      "publishedScope": "Current cabin fee, age, document timing and directional route exclusions; government parasite/quarantine requirements not fully reviewed."
     },
     {
       "inventoryIndex": 55,
@@ -8699,8 +8706,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "c-p-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 55,
@@ -8728,7 +8735,8 @@
         },
         "note": "No official policy source. Default microchip/health/vaccine and acceptance assertions unsupported; suppression prepared. Identity verification is not policy verification.",
         "publicationStatus": "research-only-root-sole-writer"
-      }
+      },
+      "publishedScope": "Suppress unsupported requirements and acceptance; no official pet source established."
     },
     {
       "inventoryIndex": 56,
@@ -9756,8 +9764,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "c-p-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 62,
@@ -9785,7 +9793,8 @@
         },
         "note": "Current international ordinary-pet booking prohibition and cabin-only rules read; prepared summary and default-flag cleanup.",
         "publicationStatus": "research-only-root-sole-writer"
-      }
+      },
+      "publishedScope": "Current directional pet fee not verified from linked fee page. Country/service-animal entry requirements, parasites, permits and quarantine need route-specific government review."
     },
     {
       "inventoryIndex": 63,
@@ -11870,8 +11879,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "c-p-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 76,
@@ -11899,7 +11908,8 @@
         },
         "note": "Wrong Southwind/AI refusal narrative. Help page supports dogs/cats cabin/carrier/seat rules, but current age/fee/international exclusions unresolved. Suppression patch prepared; source-limited Help replacement possible.",
         "publicationStatus": "research-only-root-sole-writer"
-      }
+      },
+      "publishedScope": "Suppress AI refusal and unrelated airline template; official source retrieval incomplete. Not a completed verification."
     },
     {
       "inventoryIndex": 77,
@@ -12323,8 +12333,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "c-p-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 79,
@@ -12352,7 +12362,8 @@
         },
         "note": "Cargo-only ordinary pets and trained service-dog exception read.2021 CDC paragraph obsolete and excluded from proposed summary; current government rules not inferred. Prepared correction.",
         "publicationStatus": "research-only-root-sole-writer"
-      }
+      },
+      "publishedScope": "Official page U.S. import section still quotes temporary2021 CDC rules. Do not reproduce it; use current CDC. Full KQ Cargo breed/age/fee/permit protocol not verified; existing cargo narrative needs its own cargo primary source. Replaced obsolete 2021 CDC/no-paperwork advice with current primary-source referral."
     },
     {
       "inventoryIndex": 80,
@@ -14306,8 +14317,8 @@
       "ageEvidence": "Cabin and checked: at least10weeks and fully weaned. Separate cargo: cats/dogs at least8weeks; specialty dog PDF states4months, current applicability pending.",
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "q-z-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 92,
@@ -14340,7 +14351,8 @@
         "governmentCrossCheck": "incomplete",
         "publicationStatus": "not_published_by_researcher",
         "claimOfCompleteness": false
-      }
+      },
+      "publishedScope": "Government entry, treatment, quarantine, service/commercial and vaccination-age requirements remain incomplete. PAL specialty-dog form says four months; applicability not independently reconciled."
     },
     {
       "inventoryIndex": 93,
@@ -19142,8 +19154,8 @@
       "ageEvidence": "Ordinarycargo unavailable; assistance age not checked.",
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "q-z-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 123,
@@ -19176,7 +19188,8 @@
         "governmentCrossCheck": "incomplete",
         "publicationStatus": "not_published_by_researcher",
         "claimOfCompleteness": false
-      }
+      },
+      "publishedScope": "Current ordinary-pet cargo availability only; service-dog requirements remain separate."
     },
     {
       "inventoryIndex": 124,
@@ -19298,8 +19311,8 @@
       "ageEvidence": "Cabin≥8weeks,someroutes>16;certificate8–12weeks/over12years. Cargo age specifics partial; service/commercialagepending.",
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "q-z-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 124,
@@ -19332,7 +19345,8 @@
         "governmentCrossCheck": "incomplete",
         "publicationStatus": "not_published_by_researcher",
         "claimOfCompleteness": false
-      }
+      },
+      "publishedScope": "Do not infer every pair of listed ports is eligible. Postpartum source conflict unresolved; no relaxed permission proposed. Government state-specific treatment detail and commercial/service-animal age checks remain pending. Linked terms require 8–16-week certificates and exclude >3h scheduled flights; main-page FAQ conflicts recorded, no relaxed permission published."
     },
     {
       "inventoryIndex": 125,
@@ -19922,8 +19936,8 @@
       "ageEvidence": "Minimum8weeks. Service/commercial/document-specific ages not checked.",
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "Parent published only the scoped correction in publication.json; original research status/categories are the initial baseline, not a full verification.",
       "researchFile": "q-z-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 128,
@@ -19956,7 +19970,8 @@
         "governmentCrossCheck": "incomplete",
         "publicationStatus": "not_published_by_researcher",
         "claimOfCompleteness": false
-      }
+      },
+      "publishedScope": "Government entry documents, quarantine, vaccination/parasite timing, origin-history and personal-versus-commercial requirements remain to be independently checked. Full airport heat list is not replicated; link the complete official table. Breed/age particulars should not be inferred from generic stored lists."
     },
     {
       "inventoryIndex": 129,
@@ -20276,17 +20291,27 @@
     "fullyCertified": 0,
     "reviewedComplete": 0,
     "unreviewedInCurrentPass": 130,
-    "inPreparation": 1,
+    "inPreparation": 0,
     "namedPreparation": [
       {
         "country": "Canada",
-        "scope": "Age-dependent import subsection only",
-        "status": "parent_preparing_unpublished_not_verified_by_this_consolidation",
-        "checkedAt": null,
-        "sources": [],
-        "allOtherCategories": "unreviewed_in_current_pass"
+        "scope": "Personal dog and domestic cat age pathways; not full country certification",
+        "status": "PUBLISHED-live-verified",
+        "checkedAt": "2026-11-24",
+        "sources": [
+          "https://active.inspection.gc.ca/english/fieldflow/anima/pet-import-tool-content-e.aspx",
+          "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document"
+        ],
+        "allOtherCategories": "not comprehensively verified in current pass"
       }
     ],
-    "remainingCountryInventory": "130 countries not individually listed in the three airline research inputs; full named inventory and route-specific evidence remain to be assembled."
+    "remainingCountryInventory": "130 countries not individually listed in the three airline research inputs; full named inventory and route-specific evidence remain to be assembled.",
+    "ageSubsectionsPublished": 1
+  },
+  "publicationOverlay": {
+    "checkedAt": "2026-11-24T23:57:12.256Z",
+    "source": "publication.json",
+    "airlineRecordsWithScopedChanges": 15,
+    "notComprehensiveCertification": true
   }
 }

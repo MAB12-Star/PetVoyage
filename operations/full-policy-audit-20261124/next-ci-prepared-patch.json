@@ -1,0 +1,67 @@
+{
+  "status": "prepared_research_only_not_published",
+  "checkedAt": "2026-11-24",
+  "publicationOwner": "root",
+  "reviewRule": "Re-read current public fields and apply scoped compare-and-set. Do not mark the complete airline or all government branches verified.",
+  "code": "CI",
+  "name": "China Airlines",
+  "sources": [
+    {
+      "url": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/pet-transport.html",
+      "checkedAt": "2026-11-24",
+      "effectiveDate": "AWB2025-02-01; other changes unstated/recurring",
+      "sections": "Basic Regulations; RequiredDocuments; U.S.; service dogs"
+    },
+    {
+      "url": "https://www.china-airlines.com/us/en/prepare-for-the-fly/special-assistance/service-dog",
+      "checkedAt": "2026-11-24",
+      "effectiveDate": "not stated",
+      "sections": "RequiredDocuments table"
+    }
+  ],
+  "priorIssues": [
+    "Ordinary inCompartment=yes contradicts checkedhold primary policy",
+    "carrierCompartmentDetails contains unrelated RJ Systems&Procedures wording and cargo carrier instructions",
+    "carrierCargoDetails includes blanket U.S./Canada high-risk-country dog prohibition and industrial-freight animal content, unsuitable for personal-pet baggage page",
+    "Raw summaries miss32C aircraft, Taiwan/HongKong suspension, Taipei/Phoenix seasonal restriction andAWB"
+  ],
+  "set": {
+    "inCompartment": "no",
+    "petPolicyURL": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/pet-transport.html",
+    "ImprovedPetPolicySummary": "<p>Ordinary household dogs/cats travel in the hold as checked baggage on China Airlines/Mandarin-operated flights. Minimum age ten weeks; not more than forty days pregnant or within seven days after birth.</p>",
+    "inCompartmentDetails": "Ordinary pets are not accepted in the passenger cabin; qualifying service dogs follow separate rules.",
+    "carrierCompartmentDetails": "<p>No ordinary-pet cabin carrier service. Use the checked-pet policy and separate service-dog requirements.</p>",
+    "carrierCargoDetails": "<p>One pet per suitable container. Confirm current IATA carrier requirements and airport size/weight limits with China Airlines.</p>",
+    "inCargoDetails": "<p>No immediate interline transfers; no checked pets on B738/32C aircraft or between Taiwan and Hong Kong. Taipei–Phoenix pets are not accepted April 1–October 31 annually. Request approval 48 hours ahead; check in two hours early.</p>",
+    "healthDocumentationDetails": "<p>Prepare two airline declaration copies plus destination/transit documents. U.S.-bound dogs need China Airlines' printed, signed Air Waybill from February 1, 2025, and applicable current CDC documents.</p>",
+    "serviceAnimalDetails": "<p>Qualified medical-assistance dogs travel in the cabin free. U.S. itineraries require the published DOT/CDC documents and airline AWB. On non-U.S. itineraries, China Airlines lists psychiatric-assistance dogs under paid checked-pet transport; medical-assistance dogs use its declaration, training proof and destination documents. Confirm category and every flight with China Airlines.</p>"
+  },
+  "unset": [
+    "PetPolicySummary"
+  ],
+  "unresolvedFields": [
+    {
+      "field": "dangerousBreedList and snub-nosed limits",
+      "issue": "Container and SpecialRestrictions buttons did not expose complete current content. Do not certify legacy broad mastiff bans or sixhour/21°C rule without retrieving current official appendix"
+    },
+    {
+      "field": "healthDocumentationDetails rabies blanket",
+      "issue": "Replaced universal rabies sentence with itinerary-specific documents. CDC dog guidance must not be applied to cats",
+      "authority": "https://www.cdc.gov/importation/dogs/"
+    },
+    {
+      "field": "fees",
+      "issue": "Current page says292cm+ may be accepted with extra two excess-baggage units and space approval. Legacy raw summary over32kg doublefee not independently checked; quote rather than reproduce"
+    },
+    {
+      "field": "psychiatric service dogs U.S.",
+      "issue": "Rendered service table exposes MedicalAssistance label forU.S., while detailed category content unavailable; do not infer psychiatric dogs globally forbidden or confirm all eligibility details from incomplete rendering"
+    }
+  ],
+  "applicability": {
+    "ordinaryCabin": "explicit hold service statement and separate trainedservice cabin exception; falseordinaryflag verified",
+    "service": "NonU.S.psychiatricchecked distinction explicitly present in currentservice table",
+    "routeDirection": "Taiwan/HongKong andTaipei/Phoenix phrased between, apply both directions",
+    "government": "No blanket highriskcountry U.S./Canada prohibition carried forward"
+  }
+}

@@ -1,10 +1,14 @@
 # PetVoyage policy research coverage — November 24, 2026
 
-**Initial partial pass. No airline or country is certified complete.**
+**Initial partial pass, with scoped corrections now published. No airline or country is certified complete.**
 
 The three specialist research files cover all **131 active airline records** (indices 0–130). The **35 archived/blocked airline records are excluded**. Coverage means a research/source attempt; it does not mean every pertinent requirement has been checked. No production database snapshot was used to build this report.
 
 90 airline records have at least one category with selected official airline evidence. The remaining 41 have no category established beyond gaps, inaccessible/historical sources or unreviewed content. None has a complete government cross-check.
+
+## Published corrections
+
+First batch: 12 airlines received source-supported corrections, three records had unsupported claims/fees withheld, and Canada received age-specific dog/cat additions. All 17 affected public URLs passed live content checks. See [publication.json](publication.json) and [live-verification.json](live-verification.json). The category counts below remain the initial research baseline; publication does not certify a complete policy. Google/Bing indexing is unverified; public site search was inconclusive and authorized URL Inspection is unavailable.
 
 ## Category coverage
 
@@ -42,11 +46,11 @@ Explicit conflicts still needing resolution include: AI Air India, DE Condor, EK
 
 ## Country coverage
 
-The parent reports **131 country records**. These airline research files contain no complete named country inventory. **Canada’s age-dependent import subsection is being prepared by the parent**; it is not verified or published by this consolidation. **The other 130 countries are unreviewed in this pass.** Canada’s other categories are also unreviewed. No current country-wide completeness or trust certification is claimed.
+The parent reports **131 country records**. These airline research files contain no complete named country inventory. **Canada’s personal-dog and domestic-cat age-dependent subsections are published and live verified**, with CFIA sources in publication.json. This is not a complete Canada review. **The other 130 countries are unreviewed in this pass.** Canada’s other categories are also unreviewed. No current country-wide completeness or trust certification is claimed.
 
 ## Next bounded work
 
-1. Finish the prepared airline corrections and record actual publication/live verification separately. This report itself is research only.
+1. First scoped correction batch is published/live verified. Continue the remaining corrections and track each subsequent batch separately.
 2. Resolve blocked, conflicting and operator-specific sources, then complete age, purpose, owner accompaniment, carrier and each transport mode independently.
 3. Audit country requirements using government sources by route direction, species, origin/residence history and transit. Prioritize U.S.–Mexico screwworm rules in both directions.
 4. Record effective dates, source checks, prior/corrected wording, waiting periods, permits, parasites and quarantine conditions; retain unresolved uncertainty.

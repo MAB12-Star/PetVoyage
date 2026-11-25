@@ -1,0 +1,66 @@
+{
+  "status": "prepared_research_only_not_published",
+  "checkedAt": "2026-11-24",
+  "publicationOwner": "root",
+  "reviewRule": "Re-read current public fields and apply scoped compare-and-set. Do not mark the complete airline or all government branches verified.",
+  "code": "BR",
+  "name": "EVA Air",
+  "sources": [
+    {
+      "url": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+      "checkedAt": "2026-11-24",
+      "effectiveDate": "2026-09-29 fee change; recurring breed embargoes; remaining unstated",
+      "sections": "215–234;237–295;311–368"
+    },
+    {
+      "url": "https://www.evaair.com/en-us/fly-prepare/special-assistance-and-inquiry/service-pets/",
+      "checkedAt": "2026-11-24",
+      "effectiveDate": "service policy revision2021-01-11; current detailed rule"
+    }
+  ],
+  "priorIssues": [
+    "inCompartment=Yes is false for ordinary pets",
+    "Improved summary incorrectly bans allB787 and permits shared crates",
+    "Raw summary has two-pet crate exception and50kgapproval, both inconsistent current onepet/45kg",
+    "Current23–32kg fee tier and ticket-date transition omitted",
+    "Missing India in year-round snub-nosed route list and BritishShorthair/ScottishFold cats"
+  ],
+  "set": {
+    "inCompartment": "no",
+    "ImprovedPetPolicySummary": "<p>Ordinary dogs, cats and rabbits travel as checked baggage on EVA/UNI international flights; minimum four months, not pregnant. Service-dog rules are separate.</p>",
+    "inCompartmentDetails": "No ordinary pets in the cabin.",
+    "carrierCompartmentDetails": "<p>Cabin access is limited to eligible service dogs.</p>",
+    "carrierCargoDetails": "<p>One pet per rigid IATA-compliant carrier. Confirm aircraft capacity. A321: no checked pets. B787: none on long-haul Europe/North America/Oceania flights; two cages on short-haul flights. Maximum combined weight 45 kg; cage dimensions must total no more than 292 cm.</p>",
+    "inCargoDetails": "<p>From September 29, 2026, fee bands are two excess-baggage units through 23 kg, three above 23–32 kg, four above 32–45 kg. Ticket issue/reissue dates create transitional rules through March 31, 2027; obtain EVA's applicable quote.</p>",
+    "healthDocumentationDetails": "<p>Reserve at least 48 hours ahead; provide two live-animal declarations and required health/vaccination/origin/transit/entry documents.</p>",
+    "destinationRestrictions": "<p>EVA lists no checked-pet arrivals to Brisbane, the UK or Hong Kong; departures may be accepted. Listed short-nosed breeds/mixes: Northern Hemisphere embargo April–November; Southern October–March. Year-round restrictions apply to itineraries involving Cambodia, India, Indonesia, Malaysia, Philippines, Singapore, Thailand or Vietnam. Confirm every sector.</p>",
+    "serviceAnimalDetails": "<p>Eligible fully trained service and psychiatric service dogs may travel in the cabin free. Minimum age four months; rabies vaccination, health/behaviour and control conditions apply. Emotional support animals use checked-pet rules. Submit required documents at least 48 hours ahead; U.S. routes require DOT forms, with a relief form for flights eight hours or longer. All entry/transit requirements still apply.</p>"
+  },
+  "unset": [
+    "PetPolicySummary"
+  ],
+  "unresolvedFields": [
+    {
+      "field": "government Restrictions",
+      "issue": "Do not republish old China quarantine or UK/Australia/HongKong government wording as independently current law; airline route acceptance should be reconfirmed alongside government rules",
+      "authorities": [
+        "https://www.gov.uk/bring-pet-to-great-britain",
+        "https://www.afcd.gov.hk/english/quarantine/qua_ie/qua_ie_ipab/qua_ie_ipab_idc/qua_ie_ipab_idc.html",
+        "https://www.agriculture.gov.au/biosecurity-trade/cats-dogs"
+      ]
+    },
+    {
+      "field": "fees transition",
+      "issue": "Current page distinguishes weight/size policy from new charge rate for preSep29tickets; set text intentionally directs quote instead of applying threeunit tier universally"
+    },
+    {
+      "field": "brachycephalic breed list",
+      "issue": "Full list not rewritten in set; current source adds BritishShorthair andScottishFold cats. Do not interpret retained incomplete list as exhaustive"
+    }
+  ],
+  "applicability": {
+    "ordinaryCabin": "explicitly prohibited on current primary pet page, not inferred",
+    "serviceException": "separate service-dog page explicitly permits qualifying dogs",
+    "age": "fourmonths airline threshold; U.S./other destination minimum may be stricter"
+  }
+}

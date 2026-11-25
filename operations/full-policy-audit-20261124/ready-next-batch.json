@@ -1,0 +1,302 @@
+{
+  "checkedAt": "2026-11-24",
+  "researchOnly": true,
+  "publicationStatus": "prepared-unpublished-by-specialist",
+  "parentSoleWriter": true,
+  "scope": "Four selected airlines AZ AY EK KZ; verified operational corrections only, incomplete government and full policy audit",
+  "supersedes": "For these four carriers, this fresh source check supersedes contradictory proposals in earlier c-p initial research. Especially Finnair current source does not transport pets TO Australia.",
+  "applyInstructions": [
+    "Parent must retain rollback and compare current public fields before apply; no full database export needed.",
+    "set keys can include dotted identityReview.policyNeedsReview; preserve other review identity keys.",
+    "unset fields remove unsupported blanket assertions; unknown does not mean requirement absent.",
+    "No source or numeric fee schedule changes beyond fields explicitly listed.",
+    "Only root publishes and verifies live pages; this specialist performed no remote mutation."
+  ],
+  "patches": [
+    {
+      "code": "AZ",
+      "recordId": "67219a910310a8a5f2292a09",
+      "slug": "ita-airways",
+      "status": "ready-verified-scoped-correction",
+      "scope": "New ordinary-pet species/age/cabin limits; checked brachycephalic restriction and grandfathering; airline UK destination exclusion; no new border-law claim.",
+      "sources": [
+        {
+          "url": "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-in-cabin",
+          "checkedAt": "2026-11-24",
+          "method": "official page reopened with web open/find; selected displayed policy text reviewed",
+          "scope": "Dogs/cats new bookings; cabin age, standard total weight/size, selected Large Dog service, booking deadline",
+          "effectiveDates": [
+            {
+              "rule": "Only dogs/cats for new PETC/AVIH bookings",
+              "effectiveFrom": "2025-12-01",
+              "grandfathering": "Reservations made by November30,2025 for other cabin species remain subject to confirmed-booking exhaustion."
+            }
+          ]
+        },
+        {
+          "url": "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-as-cargo",
+          "checkedAt": "2026-11-24",
+          "method": "official page reopened with web open/find; selected displayed policy text reviewed",
+          "scope": "Accompanied hold carrier, brachycephalic suspension and age",
+          "effectiveDates": [
+            {
+              "rule": "New brachycephalic AVIH bookings suspended",
+              "effectiveFrom": "2025-10-26",
+              "grandfathering": "Confirmed by October25,2025 inclusive can remain valid; no new sales/service changes after cutoff."
+            }
+          ]
+        },
+        {
+          "url": "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-travel-documents",
+          "checkedAt": "2026-11-24",
+          "method": "official page reopened with web open/find; selected displayed policy text reviewed",
+          "scope": "ITA ordinary-pet transport TO UK restriction; service exception separate",
+          "effectiveDates": []
+        }
+      ],
+      "oldProblem": "Blank public summary; cabin detail advertises rabbits/hamsters with no cutoff. Hold detail says only assess snub-nosed risks, omitting binding suspension, and includes old domestic10kg+2kg phrasing.",
+      "set": {
+        "petPolicyURL": "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets",
+        "ImprovedPetPolicySummary": "<p>ITA's new pet bookings accept dogs and cats from three months. Standard cabin totals including carrier and food are 12 kg domestically and 8 kg on other flights. Other-species cabin reservations made by November 30, 2025 have limited grandfathering. Selected domestic flights have a separate Large Dog On Board service; confirm eligibility directly.</p><p>New checked-hold transport for ITA's listed brachycephalic dog/cat breeds was suspended October 26, 2025. Confirmed reservations made by October 25 have limited grandfathering; eligible cabin transport remains possible within cabin limits. Ordinary pets cannot travel to the UK; recognized assistance dogs have separate conditions.</p>",
+        "inCompartment": "yes",
+        "inCargo": "yes",
+        "inCompartmentDetails": "<p>For new bookings: dogs/cats, at least three months. Combined animal/carrier/food maximum: domestic 12 kg; other flights 8 kg. Soft carrier maximum 55 × 40 × 23 cm, leak-proof and ventilated, allowing natural standing/turning/lying. Up to two same-species animals may share within the total limit. Reserve at least 48 hours ahead with exact carrier measurements. Keep the animal enclosed under the seat.</p>",
+        "carrierCargoDetails": "<h2>Accompanied Checked-Pet Carrier Rules</h2><p>Use rigid fiberglass or plastic; remove wheels or secure retractable wheels. Dog crates need a metal door with upper, central and lower locking points and metal side vents. Maximum crate size depends on aircraft; confirm before booking. Minimum animal age is three months. Reserve at least 48 hours ahead with exact dimensions.</p><p>From October 26, 2025, ITA does not sell new hold transport for its listed brachycephalic dogs/cats. Reservations confirmed by October 25 retain specified grandfathering, without new sales or service changes. Cabin eligibility is separate.</p>",
+        "destinationRestrictions": "<p>ITA does not transport ordinary pets to the UK. Recognized assistance dogs have a separate approval process. Other destination entry requirements require route-specific confirmation.</p>"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "petShipping",
+        "dangerousBreeds",
+        "dangerousBreedList"
+      ],
+      "preserve": [
+        "Existing ITA brachycephalic breed list is corroborated by current hold page; retain it with explicit hold-only context.",
+        "Existing serviceAnimals data need dedicated service-policy confirmation; do not expand it.",
+        "Existing fee schedule untouched; fees not reverified for this patch."
+      ],
+      "unsetRationale": {
+        "PetPolicySummary": "Empty legacy field; prevent later fallback to conflicting species text.",
+        "petShipping": "Reviewed URL called pets-as-cargo is explicitly accompanied hold service, not proof of a separate manifested-freight product. Unknown rather than no.",
+        "dangerousBreeds": "Blank legacy list with affirmative generic flag lacks independent current support.",
+        "dangerousBreedList": "Blank legacy list."
+      },
+      "openGaps": [
+        "Complete Large Dog On Board eligibility, route list and commercial availability not reviewed; selected service is not blanket30kg cabin acceptance.",
+        "Government age-dependent vaccination waits, parasites, permits/passports, quarantine and history rules require current government review.",
+        "Full assistance-dog route matrix and fee table remain unreviewed.",
+        "Generic health/microchip flags are not made route-universal by this scoped patch."
+      ]
+    },
+    {
+      "code": "AY",
+      "recordId": "6773475be3fb062cac41effd",
+      "slug": "finnair",
+      "status": "ready-verified-scoped-correction",
+      "scope": "Correct current directional Australia exclusion, EU-origin species limits, operator weight/aircraft differences, cabin age/class/size and checked water guidance; preserve corroborated existing carrier details.",
+      "sources": [
+        {
+          "url": "https://www.finnair.com/en/pets-on-finnair-flights",
+          "checkedAt": "2026-11-24",
+          "method": "official page reopened with web open/find; selected displayed policy text reviewed",
+          "scope": "Current main policy, cabin/hold checklists and connection/container sections; current page differs from earlier cached/indexed extraction",
+          "effectiveDates": []
+        }
+      ],
+      "oldProblem": "Old summary treats75kg as universal and omits EU-origin species limits. Earlier prepared research incorrectly grouped Australia with cargo-eligible destinations. Current live source says no pet transport TO Australia. Existing checked guidance recommends a sipper bottle, now explicitly prohibited as replacement for open containers.",
+      "set": {
+        "petPolicyURL": "https://www.finnair.com/en/pets-on-finnair-flights",
+        "ImprovedPetPolicySummary": "<p>Finnair accepts dogs/cats; rabbits, tortoises and hedgehogs qualify only from EU countries, and ferrets use hold service. Cabin total maximum is 8 kg. Checked totals: Finnair 75 kg, Norra 50 kg, with aircraft-specific crate limits. Cabin pets must be eight weeks; puppies must be weaned and eating independently, subject to stricter destination ages.</p><p>To or via Great Britain, Hong Kong and UAE, use separately booked cargo. Finnair does not transport pets to Australia. Unaccompanied animals and those brought by a third person from outside the EU require cargo.</p>",
+        "inCompartment": "yes",
+        "inCargo": "yes",
+        "petShipping": "yes",
+        "inCompartmentDetails": "<p>Finnair/Norra cabin carriers: soft 55 × 40 × 23 cm, hard 35 × 30 × 20 cm; maximum 8 kg combined. Keep enclosed under-seat and allow natural movement. One carrier per customer. Ordinary pets cannot use long-haul Business Class. Iberia/Jettime operating rules and carrier limits differ.</p>",
+        "carrierCargoDetails": "<section class=\"container my-4\">\n  <h2 class=\"mb-3\">Accompanied Checked-Pet Carrier Details</h2>\n  <p>We recommend booking your journey well in advance.</p>\n  <ul>\n    <li>Book your flight online at least 7 days before departure.</li>\n    <li>Inform Finnair about your pet within 24 hours via chat, providing carrier dimensions and total weight of pet plus carrier.</li>\n    <li>You will receive a payment link through the chat service.</li>\n    <li>Finnair aims to confirm pet bookings within 2 days; for flights to/from the USA, confirmation is aimed at least 2 weeks before departure.</li>\n    <li>If your pet cannot be accepted, you may get a refund of your ticket.</li>\n    <li>Minimum transfer time between flights with a pet in the hold is 3 hours.</li>\n    <li>Usually, two pets are accepted in the hold on Finnair-operated flights, one pet on Norra-operated flights; limitations may apply due to aircraft type, weather, or allergic passengers.</li>\n    <li>Pets cannot travel in the hold if your ticket includes flights operated by airlines other than Finnair or Norra.</li>\n    <li>Hold pets do not transfer automatically on connections: collect and recheck them, with documents to enter the connecting country.</li>\n  </ul>\n\n  <h3>Transportation Container Requirements</h3>\n  <ul>\n    <li>Container must allow pet to stand, lie down, and turn around comfortably.</li>\n    <li>If the carrier is too small, the pet will not be accepted at check-in.</li>\n    <li>Pets over 40 kg (88 lb) must be transported in a strong transportation box.</li>\n    <li>Finnair does not sell or rent transportation containers.</li>\n    <li>One container can hold:\n      <ul>\n        <li>Two adult pets of comparable size, or</li>\n        <li>Up to three puppies not older than six months from the same litter.</li>\n      </ul>\n    </li>\n    <li>Maximum weight per pet when sharing a container is 14 kg (30 lb).</li>\n    <li>Some countries may restrict transporting multiple pets in one container.</li>\n  </ul>\n\n  <h3>Maximum Container Dimensions by Aircraft Type</h3>\n  <table class=\"table table-sm\">\n    <thead>\n      <tr>\n        <th>Aircraft Type</th>\n        <th>Max. Dimensions (cm)</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n        <td>A330/350</td>\n        <td>122 x 81 x 89</td>\n      </tr>\n      <tr>\n        <td>A319/320/321</td>\n        <td>122 x 81 x 89</td>\n      </tr>\n      <tr>\n        <td>E90 (Norra)</td>\n        <td>101 x 68 x 76</td>\n      </tr>\n      <tr>\n        <td>ATR (Norra)</td>\n        <td>81 x 57 x 53</td>\n      </tr>\n    </tbody>\n  </table>\n\n  <h3>Travel Conditions in the Hold</h3>\n  <ul>\n    <li>The hold is air-conditioned and heated, always above +10° Celsius.</li>\n    <li>No lights are present in the hold due to fire safety requirements.</li>\n    <li>The hold cannot be accessed during the flight.</li>\n  </ul>\n\n  <h3>Recommendations for Pet Comfort</h3>\n  <ul>\n    <li>Familiarize your pet with the container before travel.</li>\n    <li>Most pets relax and sleep in the dark; a familiar blanket may help.</li>\n    <li>Flights over eight hours require an affixed, open-top water container; bottles or similar dispensers cannot replace it.</li>\n    <li>Avoid feeding your pet just before the flight to prevent nausea.</li>\n    <li>IATA discourages the use of sedatives or tranquillisers during transport.</li>\n  </ul>\n\n  <p>After the flight, collect your pet in the arrival hall and show the baggage receipt given at check-in to the agent.</p>\n</section>",
+        "destinationRestrictions": "<p>To/via Great Britain, Hong Kong or UAE: cargo. To Australia: no pet transport by Finnair. Confirm other origin/destination entry rules separately.</p>"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "microchip",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList"
+      ],
+      "preserve": [
+        "Existing checked-carrier booking deadlines, minimum three-hour transfers, aircraft dimensions, two/one hold allocations and14kg sharing cap corroborated by current source; retained.",
+        "Existing fee schedules unchanged.",
+        "Assistance/official mission working dogs follow separate approved cabin process; no expansion to untrained or commercial animals."
+      ],
+      "unsetRationale": {
+        "PetPolicySummary": "Remove stale75kg-for-all summary; public replacement is scoped by operator.",
+        "microchip": "Legacy blanket no is unsupported as a universal exemption; route-specific documentation applies.",
+        "dangerousBreeds": "No current universal affirmation established by reviewed source.",
+        "dangerousBreedList": "Blank legacy list.",
+        "brachycephalic": "No universal breed acceptance conclusion established.",
+        "brachycephalicBreedList": "Legacy short list lacks verified current mode/route scope."
+      },
+      "effectiveDates": [
+        {
+          "rule": "Current Australia refusal, species/operator/cabin/container rules",
+          "effectiveFrom": null,
+          "note": "Current official source provides no dated onset; checked2026-11-24."
+        }
+      ],
+      "openGaps": [
+        "This fresh source supersedes Australia cargo-eligible wording in c-p-additional-patches.json and c-p-research.json; those are historical initial-pass artifacts.",
+        "No minimum age for all species/hold contexts inferred from cabin checklist. Puppies8weeks/weaned; stricter route ages require government source.",
+        "Detailed partner policies, source-specific fee comparison, parasites, permits/passports, quarantine and country-specific vaccine waits remain partial.",
+        "Current source extends collection/recheck guidance to all connections, not Helsinki alone."
+      ]
+    },
+    {
+      "code": "EK",
+      "recordId": "677345dae3fb062cac41ef8f",
+      "slug": "emirates",
+      "status": "ready-verified-scoped-correction",
+      "scope": "Correct source URL, fill missing operational summary, ordinary cabin limitation and Dubai direction; preserve current checked fees and confirmed carrier rules without inventing age or service availability.",
+      "sources": [
+        {
+          "url": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+          "checkedAt": "2026-11-24",
+          "method": "official page reopened with web open/find; selected displayed policy text reviewed",
+          "scope": "Animal FAQ: ordinary cabin restriction, Dubai direction, transit duration, CITES, heat/pregnancy, documentation and checked fees",
+          "effectiveDates": []
+        },
+        {
+          "url": "https://www.emirates.com/us/english/help/accessibility-hub/",
+          "checkedAt": "2026-11-24",
+          "method": "official page reopened with web open/find; selected displayed policy text reviewed",
+          "scope": "Hub opened but dog-specific route details not present; service exception remains qualified",
+          "effectiveDates": []
+        }
+      ],
+      "oldProblem": "Public source URL points to Africa baggage FAQ, summary is null, cabin detail is unrelated human hand-baggage text, and checked eligibility sentence omits start-in-Dubai condition. Generic breed/vaccination flags lack supported route-specific scope.",
+      "set": {
+        "petPolicyURL": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+        "ImprovedPetPolicySummary": "<p>Ordinary pets cannot use Emirates cabin. Checked pets are conditional: itineraries ending in Dubai require cargo; itineraries starting in Dubai may qualify only where destination rules allow and total journey time is under 17 hours. Dubai transfers over six hours require cargo. CITES animals require cargo.</p><p>Birds, except eligible falcons, cannot transit Dubai May 1–September 30. Animals beyond one-third gestation or within 48 hours after birth are refused. Import permits, health certificates and applicable vaccine records are required. Falcon and assistance-dog exceptions require separate route-specific approval; do not assume ordinary-pet restrictions or permissions determine their eligibility.</p>",
+        "inCompartment": "No",
+        "inCargo": "Yes",
+        "petShipping": "Yes",
+        "inCompartmentDetails": "<p>No ordinary pets in cabin. Limited falcon and assistance-dog exceptions follow separate route and approval conditions; contact Emirates before booking.</p>",
+        "carrierCargoDetails": "<section class=\"container my-4\">\n<h2 class=\"mb-3\">Checked Baggage and Cargo Pet Rules</h2>\n<ul>\n  <li>All animals except falcons (on specific routes) and guide dogs must be transported as checked baggage or cargo.</li>\n  <li>For itineraries ending in Dubai, animals must be transported as cargo.</li>\n  <li>For itineraries starting in Dubai, eligible falcons, cats, dogs and pet birds may use checked baggage only if the destination permits it and total journey time is under 17 hours.</li>\n  <li>Animals weighing over 14 kg must travel in separate containers; up to two adult animals of comparable size and up to 14 kg each may share a container if accustomed to cohabitation.</li>\n  <li>Animals listed under CITES must be transported as cargo.</li>\n  <li>Pregnant animals beyond one-third of gestation or animals that gave birth within 48 hours are not accepted.</li>\n  <li>Animals must have valid import permits and health certificates including vaccination records.</li>\n  <li>Animals must have a 24-hour emergency contact number and optimum temperature requirement shown on the travel container.</li>\n  <li>Transit via Dubai requires cargo transport if connection time exceeds 6 hours; animals needing feeding or medication during transit must be booked as cargo with at least 6 hours connection time.</li>\n  <li>No birds (except some falcons) accepted for transit via Dubai as checked baggage or cargo between May 1 and September 30 due to heat and humidity.</li>\n</ul>\n<table class=\"table table-sm\">\n<thead>\n<tr><th>Animal and Cage Combined Weight/Size</th><th>Charge (USD/CAD)</th></tr>\n</thead>\n<tbody>\n<tr><td>Up to 23 kg (50 lb) and 59 inches (150 cm)</td><td>USD 500 / CAD 700</td></tr>\n<tr><td>24-32 kg (53-71 lb) and 59-118 inches (150-300 cm)</td><td>USD 650 / CAD 900</td></tr>\n<tr><td>Over 32 kg (71 lb) and 59-118 inches (150-300 cm)</td><td>USD 800 / CAD 1,150</td></tr>\n<tr><td>Cage dimensions over 118 inches (300 cm)</td><td>Must be transported as manifested cargo</td></tr>\n</tbody>\n</table>\n<p class=\"alert alert-info\">Charges apply even if no other checked baggage is carried. Rates and document requirements differ from usual excess baggage rules.</p>\n</section>",
+        "destinationRestrictions": "<p>Ending in Dubai: cargo. Starting in Dubai: checked service only where destination rules permit and journey duration qualifies. Dubai connections over six hours require cargo.</p>"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "microchip",
+        "healthVaccinations",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "dangerousBreeds",
+        "dangerousBreedList"
+      ],
+      "preserve": [
+        "Existing USD500/650/800 and CAD700/900/1150 checked tiers match current FAQ; retain, not cargo quotes.",
+        "Existing paired-container14kg limits, CITES, pregnancy/postbirth, documentation, transit heat and24-hour carrier-contact guidance corroborated; retained.",
+        "healthCertificate=Yes retained as the airline requires it for transported animals.",
+        "Existing serviceAnimals flag not expanded; full dedicated route eligibility unresolved."
+      ],
+      "unsetRationale": {
+        "PetPolicySummary": "Null legacy fallback not useful.",
+        "microchip": "No universal chip requirement established by reviewed airline source; government rules remain route-specific.",
+        "healthVaccinations": "Legacy species disease list not substantiated by cited airline page.",
+        "brachycephalic": "Unqualified global acceptance flag not supported.",
+        "brachycephalicBreedList": "Value Yes is not a breed list.",
+        "dangerousBreeds": "Unqualified No conflicts with legacy list and lacks supported scope.",
+        "dangerousBreedList": "Legacy list not established as current airline-wide prohibition or permission."
+      },
+      "effectiveDates": [
+        {
+          "rule": "Bird transit heat embargo",
+          "effectiveFrom": "Recurring May1",
+          "effectiveUntil": "Recurring September30"
+        },
+        {
+          "rule": "Other reviewed current rules",
+          "effectiveFrom": null
+        }
+      ],
+      "openGaps": [
+        "Minimum pet age not established; never import ANA or other-airline ages.",
+        "FAQ says hold eligible under17hours and cargo above17hours; exactly17hours needs airline confirmation. No stricter threshold invented.",
+        "Service/guide-dog matrix remains unresolved: separate main baggage copy conflicts with FAQ. Qualified exception only.",
+        "Portugal/Pakistan government requirements seen in airline FAQ are not published as independently verified border law in this patch.",
+        "Aircraft-specific acceptance, breed-specific SkyCargo restrictions and fee booking quotes remain to review."
+      ]
+    },
+    {
+      "code": "KZ",
+      "recordId": "6773475be3fb062cac41f006",
+      "slug": "nippon-cargo-airlines",
+      "status": "ready-cleanup-with-policy-review-retained",
+      "scope": "Remove ANA passenger-policy contamination; represent verified NCA separate freight product, not passenger cabin/checked service; retain review gate for unknown animal-specific rules.",
+      "sources": [
+        {
+          "url": "https://www.nca.aero/e/service/transport/nca_avi.html",
+          "checkedAt": "2026-11-24",
+          "method": "official page reopened with web open/find; selected displayed policy text reviewed",
+          "scope": "NCA cargo identity and PRIO LIVE ANIMALS product; reservations and local-sales conditions",
+          "effectiveDates": []
+        }
+      ],
+      "oldProblem": "Both summaries describe ANA passengers, four-month minimum age, ANA seasonal dog ban and ANA phone numbers. Generic breed/vaccine/service flags inherited from that wrong-carrier policy.",
+      "set": {
+        "petPolicyURL": "https://www.nca.aero/e/service/transport/nca_avi.html",
+        "ImprovedPetPolicySummary": "<p>Nippon Cargo Airlines offers PRIO LIVE ANIMALS as a separately arranged freight service. Advance reservation and local-sales confirmation of space and conditions are required. This is not ANA's passenger-pet service. Confirm the animal's species, age, breed, carrier, route, transit and import/export documents with NCA and the relevant authorities before arranging shipment.</p>",
+        "inCompartment": "No",
+        "inCargo": "No",
+        "petShipping": "Yes",
+        "inCompartmentDetails": "<p>NCA is a freight operator. Passenger cabin and accompanied checked-pet service do not apply; arrange eligible live animals separately with its cargo team.</p>",
+        "identityReview.policyNeedsReview": true
+      },
+      "unset": [
+        "PetPolicySummary",
+        "carrierCargoDetails",
+        "petCargoDetails",
+        "destinationRestrictions",
+        "healthCertificate",
+        "healthVaccinations",
+        "microchip",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "serviceAnimals",
+        "esAnimals"
+      ],
+      "preserve": [
+        "Keep identityReview.status=verified and existing identity provenance; pet-policy incompleteness is separate.",
+        "Keep existing policyNeedsReview=true. Freight product availability is not complete animal-specific protocol verification.",
+        "Do not import ANA numerical fees, phone numbers, four-month age, May–October embargo or country restrictions."
+      ],
+      "unsetRationale": {
+        "PetPolicySummary": "ANA passenger content, wrong carrier.",
+        "carrierCargoDetails": "No NCA-specific confirmed text in this field; remove any legacy fallback.",
+        "petCargoDetails": "No verified animal-specific NCA protocol established.",
+        "destinationRestrictions": "Any ANA passenger route list is inapplicable; NCA shipment routes require separate confirmation.",
+        "healthCertificate": "Legacy generic assertion unsupported by NCA product page.",
+        "healthVaccinations": "ANA-derived rabies claim lacks NCA and route scope.",
+        "microchip": "Not established, not an exemption.",
+        "dangerousBreeds": "Wrong-carrier generic assertion.",
+        "dangerousBreedList": "Wrong-carrier list.",
+        "brachycephalic": "Wrong-carrier generic assertion.",
+        "brachycephalicBreedList": "Wrong-carrier list.",
+        "serviceAnimals": "Passenger service-dog flag inapplicable to separate freight product.",
+        "esAnimals": "Passenger emotional-support flag inapplicable to separate freight product."
+      },
+      "effectiveDates": [
+        {
+          "rule": "Current NCA product information",
+          "effectiveFrom": null
+        }
+      ],
+      "openGaps": [
+        "NCA page does not establish minimum animal age, route-specific age exceptions, species/breed restrictions, vaccinations, parasites, permits, passports or quarantine.",
+        "Station list is not an animal-entry route-approval list; no universal shipment availability inferred.",
+        "Published300%-of-GCR formula is not a pet shipment quote; unchanged fee records need independent applicability review.",
+        "inCargo=No assumes application's established meaning is accompanied checked service; if schema means all freight, retain No only at checked-mode layer and represent cargo through petShipping. Root should confirm semantics."
+      ]
+    }
+  ]
+}

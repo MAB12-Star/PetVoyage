@@ -1,0 +1,71 @@
+{
+  "status": "prepared_research_only_not_published",
+  "checkedAt": "2026-11-24",
+  "publicationOwner": "root",
+  "reviewRule": "Re-read current public fields and apply scoped compare-and-set. Do not mark the complete airline or all government branches verified.",
+  "code": "TS",
+  "name": "Air Transat",
+  "sources": [
+    {
+      "url": "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs",
+      "checkedAt": "2026-11-24",
+      "effectiveDate": "not stated",
+      "sections": "Hold restrictions/documents; cabin age; country route directions; mandatory pet form"
+    }
+  ],
+  "priorIssues": [
+    "inCargoDetails uses to/from U.S./Guyana instead of destination-specific age language",
+    "Ireland destination restriction wrongly generalizes both directions",
+    "Senegal missing and Canada direction omitted in one-way origin restrictions",
+    "Pet Information Form incorrectly conditional",
+    "French/American Bulldog hold restrictions absent",
+    "Legacy Jamaica ban not established on current official page; no blanket deletion inference"
+  ],
+  "set": {
+    "ImprovedPetPolicySummary": "<p>Domestic dogs/cats only. Reserve at least 24 hours ahead; present the completed Pet Information Form and check in at least two hours before departure. Acceptance remains subject to operating restrictions.</p>",
+    "inCargoDetails": "<p>Hold pets: one animal per rigid kennel, combined maximum 45 kg. No connecting/codeshare flights, vacation packages or Train + Air hold service. French and American Bulldogs are not accepted in the hold. Other permitted short-nosed pets need a signed waiver, larger kennel and four-sided ventilation.</p>",
+    "inCompartmentDetails": "<p>Cabin: one pet per passenger, combined maximum 8 kg. Minimum twelve weeks and fully weaned; flights to the U.S.: six months; to Guyana: four months. Carrier replaces carry-on; seat restrictions apply.</p>",
+    "destinationRestrictions": "<p>Ordinary pets to Ireland: cargo only; from Dublin: cabin, hold or cargo subject to acceptance. To the UK: cargo; cabin/hold departures may be accepted from Manchester/Glasgow, not London. One-way ordinary-pet bookings to Canada are refused from Brazil, Colombia, Cuba, Dominican Republic, El Salvador, Guyana, Haiti, Morocco, Peru, Senegal and Türkiye.</p>",
+    "healthDocumentationDetails": "<p>Completed Pet Information Form is mandatory. For hold travel, Air Transat requires a breed-identifying health certificate and rabies vaccination proof.</p>"
+  },
+  "unset": [
+    "PetPolicySummary"
+  ],
+  "retainAlreadyCorrect": {
+    "carrierCargoDetails": "45kg,122×81.3×89cm current dimensions substantially match",
+    "carrierCompartmentDetails": "25H×24W×43Lcm soft carrier current dimensions match",
+    "dangerousBreedList": "Existing listed generic bans not overwritten; hold-only Bulldog additions are in inCargoDetails"
+  },
+  "unresolvedFields": [
+    {
+      "field": "dangerousBreedList",
+      "issue": "Current hold list adds French/American Bulldogs; cabin list does not. Do not add a global cabin ban or erase species/transport-mode scope"
+    },
+    {
+      "field": "government Portugal/Ireland/Canada/U.S.",
+      "issue": "Do not duplicate airline's simplified government requirements. Current authorities must control age/rabies/treatment/form/certificate branches",
+      "authorities": [
+        "https://inspection.canada.ca/en/importing-food-plants-animals/pets",
+        "https://www.cdc.gov/importation/dogs/",
+        "https://www.dgav.pt/vaiviajar/conteudo/conteudo-animais-de-companhia/entrar-em-portugal-a-partir-de-um-pais-fora-da-ue-inclui-o-reino-unido-exceto-a-irlanda-do-norte/"
+      ]
+    },
+    {
+      "field": "legacy Jamaica claim",
+      "issue": "Absent current source; removed by replacing stale summaries but no positive Jamaica acceptance is proposed"
+    },
+    {
+      "field": "fees",
+      "issue": "Current displayed table gives advance-booking fees; old airport walk-up charges not reproduced. Confirm currencies and whether tooltip-only prices remain valid"
+    },
+    {
+      "field": "serviceAnimalDetails",
+      "issue": "Current page mentions emotional support and service dogs; linked assistance conditions not fully reconciled. Do not certify universal ESA acceptance"
+    }
+  ],
+  "applicability": {
+    "ages": "Six/four-month exceptions explicitly in cabin section; hold source independently says minimum12weeks. Do not infer every service/hold age from cabin rule",
+    "directions": "Ireland and UK entries vs departures must remain separate",
+    "purpose": "Ordinary pet branches; service exceptions require separate eligibility"
+  }
+}

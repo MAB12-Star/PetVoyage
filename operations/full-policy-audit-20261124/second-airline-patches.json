@@ -1,0 +1,508 @@
+{
+  "status": "prepared",
+  "checkedAt": "2026-11-24",
+  "patches": [
+    {
+      "code": "AZ",
+      "sources": [
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-in-cabin",
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-as-cargo",
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-travel-documents"
+      ],
+      "scope": "New ordinary-pet species/age/cabin limits; checked brachycephalic restriction and grandfathering; airline UK destination exclusion; no new border-law claim.",
+      "effectiveDates": [
+        {
+          "rule": "Only dogs/cats for new PETC/AVIH bookings",
+          "effectiveFrom": "2025-12-01",
+          "grandfathering": "Reservations made by November30,2025 for other cabin species remain subject to confirmed-booking exhaustion."
+        },
+        {
+          "rule": "New brachycephalic AVIH bookings suspended",
+          "effectiveFrom": "2025-10-26",
+          "grandfathering": "Confirmed by October25,2025 inclusive can remain valid; no new sales/service changes after cutoff."
+        }
+      ],
+      "set": {
+        "petPolicyURL": "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets",
+        "ImprovedPetPolicySummary": "<p>ITA's new pet bookings accept dogs and cats from three months. Standard cabin totals including carrier and food are 12 kg domestically and 8 kg on other flights. Other-species cabin reservations made by November 30, 2025 have limited grandfathering. Selected domestic flights have a separate Large Dog On Board service; confirm eligibility directly.</p><p>New checked-hold transport for ITA's listed brachycephalic dog/cat breeds was suspended October 26, 2025. Confirmed reservations made by October 25 have limited grandfathering; eligible cabin transport remains possible within cabin limits. Ordinary pets cannot travel to the UK; recognized assistance dogs have separate conditions.</p>",
+        "inCompartment": "yes",
+        "inCargo": "yes",
+        "inCompartmentDetails": "<p>For new bookings: dogs/cats, at least three months. Combined animal/carrier/food maximum: domestic 12 kg; other flights 8 kg. Soft carrier maximum 55 × 40 × 23 cm, leak-proof and ventilated, allowing natural standing/turning/lying. Up to two same-species animals may share within the total limit. Reserve at least 48 hours ahead with exact carrier measurements. Keep the animal enclosed under the seat.</p>",
+        "carrierCargoDetails": "<h2>Accompanied Checked-Pet Carrier Rules</h2><p>Use rigid fiberglass or plastic; remove wheels or secure retractable wheels. Dog crates need a metal door with upper, central and lower locking points and metal side vents. Maximum crate size depends on aircraft; confirm before booking. Minimum animal age is three months. Reserve at least 48 hours ahead with exact dimensions.</p><p>From October 26, 2025, ITA does not sell new hold transport for its listed brachycephalic dogs/cats. Reservations confirmed by October 25 retain specified grandfathering, without new sales or service changes. Cabin eligibility is separate.</p>",
+        "destinationRestrictions": "<p>ITA does not transport ordinary pets to the UK. Recognized assistance dogs have a separate approval process. Other destination entry requirements require route-specific confirmation.</p>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "inCompartmentAnimals": [
+          "Dogs",
+          "Cats"
+        ],
+        "inCargoAnimals": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      "unset": [
+        "PetPolicySummary",
+        "petShipping",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "body"
+      ]
+    },
+    {
+      "code": "AY",
+      "sources": [
+        "https://www.finnair.com/en/pets-on-finnair-flights"
+      ],
+      "scope": "Correct current directional Australia exclusion, EU-origin species limits, operator weight/aircraft differences, cabin age/class/size and checked water guidance; preserve corroborated existing carrier details.",
+      "effectiveDates": [
+        {
+          "rule": "Current Australia refusal, species/operator/cabin/container rules",
+          "effectiveFrom": null,
+          "note": "Current official source provides no dated onset; checked2026-11-24."
+        }
+      ],
+      "set": {
+        "petPolicyURL": "https://www.finnair.com/en/pets-on-finnair-flights",
+        "ImprovedPetPolicySummary": "<p>Dogs/cats accepted from EU/non-EU origins; rabbits, tortoises and hedgehogs only from EU origins; ferrets in hold. Cabin minimum eight weeks; puppies weaned/eating independently. Cabin total 8 kg; checked totals Finnair 75 kg, Norra 50 kg.</p>",
+        "inCompartment": "yes",
+        "inCargo": "yes",
+        "petShipping": "yes",
+        "inCompartmentDetails": "<p>One carrier/customer; up to two pets within limits. Soft 55 × 40 × 23 cm; hard 35 × 30 × 20 cm. Keep enclosed under-seat. No long-haul Business pets; partner limits differ.</p>",
+        "carrierCargoDetails": "<p>Book seven days ahead; notify within 24 hours. Confirmation target two days, U.S. flights two weeks before departure. Usually two Finnair/one Norra hold pets. Connections: three hours minimum, collect/recheck with entry documents; Finnair/Norra only.</p><p>IATA crate; over-40-kg pets need strong boxes. Sharing: two comparable adults or three same-litter puppies ≤six months, each ≤14 kg. Maximum cm: A330/350/319/320/321 122×81×89; E90 101×68×76; ATR 81×57×53. Over-eight-hour flights require affixed open-top water containers; bottles cannot replace them.</p>",
+        "destinationRestrictions": "<p>To/via Great Britain, Hong Kong or UAE: cargo. To Australia: unavailable. Unaccompanied animals and third-party arrivals from outside EU require cargo. Stricter destination rules apply.</p>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "inCargoAnimals": [
+          "Dogs",
+          "Cats",
+          "Pet rabbits",
+          "Tortoises",
+          "Hedgehogs",
+          "Ferrets"
+        ]
+      },
+      "unset": [
+        "PetPolicySummary",
+        "microchip",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "body",
+        "healthCertificate",
+        "healthVaccinations"
+      ]
+    },
+    {
+      "code": "EK",
+      "sources": [
+        "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+        "https://www.emirates.com/us/english/help/accessibility-hub/"
+      ],
+      "scope": "Correct source URL, fill missing operational summary, ordinary cabin limitation and Dubai direction; preserve current checked fees and confirmed carrier rules without inventing age or service availability.",
+      "effectiveDates": [
+        {
+          "rule": "Bird transit heat embargo",
+          "effectiveFrom": "Recurring May1",
+          "effectiveUntil": "Recurring September30"
+        },
+        {
+          "rule": "Other reviewed current rules",
+          "effectiveFrom": null
+        }
+      ],
+      "set": {
+        "petPolicyURL": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+        "ImprovedPetPolicySummary": "<p>No ordinary cabin pets. Itineraries ending in Dubai require cargo. Starting in Dubai, eligible checked animals require destination acceptance and total journey under 17 hours. Cargo applies to longer journeys, Dubai connections over six hours and CITES animals; confirm exactly-17-hour journeys.</p>",
+        "inCompartment": "no",
+        "inCargo": "yes",
+        "petShipping": "yes",
+        "inCompartmentDetails": "<p>Falcons and assistance dogs have limited, separately approved cabin exceptions.</p>",
+        "carrierCargoDetails": "<p>Eligible checked species: dogs, cats, pet birds and falcons. Two accustomed, comparable adults up to 14 kg each may share; heavier animals require separate containers. Attach a 24-hour emergency contact and temperature requirements.</p><p>Dubai transit needing feeding/medication: cargo, minimum six-hour connection. Bird transit except eligible falcons prohibited May 1–September 30. Refused: beyond one-third gestation or within 48 hours after birth. Import permits, health certificates and applicable vaccine records required. Checked-fee tiers shown separately are not cargo quotes.</p>",
+        "destinationRestrictions": "<p>Dubai arrival and departure rules differ. Confirm each sector, destination and any separately approved falcon/service-dog exception before booking.</p>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "inCargoAnimals": [
+          "Dogs",
+          "Cats",
+          "Pet birds",
+          "Falcons"
+        ],
+        "inCompartmentAnimals": []
+      },
+      "unset": [
+        "PetPolicySummary",
+        "microchip",
+        "healthVaccinations",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "body"
+      ],
+      "appendRules": [
+        {
+          "id": "ek-ordinary-cabin-unavailable-20261124",
+          "mode": "cabin",
+          "ordinaryPetsProhibited": true,
+          "message": "Ordinary pets cannot use Emirates passenger cabin. Qualifying service/assistance dogs have separate route-specific approval; Emirates falcons also have specific-route exceptions.",
+          "source": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+          "checkedAt": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "code": "KZ",
+      "sources": [
+        "https://www.nca.aero/e/service/transport/nca_avi.html"
+      ],
+      "scope": "Remove ANA passenger-policy contamination; represent verified NCA separate freight product, not passenger cabin/checked service; retain review gate for unknown animal-specific rules.",
+      "effectiveDates": [
+        {
+          "rule": "Current NCA product information",
+          "effectiveFrom": null
+        }
+      ],
+      "set": {
+        "petPolicyURL": "https://www.nca.aero/e/service/transport/nca_avi.html",
+        "ImprovedPetPolicySummary": "<p>Nippon Cargo Airlines offers PRIO LIVE ANIMALS as a separately arranged freight service. Advance reservation and local-sales confirmation of space and conditions are required. This is not ANA's passenger-pet service. Confirm the animal's species, age, breed, carrier, route, transit and import/export documents with NCA and the relevant authorities before arranging shipment.</p>",
+        "inCompartment": "no",
+        "inCargo": "no",
+        "petShipping": "yes",
+        "inCompartmentDetails": "<p>NCA is a freight operator. Passenger cabin and accompanied checked-pet service do not apply; arrange eligible live animals separately with its cargo team.</p>",
+        "identityReview.policyNeedsReview": true,
+        "petPolicyCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "carrierCargoDetails",
+        "petCargoDetails",
+        "destinationRestrictions",
+        "healthCertificate",
+        "healthVaccinations",
+        "microchip",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "serviceAnimals",
+        "esAnimals",
+        "body"
+      ],
+      "withholdFees": true
+    },
+    {
+      "code": "NH",
+      "sources": [
+        "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+        "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/"
+      ],
+      "scope": "Generic summary omits minimum age and checked-baggage distinction carrierCargoDetails describes only recently born puppies and conflates accompanied checked travel with separate freight Missing route and Changi clearance restrictions",
+      "effectiveDates": [
+        {
+          "rule": "Changi import clearance via recognized pet agent",
+          "effectiveFrom": "2026-04-01",
+          "source": "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/"
+        }
+      ],
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Ordinary pets travel as accompanied checked baggage on ANA-operated flights with ANA flight numbers. Assistance dogs and unaccompanied freight have separate policies.</p>",
+        "inCargoDetails": "<p>Minimum age four months. No commercial/industrial animals, pregnancy, sedation, heart or respiratory disease. Listed short-nosed dogs are refused May 1–October 31. Reserve by phone; confirm capacity. UK, Hong Kong and Australia entries require cargo arrangements; no pets entering or departing Perth.</p>",
+        "carrierCargoDetails": "<p>Use a rigid, ventilated, lockable, leakproof IATA-compliant cage with space to stand, sit, lie and turn; maximum combined weight 45 kg. Normally one animal per cage, or two birds. Provide a nozzle water dispenser. Confirm cage dimensions with ANA. No cage covers or nested cages May 1–October 31.</p>",
+        "healthDocumentationDetails": "<p>Carry required origin, transit and destination documents plus ANA's signed consent. ANA requires a health certificate for Japanese-airport connections.</p><p>Changi arrivals require an AVS-recognised pet agent for import clearance from April 1, 2026. Confirm clearance hours and inspection arrangements with AVS.</p>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "petPolicyURL": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body"
+      ]
+    },
+    {
+      "code": "TS",
+      "sources": [
+        "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs"
+      ],
+      "scope": "inCargoDetails uses to/from U.S./Guyana instead of destination-specific age language Ireland destination restriction wrongly generalizes both directions Senegal missing and Canada direction omitted in one-way origin restrictions Pet Information Form incorrectly conditional French/American Bulldog hold restrictions absent Legacy Jamaica ban not established on current official page; no blanket deletion inference",
+      "effectiveDates": [],
+      "set": {
+        "ImprovedPetPolicySummary": "<p>Dogs/cats only; reserve 24 hours ahead. Bring the Pet Information Form and check in two hours early.</p>",
+        "inCargoDetails": "<p>Hold pets: one animal per rigid kennel, combined maximum 45 kg. No connecting/codeshare flights, vacation packages or Train + Air hold service. French and American Bulldogs are not accepted in the hold. Other permitted short-nosed pets need a signed waiver, larger kennel and four-sided ventilation.</p>",
+        "inCompartmentDetails": "<p>Cabin: one pet per passenger, combined maximum 8 kg. Minimum twelve weeks and fully weaned; flights to the U.S.: six months; to Guyana: four months. Carrier replaces carry-on; seat restrictions apply.</p>",
+        "destinationRestrictions": "<p>To Ireland: cargo; from Dublin: cabin/hold/cargo may qualify. To UK: cargo; cabin/hold departures may qualify from Manchester/Glasgow, not London. One-way pets to Canada excluded from Brazil, Colombia, Cuba, Dominican Republic, El Salvador, Guyana, Haiti, Morocco, Peru, Senegal and Türkiye.</p>",
+        "healthDocumentationDetails": "<p>Completed Pet Information Form is mandatory. For hold travel, Air Transat requires a breed-identifying health certificate and rabies vaccination proof.</p>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "petPolicyURL": "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body"
+      ]
+    },
+    {
+      "code": "BR",
+      "sources": [
+        "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+        "https://www.evaair.com/en-us/fly-prepare/special-assistance-and-inquiry/service-pets/"
+      ],
+      "scope": "inCompartment=Yes is false for ordinary pets Improved summary incorrectly bans allB787 and permits shared crates Raw summary has two-pet crate exception and50kgapproval, both inconsistent current onepet/45kg Current23–32kg fee tier and ticket-date transition omitted Missing India in year-round snub-nosed route list and BritishShorthair/ScottishFold cats Current snub-nosed list reconciled: Bull Terrier and Presa Canario instead of unsupported Staffordshire Bull Terrier entry; British Shorthair/Scottish Fold were already present and preserved.",
+      "effectiveDates": [],
+      "set": {
+        "inCompartment": "no",
+        "ImprovedPetPolicySummary": "<p>Checked dogs, cats and rabbits: minimum four months, not pregnant. EVA/UNI international flights only.</p>",
+        "inCompartmentDetails": "No ordinary pets in the cabin.",
+        "carrierCompartmentDetails": "<p>Cabin access is limited to eligible service dogs.</p>",
+        "carrierCargoDetails": "<p>One pet per rigid IATA carrier; maximum 45 kg combined and 292 cm total dimensions, with ticket-date transition rules. A321: unavailable. B787: unavailable long-haul Europe/North America/Oceania; two cages short-haul.</p>",
+        "inCargoDetails": "<p>September 29, 2026 fee bands: two excess-baggage units through 23 kg, three above 23–32 kg, four above 32–45 kg. Ticket-date transition runs through March 31, 2027; confirm EVA’s applicable quote and limits.</p>",
+        "healthDocumentationDetails": "<p>Reserve 48 hours ahead; two declarations and applicable health/vaccination/entry/transit documents.</p>",
+        "destinationRestrictions": "<p>No checked arrivals to Brisbane, UK or Hong Kong; departures may qualify. Listed snub-nosed breeds/mixes: northern April–November and southern October–March embargoes; year-round on itineraries involving Cambodia, India, Indonesia, Malaysia, Philippines, Singapore, Thailand or Vietnam.</p>",
+        "serviceAnimalDetails": "<p>Eligible fully trained service and psychiatric service dogs may travel in the cabin free. Minimum age four months; rabies vaccination, health/behaviour and control conditions apply. Emotional support animals use checked-pet rules. Submit required documents at least 48 hours ahead; U.S. routes require DOT forms, with a relief form for flights eight hours or longer. All entry/transit requirements still apply.</p>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "petPolicyURL": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+        "healthDocumentationCheckedAt": "2026-11-24",
+        "inCompartmentAnimals": [],
+        "healthCertificate": "yes",
+        "brachycephalicBreedList": "Dog: Affenpinscher\nBoston Terrier\nBoxer\nBrussels Griffon\nBulldog (all breeds)\nCavalier King Charles Spaniel\nChow Chow\nDogue de Bordeaux\nEnglish Toy Spaniel\nJapanese Chin (Japanese Spaniel)\nLhasa Apso\nMastiff (all breeds)\nPekingese\nPug (all breeds)\nShar Pei\nTibetan Spaniel\nShih Tzu\nBull Terrier\nPresa Canario\nCats: British Shorthair\nBurmese\nExotic Shorthair\nHimalayan Cat\nPersian Cat\nScottish Fold\nChinchilla Cat"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "microchip",
+        "healthVaccinations"
+      ],
+      "appendRules": [
+        {
+          "id": "br-ordinary-cabin-unavailable-20261124",
+          "mode": "cabin",
+          "ordinaryPetsProhibited": true,
+          "message": "Ordinary pets cannot use EVA Air passenger cabin. Qualifying service/assistance dogs have separate route-specific approval.",
+          "source": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+          "checkedAt": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "code": "CI",
+      "sources": [
+        "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/pet-transport.html",
+        "https://www.china-airlines.com/us/en/prepare-for-the-fly/special-assistance/service-dog"
+      ],
+      "scope": "Ordinary inCompartment=yes contradicts checkedhold primary policy carrierCompartmentDetails contains unrelated RJ Systems&Procedures wording and cargo carrier instructions carrierCargoDetails includes blanket U.S./Canada high-risk-country dog prohibition and industrial-freight animal content, unsuitable for personal-pet baggage page Raw summaries miss32C aircraft, Taiwan/HongKong suspension, Taipei/Phoenix seasonal restriction andAWB Partially rendered assistance-category table not republished as a universal psychiatric-service exclusion.",
+      "effectiveDates": [],
+      "set": {
+        "inCompartment": "no",
+        "petPolicyURL": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/pet-transport.html",
+        "ImprovedPetPolicySummary": "<p>Ordinary household dogs/cats travel in the hold as checked baggage on China Airlines/Mandarin-operated flights. Minimum age ten weeks; not more than forty days pregnant or within seven days after birth.</p>",
+        "inCompartmentDetails": "Ordinary pets are not accepted in the passenger cabin; qualifying service dogs follow separate rules.",
+        "carrierCompartmentDetails": "<p>No ordinary-pet cabin carrier service. Use the checked-pet policy and separate service-dog requirements.</p>",
+        "carrierCargoDetails": "<p>One pet per suitable container. Confirm current IATA carrier requirements and airport size/weight limits with China Airlines.</p>",
+        "inCargoDetails": "<p>No immediate interline transfers; no checked pets on B738/32C aircraft or between Taiwan and Hong Kong. Taipei–Phoenix pets are not accepted April 1–October 31 annually. Request approval 48 hours ahead; check in two hours early.</p>",
+        "healthDocumentationDetails": "<p>Prepare two airline declaration copies plus destination/transit documents. U.S.-bound dogs need China Airlines' printed, signed Air Waybill from February 1, 2025, and applicable current CDC documents.</p>",
+        "serviceAnimalDetails": "<p>Qualifying service dogs have a separate cabin process. Medical and psychiatric assistance categories and U.S./non-U.S. documents differ; confirm the applicable category and every segment using <a href=\"https://www.china-airlines.com/us/en/prepare-for-the-fly/special-assistance/service-dog\">China Airlines’ current service-dog requirements</a>. Ordinary-pet checked transport does not establish a service-dog exception.</p>",
+        "petPolicyCheckedAt": "2026-11-24",
+        "healthDocumentationCheckedAt": "2026-11-24",
+        "inCompartmentAnimals": []
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "healthCertificate",
+        "healthVaccinations",
+        "microchip"
+      ],
+      "appendRules": [
+        {
+          "id": "ci-ordinary-cabin-unavailable-20261124",
+          "mode": "cabin",
+          "ordinaryPetsProhibited": true,
+          "message": "Ordinary pets cannot use China Airlines passenger cabin. Qualifying service/assistance dogs have separate route-specific approval.",
+          "source": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/pet-transport.html",
+          "checkedAt": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "code": "BB",
+      "sources": [
+        "https://seaborneairlines.com/traveling-with-pets/",
+        "https://seaborneairlines.com/fleet/",
+        "https://seaborneairlines.com/contract-of-carriage/",
+        "https://seaborneairlines.com/cabin-and-cargo-kennel-size-requirements/"
+      ],
+      "scope": "ready_scoped_corrections_with_cabin_uncertainty. {\"age\":\"No minimum transport age established. The under 10-week two-littermates sharing exception is not a minimum-age rule.\",\"cabinConflict\":\"Contract section 3.7 says checked pets yet includes generic under-seat storage; explicit seaplane page excludes ordinary cabin pets. Current fleet confirms seaplane only, but no blanket permanent all-aircraft prohibition proposed.\",\"species\":\"Contract says householdbirds; current pet page specifically names chickens/roosters. Other bird species require carrier confirmation; confirmed array is not proof all other birds are prohibited.\",\"country\":\"No exhaustive country/origin/transit-history restriction inventory or health/quarantine verification completed.\",\"breed\":\"Snub-nosed exclusion verified; linked image breed list failed fetch. Do not infer every breed in legacy dangerous Breed List is dangerous or universally excluded.\"}",
+      "effectiveDates": {
+        "contractRevision": "2026-08-10",
+        "specificPetRestrictionAdoption": "not stated"
+      },
+      "set": {
+        "petPolicyURL": "https://seaborneairlines.com/traveling-with-pets/",
+        "petPolicyCheckedAt": "2026-11-24",
+        "ImprovedPetPolicySummary": "<p>For Seaborne-operated seaplanes, ordinary pets travel as accompanied checked baggage in the hold. Confirm the operating carrier and aircraft for every sector; partner airlines have their own policies.</p>",
+        "inCompartmentDetails": "Seaborne's current seaplane pet instructions exclude ordinary pets from the passenger cabin. This finding concerns Seaborne-operated seaplanes; it is not a rule for another airline's landplane service. Assistance animals require separate review.",
+        "inCargo": "yes",
+        "inCargoAnimals": [
+          "Dogs",
+          "Cats",
+          "Chickens",
+          "Roosters"
+        ],
+        "inCargoDetails": "The current pet page identifies cats, dogs and chickens/roosters as accompanied checked pets. Seaplanes allow two animal containers per aircraft, one per passenger, subject to reservation confirmation. The accompanying passenger is required.",
+        "carrierCargoDetails": "<p>Seaplane cats and dogs require a hard kennel: 21 × 16 × 15 inches or 32 × 22.5 × 24 inches. The pet must fit comfortably. No travel if current or forecast temperature exceeds 85°F anywhere on the itinerary; snub-nosed dogs and cats are not accepted.</p>",
+        "petCargoDetails": "The reviewed Seaborne pet page uses cargo terminology for accompanied checked baggage. It requires the pet to travel with a passenger; this does not establish a separately bookable unaccompanied cargo product.",
+        "brachycephalic": "yes"
+      },
+      "unset": [
+        "inCompartment",
+        "inCompartmentAnimals",
+        "carrierCompartmentDetails",
+        "petShipping",
+        "PetPolicySummary",
+        "body"
+      ]
+    },
+    {
+      "code": "TK",
+      "sources": [
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/transport-in-the-cabin/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/transport-in-the-cargo-compartment/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/all-terms-and-conditions/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/pets-allowed-on-board/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/country-based-situations/"
+      ],
+      "scope": "ready_species_mode_and_qualified_document_corrections. {\"age\":\"No universal minimum age inferred. Current all-terms Europe under 3 months with mother exception and blanket rabies wording must not become automatic clearance; government route eligibility remains separate.\",\"country\":\"Country page contains US-history/Canada-commercial/UAE treatment specifics not independently government-validated in this batch; do not copy as exhaustive entry rules.\",\"birdScope\":\"Confirmed AVIH array is positive evidence for dogs/cats/pigeons/parrots, not a verified prohibition of all other birds. Main FAQ wording about parakeets/canaries andhold is imprecise; retain explanatory text and review before stricter machine gating.\",\"breeds\":\"Cargo-only breed group is distinct from prohibited-on-carrier group; do not collapse them into one all-mode ban.\",\"health\":\"Vaccination booster 21 versus 30-day source wording inconsistent; do not publish a new universal booster wait.\"}",
+      "effectiveDates": {
+        "respiratoryRiskAVIHRestriction": "2021-10-01",
+        "otherAdoptionDates": "not stated; observed current 2026-11-24"
+      },
+      "set": {
+        "petPolicyCheckedAt": "2026-11-24",
+        "inCompartment": "yes",
+        "inCompartmentAnimals": [
+          "Cats",
+          "Dogs",
+          "Parakeets",
+          "Canaries"
+        ],
+        "inCompartmentDetails": "Ordinary cabin pets are cats, dogs and small songbirds (parakeets/budgies and canaries), subject to breed and route restrictions. A confirmed reservation is needed at least six hours before flight; one cabin carrier and at most two passenger pet carriers total.",
+        "carrierCompartmentDetails": "<p>Cabin pet plus soft carrier maximum 8 kg; carrier maximum 23 cm high ×30 cm wide ×40 cm long, kept closed under the assigned seat. It must allow natural standing, turning and lying down.</p>",
+        "inCargo": "yes",
+        "inCargoAnimals": [
+          "Cats",
+          "Dogs",
+          "Pigeons",
+          "Parrots"
+        ],
+        "inCargoDetails": "Eligible cats and dogs may travel as passenger-checked AVIH. The cabin page additionally directs pigeons and parrots other than CITES Appendix I species to AVIH. This is not an acceptance list for monkeys, apes, livestock, rodents or insects. Other birds require separate confirmation.",
+        "carrierCargoDetails": "<p>Passenger-checked AVIH requires a rigid, ventilated, watertight carrier with lateral locks, allowing natural movement; pet plus carrier maximum 50 kg and 75 cm high ×75 cm wide ×125 cm long. Respiratory-risk cats/dogs are not accepted as AVIH: qualifying small pets may use PETC; separate Turkish Cargo AVI assessment is a different booking process.</p>",
+        "petCargoDetails": "Turkish Cargo live-animal shipments(AVI) are separate from passenger-checked pets(AVIH). Cargo-unit acceptance, reservation and boarding procedures are required. Do not represent a cargo live-animal list as passenger checked-baggage eligibility.",
+        "destinationRestrictions": "Ordinary pets are not accepted on Turkish Airlines itineraries terminating in the UK, including connecting flights, or on flights to Bilbao. The airline requires advance document review for dog reservations on US routes and all pet reservations on UAE routes. Entry/transit requirements and service-animal exceptions require separate checks.",
+        "healthDocumentationDetails": "The airline requires veterinary approval for kittens/puppies under 10 weeks or not weaned, nursing mothers, and kittens/puppies 10–12 weeks. This does not override destination age or vaccination rules. For US entry, the airline's country page states dogs must be at least 6 months. Türkiye-related identification, passports, vaccination/titre evidence and certificates depend on the itinerary. Current terms explicitly accept Etlik rabies-titre reports issued before December 27,2023 without a QR code; do not impose a blanket QR-only ban.",
+        "dangerousBreeds": "yes",
+        "dangerousBreedList": "Not accepted on Turkish Airlines flights: Bull Terrier, Staffordshire Bull Terrier, American Pitbull Terrier, American Staffordshire Terrier, Pitbull Terrier, Japanese Tosa, Dogo Argentino, Fila Brasileiro, American Bully and mixes. Separate Turkish Cargo assessment only, not passenger baggage: American Bulldog, Bandog Tosa Inu, Caucasian Ovcharka, Dogue De Bordeaux, all Dobermans, Presa Canario, Rottweiler, Mastiffs except Bull Mastiff, wolf-dog hybrids, Anatolian Shepherd, Boerboel and crossbreeds.",
+        "brachycephalic": "yes",
+        "petPolicyURL": "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/transport-in-the-cabin/",
+        "ImprovedPetPolicySummary": "<p>Turkish passenger pet baggage accepts only its specified pet species, with separate cabin and checked restrictions. Turkish Cargo live-animal shipments are a separate service. Confirm age, breed, route, documents and space before booking.</p>",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "microchip",
+        "PetPolicySummary",
+        "body"
+      ]
+    },
+    {
+      "code": "GQ",
+      "sources": [
+        "https://www.skyexpress.gr/en/sky-experience/sky-pets"
+      ],
+      "scope": "ready_partial_airline_policy_expansion. {\"age\":\"12 weeks is airline floor, not proof a first rabies vaccine has matured or a country accepts the age.\",\"vaccines\":\"Page does not itemize every vaccine or explicitly distinguish primary from booster waiting periods; do not invent vaccine lists or relax 21 days.\",\"countries\":\"UK ordinary-pet ban verified; no full country/origin/history/permit/quarantine inventory completed.\",\"commercial_service\":\"Special-assistance/infant restrictions are ordinary-PET specific, with certified guide/service exceptions; not fully audited here.\"} Parent reopened full official carrier page; replacing identity-only placeholder with verified operational policy. Not a complete border-rule certification.",
+      "effectiveDates": {
+        "adoption": "not stated; current page observed 2026-11-24"
+      },
+      "set": {
+        "petPolicyCheckedAt": "2026-11-24",
+        "ImprovedPetPolicySummary": "<p>SKY express carries eligible dogs/cats from twelve weeks. Confirm space and stricter destination ages before booking.</p>",
+        "inCompartment": "yes",
+        "inCompartmentAnimals": [
+          "Dogs",
+          "Cats"
+        ],
+        "inCompartmentDetails": "Cabin: ATR/Airbus, 8 kg combined, one pet per passenger. Reserve at least 24 hours ahead; check in one hour early. No ordinary cabin pet with an infant; special-assistance restrictions have service-dog exceptions.",
+        "carrierCompartmentDetails": "<p>Cabin carrier maximum 55 ×40 ×20 cm; soft-sided preferred. Pet stays enclosed under the seat and must be able to stand, move and lie down.</p>",
+        "inCargo": "yes",
+        "inCargoAnimals": [
+          "Dogs",
+          "Cats"
+        ],
+        "inCargoDetails": "Checked dogs/cats are accepted only on ATR aircraft, above 8 kg and at most 25 kg including carrier. Availability is aircraft-specific, and pregnant pets are not accepted.",
+        "carrierCargoDetails": "<p>Hold crate maximum 70 ×50 ×51.5 cm; remove wheels and use absorbent bedding. The animal must fit comfortably and remain enclosed.</p>",
+        "destinationRestrictions": "Ordinary dogs and cats are not accepted on flights to or from the United Kingdom.",
+        "healthDocumentationDetails": "Bring the health booklet, required ID microchip and completed airline form. The airline requires full vaccination at least 21 days ahead and valid on travel day; confirm the applicable vaccinations. Non-owner accompaniment requires written owner authorization. Flat-faced breeds need veterinary consultation; this is not a blanket breed ban.",
+        "microchip": "yes",
+        "petPolicyURL": "https://www.skyexpress.gr/en/sky-experience/sky-pets",
+        "identityReview.policyNeedsReview": false,
+        "identityReview.policyScope": "Official ordinary-pet operational policy reviewed. Country-specific entry rules and complete assistance-dog conditions remain separate.",
+        "identityReview.policySourceCheckedAt": "2026-11-24",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "healthCertificate",
+        "healthVaccinations",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList"
+      ]
+    },
+    {
+      "code": "BQ",
+      "sources": [
+        "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+        "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm"
+      ],
+      "scope": "ready_transport_age_country_expansion_document_scope_partial. {\"age\":\"12 weeks is airline floor; vaccination timing and destination conditions can require an older dog/cat/ferret.\",\"documents\":\"Carrier page groups broad pet species with passport/rabies text;EU passports only cover dogs/cats/ferrets. Do not set blanket microchip/vaccine/health-certificate booleans for every accepted species.\",\"country\":\"Only UK carrier restriction verified; full origin/transit/history, parasite, permit and quarantine audit pending.\",\"service\":\"Page says certifiedassistance dogs travel free by customer-service booking;UK service acceptance and officialapproval not independently checked.\"} Parent reopened full official carrier page; replacing identity-only placeholder with verified operational policy. Not a complete border-rule certification.",
+      "effectiveDates": {
+        "adoption": "not stated; carrier page says recent-outbreak rabies requirement with no effective date"
+      },
+      "set": {
+        "petPolicyCheckedAt": "2026-11-24",
+        "ImprovedPetPolicySummary": "<p>SkyAlps accepts eligible small pets in the cabin only. Reserve limited space and confirm species-specific travel documents before booking.</p>",
+        "inCompartment": "yes",
+        "inCompartmentAnimals": [
+          "Dogs",
+          "Cats",
+          "Ferrets",
+          "Songbirds",
+          "Rabbits",
+          "Guinea pigs",
+          "Hamsters"
+        ],
+        "inCompartmentDetails": "Pets must be at least 12 weeks old and at most 8 kg including carrier. Maximum two pets per flight and one per passenger. These minimum limits do not establish destination health eligibility.",
+        "carrierCompartmentDetails": "<p>Fabric, absorbent-lined, fully closable carrier maximum 45 ×23 ×45 cm or 45 ×42 ×20 cm; keep closed under the seat and allow natural movement.</p>",
+        "inCargo": "no",
+        "inCargoAnimals": [],
+        "inCargoDetails": "SkyAlps does not accept ordinary pets in the aircraft hold.",
+        "destinationRestrictions": "Ordinary pets are not accepted on SkyAlps flights to or from the United Kingdom. Assistance-dog arrangements are separate.",
+        "healthDocumentationDetails": "SkyAlps publishes a registered-microchip and health-booklet requirement for Italian domestic flights, with rabies vaccination at least 21 days before departure; its international section lists a European Pet Passport and the same vaccination wait. Confirm documents for the species and route: EU pet passports are issued only for dogs,cats andferrets; other listed species require separate confirmation rather than an assumed passport.",
+        "petPolicyURL": "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+        "identityReview.policyNeedsReview": false,
+        "identityReview.policyScope": "Official ordinary-pet operational policy reviewed. Country-specific entry rules and complete assistance-dog conditions remain separate.",
+        "identityReview.policySourceCheckedAt": "2026-11-24",
+        "healthDocumentationCheckedAt": "2026-11-24"
+      },
+      "unset": [
+        "PetPolicySummary",
+        "body",
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList"
+      ]
+    }
+  ]
+}

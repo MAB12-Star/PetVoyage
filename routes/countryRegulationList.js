@@ -109,7 +109,8 @@ router.get('/country/:country', mw.attachAds, async (req, res) => {
     // Resolve requested pet; fall back to first
     const defaultPetKey = petEntries[0][0];
     const requestedSlug = slugKey(selectedPetTypeRaw) || slugKey(defaultPetKey);
-    const petKey = require('../helpers/countryPetSelection').resolve(regulations, selectedPetTypeRaw) || defaultPetKey;
+    const petKey = allPets ? defaultPetKey : require('../helpers/countryPetSelection').resolve(regulations, selectedPetTypeRaw);
+    if (!petKey) return res.status(404).send('This animal category is not available for this country. Please choose a listed pet type.');
 
     const petLabel = allPets ? 'All pet types' : String(petKey || '').trim();
 
@@ -132,7 +133,7 @@ router.get('/country/:country', mw.attachAds, async (req, res) => {
     const allOrigin = regulations.originRequirements || {};
     for (const [key, val] of Object.entries(allOrigin)) {
       const list = Array.isArray(val?.appliesTo) ? val.appliesTo.map(slugKey) : [];
-      const applies = list.length === 0 || list.includes(slugKey(petKey));
+      const applies = require('../helpers/countryPetSelection').appliesTo(regulations, petKey, list);
       if (applies) {
         originReqs.push({
           key,

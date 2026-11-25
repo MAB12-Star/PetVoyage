@@ -1,0 +1,626 @@
+{
+  "status": "PUBLISHED-live-verified",
+  "publishedAt": "2026-11-24T23:52:14.337Z",
+  "sourceCommitBefore": "bd567cffd989542f7cf28cf5690f2435b19e45d3",
+  "deploymentCommit": "50119e3deec996aba72574f020b5b065f81e15c9",
+  "rollback": "/home/ec2-user/petvoyage-rollback/full-policy-audit-20261124/tested-batch.ejson",
+  "customerDataChanged": false,
+  "transaction": "Atomic compare-and-set across 16 policy records",
+  "entries": [
+    {
+      "name": "Air India",
+      "code": "AI",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/air-india"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "petPolicyCheckedAt",
+        "ImprovedPetPolicySummary",
+        "inCompartmentDetails",
+        "carrierCompartmentDetails",
+        "inCargoDetails",
+        "carrierCargoDetails",
+        "destinationRestrictions",
+        "healthDocumentationDetails",
+        "healthDocumentationCheckedAt",
+        "PetPolicySummary",
+        "body",
+        "serviceAnimalDetails"
+      ],
+      "scope": "Cabin/hold weight, minimum age, advance booking, carrier, country restrictions and health documents; remaining government conditions separate.",
+      "sources": [
+        "https://www.airindia.com/in/en/travel-information/travelling-with-pets.html"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/air-india",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.313Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Contour Airlines",
+      "code": "LF",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/contour-airlines"
+      ],
+      "fields": [
+        "inCompartmentDetails",
+        "petPolicyCheckedAt",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "Contradictory cabin fee and capacity corrected; government-route requirements still separate.",
+      "sources": [
+        "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets"
+      ],
+      "effectiveFrom": "2026-07-01",
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/contour-airlines",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.411Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Etihad Airways",
+      "code": "EY",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/etihad-airways"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "petPolicyCheckedAt",
+        "ImprovedPetPolicySummary",
+        "inCompartmentDetails",
+        "destinationRestrictions",
+        "healthDocumentationDetails",
+        "healthDocumentationCheckedAt",
+        "PetPolicySummary",
+        "body",
+        "carrierCargoDetails",
+        "carrierCompartmentDetails"
+      ],
+      "scope": "Current cabin fee, age, document timing and directional route exclusions; government parasite/quarantine requirements not fully reviewed.",
+      "sources": [
+        "https://www.etihad.com/en-us/plan/travel-companion/travelling-with-pets"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/etihad-airways",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.477Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Virgin Atlantic",
+      "code": "VS",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/virgin-atlantic"
+      ],
+      "fields": [
+        "petPolicyCheckedAt",
+        "ImprovedPetPolicySummary",
+        "petCargoDetails",
+        "petShipping",
+        "petItineraryRules",
+        "petFeeSchedule",
+        "PetPolicySummary",
+        "body",
+        "inCargo",
+        "inCargoDetails",
+        "carrierCargoDetails"
+      ],
+      "scope": "Current ordinary-pet cargo availability only; service-dog requirements remain separate.",
+      "sources": [
+        "https://www.virginatlanticcargo.com/gb/en/book/pets2.html"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/virgin-atlantic",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.557Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "JetBlue Airways",
+      "code": "B6",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/jetblue-airways"
+      ],
+      "fields": [
+        "identityReview.policyNeedsReview",
+        "identityReview.checkedAt",
+        "identityReview.notes",
+        "petFeeSchedule",
+        "ImprovedPetPolicySummary",
+        "PetPolicySummary",
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "dangerousBreedList",
+        "brachycephalicBreedList"
+      ],
+      "scope": "Suppress AI refusal and unrelated airline template; official source retrieval incomplete. Not a completed verification.",
+      "sources": [
+        "https://www.jetblue.com/traveling-together/traveling-with-pets"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/jetblue-airways",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.608Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Euroairlines, S.L.",
+      "code": "Q4",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/euroairlines-sl"
+      ],
+      "fields": [
+        "identityReview.policyNeedsReview",
+        "identityReview.checkedAt",
+        "identityReview.notes",
+        "petFeeSchedule",
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "dangerousBreeds",
+        "brachycephalic",
+        "serviceAnimals",
+        "esAnimals"
+      ],
+      "scope": "Suppress unsupported requirements and acceptance; no official pet source established.",
+      "sources": [],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/euroairlines-sl",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.655Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "ABX Air",
+      "code": "GB",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/abx-air"
+      ],
+      "fields": [
+        "identityReview.policyNeedsReview",
+        "identityReview.checkedAt",
+        "identityReview.notes",
+        "petFeeSchedule",
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "brachycephalic",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalicBreedList"
+      ],
+      "scope": "No verified public pet policy; unsupported vaccine/parasite and document claims withheld.",
+      "sources": [
+        "https://www.abxair.com/"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/abx-air",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.705Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Virgin Australia",
+      "code": "VA",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/virgin-australia"
+      ],
+      "fields": [
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCompartmentAnimals",
+        "inCompartmentDetails",
+        "carrierCompartmentDetails",
+        "healthDocumentationDetails",
+        "petCargoDetails",
+        "petPolicyCheckedAt",
+        "destinationRestrictions",
+        "healthDocumentationCheckedAt",
+        "petFeeSchedule",
+        "inCargo",
+        "inCargoAnimals",
+        "inCargoDetails",
+        "carrierCargoDetails",
+        "healthCertificate",
+        "microchip",
+        "healthVaccinations",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "Do not infer every pair of listed ports is eligible. Postpartum source conflict unresolved; no relaxed permission proposed. Government state-specific treatment detail and commercial/service-animal age checks remain pending. Linked terms require 8–16-week certificates and exclude >3h scheduled flights; main-page FAQ conflicts recorded, no relaxed permission published.",
+      "sources": [
+        "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/",
+        "https://www.virginaustralia.com/au/en/travel-info/flying-with-us/cargo/pet-transport/",
+        "https://www.virginaustralia.com/au/en/travel-info/specific-travel/pets/pets-in-cabin/terms-and-conditions/"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/virgin-australia",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.791Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "WestJet",
+      "code": "WS",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/westjet"
+      ],
+      "fields": [
+        "ImprovedPetPolicySummary",
+        "inCompartmentAnimals",
+        "inCargoAnimals",
+        "inCargoDetails",
+        "destinationRestrictions",
+        "petPolicyCheckedAt",
+        "petItineraryRules",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "Government entry documents, quarantine, vaccination/parasite timing, origin-history and personal-versus-commercial requirements remain to be independently checked. Full airport heat list is not replicated; link the complete official table. Breed/age particulars should not be inferred from generic stored lists.",
+      "sources": [
+        "https://www.westjet.com/en-ca/pets"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/westjet",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.869Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Air China",
+      "code": "CA",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/air-china"
+      ],
+      "fields": [
+        "destinationRestrictions",
+        "petPolicyCheckedAt",
+        "inCompartmentDetails",
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCompartmentAnimals",
+        "carrierCompartmentDetails",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "Verified US-bound dog suspension; ordinary cabin acceptance not established by checked-pet page.",
+      "sources": [
+        "https://www.airchina.us/US/GB/info/assistance/pets.html"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/air-china",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:53:59.952Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Allegiant Air",
+      "code": "G4",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/allegiant-air"
+      ],
+      "fields": [
+        "petPolicyCheckedAt",
+        "inCargo",
+        "ImprovedPetPolicySummary",
+        "carrierCompartmentDetails",
+        "inCargoDetails",
+        "healthDocumentationDetails",
+        "healthDocumentationCheckedAt",
+        "healthCertificate",
+        "PetPolicySummary",
+        "body",
+        "inCargoAnimals",
+        "carrierCargoDetails",
+        "healthVaccinations",
+        "microchip"
+      ],
+      "scope": "Cabin carrier measurements, eight-week minimum and no ordinary hold service; route government rules separate.",
+      "sources": [
+        "https://www.allegiantair.com/traveling-with-pets"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/allegiant-air",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:54:00.016Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Provincial Airlines",
+      "code": "PB",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/provincial-airlines"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "petPolicyCheckedAt",
+        "inCompartmentDetails",
+        "inCargoDetails",
+        "petCargoDetails",
+        "destinationRestrictions",
+        "ImprovedPetPolicySummary",
+        "petItineraryRules",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "Government entry, treatment, quarantine, service/commercial and vaccination-age requirements remain incomplete. PAL specialty-dog form says four months; applicability not independently reconciled.",
+      "sources": [
+        "https://palairlines.ca/travel-hub/travelling-with-pets/",
+        "https://cargo.palairlines.ca/WebContent/EN/PALAirlinesLiveAnimals",
+        "https://airborealis.ca/travel-hub/travelling-with-pets/"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/provincial-airlines",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:54:00.070Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Central Mountain Air",
+      "code": "9M",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/central-mountain-air"
+      ],
+      "fields": [
+        "inCargo",
+        "carrierCargoDetails",
+        "carrierCompartmentDetails",
+        "petPolicyCheckedAt",
+        "ImprovedPetPolicySummary",
+        "PetPolicySummary",
+        "body",
+        "inCargoDetails"
+      ],
+      "scope": "Government vaccinations/rabies, parasite treatments, import permits/passports, quarantine, commercial/service purpose branches not independently verified Full source includes additional co-housed animals, pregnancy/sedation and operational conditions; this scoped patch does not certify the whole policy",
+      "sources": [
+        "https://www.flycma.com/terms-conditions"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/central-mountain-air",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:54:00.133Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Frontier Airlines",
+      "code": "F9",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/frontier-airlines"
+      ],
+      "fields": [
+        "ImprovedPetPolicySummary",
+        "destinationRestrictions",
+        "petPolicyCheckedAt",
+        "microchip",
+        "healthCertificate",
+        "PetPolicySummary",
+        "body",
+        "healthVaccinations"
+      ],
+      "scope": "Current directional pet fee not verified from linked fee page. Country/service-animal entry requirements, parasites, permits and quarantine need route-specific government review.",
+      "sources": [
+        "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/frontier-airlines",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:54:00.178Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Kenya Airways",
+      "code": "KQ",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/kenya-airways"
+      ],
+      "fields": [
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "petPolicyCheckedAt",
+        "serviceAnimalDetails",
+        "microchip",
+        "PetPolicySummary",
+        "body",
+        "inCompartmentDetails",
+        "inCompartmentAnimals",
+        "carrierCompartmentDetails",
+        "inCargoDetails",
+        "inCargoAnimals",
+        "carrierCargoDetails",
+        "healthVaccinations",
+        "healthCertificate"
+      ],
+      "scope": "Official page U.S. import section still quotes temporary2021 CDC rules. Do not reproduce it; use current CDC. Full KQ Cargo breed/age/fee/permit protocol not verified; existing cargo narrative needs its own cargo primary source. Replaced obsolete 2021 CDC/no-paperwork advice with current primary-source referral.",
+      "sources": [
+        "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+        "https://www.cdc.gov/importation/dogs/index.html"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/kenya-airways",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:54:00.228Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    },
+    {
+      "name": "Canada",
+      "code": null,
+      "liveUrls": [
+        "https://www.petvoyage.ai/country/Canada?petType=dog",
+        "https://www.petvoyage.ai/country/Canada?petType=cat"
+      ],
+      "fields": [
+        "regulationsByPetType.Dog (personal, assistance dog, commercial).moreInfo.Age and accompaniment",
+        "regulationsByPetType.Dog (personal, assistance dog, commercial).certifications.Young personal dogs without owner",
+        "regulationsByPetType.Cat (domestic, non-domestic).moreInfo.Age-specific domestic cat requirements",
+        "officialLinks"
+      ],
+      "scope": "Personal dog/cat age and owner accompaniment branches only. Does not establish completed Canada/AIRS/commercial/assistance audit.",
+      "sources": [
+        "https://active.inspection.gc.ca/english/fieldflow/anima/pet-import-tool-content-e.aspx",
+        "https://inspection.canada.ca/en/animal-health/terrestrial-animals/imports/import-policies/general/reference-document"
+      ],
+      "effectiveFrom": null,
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/country/Canada?petType=dog",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:54:00.345Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        },
+        {
+          "url": "https://www.petvoyage.ai/country/Canada?petType=cat",
+          "status": 200,
+          "checkedAt": "2026-11-24T23:54:00.748Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ]
+    }
+  ],
+  "coverageComplete": false,
+  "liveVerifiedAt": "2026-11-24T23:54:00.749Z",
+  "followupSourceCommit": "770a19e4125a92a1802157d922658a70bd72a1d2",
+  "indexingPublicEvidence": {
+    "date": "2026-11-24T23:57:12.244Z",
+    "method": "Public site search for updated Canada and Virgin Australia phrases",
+    "outcome": "No results returned; inconclusive, not proof of non-indexing",
+    "authorizedInspectionAccess": "No Search Console or Bing Webmaster URL Inspection tool available"
+  }
+}

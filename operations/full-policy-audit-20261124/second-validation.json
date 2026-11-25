@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "date": "2026-11-25T00:07:01.580Z",
+  "airlines": [
+    {
+      "code": "AZ",
+      "rendered": true,
+      "fields": 15
+    },
+    {
+      "code": "AY",
+      "rendered": true,
+      "fields": 19
+    },
+    {
+      "code": "EK",
+      "rendered": true,
+      "fields": 20
+    },
+    {
+      "code": "KZ",
+      "rendered": true,
+      "fields": 23
+    },
+    {
+      "code": "NH",
+      "rendered": true,
+      "fields": 9
+    },
+    {
+      "code": "TS",
+      "rendered": true,
+      "fields": 10
+    },
+    {
+      "code": "BR",
+      "rendered": true,
+      "fields": 20
+    },
+    {
+      "code": "CI",
+      "rendered": true,
+      "fields": 18
+    },
+    {
+      "code": "BB",
+      "rendered": true,
+      "fields": 16
+    },
+    {
+      "code": "TK",
+      "rendered": true,
+      "fields": 21
+    },
+    {
+      "code": "GQ",
+      "rendered": true,
+      "fields": 26
+    },
+    {
+      "code": "BQ",
+      "rendered": true,
+      "fields": 25
+    }
+  ],
+  "seasonalRules": "No blanket year-round prohibitions added for seasonal rules",
+  "databaseWrites": false
+}
