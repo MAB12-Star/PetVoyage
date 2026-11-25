@@ -1,0 +1,38 @@
+{
+  "status": "published",
+  "verifiedAt": "2026-11-25 00:55:21 UTC",
+  "task": "Fix squeezed Pet Travel Concierge sidebar tile",
+  "sourceBaseline": "ae96a7d264247fdeb2a5ec05e7aac3da4187b503",
+  "sourceCommits": [
+    "9826c98852c8ad0b11bd7fe8e56337980e483ec4",
+    "e3dd2813f10869e0bcd92d093848b62d3ae34fad"
+  ],
+  "productionHost": "www.petvoyage.ai",
+  "deployment": "PM2 app reload; app online",
+  "affectedPages": "Country requirement pages with the legacy concierge header ad",
+  "changes": [
+    "Compact sidebar illustration and readable text; full-width horizontal CTA below",
+    "Use existing maintained concierge request partial on country sidebar; legacy banner button had no initializer root",
+    "Bump brand stylesheet version for cache refresh"
+  ],
+  "verifiedUrl": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+  "checks": {
+    "sourceDiff": "git diff --check passed",
+    "template": "EJS render passed; shared request endpoint and 24-hour confirmation retained",
+    "viewportWidths": [
+      1280,
+      900,
+      390
+    ],
+    "layout": "CTA text remains on one line; button scrollWidth equals clientWidth; no horizontal page overflow at tested widths",
+    "interaction": "Request Concierge Help opens existing form; Cancel closes it on desktop and mobile",
+    "mobileDialog": "Contained within 390 x 844 viewport",
+    "viewportOverride": "reset",
+    "testSubmissions": 0
+  },
+  "screenshot": "concierge-tile-fixed-20261124.jpg",
+  "customerDataChanged": false,
+  "adDatabaseChanged": false,
+  "preservedUnrelatedWork": "public/images/marketing/features-20261122/ remains untracked and untouched",
+  "rollback": "Git source baseline retained; scoped commits can be reverted without touching policy records or customer data"
+}
