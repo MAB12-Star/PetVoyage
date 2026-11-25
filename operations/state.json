@@ -161,5 +161,30 @@
         "dependency": "Authorized analytics and webmaster account access"
       }
     ]
+  },
+  "airlineLayout20261125": {
+    "status": "published and verified",
+    "sourceCommit": "735b9aa6ff2a07f9702360bcc21ced9b9637a2dc",
+    "rollbackCommit": "72c48440cf7938238ec7933479aecc175047154b",
+    "evidence": "operations/airline-layout-20261125/release.json",
+    "changes": [
+      "Detailed requirements before travel methods",
+      "Reviews last after stories",
+      "Compact top margins and Before you book note",
+      "Travel methods and fees shortcut"
+    ],
+    "validation": "131 airline render regressions; exact policy-rich text preserved in Aer Lingus/AA; four live URLs; desktop and390px mobile checks"
+  },
+  "uiReview20261125": {
+    "status": "complete; additional changes proposed",
+    "specialist": "scout_layout_review_1125",
+    "evidence": "operations/airline-layout-20261125/ui-review-agent.json",
+    "priorities": [
+      "Correct flight page Browse all airline rules link to human directory",
+      "Resolve affirmative unavailable-mode presentation using verified capability data",
+      "Compact homepage/hotel entry and flight toolbar",
+      "Reduce duplicated archive prose and improve Scout save/action placement"
+    ],
+    "verificationLimits": "Airline page verified desktop and actual390px mobile by root; other live samples desktop only; generated Scout plan reviewed in source without paid generation."
   }
 }

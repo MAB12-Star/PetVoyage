@@ -1,0 +1,55 @@
+{
+  "blocks": [
+    {
+      "height": 197.25,
+      "marginBottom": "20px",
+      "marginTop": "28px",
+      "selector": ".pv-policy-heading",
+      "top": 175.0625
+    },
+    {
+      "height": 44,
+      "marginBottom": "18px",
+      "marginTop": "18px",
+      "selector": ".pv-policy-actions",
+      "top": 392.3125
+    },
+    {
+      "height": 59.72916793823242,
+      "marginBottom": "18px",
+      "marginTop": "18px",
+      "selector": ".pv-policy-nav",
+      "top": 454.3125
+    },
+    {
+      "height": 109.1875,
+      "marginBottom": "28px",
+      "marginTop": "28px",
+      "selector": "#summary",
+      "top": 542.0416870117188
+    },
+    {
+      "height": 2984.760498046875,
+      "marginBottom": "8px",
+      "marginTop": "8px",
+      "selector": ".pv-policy-information",
+      "top": 2559.604248046875
+    },
+    {
+      "height": 86.79167175292969,
+      "marginBottom": "18px",
+      "marginTop": "32px",
+      "selector": ".pv-policy-fee-toolbar",
+      "top": 683.2291870117188
+    },
+    {
+      "height": 224.52084350585935,
+      "marginBottom": "20px",
+      "marginTop": "0px",
+      "selector": "#reviews",
+      "top": 5564.36474609375
+    }
+  ],
+  "height": 720,
+  "width": 1280
+}

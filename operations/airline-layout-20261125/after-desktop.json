@@ -1,0 +1,43 @@
+{
+  "blocks": [
+    {
+      "height": 168.7916717529297,
+      "selector": ".pv-policy-heading",
+      "top": 163.0625
+    },
+    {
+      "height": 44,
+      "selector": ".pv-policy-actions",
+      "top": 343.85418701171875
+    },
+    {
+      "height": 51.72916793823242,
+      "selector": ".pv-policy-nav",
+      "top": 399.8541870117187
+    },
+    {
+      "height": 41,
+      "selector": "#summary",
+      "top": 463.5833435058594
+    },
+    {
+      "height": 2860.760498046875,
+      "selector": ".pv-policy-information",
+      "top": 520.5833740234375
+    },
+    {
+      "height": 70.79167175292969,
+      "selector": ".pv-policy-fee-toolbar",
+      "top": 3403.34375
+    },
+    {
+      "height": 224.52084350585935,
+      "selector": "#reviews",
+      "top": 6152.5
+    }
+  ],
+  "documentWidth": 1265,
+  "height": 720,
+  "reviewsLast": true,
+  "width": 1280
+}

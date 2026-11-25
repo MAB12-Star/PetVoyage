@@ -1,0 +1,123 @@
+{
+  "reviewedAt": "2026-11-25",
+  "scope": "Dedicated read-only UI/layout review: live desktop homepage, Aer Lingus policy, hotel landing and flight landing; Scout result template/client/responsive CSS reviewed in source.",
+  "deploymentObserved": "735b9aa6ff2a07f9702360bcc21ced9b9637a2dc",
+  "mutations": "No application edits, deployments, paid AI generation, provider searches, customer submissions, saves or messages performed by this reviewer. Browser viewport reset.",
+  "verificationLimits": [
+    "All screenshots/DOM measurements actually observed were desktop1280x720. Requested390px viewport override silently left window.innerWidth at1280, including after reload/retry. Mobile visual QA is NOT verified; owner thread must perform it.",
+    "Opening a configured /plan auto-POSTs /ai/journey and modifies session, so no new generated plan or question submission was triggered. Scout result observations below are source-based.",
+    "No checkout/payment, account-required saves, taxi/concierge delivery or all-pages accessibility certification tested.",
+    "Policy accuracy was not researched or certified during this UI review."
+  ],
+  "resolvedInCurrentRelease": [
+    "Detailed policy-information now precedes travel-methods. Live Aer Lingus DOM positions: health~600px, breed~890px, service~1095px, travel-methods~3403px.",
+    "Before you book is now a compact single note beneath shortcuts, rather than a heading and two-paragraph block.",
+    "Travel methods & fees shortcut appears in top section navigation.",
+    "Traveler reviews now follow community stories as the final main content details block."
+  ],
+  "findings": [
+    {
+      "priority": "P1",
+      "page": "/flights/searchFlights",
+      "section": "Check pet rules before you choose",
+      "status": "proposed",
+      "evidence": "Live desktop link Browse all airline rules points to /airlines. Direct HTTP returned200 application/json and a JSON array (~20KB), matching routes/airlines.js API route.",
+      "impact": "A customer leaves the flight-search interface for raw API data.",
+      "fix": "Change this human-facing CTA to /regulations/airlineList. Audit other human-facing href=/airlines occurrences without changing the API route.",
+      "verification": "Live browser DOM plus direct HTTP; no provider fare search."
+    },
+    {
+      "priority": "P1",
+      "page": "/airlines/aer-lingus",
+      "section": "Default cabin mode",
+      "status": "proposed",
+      "evidence": "Selected cabin panel starts Your pet travels with you... and green Confirm availability and price, then its saved eligibility text explicitly says ordinary pets are not accepted. The same mode displays soft-sided cabin carrier shopping suggestions.",
+      "impact": "The interface visually suggests an available travel choice before the restriction is read.",
+      "fix": "Use verified normalized capability to show an explicit Ordinary pets not accepted state, choose an appropriate default mode when known, and suppress mode-specific gear suggestions for unsupported modes. Preserve separate trained-service-dog rules.",
+      "verification": "Live desktop AX/DOM. This is a presentation contradiction, not a new regulatory determination."
+    },
+    {
+      "priority": "P2",
+      "page": "/",
+      "section": "Hero and Scout entry",
+      "status": "proposed",
+      "evidence": "At1280x720, Scout planner h2 begins~625px below page top. Its route fields and primary Build my trip plan action are below the initial viewport. Seven resource shortcuts repeat navigation before the planner.",
+      "impact": "The main planning action requires scrolling while secondary destinations are immediately visible.",
+      "fix": "Keep the existing brand copy and family photo, reduce hero vertical height and place the short From/To/Pet form beside or immediately under the introduction. Consolidate repeated resource navigation beneath the main planner.",
+      "verification": "Live desktop screenshot and DOM measurements. Mobile placement unverified."
+    },
+    {
+      "priority": "P2",
+      "page": "/hotels",
+      "section": "Hero and search form",
+      "status": "proposed",
+      "evidence": "At1280x720 the hero image is~573x287px. Search destination/date row starts~625px and Search stays is partly below the initial viewport, after a separate full-width room/guest summary.",
+      "impact": "Decorative content occupies more initial space than the booking task.",
+      "fix": "Use a compact desktop hero/photo treatment and keep destination, dates, guests and Search stays in the first useful viewport. Preserve the existing compact lower support-card grid.",
+      "verification": "Live desktop screenshot/DOM. No hotel availability search submitted."
+    },
+    {
+      "priority": "P2",
+      "page": "/flights/searchFlights",
+      "section": "Expanded trip editor",
+      "status": "proposed",
+      "evidence": "The editor occupies roughly381px vertically at1280x720. Trip type, Swap airports and traveler/cabin/currency each occupy separate rows with large unused horizontal areas, before airport/date inputs.",
+      "impact": "Controls that can fit together consume the majority of the first viewport.",
+      "fix": "Put trip type, swap and traveler/cabin/currency controls in one compact desktop toolbar; retain stacked accessible controls at narrow breakpoints. Keep From/To/dates/search as the next row.",
+      "verification": "Live desktop screenshot; no flight-provider search."
+    },
+    {
+      "priority": "P2",
+      "page": "/airlines/aer-lingus",
+      "section": "More saved policy details",
+      "status": "proposed",
+      "evidence": "A large duplicate source-text block is open before the new travel-method section. Even after spacing consolidation, travel methods begins~3403px down the desktop page, following long service-dog details and the saved-policy blob.",
+      "impact": "The user-requested requirements-first order is correct, but repeated prose lengthens the journey to fees and travel choices.",
+      "fix": "Preserve the requested requirements-first order and open core requirements. Collapse the duplicate More saved policy details archive by default, with a clear label. Keep the Travel methods & fees shortcut visible.",
+      "verification": "Live desktop DOM/source. No policy wording removed or changed."
+    },
+    {
+      "priority": "P2",
+      "page": "/plan generated result",
+      "section": "Save and next steps",
+      "status": "proposed; source-only",
+      "evidence": "public/journey-planner.js appends Your next steps with Save/Sign in, Print and My To-Do after the airline comparison/editor and vet card in the aside. Mobile CSS assigns pv-trip-tools order8, after destination, flights, packing, airline, timeline and vet.",
+      "impact": "The next action that retains a useful plan is far from the initial result, particularly in a one-column layout.",
+      "fix": "Add a compact Save plan/Print action row near the route/result heading and retain the bottom actions. Preserve the single thin answer box and inline Scout replies already requested by the user.",
+      "verification": "Read deployed template/client/CSS only; no generated-result visual or save interaction tested."
+    },
+    {
+      "priority": "P3",
+      "page": "Shared layout and Scout result",
+      "section": "Spacing and responsive order rules",
+      "status": "proposed; source-backed",
+      "evidence": "Airline template contains multiple successive style blocks overriding the same selectors; shared brand/theme CSS also override journey-grid order and spacing. Source mobile rules move booking actions before the requirement-question section although desktop DOM places questions before those actions.",
+      "impact": "Repeated overrides make spacing regressions and desktop/mobile ordering differences easier to introduce.",
+      "fix": "Consolidate page-specific CSS into one owned stylesheet with a small spacing scale and explicit responsive section order. Confirm the question box remains beside its questions and replies, and booking actions do not interrupt that task.",
+      "verification": "Source review. Mobile order behavior needs a genuine390px browser check."
+    }
+  ],
+  "positiveObservations": [
+    "Home hero currently shows both dogs' faces, including the pit bull's nose, in the desktop sample.",
+    "Hotel support content currently uses a three-column desktop grid with160px images; the older oversized full-width support-card issue is not reproduced on desktop.",
+    "Core pages share PetVoyage color, typography and navigation; a broad redesign is unnecessary.",
+    "Scout already has one thin56px-minimum combined answer box with inline replies and a source-use caveat; preserve this interaction."
+  ],
+  "recommendedSequence": [
+    "Finish genuine mobile QA of deployed airline reordering.",
+    "Correct the flight directory CTA.",
+    "Resolve misleading unavailable-mode presentation using verified capability data.",
+    "Compact homepage/hotel entry and flight editor with before/after viewport measurements.",
+    "Improve generated-plan save placement and validate mobile question/action order without broad redesign."
+  ],
+  "ownerThreadFollowup": {
+    "date": "2026-11-25",
+    "airlineMobileQA": "Verified Aer Lingus at actual390x844 viewport in owner thread; document width375px; requirements precede modes, reviews last, cargo tab selected and panel visible, reviews shortcut works. No mobile layout overflow observed. Other-page mobile review remains unverified.",
+    "evidence": [
+      "after-mobile.json",
+      "after-mobile.jpg",
+      "after-desktop.json",
+      "after-desktop.jpg"
+    ]
+  }
+}

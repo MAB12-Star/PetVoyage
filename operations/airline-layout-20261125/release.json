@@ -1,0 +1,109 @@
+{
+  "checkedAt": "2026-11-25T16:37:45.310Z",
+  "sourceCommit": "735b9aa6ff2a07f9702360bcc21ced9b9637a2dc",
+  "rollbackCommit": "72c48440cf7938238ec7933479aecc175047154b",
+  "status": "published and verified",
+  "scope": "Shared airline detail template only; requirements before travel methods, reviews last, compact top spacing",
+  "contentPreservation": "No airline database changes. Exact policy-rich text preservation verified for Aer Lingus and American Airlines. Existing 131-page rendering and fee-isolation regression passed.",
+  "pages": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/aer-lingus",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/aer-lingus",
+      "robots": "index, follow, max-image-preview:large",
+      "order": [
+        "health",
+        "restrictions",
+        "support",
+        "travel-methods",
+        "reviews"
+      ],
+      "reviewsLast": true,
+      "travelModes": 3,
+      "compactNote": "Before you book: Confirm pet space, carrier limits and fees with the airline. Check destination and transit entry rules separately.",
+      "faqQuestions": 0
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/american-airlines",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/american-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "order": [
+        "health",
+        "restrictions",
+        "support",
+        "travel-methods",
+        "reviews"
+      ],
+      "reviewsLast": true,
+      "travelModes": 3,
+      "compactNote": "Before you book: Confirm pet space, carrier limits and fees with the airline. Check destination and transit entry rules separately.",
+      "faqQuestions": 4
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+      "robots": "index, follow, max-image-preview:large",
+      "order": [
+        "health",
+        "restrictions",
+        "support",
+        "travel-methods",
+        "reviews"
+      ],
+      "reviewsLast": true,
+      "travelModes": 3,
+      "compactNote": "Before you book: Confirm pet space, carrier limits and fees with the airline. Check destination and transit entry rules separately.",
+      "faqQuestions": 0
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/cathay-pacific",
+      "status": 200,
+      "canonical": "https://www.petvoyage.ai/airlines/cathay-pacific",
+      "robots": "index, follow, max-image-preview:large",
+      "order": [
+        "health",
+        "restrictions",
+        "support",
+        "travel-methods",
+        "reviews"
+      ],
+      "reviewsLast": true,
+      "travelModes": 3,
+      "compactNote": "Before you book: Confirm pet space, carrier limits and fees with the airline. Check destination and transit entry rules separately.",
+      "faqQuestions": 0
+    }
+  ],
+  "ui": {
+    "desktop": {
+      "viewport": "1280x720",
+      "beforeSummaryHeight": 109.1875,
+      "afterSummaryHeight": 41,
+      "afterRequirementsTop": 520.5833740234375,
+      "afterDocumentWidth": 1265,
+      "horizontalOverflow": false
+    },
+    "mobile": {
+      "documentWidth": 375,
+      "healthBeforeMethods": true,
+      "height": 844,
+      "reviewsLast": true,
+      "summaryHeight": 104,
+      "viewport": 390,
+      "cargoTabSelected": "true",
+      "cargoPanelVisible": true,
+      "reviewsAnchor": "https://www.petvoyage.ai/airlines/aer-lingus#reviews",
+      "reviewsShortcutConfirmed": "Clicked in 390px viewport; URL hash changed to reviews; subsequent desktop screenshot showed reviews at end above footer."
+    }
+  },
+  "photos": "Consolidated spacing; no new image added. Existing family album photos retained.",
+  "separateReview": "Dedicated UI review in progress; proposed changes are not deployed by this release.",
+  "uiReview": {
+    "status": "completed; additional fixes proposed",
+    "file": "operations/airline-layout-20261125/ui-review-agent.json",
+    "findings": 8,
+    "limits": "Airline page verified desktop and actual390px mobile by root; other live samples desktop only; generated Scout plan reviewed in source without paid generation."
+  },
+  "verifiedAt": "2026-11-25T16:41:18.306Z"
+}
