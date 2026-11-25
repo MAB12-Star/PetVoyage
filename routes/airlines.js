@@ -95,7 +95,7 @@ router.get('/airlines/:slug', redirectOldAirlineLinks, async (req, res) => {
       airlinePolicyPage: require('../helpers/airlinePolicyPage').build(airline, req.query.currency),
       relatedStories: await require('../helpers/airlinePromotions').stories(airline).catch(() => []),
       familyPhotos: require('../helpers/familyPhotos')(airline.slug),
-      headerPhoto: (() => {const photos=require('../content/family-photo-library.json').filter(p=>['dogs-bandana','dog-lake','traveler-dog-beach','tan-dog-beach-rocks','traveler-tan-dog-outdoors','traveler-tan-dog-beach','traveler-two-dogs-beach'].includes(p.name));return photos[require('node:crypto').randomInt(photos.length)];})(),
+      headerPhoto: (() => {const photos=require('../content/airline-header-photos.json');return photos[require('node:crypto').randomInt(photos.length)];})(),
       airlineStoreProducts: await require('../helpers/airlinePromotions').products().catch(() => []),
       airline,
       reviews: await require('../models/review').find({$or: [

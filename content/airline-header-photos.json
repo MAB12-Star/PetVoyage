@@ -1,0 +1,79 @@
+[
+  {
+    "name": "dogs-bandana",
+    "src": "/images/family/enhanced-20261125/dogs-bandana.webp",
+    "small": "/images/family/enhanced-20261125/dogs-bandana-480.webp",
+    "alt": "Dog wearing a blue bandana with another dog nearby",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480,
+    "enhancedAt": "2026-11-25",
+    "originalSrc": "/images/family/dogs-bandana.webp"
+  },
+  {
+    "name": "dog-lake",
+    "src": "/images/family/enhanced-20261125/dog-lake.webp",
+    "small": "/images/family/enhanced-20261125/dog-lake-480.webp",
+    "alt": "Dog sitting on a rocky lakeshore at sunset",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480,
+    "enhancedAt": "2026-11-25",
+    "originalSrc": "/images/family/dog-lake.webp"
+  },
+  {
+    "name": "traveler-dog-beach",
+    "src": "/images/family/enhanced-20261125/traveler-dog-beach.webp",
+    "small": "/images/family/enhanced-20261125/traveler-dog-beach-480.webp",
+    "alt": "A traveler and dog together on a beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480,
+    "enhancedAt": "2026-11-25",
+    "originalSrc": "/images/family/traveler-dog-beach.webp"
+  },
+  {
+    "name": "tan-dog-beach-rocks",
+    "src": "/images/family/enhanced-20261125/tan-dog-beach-rocks.webp",
+    "small": "/images/family/enhanced-20261125/tan-dog-beach-rocks-480.webp",
+    "alt": "Tan dog standing on a sandy beach beside the ocean",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480,
+    "enhancedAt": "2026-11-25",
+    "originalSrc": "/images/family/tan-dog-beach-rocks.webp"
+  },
+  {
+    "name": "traveler-tan-dog-outdoors",
+    "src": "/images/family/enhanced-20261125/traveler-tan-dog-outdoors.webp",
+    "small": "/images/family/enhanced-20261125/traveler-tan-dog-outdoors-480.webp",
+    "alt": "Traveler holding a tan dog near the beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480,
+    "enhancedAt": "2026-11-25",
+    "originalSrc": "/images/family/traveler-tan-dog-outdoors.webp"
+  },
+  {
+    "name": "traveler-tan-dog-beach",
+    "src": "/images/family/enhanced-20261125/traveler-tan-dog-beach.webp",
+    "small": "/images/family/enhanced-20261125/traveler-tan-dog-beach-480.webp",
+    "alt": "Traveler cuddling a tan dog on the beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480,
+    "enhancedAt": "2026-11-25",
+    "originalSrc": "/images/family/traveler-tan-dog-beach.webp"
+  },
+  {
+    "name": "traveler-two-dogs-beach",
+    "src": "/images/family/enhanced-20261125/traveler-two-dogs-beach.webp",
+    "small": "/images/family/enhanced-20261125/traveler-two-dogs-beach-480.webp",
+    "alt": "Traveler with two dogs cuddling on the beach",
+    "width": 960,
+    "height": 720,
+    "smallWidth": 480,
+    "enhancedAt": "2026-11-25",
+    "originalSrc": "/images/family/traveler-two-dogs-beach.webp"
+  }
+]

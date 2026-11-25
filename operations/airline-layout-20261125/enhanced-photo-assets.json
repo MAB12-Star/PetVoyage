@@ -1,0 +1,57 @@
+{
+  "status": "prepared",
+  "date": "2026-11-25T16:53:48.248Z",
+  "method": "Built-in image editing tool; exposure, shadows, highlights and natural color retouching. Sharp used only for responsive resize/WebP export.",
+  "originalsPreserved": true,
+  "assets": [
+    {
+      "name": "dogs-bandana",
+      "largeBytes": 144912,
+      "smallBytes": 46072,
+      "width": 960,
+      "height": 720
+    },
+    {
+      "name": "dog-lake",
+      "largeBytes": 189188,
+      "smallBytes": 46456,
+      "width": 960,
+      "height": 720
+    },
+    {
+      "name": "traveler-dog-beach",
+      "largeBytes": 135424,
+      "smallBytes": 34876,
+      "width": 960,
+      "height": 720
+    },
+    {
+      "name": "tan-dog-beach-rocks",
+      "largeBytes": 155846,
+      "smallBytes": 40930,
+      "width": 960,
+      "height": 720
+    },
+    {
+      "name": "traveler-tan-dog-outdoors",
+      "largeBytes": 79806,
+      "smallBytes": 22164,
+      "width": 960,
+      "height": 720
+    },
+    {
+      "name": "traveler-tan-dog-beach",
+      "largeBytes": 66706,
+      "smallBytes": 20302,
+      "width": 960,
+      "height": 720
+    },
+    {
+      "name": "traveler-two-dogs-beach",
+      "largeBytes": 170874,
+      "smallBytes": 43976,
+      "width": 960,
+      "height": 720
+    }
+  ]
+}
