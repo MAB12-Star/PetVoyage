@@ -1,0 +1,214 @@
+{
+  "code": "B6",
+  "name": "JetBlue Airways",
+  "recordId": "6760c7bb07b45e22c001cd7f",
+  "checkedAt": "2026-11-24",
+  "researchOnly": true,
+  "publicationStatus": "prepared-unpublished-by-specialist",
+  "parentSoleWriter": true,
+  "decision": {
+    "recommendUnflag": false,
+    "keepPolicyNeedsReview": true,
+    "reason": "Current primary sources disagree on pet count, and general minimum age/current numerical fee remain unestablished. The current contract nevertheless supports useful narrow corrections."
+  },
+  "sources": [
+    {
+      "id": "contract104",
+      "url": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+      "checkedAt": "2026-11-24",
+      "method": "Official current57-page PDF opened; selected pet/service/international/codeshare/interline sections read, text searched for age/fees.",
+      "documentRevision": 104,
+      "effectiveFrom": "2026-11-03",
+      "sections": [
+        "10(d) ordinary pets",
+        "10(e) service animals",
+        "34(b) international animals",
+        "35/36 partner applicability"
+      ],
+      "access": "readable",
+      "findings": "Small dogs/cats cabin; no checked animals or Mint ordinary pets. Six pets/flight. UK/EU ordinary pets prohibited both directions; Barbados/Trinidad and Tobago prohibition is TO only. Health/rabies certificates when required. Partners may differ; no blanket interline ban established.",
+      "note": "This is the current cms public/dam contract, not the historical2024 ui-assets contract."
+    },
+    {
+      "id": "petHelp",
+      "url": "https://www.jetblue.com/help/traveling-with-pets",
+      "checkedAt": "2026-11-24",
+      "method": "Official Help page reopened and policy text read.",
+      "access": "readable",
+      "findings": "Carrier maximum17×12.5×8.5in; leak-proof/ventilated, natural movement, one pet/carrier. No exit/bulkhead/Mint/underseat-restricted seats. Only small dogs/cats. Vaccination documentation PR/USVI; other state/entry rules vary."
+    },
+    {
+      "id": "serviceHelp",
+      "url": "https://www.jetblue.com/at-the-airport/accessibility-assistance/service-dogs-animals",
+      "checkedAt": "2026-11-24",
+      "method": "Official service-dog page reopened and Mint/notification/entry sections read.",
+      "access": "readable",
+      "findings": "Individually trained dogs only; no dogs in training. DOT notification normally48h; last-minute airport process exists. Trained dogs may use Mint with space/lie-flat limitations; no exit seats. LHR/LGW advance ARC approval; Edinburgh at least2days notice; non-EU-to-Dublin at least24h notice.",
+      "governmentScope": "These are airline handling instructions, not independent certification of all UK/Ireland border rules."
+    },
+    {
+      "id": "mainPetPage",
+      "url": "https://www.jetblue.com/traveling-together/traveling-with-pets",
+      "checkedAt": "2026-11-24",
+      "method": "Official page reopened.",
+      "access": "empty-readable-body",
+      "gap": "Main page cannot establish remaining fee/age or reconcile count conflict in this pass."
+    },
+    {
+      "id": "cdcOverview",
+      "url": "https://www.cdc.gov/importation/dogs/index.html",
+      "checkedAt": "2026-11-24",
+      "method": "Official CDC source opened from JetBlue link.",
+      "access": "readable",
+      "scope": "U.S. entry/return varies by six-month country history and vaccination origin; commercial imports have additional USDA conditions."
+    },
+    {
+      "id": "cdcLowRisk",
+      "url": "https://www.cdc.gov/importation/dogs/rabies-free-low-risk-countries.html",
+      "checkedAt": "2026-11-24",
+      "method": "Official CDC route-category page opened.",
+      "access": "readable",
+      "scope": "Six months only low-risk/rabies-free history: minimum6months, healthy, microchip and CDC receipt; this does not override airline rules."
+    },
+    {
+      "id": "cdcUSVaccHighRisk",
+      "url": "https://www.cdc.gov/importation/dogs/us-vaccinated-high-risk-countries.html",
+      "checkedAt": "2026-11-24",
+      "method": "Official CDC route-category page opened.",
+      "access": "readable",
+      "scope": "Minimum6months and additional U.S.-vaccination certification/entry requirements. These are not ordinary domestic airline ages."
+    },
+    {
+      "id": "cdcForeignVaccHighRisk",
+      "url": "https://www.cdc.gov/importation/dogs/foreign-vaccinated-high-risk-countries.html",
+      "checkedAt": "2026-11-24",
+      "method": "Official CDC route-category page opened.",
+      "access": "readable",
+      "scope": "Minimum6months; additional official rabies/microchip evidence, facility/airport requirements and conditional quarantine. Not all history categories share the same documentation."
+    }
+  ],
+  "conflicts": [
+    {
+      "category": "perPassengerCount",
+      "contractEvidence": {
+        "sourceId": "contract104",
+        "section": "10(d)(1)",
+        "value": 1
+      },
+      "helpEvidence": {
+        "sourceId": "petHelp",
+        "value": 2,
+        "conditions": "Each in its own carrier; second seat and second pet fee required for second pet."
+      },
+      "resolution": "Unresolved. Do not publish either limit as settled or unflag based on these sources alone. Confirm with JetBlue/current booking process."
+    },
+    {
+      "category": "carryOnClassification",
+      "helpEvidence": {
+        "sourceId": "petHelp",
+        "values": [
+          "personal item in bringing-pet section",
+          "carry-on item in carrier subsection"
+        ]
+      },
+      "resolution": "Under-seat fit is consistent. Avoid unconditional allowance classification until JetBlue confirms; this secondary wording conflict is not used to change allowance."
+    }
+  ],
+  "coverage": {
+    "ordinarySpecies": "selected-current-primary-evidence",
+    "ordinaryMinimumAge": "not-established-in-reviewed-current-airline-sources",
+    "USDogEntryAge": "government-verified-six-month-minimum-by-history-category",
+    "catGeneralMinimumAge": "not-established",
+    "carrier": "selected-current-primary-evidence",
+    "ordinaryCheckedMode": "verified-not-offered",
+    "separateManifestCargo": "not-established-as-current-service-in-reviewed-sources; existingNo not newly asserted",
+    "fees": "fee-exists-numerical-amount-unresolved",
+    "perPassengerCount": "conflicting-current-official-sources",
+    "EUUKDirections": "ordinary-pets-prohibited-to-and-from",
+    "BarbadosTrinidadDirections": "ordinary-pets-prohibited-to-only",
+    "Mint": "ordinary-pets-not-permitted; trained-service-dogs-separate",
+    "vaccinesDocuments": "conditional-airline-rules-and-selected-current-CDC-U.S.-dog-evidence",
+    "parasites": "route-specific-unreviewed",
+    "permitsPassports": "route-specific-unreviewed",
+    "quarantine": "selected-CDC-category-evidence-only-not-full-route-review",
+    "servicePurpose": "selected-primary-evidence-no-blanket-ordinary-pet-exceptions",
+    "commercialPurpose": "separate-USDA-government-review-required",
+    "ownerAccompaniment": "passenger-carried-cabin-service; full-commercial/third-party-eligibility-unreviewed",
+    "partnerTransport": "operating-partner-rules-may-differ; no-current-blanket-ban-established"
+  },
+  "baselinePublicRead": {
+    "checkedAt": "2026-11-24",
+    "reviewFlag": true,
+    "summary": "Southwind/AI text absent after root cleanup",
+    "feeScheduleStatus": "unresolved",
+    "feeEntries": 0,
+    "existingRules": [
+      "jetblue-checked-not-offered",
+      "jetblue-eu-uk-pets"
+    ],
+    "existingFlags": {
+      "inCompartment": "Yes",
+      "inCargo": "No",
+      "petShipping": "No"
+    },
+    "sourceRead": "Explicit whitelist read of B6 public fields only; no customer data or secrets."
+  },
+  "proposedScopedPatch": {
+    "readyForParentReview": true,
+    "scope": "Only consistent ordinary-pet clauses, carrier details and current source gap; preserve suppression/review gate and unresolved numerical fees.",
+    "set": {
+      "petPolicyURL": "https://www.jetblue.com/help/traveling-with-pets",
+      "ImprovedPetPolicySummary": "<p>JetBlue accepts eligible small dogs and cats in cabin, with one animal per carrier. Ordinary pets cannot travel as checked baggage or in Mint. Ordinary-pet travel is prohibited to and from the UK/EU and to Barbados or Trinidad and Tobago.</p><p>Confirm your pet's age eligibility, flight space, current fee and permitted pet count with JetBlue before booking; those details are not fully resolved by this review. Destination health and vaccination documents remain conditional on the itinerary. Trained service dogs have separate rules.</p>",
+      "inCompartmentDetails": "<p>Maximum pet carrier 17 × 12.5 × 8.5 inches; soft or hard, leak-proof and ventilated. The animal must fit naturally and remain enclosed. Under-seat stowage is required during taxi, takeoff and landing. No ordinary pets in Mint, exit rows, bulkhead seats or seats without suitable under-seat space. Confirm the per-traveler animal limit directly because current JetBlue sources differ.</p>",
+      "destinationRestrictions": "<p>Ordinary pets: no travel to or from the UK/EU; no travel to Barbados or Trinidad and Tobago. These airline route restrictions do not establish service-dog eligibility or government entry approval.</p>",
+      "identityReview.policyNeedsReview": true,
+      "identityReview.checkedAt": "2026-11-24"
+    },
+    "unset": [],
+    "preserve": [
+      "Existing checked-pet prohibition and UK/EU itinerary rules; independently corroborated against revision104.",
+      "Fee schedule remains unresolved with zero numerical entries; do not replace historical125 with third-party150.",
+      "Keep legacy Southwind text removed.",
+      "Keep separate-cargo availability qualification; current contract's checked prohibition alone is not independent manifest-cargo proof."
+    ],
+    "optionalRuleAddition": {
+      "researchOnly": true,
+      "id": "jetblue-ordinary-pets-to-bb-tt",
+      "mode": "cabin",
+      "direction": "to",
+      "countries": [
+        "Barbados",
+        "Trinidad and Tobago"
+      ],
+      "ordinaryPetsProhibited": true,
+      "source": "https://cms.jetblue.com/public/dam/ui-assets/p/legal/Contract_of_Carriage.pdf",
+      "checkedAt": "2026-11-24",
+      "effectiveFrom": "2026-11-03",
+      "instruction": "Map only into a proven destination-direction field; do not place in a bidirectional excludedCountries list. Do not apply to all species/purposes without service-animal scope review."
+    },
+    "serviceExceptionTextForSeparateSection": "JetBlue accepts individually trained service dogs under its separate DOT notification and destination processes. Mint can accommodate an eligible service dog with foot-space and lie-flat restrictions. Advance airline/arrival approval is required where applicable; untrained animals do not receive this exception."
+  },
+  "feeResearch": {
+    "currentAmount": null,
+    "currentCurrency": null,
+    "status": "unresolved",
+    "excludedEvidence": [
+      "Historical2024 contract125 is not current verification.",
+      "Current official pet Help page's55USD is a carrier purchase price, not transportation.",
+      "Third-party150 quotes were excluded.",
+      "Search hits mentioning150 often concern fare changes, tiles or unrelated charges."
+    ],
+    "searchMethod": "Official-domain searches for pet fee/age and direct current contract/Help/main-page checks."
+  },
+  "openGaps": [
+    "Current B6 general age/minimum-weaning rule and cat-specific minimum age remain unknown. CDC6months applies to dogs entering/returning to theU.S., not all B6 domestic pets.",
+    "No currently verified numeric fee; do not infer no fee.",
+    "One-vs-two pets per traveler conflict prevents full unflag recommendation.",
+    "Complete destination-specific parasites, permits/passports and quarantine review remains incomplete.",
+    "JetBlue service page's all-dog CDC list is read in U.S.-entry context; do not apply chip/6months to every domestic dog/cat.",
+    "Barbados/Trinidad and Tobago reverse direction was not prohibited by the reviewed clause; do not turn TO into both directions.",
+    "Current partner clauses allow operating partner rules to differ; earlier no-interline/codeshare wording is not supported as a blanket rule.",
+    "Service-dog treatment for Barbados/Trinidad cannot be resolved merely from the ordinary-pet clause; separate review required."
+  ],
+  "nextResolution": "Use current JetBlue booking/authoritative written policy to reconcile pet count, age and transport fee before removing review gate. No customer message or booking initiated."
+}

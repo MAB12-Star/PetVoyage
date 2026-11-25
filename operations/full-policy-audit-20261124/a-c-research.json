@@ -1,0 +1,1302 @@
+{
+  "agent": "audit_airlines_a_c",
+  "checkedAt": "2026-11-24",
+  "scope": "Active sorted indices0–42; research only, no production mutation",
+  "status": "initial bounded audit; no airline fully certified across all requested categories",
+  "categoryLegend": {
+    "partial": "Official airline evidence reviewed for at least part of category; not complete government or itinerary verification",
+    "unknown": "Not established; absence is not evidence of no requirement"
+  },
+  "inventory": [
+    {
+      "index": 0,
+      "code": "GB",
+      "name": "ABX Air",
+      "sources": [
+        {
+          "url": "https://www.abxair.com/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "no_public_pet_policy",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official homepage confirms freight operator only; no public pet acceptance policy established. Stored specific health, parasite and breed requirements lack verified source.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 1,
+      "code": "KP",
+      "name": "ASKY",
+      "sources": [
+        {
+          "url": "https://www.flyasky.com/bj/en/plan/essentials/luggage",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Cabin dogs/cats up to7kg;55×40×20cm. Hold above7–32kg, heavier cargo. Operator acceptance and route fees require confirmation.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 2,
+      "code": "EI",
+      "name": "Aer Lingus",
+      "sources": [
+        {
+          "url": "https://www.aerlingus.com/support/special-assistance/disability-assistance/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial_source_blocked",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "partial",
+        "purpose": "partial"
+      },
+      "finding": "Cabin ordinary-pet correction already live Nov23. Main pet page blocked; disability and official baggage modal readable. General government paperwork remains separately unverified.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 3,
+      "code": "RF",
+      "name": "Aero K",
+      "sources": [
+        {
+          "url": "https://www.aerok.com/en/service/pet",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official source returned403. No full category verification completed.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 4,
+      "code": "5D",
+      "name": "AeroMexico Connect",
+      "sources": [
+        {
+          "url": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official source yielded no readable policy. Operating-carrier and parent-policy applicability require confirmation.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 5,
+      "code": "AR",
+      "name": "Aerolineas Argentinas",
+      "sources": [
+        {
+          "url": "https://www.aerolineas.com.ar/en-us/useful-information/pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official page yielded only script/iframe. No full category verification completed.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 6,
+      "code": "AM",
+      "name": "Aeromexico",
+      "sources": [
+        {
+          "url": "https://aeromexico.com/en-ca/travel-information/flying-with-pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official source yielded no readable policy. Need accessible official conditions and destination annexes.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 7,
+      "code": "AC",
+      "name": "Air Canada",
+      "sources": [
+        {
+          "url": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Soft-sided carrier required sinceJune1,2025; class-specific carry-on allowance; tenweeks/weaned. Winter and Mexico-route hold embargoes. Full country annex not completed.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 8,
+      "code": "QK",
+      "name": "Air Canada Express (Jazz)",
+      "sources": [
+        {
+          "url": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Parent source names Jazz as eligible operating carrier. Same source coverage as AC; individual aircraft and country conditions remain partial.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 9,
+      "code": "RV",
+      "name": "Air Canada Rouge",
+      "sources": [
+        {
+          "url": "https://www.aircanada.com/ca/en/aco/home/plan/special-assistance/pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Parent source names Rouge. Same source coverage as AC; aircraft and complete country annex not completed.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 10,
+      "code": "3C",
+      "name": "Air Chathams",
+      "sources": [
+        {
+          "url": "https://www.airchathams.co.nz/pets-animals",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Source addresses unaccompanied freight; accompanied-pet details require airline contact. Hard IATA-style crates; mainland and Chathams freight/handling charges differ.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 11,
+      "code": "CA",
+      "name": "Air China",
+      "sources": [
+        {
+          "url": "https://www.airchina.us/US/GB/info/assistance/pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "partial",
+        "vaccines_rabies": "partial",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "partial",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Critical missing U.S.-bound dog suspension effectiveFeb1,2025 includes guide/hearing dogs. Ordinary source is checked baggage; cabin field mislabels import text. Government China exemptions not independently revalidated.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 12,
+      "code": "UX",
+      "name": "Air Europa",
+      "sources": [
+        {
+          "url": "https://www.aireuropa.com/us/en/aea/travel-information/passengers/pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "partial",
+        "vaccines_rabies": "partial",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "General pet8kg/combined10kg, but brachycephalic combined threshold8kg. Hold snub-nosed prohibition. Non-EU connections viaMadrid with3hours. Website CDC wording overgeneralizes all pets; verify government species rules.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 13,
+      "code": "AF",
+      "name": "Air France",
+      "sources": [
+        {
+          "url": "https://wwws.airfrance.us/information/passagers/voyager-avec-son-animal-chien-chat",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official main source403; indexed official Canadian tariff found, but full reconciliation of destination/age exceptions incomplete.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 14,
+      "code": "AI",
+      "name": "Air India",
+      "sources": [
+        {
+          "url": "https://www.airindia.com/in/en/travel-information/travelling-with-pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "conflicting_official_directionality",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "partial",
+        "vaccines_rabies": "partial",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "partial"
+      },
+      "finding": "Critical stale7kg/72h data versus10kg/48h/current8weekminimum. Same official page conflicts on one-way versus both-direction U.S./Canada/Australia bans; root publishing verified subset and flagging conflict.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 15,
+      "code": "4O",
+      "name": "Air Montenegro",
+      "sources": [
+        {
+          "url": "https://airmontenegro.com/en/special-requirements/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "partial",
+        "parasites": "partial",
+        "permits_passports": "partial",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Placeholder database lacks detailed cabin/hold policy. Website states8kgcabin,32kghold,48hholdapproval; rabies/passport/microchip and parasite24–48h wording needs airline-rule attribution, not universal government claim.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 16,
+      "code": "JU",
+      "name": "Air Serbia",
+      "sources": [
+        {
+          "url": "https://www.airserbia.com/en/info-and-help/travel-guidelines/traveling-with-your-pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "partial",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Dogs/cats olderthan12weeks,combined8kg,sumcarrier94cm. No pets to/fromUK,UAE,Qatar. EAEU government-issuedForm15 highlighted; complete fees and country-government reconciliation incomplete.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 17,
+      "code": "TN",
+      "name": "Air Tahiti Nui",
+      "sources": [
+        {
+          "url": "https://www.airtahitinui.com/en/transporting-pets-and-animals",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "partial",
+        "vaccines_rabies": "partial",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "partial"
+      },
+      "finding": "Cabin route-direction limits; minimum4monthscats/6monthsdogs forU.S.transit/entry. Older hold field says2months; must reconcile separate linked hold page before declaring corrected.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 18,
+      "code": "TS",
+      "name": "Air Transat",
+      "sources": [
+        {
+          "url": "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "partial",
+        "vaccines_rabies": "partial",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "partial"
+      },
+      "finding": "Current one-wayCanada origin list includesSenegal; Portugal48hnotice/10daycertificate missing in stored summary. Age generally12weeks,toU.S.6months,toGuyana4months; storeddetailsincorrectlyto/from. GovernmentCanada wording needs parentCFIA reconciliation.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 19,
+      "code": "AS",
+      "name": "Alaska Airlines",
+      "sources": [
+        {
+          "url": "https://www.alaskaair.com/content/travel-info/pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial_source_blocked",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Main page readable; detailed cabin page renders navigation only. Old rabbit/bird expiry unresolved. Indexed query-parameter advisory showed DFW Nov25–27 embargo, absent canonical https://www.alaskaair.com/content/advisories/travel-advisories fetch; do not publish without confirmation. Checked2026-11-24.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 20,
+      "code": "NH",
+      "name": "All Nippon Airways",
+      "sources": [
+        {
+          "url": "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "partial",
+        "vaccines_rabies": "partial",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "partial",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "partial"
+      },
+      "finding": "Ordinary pets fourmonthsminimum; checkedhold only; no commercial/industrial animals. Summer short-nosed dog embargo; Singapore agent requirement effectiveApr1,2026. Domesticfee changedMay19,2026; governmentJapan process partial.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 21,
+      "code": "G4",
+      "name": "Allegiant Air",
+      "sources": [
+        {
+          "url": "https://www.allegiantair.com/traveling-with-pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Critical wrong cargo flag and inconsistent stale carrier sizes. Current soft18×12×11in,hard17×11×10.5in,8weeks,$50/segment. Airline healthcertificate not required; government restrictions unverified.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 22,
+      "code": "KH",
+      "name": "Aloha Air Cargo",
+      "sources": [
+        {
+          "url": "https://www.alohaaircargo.com/specialized-shipping/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official specialized-cargo page read; no complete breed/age/government requirement inventory established.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 23,
+      "code": "AA",
+      "name": "American Airlines",
+      "sources": [
+        {
+          "url": "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "parent_owned",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Parent owns current detailed AA update; no independent full category re-audit claimed by this agent.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 24,
+      "code": "M6",
+      "name": "Amerijet",
+      "sources": [
+        {
+          "url": "https://amerijet.com/products/live-animal-pet-shipping/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Current official product https://amerijet.com/products/live-animal-pet-shipping/ fetched/read. Dedicated freight, no research/laboratory animals. Documents depend on route. Age, breed, quarantine and transit specifics unresolved; source also https://amerijet.com/faq/ . Checked2026-11-24.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 25,
+      "code": "6A",
+      "name": "Armenia Airways",
+      "sources": [
+        {
+          "url": "https://www.armeniaairways.am/travelling-with-pet",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official cabin7kgsoftunderseat;heaviercheckedhardcarrier. Onepet/passenger. Placeholderdatabase misses detailedcarrier policy; ageandcountryrequirementsnotestablished.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 26,
+      "code": "OZ",
+      "name": "Asiana Airlines",
+      "sources": [
+        {
+          "url": "https://flyasiana.com/C/KR/EN/contents/traveling-with-pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "partial",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "partial",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "partial"
+      },
+      "finding": "Source min16weeks,checkedmax45kg/285cmsum,somecountry32kg. Short-nosed hold discontinuedJuly1,2019. Stored detailed policy substantially aligns; route-government paperwork still partial.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 27,
+      "code": "5Y",
+      "name": "Atlas Air",
+      "sources": [
+        {
+          "url": "https://www.atlasair.com/cargo-services/special-cargo/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Cargo product source read; pet-specific transport eligibility and documentary requirements not established.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 28,
+      "code": "GR",
+      "name": "Aurigny",
+      "sources": [
+        {
+          "url": "https://static.aurigny.com/cms/media/Documents/Forms/PET%20DECLARATION%20FORM.pdf",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "partial",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official declaration form:8weeks,hardcratecombined23kg,90×60×75cm,documentsforentry/transit/exit. Form alone not fullroute/breed/seasonalpolicy.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 29,
+      "code": "OS",
+      "name": "Austrian Airlines",
+      "sources": [
+        {
+          "url": "https://www.austrian.com/it/en/plan/special-requirements/travelling-with-animals",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial_source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Stored URL404. Current official path https://www.austrian.com/it/en/plan/special-requirements/travelling-with-animals located. Direct fetch timed out; official search-indexed source read. Twelve weeks/weaned, Germany cabin form fifteen weeks; full annex not reconciled. Checked2026-11-24.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 30,
+      "code": "XP",
+      "name": "Avelo Airlines",
+      "sources": [
+        {
+          "url": "https://www.aveloair.com/help/traveling-with-pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Cabin cats/dogs/rabbits/birds,$125eachway,up8carriersflight,onecarrierpassenger,max2smallpets; nohold/cargo. Airline healthcertificate not required. Age not established.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 31,
+      "code": "AV",
+      "name": "Avianca",
+      "sources": [
+        {
+          "url": "https://ayuda.avianca.com/hc/en-us/articles/13091527349787-Can-I-fly-with-my-pet",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official help page fetched; complete linked carrier/health/destination annex research incomplete.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 32,
+      "code": "AD",
+      "name": "Azul",
+      "sources": [
+        {
+          "url": "https://www.voeazul.com.br/us/en/your-trip/pet-in-the-cabin",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official page no readable content in this pass; parent earlier researched AD, but no full independent pass claimed.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 33,
+      "code": "2F",
+      "name": "Azul Conecta",
+      "sources": [
+        {
+          "url": "https://www.voeazul.com.br/br/pt/azul-conecta.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official page no readable policy; parent earlier found Conecta noordinarypets, not independently reverified here.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 34,
+      "code": "BZ",
+      "name": "Bluebird Airways",
+      "sources": [
+        {
+          "url": "https://www.bluebirdair.com/TRAVEL-INFORMATION/PETS-ON-BOARD",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "partial",
+        "parasites": "partial",
+        "permits_passports": "partial",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "unknown",
+        "purpose": "partial"
+      },
+      "finding": "Dogs/cats/ferrets8kg,55×40×20cm,€105carrier/way; preapproval7daysandlistedhealth/rabies/titer/tapewormdocuments. Europe→Israelnotice48h. DBzero summariesandcargo=yes conflictowncargo-no block; currentpagecaptainhold discretionnotregularcargoacceptance.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 35,
+      "code": "MX",
+      "name": "Breeze Airways",
+      "sources": [
+        {
+          "url": "https://www.flybreeze.com/support?a=Traveling-with-Pets-%28Dogs-and-Cats%29---id--qM_XO2oTRkaFa3JII8uRuQ",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "source_blocked",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "unknown",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official pageJavaScript-required; no full category verification completed.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 36,
+      "code": "BA",
+      "name": "British Airways",
+      "sources": [
+        {
+          "url": "https://www.britishairways.com/content/information/travel-assistance/travelling-with-pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "partial"
+      },
+      "finding": "Ordinarypetscargo;assistance separate. UKdeparturesPetAir,UKarrivalsIAG. StoredSUN-AIR6kgexceptionrequirescurrentpartnerconfirmation. No fullcountry/age/breedfeesverification.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 37,
+      "code": "SN",
+      "name": "Brussels Airlines",
+      "sources": [
+        {
+          "url": "https://www.brusselsairlines.com/us/en/special-care/pets",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Official index fetched with separatecabin/hold/snublinks. Detailedlinkedconditions not fully audited.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 38,
+      "code": "MO",
+      "name": "Calm Air",
+      "sources": [
+        {
+          "url": "https://www.calmair.com/before-you-fly/special-items/pet-travel",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Officialpagefetched. Complete age/breed/destination/seasonalannex analysis outstanding.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 39,
+      "code": "9K",
+      "name": "Cape Air",
+      "sources": [
+        {
+          "url": "https://www.flycapeair.com/flying_with_us/traveling-with-pets.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "partial",
+        "parasites": "partial",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Accompaniedpetsnotfreight,currentrabies/flea/tickfree;species/aircraftsize limits. DBspecificbreedlistsunsupportedbypageexcerpt; agegovernmentcategoriesunresolved.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 40,
+      "code": "CV",
+      "name": "Cargolux",
+      "sources": [
+        {
+          "url": "https://www.cargolux.com/products-services/cv-alive/",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Dedicatedfreightproduct;storedspecificdangerousbreedbansnotverified. Productminimumchargeweight mustnotbeanimalminimumweight. No publiccompleteagehealthcountryrequirementsestablished.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 41,
+      "code": "CX",
+      "name": "Cathay Pacific",
+      "sources": [
+        {
+          "url": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/help-for-passengers/travelling-with-animals/overview-cargo.html",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "unknown",
+        "species": "unknown",
+        "breeds": "unknown",
+        "age": "unknown",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "unknown",
+        "cabin_checked_cargo": "partial",
+        "fees": "unknown",
+        "seasonal_aircraft": "unknown",
+        "purpose": "unknown"
+      },
+      "finding": "Officialcargooverviewread;fullcountry/age/breed/seasonalsubpagesnotcompleted.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    },
+    {
+      "index": 42,
+      "code": "9M",
+      "name": "Central Mountain Air",
+      "sources": [
+        {
+          "url": "https://www.flycma.com/terms-conditions",
+          "checkedAt": "2026-11-24",
+          "method": "official web source fetch/search; see status"
+        }
+      ],
+      "status": "partial",
+      "categories": {
+        "destination_origin_history": "partial",
+        "species": "partial",
+        "breeds": "unknown",
+        "age": "partial",
+        "vaccines_rabies": "unknown",
+        "parasites": "unknown",
+        "permits_passports": "unknown",
+        "quarantine": "unknown",
+        "transit_return": "partial",
+        "cabin_checked_cargo": "partial",
+        "fees": "partial",
+        "seasonal_aircraft": "partial",
+        "purpose": "unknown"
+      },
+      "finding": "Criticalcargo=nocontradiction;stalechecked105/cargo144.50fees. Currentcabin55–66,checked110–133,cargo152–183or182–219. Puppies/kittens10weeks/weaned; Dec15–Jan6checked/cargoembargo.",
+      "publicationStatus": "research_only_root_to_reconcile"
+    }
+  ]
+}

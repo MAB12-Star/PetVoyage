@@ -1,0 +1,658 @@
+{
+  "status": "PUBLISHED-live-verified",
+  "publishedAt": "2026-11-25T00:07:26.189Z",
+  "sourceCommitBefore": "770a19e4125a92a1802157d922658a70bd72a1d2",
+  "deploymentCommit": "44ea2168202b5704392efa2eab1baeb4fa8cab10",
+  "rollback": "/home/ec2-user/petvoyage-rollback/full-policy-audit-20261124/second-batch/tested-second-batch.ejson",
+  "customerDataChanged": false,
+  "transaction": "Atomic compare-and-set across 12 airline policy records",
+  "entries": [
+    {
+      "name": "ITA Airways",
+      "code": "AZ",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/ita-airways"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCargo",
+        "inCompartmentDetails",
+        "carrierCargoDetails",
+        "destinationRestrictions",
+        "petPolicyCheckedAt",
+        "inCompartmentAnimals",
+        "inCargoAnimals",
+        "PetPolicySummary",
+        "petShipping",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "body"
+      ],
+      "scope": "New ordinary-pet species/age/cabin limits; checked brachycephalic restriction and grandfathering; airline UK destination exclusion; no new border-law claim.",
+      "sources": [
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-in-cabin",
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-as-cargo",
+        "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets/pets-travel-documents"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [
+        {
+          "rule": "Only dogs/cats for new PETC/AVIH bookings",
+          "effectiveFrom": "2025-12-01",
+          "grandfathering": "Reservations made by November30,2025 for other cabin species remain subject to confirmed-booking exhaustion."
+        },
+        {
+          "rule": "New brachycephalic AVIH bookings suspended",
+          "effectiveFrom": "2025-10-26",
+          "grandfathering": "Confirmed by October25,2025 inclusive can remain valid; no new sales/service changes after cutoff."
+        }
+      ],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/ita-airways",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.223Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Three-month floor, new-booking dogs/cats scope, domestic/international weights and brachycephalic hold cutoff.",
+      "effectiveDateNote": "New species bookings 2025-12-01; brachycephalic hold cutoff 2025-10-26",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "Finnair",
+      "code": "AY",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/finnair"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "inCompartmentDetails",
+        "carrierCargoDetails",
+        "destinationRestrictions",
+        "petPolicyCheckedAt",
+        "inCargoAnimals",
+        "PetPolicySummary",
+        "microchip",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "body",
+        "healthCertificate",
+        "healthVaccinations"
+      ],
+      "scope": "Correct current directional Australia exclusion, EU-origin species limits, operator weight/aircraft differences, cabin age/class/size and checked water guidance; preserve corroborated existing carrier details.",
+      "sources": [
+        "https://www.finnair.com/en/pets-on-finnair-flights"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [
+        {
+          "rule": "Current Australia refusal, species/operator/cabin/container rules",
+          "effectiveFrom": null,
+          "note": "Current official source provides no dated onset; checked2026-11-24."
+        }
+      ],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/finnair",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.318Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Cabin eight-week floor, operator-specific checked weights, no pet transport to Australia and open-water-container requirement.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "Emirates",
+      "code": "EK",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/emirates"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "inCompartmentDetails",
+        "carrierCargoDetails",
+        "destinationRestrictions",
+        "petPolicyCheckedAt",
+        "inCargoAnimals",
+        "inCompartmentAnimals",
+        "petItineraryRules",
+        "PetPolicySummary",
+        "microchip",
+        "healthVaccinations",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "body"
+      ],
+      "scope": "Correct source URL, fill missing operational summary, ordinary cabin limitation and Dubai direction; preserve current checked fees and confirmed carrier rules without inventing age or service availability.",
+      "sources": [
+        "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+        "https://www.emirates.com/us/english/help/accessibility-hub/"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [
+        {
+          "rule": "Bird transit heat embargo",
+          "effectiveFrom": "Recurring May1",
+          "effectiveUntil": "Recurring September30"
+        },
+        {
+          "rule": "Other reviewed current rules",
+          "effectiveFrom": null
+        }
+      ],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/emirates",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.383Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Ordinary cabin exclusion, Dubai direction/journey/connection rules, species, heat and transport-document qualifications.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "Nippon Cargo Airlines",
+      "code": "KZ",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/nippon-cargo-airlines"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCargo",
+        "petShipping",
+        "inCompartmentDetails",
+        "identityReview.policyNeedsReview",
+        "petPolicyCheckedAt",
+        "petFeeSchedule",
+        "PetPolicySummary",
+        "carrierCargoDetails",
+        "petCargoDetails",
+        "destinationRestrictions",
+        "healthCertificate",
+        "healthVaccinations",
+        "microchip",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList",
+        "serviceAnimals",
+        "esAnimals",
+        "body"
+      ],
+      "scope": "Remove ANA passenger-policy contamination; represent verified NCA separate freight product, not passenger cabin/checked service; retain review gate for unknown animal-specific rules.",
+      "sources": [
+        "https://www.nca.aero/e/service/transport/nca_avi.html"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [
+        {
+          "rule": "Current NCA product information",
+          "effectiveFrom": null
+        }
+      ],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/nippon-cargo-airlines",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.437Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "ANA passenger-policy contamination removed; separate freight identified, animal-specific requirements still withheld.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "unsupported-content-withheld"
+    },
+    {
+      "name": "All Nippon Airways",
+      "code": "NH",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/all-nippon-airways"
+      ],
+      "fields": [
+        "ImprovedPetPolicySummary",
+        "inCargoDetails",
+        "carrierCargoDetails",
+        "healthDocumentationDetails",
+        "petPolicyCheckedAt",
+        "petPolicyURL",
+        "healthDocumentationCheckedAt",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "Generic summary omits minimum age and checked-baggage distinction carrierCargoDetails describes only recently born puppies and conflates accompanied checked travel with separate freight Missing route and Changi clearance restrictions",
+      "sources": [
+        "https://www.ana.co.jp/en/us/travel-information/pet-policy/",
+        "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [
+        {
+          "rule": "Changi import clearance via recognized pet agent",
+          "effectiveFrom": "2026-04-01",
+          "source": "https://avs.nparks.gov.sg/about-us/our-centres/changi-animal-plant-quarantine-station/"
+        }
+      ],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.490Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Four-month airline floor, accompanied checked/cage rules, seasonal/route limits and verified Changi agent requirement.",
+      "effectiveDateNote": "Changi agent rule 2026-04-01; other rule onset unstated",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "Air Transat",
+      "code": "TS",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/air-transat"
+      ],
+      "fields": [
+        "ImprovedPetPolicySummary",
+        "inCargoDetails",
+        "inCompartmentDetails",
+        "destinationRestrictions",
+        "healthDocumentationDetails",
+        "petPolicyCheckedAt",
+        "petPolicyURL",
+        "healthDocumentationCheckedAt",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "inCargoDetails uses to/from U.S./Guyana instead of destination-specific age language Ireland destination restriction wrongly generalizes both directions Senegal missing and Canada direction omitted in one-way origin restrictions Pet Information Form incorrectly conditional French/American Bulldog hold restrictions absent Legacy Jamaica ban not established on current official page; no blanket deletion inference",
+      "sources": [
+        "https://www.airtransat.com/en-US/travel-information/special-services/pets-and-service-dogs"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/air-transat",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.543Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Cabin ages by destination, one-way origin exclusions, mandatory form, mode-specific Bulldog restrictions and route direction.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "EVA Air",
+      "code": "BR",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/eva-air"
+      ],
+      "fields": [
+        "inCompartment",
+        "ImprovedPetPolicySummary",
+        "inCompartmentDetails",
+        "carrierCompartmentDetails",
+        "carrierCargoDetails",
+        "inCargoDetails",
+        "healthDocumentationDetails",
+        "destinationRestrictions",
+        "serviceAnimalDetails",
+        "petPolicyCheckedAt",
+        "petPolicyURL",
+        "healthDocumentationCheckedAt",
+        "inCompartmentAnimals",
+        "healthCertificate",
+        "brachycephalicBreedList",
+        "petItineraryRules",
+        "PetPolicySummary",
+        "body",
+        "microchip",
+        "healthVaccinations"
+      ],
+      "scope": "inCompartment=Yes is false for ordinary pets Improved summary incorrectly bans allB787 and permits shared crates Raw summary has two-pet crate exception and50kgapproval, both inconsistent current onepet/45kg Current23–32kg fee tier and ticket-date transition omitted Missing India in year-round snub-nosed route list and BritishShorthair/ScottishFold cats Current snub-nosed list reconciled: Bull Terrier and Presa Canario instead of unsupported Staffordshire Bull Terrier entry; British Shorthair/Scottish Fold were already present and preserved.",
+      "sources": [
+        "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+        "https://www.evaair.com/en-us/fly-prepare/special-assistance-and-inquiry/service-pets/"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/eva-air",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.597Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Four-month floor, no ordinary cabin, one pet per cage, aircraft/weight/fee transition and corrected breed list.",
+      "effectiveDateNote": "Fee/limit transition from 2026-09-29 through 2027-03-31; see ticket dates",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "China Airlines",
+      "code": "CI",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/china-airlines"
+      ],
+      "fields": [
+        "inCompartment",
+        "petPolicyURL",
+        "ImprovedPetPolicySummary",
+        "inCompartmentDetails",
+        "carrierCompartmentDetails",
+        "carrierCargoDetails",
+        "inCargoDetails",
+        "healthDocumentationDetails",
+        "serviceAnimalDetails",
+        "petPolicyCheckedAt",
+        "healthDocumentationCheckedAt",
+        "inCompartmentAnimals",
+        "petItineraryRules",
+        "PetPolicySummary",
+        "body",
+        "healthCertificate",
+        "healthVaccinations",
+        "microchip"
+      ],
+      "scope": "Ordinary inCompartment=yes contradicts checkedhold primary policy carrierCompartmentDetails contains unrelated RJ Systems&Procedures wording and cargo carrier instructions carrierCargoDetails includes blanket U.S./Canada high-risk-country dog prohibition and industrial-freight animal content, unsuitable for personal-pet baggage page Raw summaries miss32C aircraft, Taiwan/HongKong suspension, Taipei/Phoenix seasonal restriction andAWB Partially rendered assistance-category table not republished as a universal psychiatric-service exclusion.",
+      "sources": [
+        "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/pet-transport.html",
+        "https://www.china-airlines.com/us/en/prepare-for-the-fly/special-assistance/service-dog"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": [],
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/china-airlines",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.685Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Ten-week floor, no ordinary cabin, aircraft/route/season exclusions, declarations and U.S.-bound airline AWB.",
+      "effectiveDateNote": "Airline AWB from 2025-02-01; Phoenix embargo recurring Apr1–Oct31",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "Seaborne Airlines",
+      "code": "BB",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/seaborne-airlines"
+      ],
+      "fields": [
+        "petPolicyURL",
+        "petPolicyCheckedAt",
+        "ImprovedPetPolicySummary",
+        "inCompartmentDetails",
+        "inCargo",
+        "inCargoAnimals",
+        "inCargoDetails",
+        "carrierCargoDetails",
+        "petCargoDetails",
+        "brachycephalic",
+        "inCompartment",
+        "inCompartmentAnimals",
+        "carrierCompartmentDetails",
+        "petShipping",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "ready_scoped_corrections_with_cabin_uncertainty. {\"age\":\"No minimum transport age established. The under 10-week two-littermates sharing exception is not a minimum-age rule.\",\"cabinConflict\":\"Contract section 3.7 says checked pets yet includes generic under-seat storage; explicit seaplane page excludes ordinary cabin pets. Current fleet confirms seaplane only, but no blanket permanent all-aircraft prohibition proposed.\",\"species\":\"Contract says householdbirds; current pet page specifically names chickens/roosters. Other bird species require carrier confirmation; confirmed array is not proof all other birds are prohibited.\",\"country\":\"No exhaustive country/origin/transit-history restriction inventory or health/quarantine verification completed.\",\"breed\":\"Snub-nosed exclusion verified; linked image breed list failed fetch. Do not infer every breed in legacy dangerous Breed List is dangerous or universally excluded.\"}",
+      "sources": [
+        "https://seaborneairlines.com/traveling-with-pets/",
+        "https://seaborneairlines.com/fleet/",
+        "https://seaborneairlines.com/contract-of-carriage/",
+        "https://seaborneairlines.com/cabin-and-cargo-kennel-size-requirements/"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": {
+        "contractRevision": "2026-08-10",
+        "specificPetRestrictionAdoption": "not stated"
+      },
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/seaborne-airlines",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.784Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Seaplane accompanied-hold scope, capacity/kennel/heat limits; generic cabin and unaccompanied-cargo claims withheld.",
+      "effectiveDateNote": "Contract revision 2026-08-10; specific restriction adoption unstated",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "Turkish Airlines",
+      "code": "TK",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/turkish-airlines"
+      ],
+      "fields": [
+        "petPolicyCheckedAt",
+        "inCompartment",
+        "inCompartmentAnimals",
+        "inCompartmentDetails",
+        "carrierCompartmentDetails",
+        "inCargo",
+        "inCargoAnimals",
+        "inCargoDetails",
+        "carrierCargoDetails",
+        "petCargoDetails",
+        "destinationRestrictions",
+        "healthDocumentationDetails",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "petPolicyURL",
+        "ImprovedPetPolicySummary",
+        "healthDocumentationCheckedAt",
+        "microchip",
+        "PetPolicySummary",
+        "body"
+      ],
+      "scope": "ready_species_mode_and_qualified_document_corrections. {\"age\":\"No universal minimum age inferred. Current all-terms Europe under 3 months with mother exception and blanket rabies wording must not become automatic clearance; government route eligibility remains separate.\",\"country\":\"Country page contains US-history/Canada-commercial/UAE treatment specifics not independently government-validated in this batch; do not copy as exhaustive entry rules.\",\"birdScope\":\"Confirmed AVIH array is positive evidence for dogs/cats/pigeons/parrots, not a verified prohibition of all other birds. Main FAQ wording about parakeets/canaries andhold is imprecise; retain explanatory text and review before stricter machine gating.\",\"breeds\":\"Cargo-only breed group is distinct from prohibited-on-carrier group; do not collapse them into one all-mode ban.\",\"health\":\"Vaccination booster 21 versus 30-day source wording inconsistent; do not publish a new universal booster wait.\"}",
+      "sources": [
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/transport-in-the-cabin/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/transport-in-the-cargo-compartment/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/all-terms-and-conditions/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/pets-allowed-on-board/",
+        "https://www.turkishairlines.com/en-int/any-questions/traveling-with-pets/country-based-situations/"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": {
+        "respiratoryRiskAVIHRestriction": "2021-10-01",
+        "otherAdoptionDates": "not stated; observed current 2026-11-24"
+      },
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/turkish-airlines",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.859Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Passenger checked species corrected; separate freight distinguished; country directions and legacy Etlik report handling.",
+      "effectiveDateNote": "Respiratory-risk AVIH restriction from 2021-10-01; other onset unstated",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "SKY express",
+      "code": "GQ",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/sky-express"
+      ],
+      "fields": [
+        "petPolicyCheckedAt",
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCompartmentAnimals",
+        "inCompartmentDetails",
+        "carrierCompartmentDetails",
+        "inCargo",
+        "inCargoAnimals",
+        "inCargoDetails",
+        "carrierCargoDetails",
+        "destinationRestrictions",
+        "healthDocumentationDetails",
+        "microchip",
+        "petPolicyURL",
+        "identityReview.policyNeedsReview",
+        "identityReview.policyScope",
+        "identityReview.policySourceCheckedAt",
+        "healthDocumentationCheckedAt",
+        "PetPolicySummary",
+        "body",
+        "healthCertificate",
+        "healthVaccinations",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList"
+      ],
+      "scope": "ready_partial_airline_policy_expansion. {\"age\":\"12 weeks is airline floor, not proof a first rabies vaccine has matured or a country accepts the age.\",\"vaccines\":\"Page does not itemize every vaccine or explicitly distinguish primary from booster waiting periods; do not invent vaccine lists or relax 21 days.\",\"countries\":\"UK ordinary-pet ban verified; no full country/origin/history/permit/quarantine inventory completed.\",\"commercial_service\":\"Special-assistance/infant restrictions are ordinary-PET specific, with certified guide/service exceptions; not fully audited here.\"} Parent reopened full official carrier page; replacing identity-only placeholder with verified operational policy. Not a complete border-rule certification.",
+      "sources": [
+        "https://www.skyexpress.gr/en/sky-experience/sky-pets"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": {
+        "adoption": "not stated; current page observed 2026-11-24"
+      },
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/sky-express",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.906Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Twelve-week floor, cabin/ATR-only hold limits, documents and owner authorization; verified operational policy replaces placeholder.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
+    },
+    {
+      "name": "SkyAlps",
+      "code": "BQ",
+      "liveUrls": [
+        "https://www.petvoyage.ai/airlines/skyalps"
+      ],
+      "fields": [
+        "petPolicyCheckedAt",
+        "ImprovedPetPolicySummary",
+        "inCompartment",
+        "inCompartmentAnimals",
+        "inCompartmentDetails",
+        "carrierCompartmentDetails",
+        "inCargo",
+        "inCargoAnimals",
+        "inCargoDetails",
+        "destinationRestrictions",
+        "healthDocumentationDetails",
+        "petPolicyURL",
+        "identityReview.policyNeedsReview",
+        "identityReview.policyScope",
+        "identityReview.policySourceCheckedAt",
+        "healthDocumentationCheckedAt",
+        "PetPolicySummary",
+        "body",
+        "microchip",
+        "healthCertificate",
+        "healthVaccinations",
+        "dangerousBreeds",
+        "dangerousBreedList",
+        "brachycephalic",
+        "brachycephalicBreedList"
+      ],
+      "scope": "ready_transport_age_country_expansion_document_scope_partial. {\"age\":\"12 weeks is airline floor; vaccination timing and destination conditions can require an older dog/cat/ferret.\",\"documents\":\"Carrier page groups broad pet species with passport/rabies text;EU passports only cover dogs/cats/ferrets. Do not set blanket microchip/vaccine/health-certificate booleans for every accepted species.\",\"country\":\"Only UK carrier restriction verified; full origin/transit/history, parasite, permit and quarantine audit pending.\",\"service\":\"Page says certifiedassistance dogs travel free by customer-service booking;UK service acceptance and officialapproval not independently checked.\"} Parent reopened full official carrier page; replacing identity-only placeholder with verified operational policy. Not a complete border-rule certification.",
+      "sources": [
+        "https://www.skyalps.com/en/plan-your-trip/special-requests/animal-transport/",
+        "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm"
+      ],
+      "effectiveFrom": null,
+      "effectiveDates": {
+        "adoption": "not stated; carrier page says recent-outbreak rabies requirement with no effective date"
+      },
+      "checkedAt": "2026-11-24",
+      "status": "PUBLISHED-live-verified",
+      "verification": [
+        {
+          "url": "https://www.petvoyage.ai/airlines/skyalps",
+          "status": 200,
+          "checkedAt": "2026-11-25T00:08:15.947Z",
+          "method": "Fresh public HTTPS server-rendered response",
+          "expectedPresent": true,
+          "actualIndexing": "Unverified; inspection access unavailable"
+        }
+      ],
+      "changeSummary": "Twelve-week floor, cabin-only limits, UK exclusion and species-qualified passport/document advice.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
+    }
+  ],
+  "coverageComplete": false,
+  "liveVerifiedAt": "2026-11-25T00:08:15.947Z",
+  "actualIndexing": "Unverified; authorized Search Console/Bing URL Inspection unavailable. Public searches inconclusive; no negative-indexing conclusion."
+}

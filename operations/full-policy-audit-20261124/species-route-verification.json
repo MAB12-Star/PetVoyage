@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "country": "Canada",
+      "pet": "dog",
+      "url": "https://www.petvoyage.ai/country/Canada?petType=dog",
+      "finalUrl": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+      "status": 200,
+      "key": "Dog (personal, assistance dog, commercial)",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:39.855Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "Canada",
+      "pet": "cat",
+      "url": "https://www.petvoyage.ai/country/Canada?petType=cat",
+      "finalUrl": "https://www.petvoyage.ai/country/Canada?petType=cat-domestic-non-domestic",
+      "status": 200,
+      "key": "Cat (domestic, non-domestic)",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:39.958Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "Ecuador",
+      "pet": "dog",
+      "url": "https://www.petvoyage.ai/country/Ecuador?petType=dog",
+      "finalUrl": "https://www.petvoyage.ai/country/Ecuador?petType=dogs-companion",
+      "status": 200,
+      "key": "Dogs (companion)",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.064Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "Ecuador",
+      "pet": "cat",
+      "url": "https://www.petvoyage.ai/country/Ecuador?petType=cat",
+      "finalUrl": "https://www.petvoyage.ai/country/Ecuador?petType=cats-companion",
+      "status": 200,
+      "key": "Cats (companion)",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.166Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "Montenegro",
+      "pet": "dog",
+      "url": "https://www.petvoyage.ai/country/Montenegro?petType=dog",
+      "finalUrl": "https://www.petvoyage.ai/country/Montenegro?petType=dog-cat-domestic-ferret",
+      "status": 200,
+      "key": "Dog, Cat & Domestic Ferret",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.260Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "Montenegro",
+      "pet": "cat",
+      "url": "https://www.petvoyage.ai/country/Montenegro?petType=cat",
+      "finalUrl": "https://www.petvoyage.ai/country/Montenegro?petType=dog-cat-domestic-ferret",
+      "status": 200,
+      "key": "Dog, Cat & Domestic Ferret",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.565Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "Mexico",
+      "pet": "dog",
+      "url": "https://www.petvoyage.ai/country/Mexico?petType=dog",
+      "finalUrl": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "status": 200,
+      "key": "Dog & Cat",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.649Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "Mexico",
+      "pet": "cat",
+      "url": "https://www.petvoyage.ai/country/Mexico?petType=cat",
+      "finalUrl": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+      "status": 200,
+      "key": "Dog & Cat",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.723Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "United States",
+      "pet": "dog",
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+      "status": 200,
+      "key": "dog",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.805Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "country": "United States",
+      "pet": "cat",
+      "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "finalUrl": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+      "status": 200,
+      "key": "cat",
+      "originChecks": [],
+      "passed": true,
+      "checkedAt": "2026-11-25T00:08:40.984Z",
+      "method": "Fresh public HTTPS species resolution and current-record origin-condition display; not a new government source audit"
+    },
+    {
+      "unsupportedSpeciesStatus": 404,
+      "passed": true
+    }
+  ]
+}

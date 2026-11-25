@@ -1,0 +1,1240 @@
+{
+  "checkedAt": "2026-11-24",
+  "scope": "Active airline sorted-name indices43–87 inclusive",
+  "recordCount": 45,
+  "researchOnly": true,
+  "fullPolicyVerifiedCount": 0,
+  "limitations": "Every assigned airline received a source attempt and honest category status. This is an initial audit matrix, not completion of all pertinent policy requirements. Partial means selected current primary-source content reviewed, not a complete category audit. No absence of requirements inferred. Government rules need separate current official verification by direction/species/origin/history/transit/purpose.",
+  "statusLegend": {
+    "partial": "Selected airline conditions read; not complete category verification",
+    "government": "Requires route-specific government corroboration; airline referral alone insufficient",
+    "unreviewed-branch": "Linked/conditional details remain unreviewed",
+    "access-or-source-gap": "Official source blocked, missing, JavaScript-only or irrelevant; no verification",
+    "not-established": "Not established in reviewed content; does not mean no requirement",
+    "conflict": "Official source conflict, obsolete government paragraph or applicability ambiguity requires resolution",
+    "historical-only": "Old source read; current applicability unverified",
+    "cargo-protocol-required": "Generic cargo product insufficient for animal-specific operational requirements",
+    "not-applicable-ordinary-pets": "Ordinary pet service not accepted; service-animal rules still require separate assessment"
+  },
+  "patchFiles": [
+    "c-p-high-risk-patches.json",
+    "c-p-additional-patches.json"
+  ],
+  "records": [
+    {
+      "inventoryIndex": 43,
+      "code": "CI",
+      "name": "China Airlines",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.china-airlines.com/it/en/prepare-for-the-fly/information/baggage/pet-transport",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Selected route/age/aircraft restrictions reviewed; full breed and government rule verification remains incomplete.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 44,
+      "code": "CK",
+      "name": "China Cargo Airlines",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.ckair.com/files/1751012603292.pdf",
+        "access": "timeout"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Wrong-carrier sustainability summary; already policyNeedsReview. Remove contaminating policy assertions; cargo policy access unresolved.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 45,
+      "code": "MU",
+      "name": "China Eastern",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://us.ceair.com/newCMS/us/en/content/en_Header/headerBottom/service/Infomation/ticket/201903/t20190305_2971.html",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "government",
+        "vaccinationsRabies": "partial",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "partial",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "not-established"
+      },
+      "note": "Reviewed checked-pet acceptance/documents/temperature limits; breed branches and age not fully reviewed.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 46,
+      "code": "CZ",
+      "name": "China Southern",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.csair.com/newh5/en/tourguide/luggage_service/pets/",
+        "access": "readable-alternate"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "partial",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Stored U.S. URL404. Alternate official pet page reviewed. New Chinese official cabin PDF exists; distinguish domestic cabin product from checked service. Do not assume universal no-cabin.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 47,
+      "code": "DE",
+      "name": "Condor",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.condor.com/en-us/information-services/special-needs/traveling-with-pets/",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "conflict",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Stored nonstop-only statement appears inconsistent with current connecting-flight fee guidance; acceptance context requires further confirmation before correction.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 48,
+      "code": "LF",
+      "name": "Contour",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.contourairlines.com/travel-information/passengers/traveling-with-pets",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "government",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Verified old free/two-container narrative wrong; USD150 and three containers effective2026-07-01. Prepared patch in c-p-high-risk-patches.json.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 49,
+      "code": "CM",
+      "name": "Copa",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.copaair.com/en-us/travel-information/special-assistance/traveling-with-pets/",
+        "access": "javascript-shell"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Main pet page returns iframe/shell. Existing root's earlier official research not reverified by this specialist; no independent completed categories.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 50,
+      "code": "DL",
+      "name": "Delta",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.delta.com/us/en/pet-travel/overview",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Cabin ages/route exceptions/fees read. Country bans need directional footnotes: origin-only Brazil/Colombia/DominicanRepublic and TO-Hawaii must not become bidirectional bans. Checked/cargo exceptions already corrected by root; branches need complete audit.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 51,
+      "code": "BR",
+      "name": "EVA Air",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.evaair.com/en-us/fly-prepare/baggage/travelling-with-pets/",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Aircraft/directional/seasonal breed restrictions reviewed. Existing all-B787 exclusion overbroad; short-haul can accept two cages. Prepared excerpt; remaining full government/cargo categories incomplete.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 52,
+      "code": "LY",
+      "name": "El Al",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.elal.com/eng/baggage/pets",
+        "access": "javascript-shell"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Page inaccessible as readable policy. No claim of current completeness.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 53,
+      "code": "EK",
+      "name": "Emirates",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.emirates.com/us/english/help/faq-topics/baggage-and-lost-property/faq/what-are-the-rules-and-charges-for-travelling-with-animals/",
+        "access": "readable-alternate"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "partial",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "conflict"
+      },
+      "note": "Replaced wrong Africa baggage source in prepared patch. Checked/cargo route/transit/pregnancy/heat/fee rules reviewed. Service-dog guidance conflicts between main baggage and FAQ; use dedicated accessible-travel source before resolving.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 54,
+      "code": "EY",
+      "name": "Etihad",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.etihad.com/en-us/plan/travel-companion/travelling-with-pets",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Precise ordinary-pet route matrix, age and currentUSD399 verified; obsoleteUSD1500 remains in legacy narrative. Prepared source-limited patch. Service/falcon exclusions must stay separate.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 55,
+      "code": "Q4",
+      "name": "Euroairlines S.L.",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": null,
+        "access": "no-official-policy-found"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "No official policy source. Default microchip/health/vaccine and acceptance assertions unsupported; suppression prepared. Identity verification is not policy verification.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 56,
+      "code": "FJ",
+      "name": "Fiji Airways",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.fijiairways.com/en-us/book/cargo-and-freight",
+        "access": "403"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Cargo source access blocked. No completed verification.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 57,
+      "code": "AY",
+      "name": "Finnair",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.finnair.com/en/pets-on-finnair-flights",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Current EU-origin species limits, Norra50kg vs Finnair75kg, puppy8weeks, route cargo/Helsinki recheck rules and fee table read. Prepared summary.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 58,
+      "code": "F8",
+      "name": "Flair",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://flyflair.com/pet-in-cabin",
+        "access": "fetch-blocked"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Stored source not accessible; third-party minimum-age assertions excluded from authoritative findings.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 59,
+      "code": "W2",
+      "name": "FlexFlight",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://flexflight.dk/wp-content/uploads/2026/01/FXT_GTC_REV3_010726.pdf",
+        "access": "readable-general-terms"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "unreviewed-branch",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "unreviewed-branch",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "unreviewed-branch",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "General charter terms fetched, not verified as a complete scheduled passenger-pet policy. Operating partner applicability unresolved; review flag must remain.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 60,
+      "code": "J7",
+      "name": "FlyGabon (Afrijet)",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.flygabon.online/en",
+        "access": "javascript-shell"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Identity placeholder and JavaScript homepage provide no usable pet protocol.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 61,
+      "code": "BF",
+      "name": "French Bee",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://us.frenchbee.com/en/fare-conditions",
+        "access": "readable-fee-page"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "unreviewed-branch",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Current cabin/hold/dangerous-animal surcharge table read only. Pet-specific age/breed/destination/doc branches remain to audit.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 62,
+      "code": "F9",
+      "name": "Frontier",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.flyfrontier.com/travel/travel-info/family-pets/?mobile=true",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Current international ordinary-pet booking prohibition and cabin-only rules read; prepared summary and default-flag cleanup.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 63,
+      "code": "G3",
+      "name": "Gol",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "unreviewed-branch",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "partial",
+        "fees": "conflict",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Main official page fetched and current root corrections noted. This specialist has not reverified linked2026 guide or full age/docs. Published price sections conflict; no extra fee patch.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 64,
+      "code": "GV",
+      "name": "Grant Aviation",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.flygrant.com/flying-with-us/faq/",
+        "access": "402"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Official FAQ access blocked. No verified completion.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 65,
+      "code": "HB",
+      "name": "Greater Bay",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.greaterbay-airlines.com/content/dam/gba/hk/pdf/legal-and-policy/Conditions%20of%20Carriage%20For%20Passenger%20EN%20(eff.%2005Sep25).pdf",
+        "access": "readable-general-terms"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "unreviewed-branch",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "unreviewed-branch",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "unreviewed-branch",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "General conditions effective2025-09-05 fetched; animal clause and pet operational protocol not reviewed. Identity-only review flag remains.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 66,
+      "code": "GF",
+      "name": "Gulf Air",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.gulfair.com/cargo",
+        "access": "readable-generic-cargo"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "not-established",
+        "countryOriginHistory": "not-established",
+        "vaccinationsRabies": "not-established",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "not-established",
+        "quarantine": "not-established",
+        "transitReturn": "not-established",
+        "cabinCheckedCargo": "partial",
+        "fees": "not-established",
+        "seasonalAircraft": "not-established",
+        "purposeServiceCommercial": "not-established"
+      },
+      "note": "Generic live-animal cargo product mention is not full passenger/animal-policy verification.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 67,
+      "code": "HA",
+      "name": "Hawaiian",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.hawaiianairlines.com/content/travel-info/pets",
+        "access": "readable-main-branches-shell"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "unreviewed-branch",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Current combined Alaska/Hawaiian main page read; linked cabin/hold/international pages returned empty-content shells. Operator/route eligibility and legacy record should not be inferred from merger branding.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 68,
+      "code": "JB",
+      "name": "Helijet",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://helijet.com/scheduled-airline/travel-information/",
+        "access": "readable-indexed-conflict"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-applicable-ordinary-pets",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "government",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "government",
+        "cabinCheckedCargo": "partial",
+        "fees": "not-applicable-ordinary-pets",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "conflict"
+      },
+      "note": "Ordinary pets not accepted. Current web copy disallows assistance animals but2019 tariff permits service animals; unresolved official conflict. Wrong Airhex source should be replaced without categorical service denial.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 69,
+      "code": "QX",
+      "name": "Horizon",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.alaskaair.com/content/travel-info/pets",
+        "access": "readable-main-only"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "unreviewed-branch",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Shared Alaska main page read; Horizon operator applicability and full linked policy not independently established. Do not copy branding as policy approval.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 70,
+      "code": "AZ",
+      "name": "ITA Airways",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.ita-airways.com/it/en/book-and-prepare/other-requests/travelling-with-pets",
+        "access": "readable-with-three-branches"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "partial",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Cabin/hold/doc pages read. Prepared current species/brachycephalic grandfathering, age/weight, UK directional restrictions. Large Dog special service not fully reviewed.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 71,
+      "code": "IB",
+      "name": "Iberia",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.iberia.com/us/fly-with-iberia/pets/",
+        "access": "readable-partial"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Cabin species/carrier/weight, hold dogs/cats restrictions and fee sections read. Collapsed documentation/restriction/breed panels and age not fully accessible/reviewed.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 72,
+      "code": "E9",
+      "name": "Iberojet (Evelop)",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.iberojet.com/en/passenger-guide",
+        "access": "shell-generic"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Passenger guide fetched but pet/special-requirement branch not verified. Identity review remains distinct.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 73,
+      "code": "FI",
+      "name": "Icelandair",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.icelandair.com/support/special-assistance/animal-transportation/",
+        "access": "readable"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "International hold cessation2024-11-01 and domestic hold permission match stored summary. Generic cabinYes conflates service dogs; domestic details/service branches need full review.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 74,
+      "code": "XE",
+      "name": "JSX",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://assets.ctfassets.net/we0wnls2rnwy/3u3gnTymRYEfJjhGNvw2nr/9825a4d30e81d54ed1e183f68af676c2/Pet_Policy__3_.pdf",
+        "access": "readable-unreviewed-pdf"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "unreviewed-branch",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "unreviewed-branch",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "unreviewed-branch",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Current official hosted PDF fetched. Root earlier JSX research not independently reverified by this specialist; no claim of completed category review.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 75,
+      "code": "JL",
+      "name": "Japan Airlines",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.jal.co.jp/jp/en/inter/support/pet/",
+        "access": "readable-partial"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "unreviewed-branch",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "unreviewed-branch",
+        "quarantine": "unreviewed-branch",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "French Bulldog/Bulldog universal transport exclusion read; country/doc/age branches and full fees not reviewed.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 76,
+      "code": "B6",
+      "name": "JetBlue",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.jetblue.com/help/traveling-with-pets",
+        "access": "readable-help-main-shell"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "partial",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "unreviewed-branch",
+        "cabinCheckedCargo": "partial",
+        "fees": "not-established",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Wrong Southwind/AI refusal narrative. Help page supports dogs/cats cabin/carrier/seat rules, but current age/fee/international exclusions unresolved. Suppression patch prepared; source-limited Help replacement possible.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 77,
+      "code": "KL",
+      "name": "KLM",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.klm.nl/en/information/pets/reservation",
+        "access": "official-indexed-direct403"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Official full indexed policy extracted despite403 on direct open. Prepared age/route/aircraft/transfer/fees summary. Complete breed/doc government review unfinished.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 78,
+      "code": "M5",
+      "name": "Kenmore",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://kenmoreair.com/flying-with-your-fur-baby/",
+        "access": "readable-old-blog"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "historical-only",
+        "countryOriginHistory": "government",
+        "vaccinationsRabies": "historical-only",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "historical-only",
+        "quarantine": "government",
+        "transitReturn": "government",
+        "cabinCheckedCargo": "historical-only",
+        "fees": "not-established",
+        "seasonalAircraft": "not-established",
+        "purposeServiceCommercial": "not-established"
+      },
+      "note": "2019 blog is not sufficient as current detailed policy. It recommends phone reservations and one pet, but these need current operational confirmation; generic vaccine/certificate statements not authoritative route requirements.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 79,
+      "code": "KQ",
+      "name": "Kenya Airways",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.kenya-airways.com/en/plan/baggage-information/pet-carriage/",
+        "access": "readable-with-obsolete-government-section"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "conflict",
+        "vaccinationsRabies": "conflict",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "government",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Cargo-only ordinary pets and trained service-dog exception read.2021 CDC paragraph obsolete and excluded from proposed summary; current government rules not inferred. Prepared correction.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 80,
+      "code": "KE",
+      "name": "Korean Air",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide",
+        "access": "readable-main"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "unreviewed-branch",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "unreviewed-branch",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "government",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Species/advance booking/document referrals read; country and excluded-breed/carrier branches not reviewed.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 81,
+      "code": "LA",
+      "name": "LATAM",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.latamairlines.com/nz/en/help-center/faq/pets/transport/animals-allowed",
+        "access": "readable-faq"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "unreviewed-branch",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Dogs/cats minimum16weeks and to/fromUS6months reviewed; other species referred to cargo. Broader transportation/doc/fees not fully audited.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 82,
+      "code": "LO",
+      "name": "LOT",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.lot.com/us/en/journey/special-services/traveling-with-pets",
+        "access": "readable-with-cabin-hold-branches"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "partial",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Reviewed age3months plus21days vaccination wait, U.S.6months, documents, UK cargo, limits/holdheat. U.S.high-risk airport restriction on airline page needs CDC contextual check; do not generalize all high-risk-history dogs identically.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 83,
+      "code": "LH",
+      "name": "Lufthansa",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.lufthansa.com/be/en/travelling-with-animals",
+        "access": "readable-main"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "partial",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "unreviewed-branch",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Main minimum12weeks, Germany15weeks and USdogs6months, documents/weather guidance read. Cabin/hold/breed/country branches require completion; generic legacy summary inadequate.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 84,
+      "code": "MH",
+      "name": "Malaysia Airlines",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.malaysiaairlines.com/us/en/home.html",
+        "access": "irrelevant-stored-source"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "access-or-source-gap",
+        "speciesBreeds": "access-or-source-gap",
+        "countryOriginHistory": "access-or-source-gap",
+        "vaccinationsRabies": "access-or-source-gap",
+        "parasiteTreatments": "access-or-source-gap",
+        "permitsPassports": "access-or-source-gap",
+        "quarantine": "access-or-source-gap",
+        "transitReturn": "access-or-source-gap",
+        "cabinCheckedCargo": "access-or-source-gap",
+        "fees": "access-or-source-gap",
+        "seasonalAircraft": "access-or-source-gap",
+        "purposeServiceCommercial": "access-or-source-gap"
+      },
+      "note": "Stored homepage does not establish pet rules. Current official general conditions/MKLive found but detailed protocol unreviewed; contradictory third-party checked-vs-cargo claims excluded.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 85,
+      "code": "N8",
+      "name": "National",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.nationalairlines.com/wp-content/uploads/2026/07/contract-of-carriage.pdf",
+        "access": "readable-current-contract"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "partial",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "government",
+        "vaccinationsRabies": "government",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "government",
+        "quarantine": "government",
+        "transitReturn": "government",
+        "cabinCheckedCargo": "partial",
+        "fees": "not-established",
+        "seasonalAircraft": "partial",
+        "purposeServiceCommercial": "unreviewed-branch"
+      },
+      "note": "Cabin10weeks vs checkedover8weeks and weather limits read; current contract noUSD50support. Prepared narrative correction; actual passenger service/route and fee availability requires confirmation.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 86,
+      "code": "NE",
+      "name": "Nesma",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.nesmaairlines.com/pets-in-cabin",
+        "access": "readable-operator-specific"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "partial",
+        "countryOriginHistory": "government",
+        "vaccinationsRabies": "partial",
+        "parasiteTreatments": "not-established",
+        "permitsPassports": "partial",
+        "quarantine": "government",
+        "transitReturn": "partial",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "not-established",
+        "purposeServiceCommercial": "not-established"
+      },
+      "note": "Egypt operator policy read; record/operator match unresolved so do not unlock globally. Age/breed/route-specific government conditions not stated in reviewed source.",
+      "publicationStatus": "research-only-root-sole-writer"
+    },
+    {
+      "inventoryIndex": 87,
+      "code": "KZ",
+      "name": "Nippon Cargo",
+      "checkedAt": "2026-11-24",
+      "source": {
+        "url": "https://www.nca.aero/e/service/transport/nca_avi.html",
+        "access": "readable-generic-cargo"
+      },
+      "overall": "partial-not-comprehensively-verified",
+      "coverage": {
+        "age": "not-established",
+        "speciesBreeds": "cargo-protocol-required",
+        "countryOriginHistory": "cargo-protocol-required",
+        "vaccinationsRabies": "cargo-protocol-required",
+        "parasiteTreatments": "cargo-protocol-required",
+        "permitsPassports": "cargo-protocol-required",
+        "quarantine": "cargo-protocol-required",
+        "transitReturn": "cargo-protocol-required",
+        "cabinCheckedCargo": "partial",
+        "fees": "partial",
+        "seasonalAircraft": "cargo-protocol-required",
+        "purposeServiceCommercial": "partial"
+      },
+      "note": "Wrong ANA passenger summary already flagged. NCA live-animal cargo product is not full pet protocol. Keep review flag and remove contamination; no passenger policy invented.",
+      "publicationStatus": "research-only-root-sole-writer"
+    }
+  ]
+}

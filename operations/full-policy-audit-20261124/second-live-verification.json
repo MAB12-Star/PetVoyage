@@ -1,0 +1,378 @@
+{
+  "checkedAt": "2026-11-25T00:08:15.947Z",
+  "passed": true,
+  "results": [
+    {
+      "name": "ITA Airways",
+      "code": "AZ",
+      "url": "https://www.petvoyage.ai/airlines/ita-airways",
+      "checkedAt": "2026-11-25T00:08:15.223Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/ita-airways",
+      "status200": true,
+      "expected": [
+        {
+          "text": "three months",
+          "present": true
+        },
+        {
+          "text": "October 26, 2025",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/ita-airways",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "Finnair",
+      "code": "AY",
+      "url": "https://www.petvoyage.ai/airlines/finnair",
+      "checkedAt": "2026-11-25T00:08:15.318Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/finnair",
+      "status200": true,
+      "expected": [
+        {
+          "text": "eight weeks",
+          "present": true
+        },
+        {
+          "text": "To Australia: unavailable",
+          "present": true
+        },
+        {
+          "text": "open-top water",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/finnair",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "Emirates",
+      "code": "EK",
+      "url": "https://www.petvoyage.ai/airlines/emirates",
+      "checkedAt": "2026-11-25T00:08:15.383Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/emirates",
+      "status200": true,
+      "expected": [
+        {
+          "text": "No ordinary cabin pets",
+          "present": true
+        },
+        {
+          "text": "one-third gestation",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/emirates",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "Nippon Cargo Airlines",
+      "code": "KZ",
+      "url": "https://www.petvoyage.ai/airlines/nippon-cargo-airlines",
+      "checkedAt": "2026-11-25T00:08:15.437Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/nippon-cargo-airlines",
+      "status200": true,
+      "expected": [
+        {
+          "text": "being verified",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/nippon-cargo-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "All Nippon Airways",
+      "code": "NH",
+      "url": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+      "checkedAt": "2026-11-25T00:08:15.490Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+      "status200": true,
+      "expected": [
+        {
+          "text": "four months",
+          "present": true
+        },
+        {
+          "text": "April 1, 2026",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/all-nippon-airways",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "Air Transat",
+      "code": "TS",
+      "url": "https://www.petvoyage.ai/airlines/air-transat",
+      "checkedAt": "2026-11-25T00:08:15.543Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/air-transat",
+      "status200": true,
+      "expected": [
+        {
+          "text": "twelve weeks",
+          "present": true
+        },
+        {
+          "text": "Senegal",
+          "present": true
+        },
+        {
+          "text": "six months",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/air-transat",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "EVA Air",
+      "code": "BR",
+      "url": "https://www.petvoyage.ai/airlines/eva-air",
+      "checkedAt": "2026-11-25T00:08:15.597Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/eva-air",
+      "status200": true,
+      "expected": [
+        {
+          "text": "four months",
+          "present": true
+        },
+        {
+          "text": "B787",
+          "present": true
+        },
+        {
+          "text": "Presa Canario",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/eva-air",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "China Airlines",
+      "code": "CI",
+      "url": "https://www.petvoyage.ai/airlines/china-airlines",
+      "checkedAt": "2026-11-25T00:08:15.685Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/china-airlines",
+      "status200": true,
+      "expected": [
+        {
+          "text": "ten weeks",
+          "present": true
+        },
+        {
+          "text": "February 1, 2025",
+          "present": true
+        },
+        {
+          "text": "B738/32C",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/china-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "Seaborne Airlines",
+      "code": "BB",
+      "url": "https://www.petvoyage.ai/airlines/seaborne-airlines",
+      "checkedAt": "2026-11-25T00:08:15.784Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/seaborne-airlines",
+      "status200": true,
+      "expected": [
+        {
+          "text": "Seaborne-operated seaplanes",
+          "present": true
+        },
+        {
+          "text": "85°F",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/seaborne-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "Turkish Airlines",
+      "code": "TK",
+      "url": "https://www.petvoyage.ai/airlines/turkish-airlines",
+      "checkedAt": "2026-11-25T00:08:15.859Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/turkish-airlines",
+      "status200": true,
+      "expected": [
+        {
+          "text": "Pigeons",
+          "present": true
+        },
+        {
+          "text": "Etlik",
+          "present": true
+        },
+        {
+          "text": "December 27,2023",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/turkish-airlines",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "SKY express",
+      "code": "GQ",
+      "url": "https://www.petvoyage.ai/airlines/sky-express",
+      "checkedAt": "2026-11-25T00:08:15.906Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/sky-express",
+      "status200": true,
+      "expected": [
+        {
+          "text": "twelve weeks",
+          "present": true
+        },
+        {
+          "text": "only on ATR aircraft",
+          "present": true
+        },
+        {
+          "text": "21 days",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/sky-express",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    },
+    {
+      "name": "SkyAlps",
+      "code": "BQ",
+      "url": "https://www.petvoyage.ai/airlines/skyalps",
+      "checkedAt": "2026-11-25T00:08:15.947Z",
+      "method": "Fresh public HTTPS server-rendered response",
+      "passed": true,
+      "finalUrl": "https://www.petvoyage.ai/airlines/skyalps",
+      "status200": true,
+      "expected": [
+        {
+          "text": "12 weeks",
+          "present": true
+        },
+        {
+          "text": "United Kingdom",
+          "present": true
+        },
+        {
+          "text": "45 ×23 ×45",
+          "present": true
+        }
+      ],
+      "canonical": "https://www.petvoyage.ai/airlines/skyalps",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "forbidden": [],
+      "indexing": {
+        "google": "Not verified: authorized Search Console URL Inspection unavailable",
+        "bing": "Not verified: authorized Bing Webmaster URL Inspection unavailable",
+        "sitemapSubmission": "Not verified; sitemap membership alone does not prove submission or indexing"
+      }
+    }
+  ]
+}

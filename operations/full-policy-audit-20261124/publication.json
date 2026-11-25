@@ -39,12 +39,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/air-india",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.313Z",
+          "checkedAt": "2026-11-25T00:08:41.479Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Cabin 10 kg, minimum eight weeks, advance booking and carrier/document rules; conflicting route direction wording remains qualified.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Contour Airlines",
@@ -69,12 +72,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/contour-airlines",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.411Z",
+          "checkedAt": "2026-11-25T00:08:41.561Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "USD150 each way and maximum three cabin containers, replacing free-pet/two-container wording.",
+      "effectiveDateNote": "2026-07-01",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Etihad Airways",
@@ -106,12 +112,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/etihad-airways",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.477Z",
+          "checkedAt": "2026-11-25T00:08:41.613Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Sixteen-week minimum, current USD399 cabin fee, document deadlines and directional destination exclusions.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Virgin Atlantic",
@@ -143,12 +152,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/virgin-atlantic",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.557Z",
+          "checkedAt": "2026-11-25T00:08:41.663Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Current separate pet-cargo product unavailable; no restart date claimed.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "JetBlue Airways",
@@ -180,12 +192,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/jetblue-airways",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.608Z",
+          "checkedAt": "2026-11-25T00:08:41.710Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Wrong-airline AI template and unsupported historical price removed; passenger-count conflict, general age and current fee unresolved.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "unsupported-content-withheld"
     },
     {
       "name": "Euroairlines, S.L.",
@@ -218,12 +233,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/euroairlines-sl",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.655Z",
+          "checkedAt": "2026-11-25T00:08:41.762Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Unsupported acceptance, microchip, vaccination and parasite assertions withheld.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "unsupported-content-withheld"
     },
     {
       "name": "ABX Air",
@@ -258,12 +276,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/abx-air",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.705Z",
+          "checkedAt": "2026-11-25T00:08:41.811Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Unsupported pet-acceptance, vaccination, parasite and document claims withheld.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "unsupported-content-withheld"
     },
     {
       "name": "Virgin Australia",
@@ -306,12 +327,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/virgin-australia",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.791Z",
+          "checkedAt": "2026-11-25T00:08:41.869Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Operating cabin service; age/health branches, 8–16-week flight-duration restriction and route booking windows.",
+      "effectiveDateNote": "Linked terms dated 2025-10-13; route booking windows separately qualified",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "WestJet",
@@ -341,12 +365,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/westjet",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.869Z",
+          "checkedAt": "2026-11-25T00:08:41.967Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Checked-only holiday embargo, destination directions, Iceland and heat restrictions; no year-round holiday ban.",
+      "effectiveDateNote": "Recurring Dec18–Jan4; heat dates route-specific; adoption unstated",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Air China",
@@ -376,12 +403,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/air-china",
           "status": 200,
-          "checkedAt": "2026-11-24T23:53:59.952Z",
+          "checkedAt": "2026-11-25T00:08:42.049Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "U.S.-bound dog suspension includes checked and guide/hearing dogs; ordinary cabin acceptance not inferred.",
+      "effectiveDateNote": "Suspension from 2025-02-01; no resumption stated",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Allegiant Air",
@@ -416,12 +446,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/allegiant-air",
           "status": 200,
-          "checkedAt": "2026-11-24T23:54:00.016Z",
+          "checkedAt": "2026-11-25T00:08:42.099Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Eight-week minimum, current soft/hard carrier limits, USD50 per carrier/segment and no ordinary hold service.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Provincial Airlines",
@@ -454,12 +487,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/provincial-airlines",
           "status": 200,
-          "checkedAt": "2026-11-24T23:54:00.070Z",
+          "checkedAt": "2026-11-25T00:08:42.145Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Ten-week cabin/checked versus eight-week cargo minimum; dated holiday embargo and Air Borealis cargo qualification.",
+      "effectiveDateNote": "Checked embargo 2026-12-18 through 2027-01-01",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Central Mountain Air",
@@ -488,12 +524,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/central-mountain-air",
           "status": 200,
-          "checkedAt": "2026-11-24T23:54:00.133Z",
+          "checkedAt": "2026-11-25T00:08:42.537Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Ten-week floor, current carrier/capacity rules and accompanied checked service with holiday embargo.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Frontier Airlines",
@@ -522,12 +561,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/frontier-airlines",
           "status": 200,
-          "checkedAt": "2026-11-24T23:54:00.178Z",
+          "checkedAt": "2026-11-25T00:08:42.599Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Eight-week domestic dog/cat floor and no new ordinary-pet international bookings; unsupported blanket health flags removed.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Kenya Airways",
@@ -566,12 +608,15 @@
         {
           "url": "https://www.petvoyage.ai/airlines/kenya-airways",
           "status": 200,
-          "checkedAt": "2026-11-24T23:54:00.228Z",
+          "checkedAt": "2026-11-25T00:08:42.656Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Ordinary pets cargo only; service dogs separate; obsolete 2021 U.S. no-paperwork advice replaced.",
+      "effectiveDateNote": "Not stated by reviewed source; checked 2026-11-24",
+      "publicationKind": "scoped-verified-correction"
     },
     {
       "name": "Canada",
@@ -598,7 +643,7 @@
         {
           "url": "https://www.petvoyage.ai/country/Canada?petType=dog",
           "status": 200,
-          "checkedAt": "2026-11-24T23:54:00.345Z",
+          "checkedAt": "2026-11-25T00:08:42.782Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
@@ -606,21 +651,25 @@
         {
           "url": "https://www.petvoyage.ai/country/Canada?petType=cat",
           "status": 200,
-          "checkedAt": "2026-11-24T23:54:00.748Z",
+          "checkedAt": "2026-11-25T00:08:42.857Z",
           "method": "Fresh public HTTPS server-rendered response",
           "expectedPresent": true,
           "actualIndexing": "Unverified; inspection access unavailable"
         }
-      ]
+      ],
+      "changeSummary": "Added personal-dog owner-accompaniment/age certificates and domestic-cat age pathways; preserved separate purpose and origin branches.",
+      "effectiveDateNote": "Reference amended 2025-10-08; age-rule adoption not established",
+      "publicationKind": "scoped-verified-correction"
     }
   ],
   "coverageComplete": false,
-  "liveVerifiedAt": "2026-11-24T23:54:00.749Z",
+  "liveVerifiedAt": "2026-11-25T00:08:42.858Z",
   "followupSourceCommit": "770a19e4125a92a1802157d922658a70bd72a1d2",
   "indexingPublicEvidence": {
     "date": "2026-11-24T23:57:12.244Z",
     "method": "Public site search for updated Canada and Virgin Australia phrases",
     "outcome": "No results returned; inconclusive, not proof of non-indexing",
     "authorizedInspectionAccess": "No Search Console or Bing Webmaster URL Inspection tool available"
-  }
+  },
+  "actualIndexing": "Unverified; authorized Search Console/Bing URL Inspection unavailable. Public searches inconclusive; no negative-indexing conclusion."
 }
