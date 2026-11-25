@@ -6,3 +6,7 @@ uploads/
 
 .staging/
 
+
+# Public IndexNow proof token, deployed separately
+.indexnow-key-name
+/public/50c7d00be3df00d7936deae6300721d8.txt

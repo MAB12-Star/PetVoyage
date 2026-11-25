@@ -1,5 +1,6 @@
 const express = require('express');
 const router = express.Router();
+const airlineQuestions = require('../content/airlineQuestions.json');
 const Airline = require('../models/airline'); // Import the correct Airline model
 const { redirectOldAirlineLinks } = require('../middleware');
 
@@ -43,6 +44,9 @@ router.get('/airlines/:slug', redirectOldAirlineLinks, async (req, res) => {
       airline.ImprovedPetPolicySummary='This airline identity or full pet policy is being verified. Source-linked fee references in Scout are not confirmation that a pet can travel on a particular itinerary. Please confirm the operating airline, route and transport method.';
     }
     const airlineName = airline.name || 'This Airline';
+    const policyQuestions = (airline.identityReview?.policyNeedsReview || ['blocked','archived'].includes(airline.identityReview?.status)) ? null : airlineQuestions[airline.slug] || null;
+    const knownDates = [airline.updatedAt, airline.createdAt, policyQuestions?.updatedAt].filter(Boolean).map(value => new Date(value)).filter(date => !Number.isNaN(date.getTime()));
+    const contentModified = knownDates.length ? new Date(Math.max(...knownDates.map(date => date.getTime()))).toISOString() : undefined;
 
     // ✅ ALWAYS use canonical base URL (avoid http behind proxy)
     const base = (process.env.BASE_URL || 'https://www.petvoyage.ai').replace(/\/+$/, '');
@@ -83,9 +87,8 @@ router.get('/airlines/:slug', redirectOldAirlineLinks, async (req, res) => {
         }
       },
       "image": ogImage,
-      "dateModified": new Date(
-        airline.updatedAt || airline.createdAt || Date.now()
-      ).toISOString()
+      "dateModified": contentModified,
+      ...(policyQuestions ? {citation:policyQuestions.sources.map(source=>source.url)} : {})
     };
 
     res.render('regulations/showAirline', {
@@ -101,17 +104,17 @@ router.get('/airlines/:slug', redirectOldAirlineLinks, async (req, res) => {
       link,
 
       // ✅ Structured data
-      jsonLd,
+      jsonLd, policyQuestions,
 
       ImprovedPetPolicySummary:
         airline.ImprovedPetPolicySummary || 'No pet policy summary available.',
 
       // SEO Metadata
       title: `${airlineName} Pet Policy | PetVoyage`,
-      metaDescription: `Review the pet travel policy for ${airlineName}. See if your pet can fly in the cabin, cargo, or as a service animal.`,
+      metaDescription: `Review ${airlineName} pet rules: cabin eligibility, checked pets, separate cargo, carrier limits, fee references and route restrictions.`,
       metaKeywords: `${airlineName} pet policy, fly with pets ${airlineName}, ${airlineName} cabin cargo pet rules`,
       ogTitle: `${airlineName} Pet Policy`,
-      ogDescription: `Everything you need to know about flying with pets on ${airlineName}. Updated airline regulations and pet travel rules.`,
+      ogDescription: `Review ${airlineName} pet rules, carrier limits, fee references and route restrictions. Confirm acceptance and entry requirements for your trip.`,
       ogImage,
       ogUrl: link,
       twitterTitle: `Pet Travel with ${airlineName}`,

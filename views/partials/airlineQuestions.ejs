@@ -1,0 +1,11 @@
+<% if (typeof policyQuestions !== 'undefined' && policyQuestions && policyQuestions.questions.length) { %>
+<section class="pv-policy-panel" id="pet-travel-questions" aria-labelledby="pet-travel-questions-title">
+  <h2 id="pet-travel-questions-title"><%= airline.name %> pet travel questions</h2>
+  <% for (const item of policyQuestions.questions) { %>
+    <h3><%= item.question %></h3><p><%= item.answer %></p>
+  <% } %>
+  <p class="pv-policy-muted">Sources checked <%= policyQuestions.sourcesChecked %>. Confirm current eligibility and arrangements before booking.</p>
+  <% for (const source of policyQuestions.sources) { %><p><a href="<%= source.url %>" target="_blank" rel="noopener noreferrer"><%= source.title %> ↗</a></p><% } %>
+  <p><a href="/getCountryRegulationList">Explore country and pet-type requirements →</a> · <a href="/guides/plan-your-first-pet-trip">Prepare your pet travel plan →</a></p>
+</section>
+<% } %>

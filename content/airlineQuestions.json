@@ -1,0 +1,30 @@
+{
+  "american-airlines": {
+    "updatedAt": "2026-11-25T14:46:36.622Z",
+    "sourcesChecked": "2026-11-25",
+    "sources": [
+      {
+        "title": "American Airlines: traveling with pets",
+        "url": "https://www.aa.com/web/i18n/travel-info/special-assistance/pets.html"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can I bring a dog or cat in the cabin on American Airlines?",
+        "answer": "Eligible cats and dogs can travel in the cabin in a carrier that fits under the seat. Age, route, aircraft, carrier and seating restrictions apply. Confirm your pet’s eligibility and space on every operating flight with American."
+      },
+      {
+        "question": "Who can check a pet as baggage on American Airlines?",
+        "answer": "American accepts checked pets only for eligible active-duty U.S. military and U.S. State Department Foreign Service personnel traveling on official orders. Ordinary travelers should review cabin eligibility or arrange separate cargo transport through American PetEmbark."
+      },
+      {
+        "question": "Does buying a passenger ticket reserve space for my pet?",
+        "answer": "No. Confirm pet acceptance, available space and the applicable pet charge with the airline. A passenger reservation alone does not confirm a pet arrangement."
+      },
+      {
+        "question": "Do American Airlines pet rules replace country entry requirements?",
+        "answer": "No. Airline acceptance and government entry requirements are separate. Check the rules for your pet, origin, destination, connections and return journey, including any age and travel-history conditions."
+      }
+    ]
+  }
+}

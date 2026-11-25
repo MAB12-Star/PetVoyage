@@ -2,6 +2,7 @@
 const express = require('express');
 const router = express.Router();
 const planningGuides = require('../content/guides.json');
+const airlineQuestions = require('../content/airlineQuestions.json');
 
 const Story = require('../models/story');
 const Airline = require('../models/airline');
@@ -131,7 +132,7 @@ async function buildSitemapData(req) {
     .filter(a => a.slug)
     .map(a => ({
       loc: `${origin}/airlines/${a.slug}`,
-      lastmod: modificationDate(a.updatedAt, a.createdAt),
+      lastmod: modificationDate(...[a.updatedAt, a.createdAt, airlineQuestions[a.slug]?.updatedAt].filter(Boolean).sort((x,y)=>new Date(y)-new Date(x))),
       changefreq: 'weekly',
       priority: '0.8',
       name: a.name || a.slug
