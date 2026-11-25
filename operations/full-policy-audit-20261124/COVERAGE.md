@@ -4,11 +4,11 @@
 
 The three specialist research files cover all **131 active airline records** (indices 0–130). The **35 archived/blocked airline records are excluded**. Coverage means a research/source attempt; it does not mean every pertinent requirement has been checked. No production database snapshot was used to build this report.
 
-90 airline records have at least one category with selected official airline evidence. The remaining 41 have no category established beyond gaps, inaccessible/historical sources or unreviewed content. None has a complete government cross-check.
+In the initial evidence matrix, 90 airline records had at least one category with selected official airline evidence. The remaining 41 initially had no category established beyond gaps, inaccessible/historical sources or unreviewed content. None has a complete government cross-check.
 
 ## Published corrections
 
-Two batches: 23 airlines received source-supported corrections; unsupported content was removed/withheld in four other records. Canada received age-specific dog/cat additions. All 29 directly affected policy URLs passed live content checks. See [publication.json](publication.json) and [live-verification.json](live-verification.json), plus [second-publication.json](second-publication.json) and [second-live-verification.json](second-live-verification.json). The category counts below remain the initial research baseline; publication does not certify a complete policy. Google/Bing indexing is unverified; public site search was inconclusive and authorized URL Inspection is unavailable.
+Two batches plus the GOL follow-up: 24 airlines received source-supported corrections; unsupported content was removed/withheld in four other records. Canada received age-specific dog/cat additions. All 30 directly affected policy URLs passed live content checks. See [publication.json](publication.json) and [live-verification.json](live-verification.json), plus [second-publication.json](second-publication.json) and [second-live-verification.json](second-live-verification.json). The category counts below remain the initial research baseline; publication does not certify a complete policy. Google/Bing indexing is unverified; public site search was inconclusive and authorized URL Inspection is unavailable.
 
 ## Category coverage
 
@@ -104,3 +104,9 @@ Canada: [dog requirements](https://www.petvoyage.ai/country/Canada?petType=dog-p
 Species selection: Canada, Ecuador and Montenegro shortcuts now resolve correctly. Unsupported animal categories return404 instead of another species. Ten dog/cat shortcut URLs and an unsupported-species case were checked. Origin matching was tested with fixtures; these ten live pages had no origin-map entries to exercise. See species-route-verification.json.
 
 JetBlue blocker: current November3 contract and Help disagree on one versus two pets per passenger; current general age and fee remain unverified. Keep the review gate. See b6-current-contract-followup.json. Other source conflicts and inaccessible content remain explicit in the matrix. No complete-airline or complete-country certification.
+
+## GOL follow-up — published and live verified
+
+G3 now has visible cabin eligibility, carrier sizes, route restrictions, health/vaccination and assistance sections. Added current regional fees in BRL/USD: Brazil200/250 or45/50; South America1000/1050 or200/210; other international1100/1250 or220/250 (more/less than48hours, per pet/segment). Sale-market currency and local-tax conditions apply. The old conflicting comparison table is hidden (display:none); current rendered fee blocks were verified in the browser. Current embedded cabin terms supply the previously missed carrier dimensions and check-in details. Dog&Cat+Espaco checked service and GOLLOG dog/cat cargo are explicitly suspended; other-species cargo needs separate approval.
+
+[Publication and official sources](../gol-followup-20261124/publication.json), [live verification](../gol-followup-20261124/live-verification.json). Source adoption date not stated; checked November24,2026. This does not certify the guide’s country-law checklists. Future source reviews must inspect linked live iframes, expandable terms and actual visibility before treating hidden legacy markup as a current contradiction.

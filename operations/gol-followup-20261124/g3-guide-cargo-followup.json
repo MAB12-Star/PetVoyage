@@ -1,0 +1,243 @@
+{
+  "airlineCode": "G3",
+  "checkedAt": "2026-11-24",
+  "researchOnly": true,
+  "publicationStatus": "prepared-unpublished-by-specialist",
+  "parentSoleWriter": true,
+  "scope": "GOL current linked documentation guide and GOLLOG service availability. Fee reconciliation remains parent-owned.",
+  "sources": [
+    {
+      "id": "main",
+      "url": "https://www.voegol.com.br/servicos-gol/viajando-com-animais",
+      "checkedAt": "2026-11-24",
+      "method": "Current official page opened; selected visible pet blocks read.",
+      "effectiveFrom": null,
+      "notes": "Visible service-specific restrictions and cargo notices take precedence over contradictory comparison/marketing copy."
+    },
+    {
+      "id": "guide",
+      "url": "https://www.voegol.com.br/documents/d/guest/gol_regras-e-documentacao-viajando-com-animais_ago-2026-pdf",
+      "checkedAt": "2026-11-24",
+      "method": "Link99 from current main page followed; all13pages of extracted PDF text reviewed.",
+      "effectiveFrom": null,
+      "versionNote": "Filename indicates August2026; do not invent a dated effective commencement."
+    },
+    {
+      "id": "cargo",
+      "url": "https://www.gollog.com.br/solucoes-gollog/gollog-animais",
+      "checkedAt": "2026-11-24",
+      "method": "Current official service page and suspension banner read.",
+      "effectiveFrom": null
+    },
+    {
+      "id": "cargoFAQ",
+      "url": "https://www.gollog.com.br/informacoes/transporte-de-animais",
+      "checkedAt": "2026-11-24",
+      "method": "Current official animal transport page read; suspension banner and operational FAQ reviewed.",
+      "effectiveFrom": null
+    },
+    {
+      "id": "notice",
+      "url": "https://www.voegol.com.br/gol-informa-noticia/servico-de-transporte-de-caes-e-gatos",
+      "checkedAt": "2026-11-24",
+      "method": "Current cargo-page suspension link followed; dated GOL notice read.",
+      "publishedAt": "2024-05-23",
+      "effectiveFrom": null,
+      "note": "Historical notice alone would not prove current status; two current cargo pages still display and link its suspension."
+    }
+  ],
+  "guideEvidence": {
+    "status": "Selected airline checklist evidence; country laws not independently verified",
+    "ordinaryCabin": {
+      "minimumAgeMonths": 6,
+      "healthCertificateValidityCalendarDays": 10,
+      "healthCertificateMustStateFitToFly": true,
+      "originalDocuments": true,
+      "firstRabiesDoseMinimumDaysBeforeTravel": 30,
+      "boosterWaitingPeriodWaived": true,
+      "withinYearVaccineWordingNeedsQualification": true,
+      "weaning": "not-stated",
+      "mixedCarrierReservations": "Dog&Cat not accepted with other-airline segments"
+    },
+    "passportAlternative": {
+      "BrazilClinicalExamValidityDays": 30,
+      "internationalVetEntryBeforeDepartureDays": 10,
+      "internationalAcceptance": "destination-dependent"
+    },
+    "destinationChecklistPendingGovernment": {
+      "Carajas": {
+        "direction": "to/embarkation",
+        "ICMBioAdvanceDays": 5
+      },
+      "FernandoDeNoronha": {
+        "direction": "to",
+        "prohibitedWithExceptionalAuthorization": true
+      },
+      "EU": {
+        "direction": "entry",
+        "originScopeUnspecified": true,
+        "microchipBeforeOrSameDayRabies": true,
+        "titerBloodDaysAfterRabies": 30,
+        "bloodToCVIDays": 90,
+        "noncommercialOwnerWithinDays": 5
+      },
+      "Portugal": {
+        "direction": "entry",
+        "arrivalNoticeRecommendedHours": 48
+      },
+      "Mexico": {
+        "direction": "entry",
+        "brachycephalicOwnerResponsibilityLetter": true
+      },
+      "Paraguay": {
+        "direction": "entry",
+        "chipBeforeOrSameDayRabies": true,
+        "dogVaccines": "V8/V10",
+        "catVaccines": "triple/quadruple",
+        "parasitesInternalExternalDaysBeforeCVI": 15
+      },
+      "Uruguay": {
+        "direction": "entry",
+        "microchip": true,
+        "parasitesInternalExternalDaysBeforeCVI": 15,
+        "negativeLeishmaniasisTestDaysBeforeTravel": 60
+      },
+      "Suriname": {
+        "direction": "entry",
+        "microchip": true,
+        "parasitesInternalExternalDaysBeforeCVI": 15
+      },
+      "Venezuela": {
+        "direction": "entry",
+        "microchip": true,
+        "parasitesInternalExternalDaysBeforeCVI": 15,
+        "INSAIPermit": true,
+        "SpanishOrSwornTranslation": true
+      },
+      "CostaRica": {
+        "direction": "entry",
+        "microchip": true,
+        "dogVaccines": "distemper/hepatitis/parvovirus/leptospirosis",
+        "catVaccines": "rhinotracheitis/calicivirus/panleukopenia",
+        "parasitesInternalExternalDaysBeforeCVI": 15
+      },
+      "Aruba": {
+        "direction": "entry",
+        "originRestriction": "South/Central America; relocation exception requires approval",
+        "importApproval": true,
+        "healthCertificateUnderDays": 14
+      }
+    },
+    "references": {
+      "healthAgeRabiesPassport": "PDFpages2–4",
+      "mixedCarrierOriginals": "PDFpages5–6",
+      "countries": "PDFpages7–12",
+      "carrierDimensions": "No numerical cabin-carrier dimensions in this current guide."
+    }
+  },
+  "mainEvidence": {
+    "cabinCombinedWeightKg": 12,
+    "caracasCombinedWeightKg": 6,
+    "caracasDirection": "origin OR destination",
+    "cabinNotAvailableBothDirections": [
+      "Fernando de Noronha",
+      "United States",
+      "Europe"
+    ],
+    "checkedDogCatPlusEspaco": "suspended",
+    "position": "Under-seat; no first-row or emergency-exit seating.",
+    "serviceExceptions": "Guide/hearing dogs have separate free service rules; ESAN not accepted as that service.",
+    "numericFees": "Parent handles separately; no duplicated fee patch here."
+  },
+  "cargoEvidence": {
+    "dogCatService": "suspended",
+    "corroboratingSourceIds": [
+      "cargo",
+      "cargoFAQ",
+      "notice"
+    ],
+    "otherSpecies": "Birds/reptiles/wildlife may be considered separately; not blanket approval.",
+    "generalCrate": "Rigid, escape-proof, ventilated, absorbent-lined and labeled; species-appropriate natural fit.",
+    "maximumCrateHeightCm": 82,
+    "minimumAge": "not-established-for-other-species",
+    "domesticBirdDocuments": "10-day health certificate, GTA and applicable wildlife/commercial evidence.",
+    "availabilityWarning": "Do not market unlimited-weight dogs/cats as available merely from main-page marketing.",
+    "datedNoticeSummary": "GOL'sMay23,2024 notice says sales of both GOLLOG dog/cat and Dog&Cat+Espaco hold services remain suspended; current cargo banners corroborate."
+  },
+  "resolvedAndUnresolvedConflicts": [
+    {
+      "topic": "Main marketing advertises all-species/unlimited-weight GOLLOG",
+      "resolution": "Current product-specific cargo/FAQ banners explicitly suspend dogs/cats; linked notice corroborates. Publish dog/cat suspension and qualify other species, not a universal cargo closure."
+    },
+    {
+      "topic": "Main comparison still advertises30kg Dog&Cat+Espaco",
+      "resolution": "Current main explicit suspension block controls over comparison row."
+    },
+    {
+      "topic": "Guide has EU/Portugal entry checklist while main excludes Europe cabin",
+      "resolution": "Document checklist does not establish GOL service availability. Keep current Europe cabin exclusion; no inference that cabin accepts EU-bound ordinary pets."
+    },
+    {
+      "topic": "Guide describes Fernando de Noronha exceptional entry authorization",
+      "resolution": "A government exception does not override GOL's both-direction cabin service exclusion."
+    },
+    {
+      "topic": "Rabies generic more-than30days/less-than1year versus booster waiver",
+      "resolution": "Specific first-dose30-day rule/booster waiver can be described as airline guidance. Do not require a30-day wait after every booster; verify treatment of longer licensed vaccine validity before a universal expiry rule."
+    },
+    {
+      "topic": "Country paragraphs without origin/history scope",
+      "resolution": "Keep pending government review. In particular EU titer/CVI timing must not be applied to every origin; Aruba origin ban/exception needs current DVG corroboration."
+    }
+  ],
+  "recommendedFieldWork": [
+    {
+      "field": "ImprovedPetPolicySummary",
+      "action": "Add age and documentation section from guideEvidence. Preserve parent-approved visible12kg/Caracas6kg and route limitations; add checked/cargo dog/cat suspension with exact scope."
+    },
+    {
+      "field": "inCompartmentDetails",
+      "action": "Add minimum6months,10-day fitness certificate, rabies first-dose30-day timing with booster qualification, originals and mixed-carrier restriction. Numeric cabin dimensions remain unverified in current source."
+    },
+    {
+      "field": "carrierCargoDetails",
+      "action": "Replace any available30kg checked service with explicit Dog&Cat+Espaco suspension. Do not show an available checked-pet price."
+    },
+    {
+      "field": "petCargoDetails",
+      "action": "State GOLLOG dog/cat service is suspended; other species require separate direct approval. Retain verified rigid-crate guidance only in freight context."
+    },
+    {
+      "field": "petItineraryRules",
+      "action": "Keep both-direction ordinary cabin exclusions for U.S./Europe/FEN; Caracas6kg either direction. Country checklist paragraphs must not silently add service availability."
+    },
+    {
+      "field": "healthVaccinations/microchip/parasites/country records",
+      "action": "No blanket mutation from destination checklist. Reconcile each with official government evidence by species/origin/history/purpose/direction."
+    },
+    {
+      "field": "petFeeSchedule",
+      "action": "No specialist change; parent owns reconciliation."
+    }
+  ],
+  "carrierSizeGap": {
+    "currentGuide": "No numeric cabin dimensions",
+    "olderOfficialIndexedSource": "https://static.voegol.com.br/voegol/2025-09-22/SETEMBRO%202025%20-%20ES%20-%20PDF%20DOG%26CAT%20%281%29_compressed.pdf",
+    "olderScope": "Venezuela paragraph gives rigid22×32×43cm and soft24×32×43cm; historical/date-limited evidence only.",
+    "notApprovedAsCurrentGeneralRule": true,
+    "doNotSubstitute": [
+      "GOLLOG82cm freight crate height",
+      "Personal carry-on/bag dimensions"
+    ],
+    "deadOldEnglishGuide": "https://www.voegol.com.br/documents/d/guest/setembro-2025-in-pdf-dog-cat-1-_compressed returned404."
+  },
+  "openGaps": [
+    "Current cabin carrier numeric limits and weaning condition not established; do not invent them.",
+    "Current minimum age/health protocol for GOLLOG non-dog/cat species not established.",
+    "Guide country entry laws require government corroboration before publishing as law.",
+    "GOLLOG FAQ attributes GTA to IBAMA while its product page describes MAPA; do not reproduce agency attribution without government confirmation.",
+    "Old cargo FEN jet-aircraft notice is dated2022; do not treat as a current airport-wide operating ban.",
+    "No exact start/resumption date inferred for current suspensions.",
+    "Guide initial/booster vaccination distinction should remain explicit; licensed-duration conflict not resolved universally."
+  ]
+}

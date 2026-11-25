@@ -9928,8 +9928,8 @@
       "ageEvidence": null,
       "fullyCertified": false,
       "governmentReviewComplete": false,
-      "publicationStatus": "not_determined_by_research_inventory",
-      "publicationNote": "Research only. A proposed correction is not proof of deployment. Root release/change records determine prepared versus published status.",
+      "publicationStatus": "PUBLISHED-live-verified",
+      "publicationNote": "GOL follow-up restored explicit sections and regional fee bands; hidden legacy-price conflict resolved by browser visibility. Current dog/cat checked/cargo suspension established.",
       "researchFile": "c-p-research.json",
       "originalResearchRecord": {
         "inventoryIndex": 63,
@@ -9957,7 +9957,8 @@
         },
         "note": "Main official page fetched and current root corrections noted. This specialist has not reverified linked2026 guide or full age/docs. Published price sections conflict; no extra fee patch.",
         "publicationStatus": "research-only-root-sole-writer"
-      }
+      },
+      "followupEvidence": "../gol-followup-20261124/publication.json"
     },
     {
       "inventoryIndex": 64,
@@ -20328,12 +20329,13 @@
   },
   "publicationOverlay": {
     "checkedAt": "2026-11-25T00:11:06.719Z",
-    "airlineRecordsChanged": 27,
-    "sourceSupportedCorrections": 23,
+    "airlineRecordsChanged": 28,
+    "sourceSupportedCorrections": 24,
     "unsupportedRecordsWithheld": 4,
     "manifestFiles": [
       "publication.json",
-      "second-publication.json"
+      "second-publication.json",
+      "../gol-followup-20261124/publication.json"
     ],
     "notComprehensiveCertification": true
   },

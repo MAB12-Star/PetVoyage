@@ -1,5 +1,5 @@
 {
-  "status": "PUBLISHED-awaiting-live-verification",
+  "status": "PUBLISHED-live-verified",
   "airline": "G3",
   "name": "Gol Transportes Aéreos",
   "publicUrl": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
@@ -56,5 +56,8 @@
     "Marked Dog&Cat+Espaco checked suspension and current GOLLOG dog/cat cargo suspension, preserving other-species scope"
   ],
   "coverage": "Selected GOL operational policy/source expansion; not a complete government country-rule audit",
-  "actualIndexing": "Unverified; no Search Console/Bing URL Inspection access"
+  "actualIndexing": "Unverified; no Search Console/Bing URL Inspection access",
+  "liveVerifiedAt": "2026-11-25T00:42:59.020Z",
+  "deployedSourceCommit": "100da0b808aa1c8b066bc19f7c21ac05293f1b2a",
+  "verification": "Both live currency URLs HTTP200;6 correct rows each; key details and scoped suspensions present; browser tab/currency checks passed"
 }

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/gol-transportes-areos?currency=USD",
+      "status": 200,
+      "prices": [
+        "USD 45.00",
+        "USD 50.00",
+        "USD 200.00",
+        "USD 210.00",
+        "USD 220.00",
+        "USD 250.00"
+      ],
+      "cabinDetailsPresent": true,
+      "healthDetailsPresent": true,
+      "serviceSuspensionsCorrectlyScoped": true,
+      "canonical": "https://www.petvoyage.ai/airlines/gol-transportes-areos?currency=USD",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "checkedAt": "2026-11-25T00:42:58.925Z",
+      "method": "Fresh public HTTPS SSR; browser UI separately checked tabs and currency submission"
+    },
+    {
+      "url": "https://www.petvoyage.ai/airlines/gol-transportes-areos?currency=BRL",
+      "status": 200,
+      "prices": [
+        "BRL 200.00",
+        "BRL 250.00",
+        "BRL 1,000.00",
+        "BRL 1,050.00",
+        "BRL 1,100.00",
+        "BRL 1,250.00"
+      ],
+      "cabinDetailsPresent": true,
+      "healthDetailsPresent": true,
+      "serviceSuspensionsCorrectlyScoped": true,
+      "canonical": "https://www.petvoyage.ai/airlines/gol-transportes-areos?currency=BRL",
+      "robots": "index, follow, max-image-preview:large",
+      "sitemapListed": true,
+      "checkedAt": "2026-11-25T00:42:59.019Z",
+      "method": "Fresh public HTTPS SSR; browser UI separately checked tabs and currency submission"
+    }
+  ],
+  "browserEvidence": {
+    "currentSource": "Visible GOL regional price block; legacy conflicting comparison has display:none ancestor",
+    "currentIframe": "Expanded current embedded Regras Gerais; age, both carrier sizes and check-in reviewed",
+    "live": "Cabin, checked and cargo tabs inspected; BRL currency submission and visible age/carrier details confirmed in browser"
+  },
+  "actualIndexing": "Unverified; authorized Search Console/Bing URL Inspection unavailable; public accessibility/crawlability is not indexing."
+}
