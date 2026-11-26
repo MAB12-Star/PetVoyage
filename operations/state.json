@@ -5,24 +5,17 @@
   "historyVerified": false,
   "notes": "Historical coverage, metrics, approvals and campaign progress are unknown. Consult recovered evidence; do not assume completion.",
   "latestReview": {
-    "date": "2026-11-25",
-    "productionCommit": "eb12c91e6a1968e0247ee3bec15c3dd35517cb65",
-    "store": "13 orders; zero new/updated sinceNov23; 50/122 product sample unchanged",
-    "website": "8 priority pages passed; sitemap745; actual indexing unverified",
-    "published": [
-      {
-        "airline": "Aerolíneas Argentinas",
-        "change": "Cabin minimum12weeks generally;16weeks to/fromUSA; distinguish CDC6months for entering dogs",
-        "fields": 3,
-        "status": "published and live verified",
-        "evidence": "operations/daily-2026-11-25/ar-cabin-age.json"
-      }
-    ],
+    "date": "2026-11-26",
+    "productionCommit": "19d0266a3701136ba25d237999f0132038d9db9b",
+    "published": [],
+    "store": "13 orders; no order delta; 50/122 products unchanged; nonurgent targeted litter-box price/inventory change recorded",
+    "website": "9 priority URLs passed; sitemap745; indexing unverified",
+    "travel": "US–Mexico dog/cat certificate sample and ASKY pathway references: no new discrepancy; full inventory incomplete",
     "coverageIncomplete": true,
     "customerDataChanged": false,
     "spend": 0,
-    "notificationDecision": "NOTIFY",
-    "evidence": "operations/daily-2026-11-25/review.json"
+    "evidence": "operations/daily-2026-11-26/review.json",
+    "notificationDecision": "DONT_NOTIFY"
   },
   "review20261111": {
     "date": "2026-11-11",
@@ -207,5 +200,18 @@
     "spend": 0,
     "notificationDecision": "NOTIFY",
     "evidence": "operations/daily-2026-11-25/review.json"
+  },
+  "review20261126": {
+    "date": "2026-11-26",
+    "productionCommit": "19d0266a3701136ba25d237999f0132038d9db9b",
+    "published": [],
+    "store": "13 orders; no order delta; 50/122 products unchanged; nonurgent targeted litter-box price/inventory change recorded",
+    "website": "9 priority URLs passed; sitemap745; indexing unverified",
+    "travel": "US–Mexico dog/cat certificate sample and ASKY pathway references: no new discrepancy; full inventory incomplete",
+    "coverageIncomplete": true,
+    "customerDataChanged": false,
+    "spend": 0,
+    "evidence": "operations/daily-2026-11-26/review.json",
+    "notificationDecision": "DONT_NOTIFY"
   }
 }

@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-26",
+  "automationId": "petvoyage-daily-operations-review",
+  "status": "completed bounded review; no newly actionable change",
+  "productionCommit": "19d0266a3701136ba25d237999f0132038d9db9b",
+  "process": "app online; legacy PetVoyage stopped as before",
+  "store": {
+    "verifiedDomain": "petsvoyage.myshopify.com",
+    "orders": {
+      "total": 13,
+      "open": 6,
+      "unfulfilled": 8,
+      "createdOrUpdatedSince": "2026-11-25T17:00:00Z",
+      "delta": 0
+    },
+    "products": {
+      "sample": 50,
+      "total": 122,
+      "baseline": "Nov25 live sample",
+      "titleStatusInventoryMinPriceDeltas": 0
+    },
+    "targetedDelta": {
+      "productId": "8417922744492",
+      "description": "Litter box",
+      "minPriceUSD": {
+        "before": 19.14,
+        "after": 20.14
+      },
+      "aggregateInventory": {
+        "before": 40,
+        "after": 30
+      },
+      "actionability": "Nonurgent; no new order evidence, no sales inference, no newly verified stockout",
+      "marketingPriceCheck": "No 19.14/product-ID match in local marketing JSON/MD; no published-price mismatch established"
+    },
+    "knownFollowups": "Collar-description mismatch unchanged; backpack unchanged",
+    "limits": "Supplier availability, fulfillment readiness, all variants and shipping terms not reverified",
+    "readOnly": true
+  },
+  "website": {
+    "checkedAt": "2026-11-26T16:57:37Z",
+    "method": "Direct HTTPS GET; initial HTML parsed without JS, JSON-LD syntax only",
+    "pages": [
+      {
+        "url": "https://www.petvoyage.ai/airlines/american-airlines",
+        "checkedAt": "2026-11-26T16:57:08Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+        "checkedAt": "2026-11-26T16:57:09Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/cathay-pacific",
+        "checkedAt": "2026-11-26T16:57:09Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/air-canada",
+        "checkedAt": "2026-11-26T16:57:11Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+        "checkedAt": "2026-11-26T16:57:12Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+        "checkedAt": "2026-11-26T16:57:12Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+        "checkedAt": "2026-11-26T16:57:13Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+        "checkedAt": "2026-11-26T16:57:14Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/aerolneas-argentinas",
+        "checkedAt": "2026-11-26T16:57:15Z",
+        "http": 200,
+        "canonical": "self",
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "robots": "index, follow, max-image-preview:large",
+        "blockingXRobots": false
+      }
+    ],
+    "sitemap": {
+      "http": 200,
+      "uniqueUrls": 745
+    },
+    "robots": "HTTP200 unchanged wildcard public access; actual verified crawler requests not established",
+    "aaArticleModified": "2026-11-25T14:46:36.622Z stable across two requests",
+    "indexing": {
+      "google": "unverified; no authorized Inspection newly available",
+      "bing": "unverified; no authorized Inspection newly available",
+      "publicEvidence": {
+        "date": "2026-11-26T16:57:34Z",
+        "method": "Direct Google and Bing site queries for AR",
+        "result": "HTTP200, no reliably extracted exact target links; inconclusive, not proof of non-indexing"
+      },
+      "sitemapSubmission": "account-level status unverified",
+      "indexnow": "No repeated submission for unchanged pages"
+    },
+    "newRegressions": 0
+  },
+  "travel": {
+    "priority": {
+      "liveUrls": [
+        "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+        "https://www.petvoyage.ai/country/United%20States?petType=dog",
+        "https://www.petvoyage.ai/country/United%20States?petType=cat"
+      ],
+      "status": 200,
+      "directions": [
+        "US to Mexico dogs: Aug3 2026 inspection-document rule, five-day timing, accredited veterinarian/no APHIS endorsement",
+        "US to Mexico domestic cats: dog NWS document exemption; arrival inspection separate",
+        "Mexico to US dogs: five-day screwworm inspection/certification and authorized Mexican clinical-veterinarian option; CDC/state rules separate",
+        "Mexico to US cats: federal baseline and destination-state overlays separate"
+      ],
+      "sources": [
+        "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+        "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs",
+        "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/cats"
+      ],
+      "result": "No new discrepancy in bounded certificate sample"
+    },
+    "additionalCoverage": {
+      "airline": "ASKY",
+      "code": "KP",
+      "url": "https://www.petvoyage.ai/airlines/asky",
+      "http": 200,
+      "sources": [
+        "https://www.flyasky.com/gh/en/plan/essentials/luggage",
+        "https://www.flyasky.com/lr/en/plan/essentials/animals"
+      ],
+      "checked": "2026-11-26",
+      "effectiveDate": null,
+      "verifiedScope": "Cabin/hold fee brackets, dimensions, >32kg cargo distinction, operating-carrier/codeshare and Ethiopian itinerary exception, 48h contact instruction",
+      "result": "Saved references match bounded official sample",
+      "unverified": "Minimum age, full route/breed acceptance and destination eligibility"
+    },
+    "coverageIncomplete": true,
+    "limits": "No full high-risk/foreign-vaccination, transit-history, state-by-state, birds/other species or complete inventory audit"
+  },
+  "publishedChanges": [],
+  "customerDataChanged": false,
+  "spend": 0,
+  "ownerDiscussion": "General-travel and rebrand are discussions only; no brand or scope migration performed",
+  "preserved": "Untracked marketing media and existing photo audit files retained; previously reported UI issues not treated as new",
+  "notificationDecision": "DONT_NOTIFY",
+  "notificationReason": "No newly actionable issue or new verified policy correction; indexing-access gaps unchanged",
+  "recordedAt": "2026-11-26T16:58:54.565Z"
+}
