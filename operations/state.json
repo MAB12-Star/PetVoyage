@@ -5,17 +5,28 @@
   "historyVerified": false,
   "notes": "Historical coverage, metrics, approvals and campaign progress are unknown. Consult recovered evidence; do not assume completion.",
   "latestReview": {
-    "date": "2026-11-26",
-    "productionCommit": "19d0266a3701136ba25d237999f0132038d9db9b",
-    "published": [],
-    "store": "13 orders; no order delta; 50/122 products unchanged; nonurgent targeted litter-box price/inventory change recorded",
-    "website": "9 priority URLs passed; sitemap745; indexing unverified",
-    "travel": "US–Mexico dog/cat certificate sample and ASKY pathway references: no new discrepancy; full inventory incomplete",
+    "date": "2026-11-27",
+    "productionCommit": "6737d6f8cf043c4aee8672d5c190d98da64b5ee2",
+    "published": [
+      {
+        "airline": "Iberia",
+        "change": "Corrected Madrid-operated hold restrictions for BOS/FOR/SJU/REC/YYZ/IAD, with eligible cabin travel distinguished",
+        "fields": 3,
+        "status": "published and live verified",
+        "evidence": "operations/daily-2026-11-27/iberia-hold-routes.json",
+        "source": "https://www.iberia.com/us/fly-with-iberia/pets/",
+        "effectiveDate": null
+      }
+    ],
+    "store": "13 orders; zero new/updated; first50/122 products unchanged; targeted litter-box inventory30to20 nonurgent, no sales inference",
+    "website": "Nine priority pages passed; sitemap745; actual Google/Bing indexing remains unverified",
+    "travel": "US–Mexico dog/cat review used accessible official mirror/print sources for US export; Iberia bounded hold-route correction published",
     "coverageIncomplete": true,
+    "nextCoverage": "Iberia retained health/government-entry details need a separate source review; full age/breed/origin/transit and complete inventory audit remain incomplete",
     "customerDataChanged": false,
     "spend": 0,
-    "evidence": "operations/daily-2026-11-26/review.json",
-    "notificationDecision": "DONT_NOTIFY"
+    "notificationDecision": "NOTIFY",
+    "evidence": "operations/daily-2026-11-27/review.json"
   },
   "review20261111": {
     "date": "2026-11-11",
@@ -213,5 +224,29 @@
     "spend": 0,
     "evidence": "operations/daily-2026-11-26/review.json",
     "notificationDecision": "DONT_NOTIFY"
+  },
+  "review20261127": {
+    "date": "2026-11-27",
+    "productionCommit": "6737d6f8cf043c4aee8672d5c190d98da64b5ee2",
+    "published": [
+      {
+        "airline": "Iberia",
+        "change": "Corrected Madrid-operated hold restrictions for BOS/FOR/SJU/REC/YYZ/IAD, with eligible cabin travel distinguished",
+        "fields": 3,
+        "status": "published and live verified",
+        "evidence": "operations/daily-2026-11-27/iberia-hold-routes.json",
+        "source": "https://www.iberia.com/us/fly-with-iberia/pets/",
+        "effectiveDate": null
+      }
+    ],
+    "store": "13 orders; zero new/updated; first50/122 products unchanged; targeted litter-box inventory30to20 nonurgent, no sales inference",
+    "website": "Nine priority pages passed; sitemap745; actual Google/Bing indexing remains unverified",
+    "travel": "US–Mexico dog/cat review used accessible official mirror/print sources for US export; Iberia bounded hold-route correction published",
+    "coverageIncomplete": true,
+    "nextCoverage": "Iberia retained health/government-entry details need a separate source review; full age/breed/origin/transit and complete inventory audit remain incomplete",
+    "customerDataChanged": false,
+    "spend": 0,
+    "notificationDecision": "NOTIFY",
+    "evidence": "operations/daily-2026-11-27/review.json"
   }
 }
