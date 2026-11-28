@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-28T17:08:19.321Z",
+  "status": "prepared public question; targeted stored correction saved",
+  "record": "iberia",
+  "storedField": "healthDocumentationDetails",
+  "beforeSentence": "If you are travelling with your dog from a country other than Finland, Ireland, Malta, Norway or Northern Ireland, you must provide proof that it has been vaccinated against tapeworm (Echinococcus multilocularis) no more than 120 hours (5 days) and no less than 24 hours before you arrive at your destination.",
+  "afterSentence": "For non-commercial pet dogs entering Finland, Ireland, Malta, Norway or Northern Ireland, veterinary tapeworm treatment against Echinococcus multilocularis is required 24–120 hours before scheduled arrival and must be recorded in the pet passport or EU health certificate. Dogs travelling directly between those five destinations are exempt. This is parasite treatment, not vaccination; it is not a rule for all EU destinations or for cats.",
+  "publicationStrategy": "Publish independently verified narrow government question using existing reviewed-questions feature; retain gate on full legacy health field and preserve its DB modification timestamp",
+  "wholeHealthGateStillClosed": true,
+  "fullHealthFieldAudited": false,
+  "sources": [
+    {
+      "title": "EU government: travelling with pets",
+      "url": "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm"
+    },
+    {
+      "title": "Irish government: pet dogs entering Ireland",
+      "url": "https://www.pettravel.gov.ie/pets/dogscatsferrets/europe/?country=European+Union"
+    }
+  ],
+  "checked": "2026-11-28",
+  "effectiveDate": null,
+  "scope": "Non-commercial pet dogs, specified destinations and direct-between-five exemption; not a full entry-eligibility determination",
+  "backup": "/home/ec2-user/petvoyage-rollback/iberia-tapeworm-20261128.json",
+  "sourceCommit": "3a81c01e13b1a75a92776c33de0dc5852816e467",
+  "customerDataChanged": false
+}
