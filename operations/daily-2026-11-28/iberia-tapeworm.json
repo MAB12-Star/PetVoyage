@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28T17:08:19.321Z",
-  "status": "prepared public question; targeted stored correction saved",
+  "status": "published and live verified",
   "record": "iberia",
   "storedField": "healthDocumentationDetails",
   "beforeSentence": "If you are travelling with your dog from a country other than Finland, Ireland, Malta, Norway or Northern Ireland, you must provide proof that it has been vaccinated against tapeworm (Echinococcus multilocularis) no more than 120 hours (5 days) and no less than 24 hours before you arrive at your destination.",
@@ -22,6 +22,36 @@
   "effectiveDate": null,
   "scope": "Non-commercial pet dogs, specified destinations and direct-between-five exemption; not a full entry-eligibility determination",
   "backup": "/home/ec2-user/petvoyage-rollback/iberia-tapeworm-20261128.json",
-  "sourceCommit": "3a81c01e13b1a75a92776c33de0dc5852816e467",
-  "customerDataChanged": false
+  "sourceCommit": "14968859ab716007546c81d47e467e569fb44786",
+  "customerDataChanged": false,
+  "live": {
+    "date": "2026-11-28T17:10:10.465Z",
+    "url": "https://www.petvoyage.ai/airlines/iberia",
+    "http": 200,
+    "canonical": "https://www.petvoyage.ai/airlines/iberia",
+    "questionCount": 1,
+    "correctTreatmentAndScope": true,
+    "articleModified": "2026-11-28T17:08:19.321Z",
+    "sitemapLastmod": "2026-11-28T17:08:19.321Z",
+    "legacyHealthStillGated": true,
+    "method": "Fresh direct HTTPS initial HTML and sitemap parsing"
+  },
+  "validation": "131 airline template regressions passed; isolated reviewed-question and unpublished-health gate assertions passed",
+  "indexnow": {
+    "submittedAt": "2026-11-28T17:10:11.682Z",
+    "engine": "IndexNow participating engines",
+    "status": 200,
+    "accepted": true,
+    "ownershipValidation": "see status",
+    "urls": [
+      "https://www.petvoyage.ai/airlines/iberia"
+    ],
+    "indexing": "unverified; acceptance is not indexing"
+  },
+  "indexing": {
+    "google": "unverified; authorized URL Inspection unavailable",
+    "bing": "unverified; authorized URL Inspection unavailable",
+    "publicEvidence": "Nov28 pre-release Google/Bing Iberia site queries inconclusive; no exact target link reliably extracted; no inference of non-indexing or post-release recrawl",
+    "submission": "IndexNow receipt is not indexing"
+  }
 }

@@ -5,28 +5,28 @@
   "historyVerified": false,
   "notes": "Historical coverage, metrics, approvals and campaign progress are unknown. Consult recovered evidence; do not assume completion.",
   "latestReview": {
-    "date": "2026-11-27",
-    "productionCommit": "6737d6f8cf043c4aee8672d5c190d98da64b5ee2",
+    "date": "2026-11-28",
+    "productionCommit": "14968859ab716007546c81d47e467e569fb44786",
     "published": [
       {
         "airline": "Iberia",
-        "change": "Corrected Madrid-operated hold restrictions for BOS/FOR/SJU/REC/YYZ/IAD, with eligible cabin travel distinguished",
-        "fields": 3,
+        "change": "Added independently reviewed government tapeworm-treatment answer; corrected legacy stored sentence without opening the full unreviewed health field",
         "status": "published and live verified",
-        "evidence": "operations/daily-2026-11-27/iberia-hold-routes.json",
-        "source": "https://www.iberia.com/us/fly-with-iberia/pets/",
+        "evidence": "operations/daily-2026-11-28/iberia-tapeworm.json",
+        "sourceChecked": "2026-11-28",
         "effectiveDate": null
       }
     ],
-    "store": "13 orders; zero new/updated; first50/122 products unchanged; targeted litter-box inventory30to20 nonurgent, no sales inference",
-    "website": "Nine priority pages passed; sitemap745; actual Google/Bing indexing remains unverified",
-    "travel": "US–Mexico dog/cat review used accessible official mirror/print sources for US export; Iberia bounded hold-route correction published",
+    "store": "13 orders unchanged; first50/122 products unchanged; targeted litter-box inventory20to40, min20.14 unchanged; no supplier/sales inference",
+    "website": "10 priority URLs passed before release; new Iberia answer and actual modification dates verified after release",
+    "actualIndexing": "Unverified; authenticated Google/Bing inspection gap unchanged; IndexNow accepted actual content update HTTP200",
+    "travel": "US–Mexico dog/cat certificate sample consistent with current official guidance; Iberia dog tapeworm destination/24–120h/treatment correction verified",
     "coverageIncomplete": true,
-    "nextCoverage": "Iberia retained health/government-entry details need a separate source review; full age/breed/origin/transit and complete inventory audit remain incomplete",
+    "nextCoverage": "Remainder of Iberia legacy health/entry details remains unpublished pending full review; complete species/origin/transit/state inventory incomplete",
     "customerDataChanged": false,
     "spend": 0,
     "notificationDecision": "NOTIFY",
-    "evidence": "operations/daily-2026-11-27/review.json"
+    "evidence": "operations/daily-2026-11-28/review.json"
   },
   "review20261111": {
     "date": "2026-11-11",
@@ -248,5 +248,29 @@
     "spend": 0,
     "notificationDecision": "NOTIFY",
     "evidence": "operations/daily-2026-11-27/review.json"
+  },
+  "review20261128": {
+    "date": "2026-11-28",
+    "productionCommit": "14968859ab716007546c81d47e467e569fb44786",
+    "published": [
+      {
+        "airline": "Iberia",
+        "change": "Added independently reviewed government tapeworm-treatment answer; corrected legacy stored sentence without opening the full unreviewed health field",
+        "status": "published and live verified",
+        "evidence": "operations/daily-2026-11-28/iberia-tapeworm.json",
+        "sourceChecked": "2026-11-28",
+        "effectiveDate": null
+      }
+    ],
+    "store": "13 orders unchanged; first50/122 products unchanged; targeted litter-box inventory20to40, min20.14 unchanged; no supplier/sales inference",
+    "website": "10 priority URLs passed before release; new Iberia answer and actual modification dates verified after release",
+    "actualIndexing": "Unverified; authenticated Google/Bing inspection gap unchanged; IndexNow accepted actual content update HTTP200",
+    "travel": "US–Mexico dog/cat certificate sample consistent with current official guidance; Iberia dog tapeworm destination/24–120h/treatment correction verified",
+    "coverageIncomplete": true,
+    "nextCoverage": "Remainder of Iberia legacy health/entry details remains unpublished pending full review; complete species/origin/transit/state inventory incomplete",
+    "customerDataChanged": false,
+    "spend": 0,
+    "notificationDecision": "NOTIFY",
+    "evidence": "operations/daily-2026-11-28/review.json"
   }
 }

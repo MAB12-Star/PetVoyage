@@ -1,0 +1,234 @@
+{
+  "date": "2026-11-28",
+  "productionCommit": "14968859ab716007546c81d47e467e569fb44786",
+  "published": [
+    {
+      "airline": "Iberia",
+      "change": "Added independently reviewed government tapeworm-treatment answer; corrected legacy stored sentence without opening the full unreviewed health field",
+      "status": "published and live verified",
+      "evidence": "operations/daily-2026-11-28/iberia-tapeworm.json",
+      "sourceChecked": "2026-11-28",
+      "effectiveDate": null
+    }
+  ],
+  "store": "13 orders unchanged; first50/122 products unchanged; targeted litter-box inventory20to40, min20.14 unchanged; no supplier/sales inference",
+  "website": "10 priority URLs passed before release; new Iberia answer and actual modification dates verified after release",
+  "actualIndexing": "Unverified; authenticated Google/Bing inspection gap unchanged; IndexNow accepted actual content update HTTP200",
+  "travel": "US–Mexico dog/cat certificate sample consistent with current official guidance; Iberia dog tapeworm destination/24–120h/treatment correction verified",
+  "coverageIncomplete": true,
+  "nextCoverage": "Remainder of Iberia legacy health/entry details remains unpublished pending full review; complete species/origin/transit/state inventory incomplete",
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY",
+  "evidence": "operations/daily-2026-11-28/review.json",
+  "automationId": "petvoyage-daily-operations-review",
+  "storeDetail": {
+    "domain": "petsvoyage.myshopify.com",
+    "orders": {
+      "total": 13,
+      "open": 6,
+      "unfulfilled": 8,
+      "newOrUpdatedSince": "2026-11-27T17:01:00Z",
+      "delta": 0
+    },
+    "productSample": {
+      "reviewed": 50,
+      "total": 122,
+      "baseline": "Nov27 live sample",
+      "titleStatusInventoryMinPriceDeltas": 0
+    },
+    "targetedLitterBox": {
+      "id": "8417922744492",
+      "inventoryBefore": 20,
+      "inventoryAfter": 40,
+      "minPriceUSD": 20.14,
+      "actionability": "Nonurgent; supplier replenishment not established, no sales inference"
+    },
+    "otherTargets": "Backpack and previously recorded collar mismatch unchanged",
+    "limits": "Full catalog/all variants and supplier fulfillment readiness unverified",
+    "mutations": false
+  },
+  "websiteDetail": {
+    "method": "Fresh public HTTPS GETs, initial HTML, JSON-LD syntax only",
+    "checkedAt": "2026-11-28T17:06:17Z",
+    "pages": [
+      {
+        "url": "https://www.petvoyage.ai/airlines/american-airlines",
+        "checkedAt": "2026-11-28T17:05:50Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/gol-transportes-areos",
+        "checkedAt": "2026-11-28T17:05:51Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/cathay-pacific",
+        "checkedAt": "2026-11-28T17:05:52Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/air-canada",
+        "checkedAt": "2026-11-28T17:05:53Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+        "checkedAt": "2026-11-28T17:05:54Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/United%20States?petType=dog",
+        "checkedAt": "2026-11-28T17:05:55Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/United%20States?petType=cat",
+        "checkedAt": "2026-11-28T17:05:56Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Canada?petType=dog-personal-assistance-dog-commercial",
+        "checkedAt": "2026-11-28T17:05:57Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/aerolneas-argentinas",
+        "checkedAt": "2026-11-28T17:05:58Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      },
+      {
+        "url": "https://www.petvoyage.ai/airlines/iberia",
+        "checkedAt": "2026-11-28T17:05:59Z",
+        "http": 200,
+        "selfCanonical": true,
+        "sitemapListed": true,
+        "h1": 1,
+        "jsonLdBlocks": 2,
+        "jsonLdSyntaxValid": true,
+        "indexable": true
+      }
+    ],
+    "sitemap": {
+      "http": 200,
+      "uniqueUrls": 745
+    },
+    "robots": "HTTP200; wildcard public access unchanged; actual engine crawler requests not established",
+    "iberiaPreReleaseDate": "2026-11-27T17:05:49.588Z stable and matching sitemap before actual new content update",
+    "postReleaseEvidence": "operations/daily-2026-11-28/iberia-tapeworm.json",
+    "indexing": {
+      "google": "unverified; no newly accessible URL Inspection",
+      "bing": "unverified; no newly accessible URL Inspection",
+      "publicQueries": "Iberia Google/Bing queries at17:06:15/16UTC HTTP200 but exact links not reliably extracted; inconclusive, not non-indexing or proof of new recrawl",
+      "sitemapSubmission": "Account-level submission unverified"
+    },
+    "newRegressions": 0
+  },
+  "travelDetail": {
+    "priority": {
+      "species": [
+        "dog",
+        "cat"
+      ],
+      "directions": [
+        "US to Mexico",
+        "Mexico to US"
+      ],
+      "liveUrls": [
+        "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+        "https://www.petvoyage.ai/country/United%20States?petType=dog",
+        "https://www.petvoyage.ai/country/United%20States?petType=cat"
+      ],
+      "liveHttp": 200,
+      "sources": [
+        "https://direct.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-mexico",
+        "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/dogs",
+        "https://www.aphis.usda.gov/pet-travel/another-country-to-us-import/cats"
+      ],
+      "checked": "2026-11-28",
+      "result": "No new discrepancy in bounded screwworm certificates/cat exemption and state/CDC overlay comparison"
+    },
+    "iberia": {
+      "sourceEvidence": "operations/daily-2026-11-28/iberia-tapeworm.json",
+      "species": "Non-commercial pet dogs; cats excluded from this specific treatment rule",
+      "destinations": [
+        "Finland",
+        "Ireland",
+        "Malta",
+        "Norway",
+        "Northern Ireland"
+      ],
+      "origins": "Direct travel between the five destinations exempt; other entry/history requirements separate",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/travel/carry/pets-and-other-animals/index_en.htm",
+        "https://www.pettravel.gov.ie/pets/dogscatsferrets/europe/?country=European+Union"
+      ],
+      "checked": "2026-11-28",
+      "effectiveDate": null,
+      "publicationGate": "Full legacy health field still closed; only one independently verified question published",
+      "fullPolicyReviewed": false
+    },
+    "limits": "Remainder of Iberia legacy health/entry details remains unpublished pending full review; complete species/origin/transit/state inventory incomplete"
+  },
+  "provenance": {
+    "baseline": "3a81c01e13b1a75a92776c33de0dc5852816e467",
+    "sourceRelease": "14968859ab716007546c81d47e467e569fb44786",
+    "process": "app online; legacy process stopped; one root writer"
+  },
+  "preserved": "Owner photos, marketing schedules/drafts, untracked media and audit files preserved. No rebrand or general-travel migration performed.",
+  "recordedAt": "2026-11-28T17:11:01.001Z"
+}
