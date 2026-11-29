@@ -1,0 +1,41 @@
+{
+  "status": "published and live verified",
+  "at": "2026-11-29T17:08:16.214Z",
+  "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-spain",
+  "sourceChecked": "2026-11-29",
+  "effectiveDate": null,
+  "sourceMetadataConflict": "Displayed September 2 modification date predates November 2 domestic-approval notice; no travel effective date inferred",
+  "route": "United States to Spain",
+  "species": [
+    "dog",
+    "cat",
+    "ferret"
+  ],
+  "prior": "No vaccine-product warning in origin rules or Iberia FAQ",
+  "corrected": "United States to Spain — dogs, cats and ferrets: USDA APHIS states that Nobivac NXT Rabies does not meet EU entry vaccination requirements; Nobivac 1 and Nobivac 3 meet the vaccine-product requirements. Ask your USDA-accredited veterinarian to verify the product and all other microchip, vaccination timing and certificate requirements. U.S. domestic vaccine approval alone does not establish entry eligibility. Source checked 29 November 2026; the travel restriction effective date is not specified.",
+  "rollback": "/home/ec2-user/petvoyage-rollback/spain-vaccine-20261129.json",
+  "coverageIncomplete": true,
+  "guardRecovery": "Initial Mongoose cast matched no legacy string timestamp; native comparison preserved exact timestamp guard.",
+  "sourceCommit": "4377ce929921f692c16b08f8bbda2c9b1feca347",
+  "live": [
+    {
+      "url": "https://www.petvoyage.ai/airlines/iberia",
+      "http": 200,
+      "warning": true,
+      "canonical": "https://www.petvoyage.ai/airlines/iberia",
+      "robots": "index, follow, max-image-preview:large",
+      "checkedAt": "2026-11-29T17:08:44.220Z",
+      "sitemapListed": true
+    },
+    {
+      "url": "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets",
+      "http": 200,
+      "warning": true,
+      "canonical": "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets",
+      "robots": "index, follow, max-image-preview:large",
+      "checkedAt": "2026-11-29T17:08:46.097Z",
+      "sitemapListed": true
+    }
+  ],
+  "tests": "PASS 131 airline render regressions"
+}
