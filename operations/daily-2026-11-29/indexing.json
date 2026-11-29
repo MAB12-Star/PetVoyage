@@ -1,0 +1,18 @@
+[
+  {
+    "engine": "google",
+    "url": "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets",
+    "http": 200,
+    "checkedAt": "2026-11-29T17:09:59.938Z",
+    "method": "Unauthenticated public site-query GET",
+    "actualIndexing": "unverified; response not reliable URL Inspection evidence"
+  },
+  {
+    "engine": "bing",
+    "url": "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets",
+    "http": 200,
+    "checkedAt": "2026-11-29T17:10:00.152Z",
+    "method": "Unauthenticated public site-query GET",
+    "actualIndexing": "unverified; response not reliable URL Inspection evidence"
+  }
+]

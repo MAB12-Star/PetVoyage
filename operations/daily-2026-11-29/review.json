@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-29",
+  "productionCommit": "4377ce9",
+  "baseline": "f38fcc750762c12c66a020e8078e6c9758e172eb",
+  "published": [
+    {
+      "country": "Spain",
+      "airline": "Iberia",
+      "change": "US-origin dogs/cats/ferrets: APHIS Nobivac NXT Rabies EU-entry exclusion; distinguish Nobivac1/3 vaccine-product eligibility",
+      "status": "published and live verified",
+      "effectiveDate": null,
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-spain",
+      "evidence": "operations/daily-2026-11-29/spain-vaccine.json"
+    }
+  ],
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "orders": 13,
+    "open": 6,
+    "unfulfilled": 8,
+    "newOrUpdated": 0,
+    "sampleReviewed": 50,
+    "totalProducts": 122,
+    "sampleDeltas": 0,
+    "targetedLitterBox": {
+      "inventoryBefore": 40,
+      "inventoryAfter": 30,
+      "minPriceUSD": 20.14,
+      "actionable": false
+    },
+    "supplierReadiness": "unverified",
+    "mutations": false
+  },
+  "website": {
+    "priorityPages": 7,
+    "all200": true,
+    "selfCanonical": true,
+    "sitemapListed": true,
+    "validJsonLdSyntax": true,
+    "uniqueSitemapUrls": 745,
+    "newRegressions": 0,
+    "app": "online",
+    "legacyProcess": "stopped"
+  },
+  "inventory": {
+    "airlineRecords": 166,
+    "publicAirlineSlugs": 165,
+    "countryRecords": 131,
+    "checkedAt": "2026-11-29T17:04:46.783Z",
+    "coverageIncomplete": true
+  },
+  "travel": {
+    "priority": "US–Mexico dog/cat both directions bounded official APHIS comparison no new discrepancy",
+    "newCoverage": "US–Spain vaccine product warning",
+    "sourceChecked": "2026-11-29",
+    "broaderIberiaLegacyHealthField": "remains gated, not reviewed wholesale",
+    "allOriginTransitAgeBreedSpeciesCoverage": "incomplete"
+  },
+  "indexing": {
+    "google": "actual indexing unverified; authenticated URL Inspection unavailable",
+    "bing": "actual indexing unverified; authenticated URL Inspection unavailable",
+    "publicQueryMethod": "Unauthenticated Google/Bing site-query HTTPS GET 2026-11-29T17:05:25Z",
+    "publicQueries": [
+      {
+        "url": "https://www.petvoyage.ai/airlines/iberia",
+        "googleHttp": 200,
+        "bingHttp": 200
+      },
+      {
+        "url": "https://www.petvoyage.ai/country/Mexico?petType=dog-cat",
+        "googleHttp": 200,
+        "bingHttp": 200
+      }
+    ],
+    "interpretation": "Echoes or missing links are inconclusive. No new verified indexing. Sitemap serving distinct from submission.",
+    "sitemapSubmission": "unverified"
+  },
+  "tests": "131 airline render regressions passed; both affected live canonical pages HTTP200 with warning",
+  "coverageIncomplete": true,
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY"
+}
