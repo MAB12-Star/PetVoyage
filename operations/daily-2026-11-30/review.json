@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-30",
+  "checkedAtUtc": "2026-12-01T01:33:40.986Z",
+  "productionBaseline": "81d03677c7b0bc786e16b8b608be0d0a39a2f6d8",
+  "publication": "Database-only additive guarded Spain origin requirement; app code unchanged/no reload required",
+  "published": [
+    {
+      "country": "Spain",
+      "scope": "US-origin dogs, cats and ferrets",
+      "change": "October2026 certificate form deadlines; distinguish veterinary issue and USDA endorsement windows; printedcopy/declaration and military/passport qualifications",
+      "effectiveDates": {
+        "nonCommercial": "2026-10-01",
+        "commercial": "2026-10-17"
+      },
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-spain",
+      "sourceChecked": "2026-11-30",
+      "status": "published and live verified",
+      "evidence": "operations/daily-2026-11-30/spain-certificate.json"
+    }
+  ],
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "orders": 13,
+    "open": 6,
+    "unfulfilled": 8,
+    "newOrUpdated": 0,
+    "products": 122,
+    "sampled": 50,
+    "sampleBaseline": "Nov22 stored50 sample; unchanged consistent with Nov29",
+    "sampleDeltas": 0,
+    "targetedLitterbox": {
+      "before": 30,
+      "after": 20,
+      "minPriceUSD": 20.14,
+      "actionable": false
+    },
+    "supplierReadiness": "unverified",
+    "mutations": false
+  },
+  "website": {
+    "pages": 9,
+    "allHTTP200": true,
+    "selfCanonical": true,
+    "indexable": true,
+    "validJsonLdSyntax": true,
+    "sitemapUnique": 745,
+    "trackedCleanBefore": true,
+    "untrackedPreserved": 4,
+    "app": "online",
+    "legacy": "stopped",
+    "regressions": 0
+  },
+  "travel": {
+    "priority": "US–Mexico dogs/cats both directions bounded APHIS comparison, no new discrepancy",
+    "newCoverage": "Spain U.S.-origin certificates only",
+    "completeInventory": false,
+    "broaderIberiaHealth": "remains gated"
+  },
+  "indexing": {
+    "method": "Unauthenticated Google/Bing site-query GET",
+    "urls": [
+      "https://www.petvoyage.ai/airlines/iberia",
+      "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets"
+    ],
+    "checkedAt": "2026-12-01T01:33:01Z",
+    "allFourHTTP200": true,
+    "actualGoogle": "unverified",
+    "actualBing": "unverified",
+    "inspectionAccess": "unavailable unchanged",
+    "sitemapSubmission": "unverified",
+    "note": "Live accessibility/crawlability/sitemap serving distinct from actual indexing; public responses inconclusive"
+  },
+  "coverageIncomplete": true,
+  "baselineFile": "Referenced October28 release file not present in reconstructed local or production operations; recovered evidence used without inferring full coverage",
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY"
+}

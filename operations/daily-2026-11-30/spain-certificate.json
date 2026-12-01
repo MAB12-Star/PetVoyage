@@ -1,0 +1,36 @@
+{
+  "status": "published and live verified",
+  "at": "2026-12-01T01:33:16.114Z",
+  "route": "United States to Spain",
+  "species": [
+    "dog",
+    "cat",
+    "ferret"
+  ],
+  "originTransit": "U.S. certificate routes only; no all-origin or transit eligibility re-review implied",
+  "effectiveDates": {
+    "nonCommercialForm": "2026-10-01",
+    "commercialForm": "2026-10-17"
+  },
+  "sourceChecked": "2026-11-30",
+  "sources": [
+    "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-spain",
+    "https://www.aphis.usda.gov/sites/default/files/eu-hc-non-commercial-dogs-cats-ferrets-without-treatment.pdf"
+  ],
+  "prior": "Generic third-country ten-day official-authority certificate rule; no October2026 form or veterinary issue/endorsement distinction",
+  "corrected": "United States to Spain — dogs, cats and ferrets: Use the current APHIS-linked EU health certificate for your movement category. The new non-commercial form is required from 1 October 2026; the new commercial form from 17 October 2026. For the USDA-accredited-veterinarian non-commercial certificate route, the certificate is valid for 30 days after veterinary issue, but USDA endorsement must be within 10 days before arrival in the EU. A printed endorsed certificate and the completed, signed owner/designated-person Declaration must accompany the pet. A qualifying U.S. military veterinarian follows a separate route: no USDA endorsement, with non-commercial issue within 10 days before EU arrival. A valid EU pet passport may remove the need for an export certificate; confirm eligibility with your veterinarian. Commercial movements have different rules. Source checked 30 November 2026.",
+  "rollback": "/home/ec2-user/petvoyage-rollback/spain-certificate-20261130.json",
+  "method": "Atomic additive native collection update guarded by exact prior timestamp; no other rule replaced",
+  "coverageIncomplete": true,
+  "live": {
+    "url": "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets",
+    "http": 200,
+    "canonical": "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets",
+    "robots": "index, follow, max-image-preview:large",
+    "verifiedAt": "2026-12-01T01:33:40.986Z",
+    "newFormDatesTimingAndMilitaryException": true,
+    "previousVaccineWarningPreserved": true,
+    "sitemapListed": true,
+    "schemaSyntaxValid": true
+  }
+}
