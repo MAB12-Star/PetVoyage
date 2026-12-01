@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-01",
+  "productionBaseline": "3df304a23a2189d04fca787573969604ff11810e",
+  "published": [
+    {
+      "country": "Portugal",
+      "route": "United States to Portugal",
+      "species": [
+        "dog",
+        "cat",
+        "ferret"
+      ],
+      "change": "Added Nobivac NXT Rabies EU-entry exclusion and distinguish Nobivac1/3 vaccine-product eligibility",
+      "effectiveDate": null,
+      "sourceChecked": "2026-12-01",
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-portugal",
+      "status": "published and live verified",
+      "evidence": "operations/daily-2026-12-01/portugal-vaccine.json"
+    }
+  ],
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "orders": 13,
+    "open": 6,
+    "unfulfilled": 8,
+    "updatedOrders": 0,
+    "first50ProductSample": "unchanged",
+    "catalogBefore": 122,
+    "catalogAfter": 123,
+    "newProduct": {
+      "id": "9746117492908",
+      "title": "COOWONE Clip-On Dog Treat Pouch",
+      "status": "ACTIVE online-store published",
+      "inventory": 20,
+      "minPriceUSD": 10.19,
+      "createdAt": "2026-12-01T16:49:56Z",
+      "interpretation": "Do not infer unauthorized duplication; no undo"
+    },
+    "litterbox": {
+      "inventory": 20,
+      "minPriceBefore": 20.14,
+      "minPriceAfter": 19.14
+    },
+    "supplierReadiness": "unverified",
+    "mutations": false
+  },
+  "website": {
+    "checkedAt": "2026-12-01T17:04:34–17:04:35Z",
+    "priorityPages": 9,
+    "allHTTP200": true,
+    "selfCanonical": true,
+    "indexFollow": true,
+    "validJsonLdSyntax": true,
+    "usefulSSR": true,
+    "sitemap745": true,
+    "app": "online",
+    "legacy": "stopped",
+    "trackedCleanBefore": true,
+    "untrackedPreserved": 4,
+    "newRegressions": 0
+  },
+  "travel": {
+    "priority": "US–Mexico dogs/cats both directions bounded official APHIS comparison no new discrepancy",
+    "newCoverage": "Portugal U.S.-origin vaccine-product warning",
+    "remaining": "Full origin/transit/age/breed/species country/airline inventory incomplete; Portugal military certificate qualifier next candidate, not edited"
+  },
+  "indexing": {
+    "urls": [
+      "https://www.petvoyage.ai/airlines/iberia",
+      "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets"
+    ],
+    "checkedAt": "2026-12-01T17:04:35Z",
+    "method": "Unauthenticated Google/Bing site-query GET allfourHTTP200",
+    "portugalEvidence": "operations/daily-2026-12-01/portugal-vaccine.json",
+    "actualGoogle": "unverified",
+    "actualBing": "unverified",
+    "authenticatedInspection": "unavailable unchanged",
+    "sitemapSubmission": "unverified",
+    "interpretation": "Live/crawlability/sitemap serving and public echoes not proof of indexing"
+  },
+  "coverageIncomplete": true,
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY"
+}

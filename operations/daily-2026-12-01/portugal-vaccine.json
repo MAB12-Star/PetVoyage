@@ -1,0 +1,47 @@
+{
+  "status": "published and live verified",
+  "at": "2026-12-01T17:05:51.381Z",
+  "route": "United States to Portugal",
+  "species": [
+    "dog",
+    "cat",
+    "ferret"
+  ],
+  "originTransitScope": "U.S.-origin vaccine-product warning only; no transit/all-origin eligibility re-review",
+  "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-portugal",
+  "sourceChecked": "2026-12-01",
+  "effectiveDate": null,
+  "sourceDateNote": "November2 domestic approval is not the travel effective date; displayed September2 modification predates notice",
+  "prior": "Empty originRequirements; generic rabies rules without product warning",
+  "corrected": "United States to Portugal — dogs, cats and ferrets: USDA APHIS states that Nobivac NXT Rabies does not meet EU entry vaccination requirements; Nobivac 1 and Nobivac 3 meet the vaccine-product requirements. Ask your USDA-accredited veterinarian to verify the product and all other microchip, vaccination timing and certificate requirements. U.S. domestic vaccine approval alone does not establish entry eligibility. Source checked 1 December 2026; the travel restriction effective date is not specified.",
+  "rollback": "/home/ec2-user/petvoyage-rollback/portugal-vaccine-20261201.json",
+  "sourceCommit": "3df304a23a2189d04fca787573969604ff11810e",
+  "deployment": "DB-only additive guarded update; app source unchanged",
+  "live": {
+    "url": "https://www.petvoyage.ai/country/Portugal?petType=dogs-cats-ferrets",
+    "http": 200,
+    "canonical": "https://www.petvoyage.ai/country/Portugal?petType=dogs-cats-ferrets",
+    "robots": "index, follow, max-image-preview:large",
+    "sitemapListed": true,
+    "verifiedAt": "2026-12-01T17:05:51.864Z"
+  },
+  "indexing": [
+    {
+      "engine": "google",
+      "url": "https://www.petvoyage.ai/country/Portugal?petType=dogs-cats-ferrets",
+      "http": 200,
+      "checkedAt": "2026-12-01T17:05:51.686Z",
+      "method": "Unauthenticated public site-query GET",
+      "actualIndexing": "unverified; limited response not reliable inspection"
+    },
+    {
+      "engine": "bing",
+      "url": "https://www.petvoyage.ai/country/Portugal?petType=dogs-cats-ferrets",
+      "http": 200,
+      "checkedAt": "2026-12-01T17:05:51.854Z",
+      "method": "Unauthenticated public site-query GET",
+      "actualIndexing": "unverified; limited response not reliable inspection"
+    }
+  ],
+  "coverageIncomplete": true
+}
