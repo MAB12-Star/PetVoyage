@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-02",
+  "productionBaseline": "22f032b3fc9ce7e256cec1b1429e6068d8ae8591",
+  "published": [
+    {
+      "country": "Portugal",
+      "route": "United States to Portugal",
+      "species": [
+        "dog",
+        "cat",
+        "ferret"
+      ],
+      "change": "Qualified blanket USDA endorsement instruction with official eligible U.S.Army military-vet exception and EU-passport possibility",
+      "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-portugal",
+      "sourceChecked": "2026-12-02",
+      "effectiveDate": null,
+      "status": "published and live verified",
+      "evidence": "operations/daily-2026-12-02/portugal-certificate.json"
+    }
+  ],
+  "store": {
+    "domain": "petsvoyage.myshopify.com",
+    "orders": 13,
+    "open": 6,
+    "unfulfilled": 8,
+    "orderUpdates": 0,
+    "catalog": 123,
+    "first50": "unchanged",
+    "newCOOWONE": "unchanged activepublished20 min10.19",
+    "litterbox": {
+      "id": "8417922744492",
+      "inventoryBefore": 20,
+      "inventoryAfter": 30,
+      "minPriceBefore": 19.14,
+      "minPriceAfter": 11.84,
+      "margin": "unverified",
+      "supplierReadiness": "unverified",
+      "proposed": "Review variant-level cost/margin before promotion; no automatic undo"
+    },
+    "mutations": false
+  },
+  "website": {
+    "pages": 10,
+    "all200": true,
+    "canonical": true,
+    "indexable": true,
+    "usefulSSR": true,
+    "jsonLdSyntax": true,
+    "sitemapUnique": 745,
+    "robotsUnchanged": true,
+    "app": "online",
+    "legacy": "stopped",
+    "untrackedPreserved": 4,
+    "newRegressions": 0
+  },
+  "indexing": {
+    "urls": [
+      "https://www.petvoyage.ai/country/Portugal?petType=dogs-cats-ferrets",
+      "https://www.petvoyage.ai/country/Spain?petType=dogs-cats-ferrets"
+    ],
+    "checkedAt": "2026-12-02T16:57:47Z",
+    "method": "Unauthenticated Google/Bing site-query GET allfour200",
+    "actualGoogle": "unverified",
+    "actualBing": "unverified",
+    "authorizedInspection": "unavailable unchanged",
+    "sitemapSubmission": "unverified",
+    "note": "Public responses inconclusive; no indexing or nonindexing inference"
+  },
+  "travel": {
+    "USMexico": "Bounded dog/cat federal screwworm comparison bothdirections consistent current official sources; three live pages200",
+    "newCoverage": "Portugal U.S.certificate exception",
+    "nextPriority": "New Minnesota banner observed by travel specialist, not audited yet; investigate state scope before any publication",
+    "fullInventory": "incomplete",
+    "originTransitSpeciesCoverage": "incomplete"
+  },
+  "customerDataChanged": false,
+  "spend": 0,
+  "notificationDecision": "NOTIFY"
+}

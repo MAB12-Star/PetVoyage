@@ -1,0 +1,27 @@
+{
+  "status": "published and live verified",
+  "at": "2026-12-02T16:58:35.991Z",
+  "route": "United States to Portugal",
+  "species": [
+    "dog",
+    "cat",
+    "ferret"
+  ],
+  "prior": "Travelers from the United States must use the USDA APHIS EU certificate package and obtain USDA endorsement.",
+  "corrected": "For U.S.-origin dogs, cats and ferrets using an export health certificate, normally use the APHIS package completed by a USDA-accredited veterinarian and USDA-endorsed. A qualifying U.S. Army Veterinary Service military veterinarian may issue a certificate without USDA endorsement: non-commercial issue within 10 days before EU arrival, or commercial issue within 48 hours before U.S. departure. APHIS limits this exception to a Veterinary Corps Officer or civilian GS-0701 government veterinarian at a military treatment facility; nonappropriated-fund and Department of Defense contract veterinarians are excluded. A valid EU pet passport may remove the export-certificate requirement; confirm eligibility with APHIS.",
+  "source": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-portugal",
+  "sourceChecked": "2026-12-02",
+  "effectiveDate": null,
+  "scope": "Only existing U.S. certificate sentence replaced; other-origin requirements and prior vaccine warning preserved",
+  "rollback": "/home/ec2-user/petvoyage-rollback/portugal-certificate-20261202.json",
+  "mutation": "Atomic exact timestamp guard; one array item replaced",
+  "live": {
+    "url": "https://www.petvoyage.ai/country/Portugal?petType=dogs-cats-ferrets",
+    "http": 200,
+    "canonical": "https://www.petvoyage.ai/country/Portugal?petType=dogs-cats-ferrets",
+    "robots": "index, follow, max-image-preview:large",
+    "sitemapListed": true,
+    "verifiedAt": "2026-12-02T16:58:36.247Z"
+  },
+  "coverageIncomplete": true
+}
