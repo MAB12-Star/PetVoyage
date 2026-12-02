@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "status": "published inquiry offer; direct payment pending",
+  "sourceCommit": "e652fca",
+  "rollbackCommit": "2d6fd8f",
+  "urls": {
+    "offer": "https://www.petvoyage.ai/contactUs",
+    "activity": "https://www.petvoyage.ai/contactUs/planning-activity"
+  },
+  "offer": {
+    "price": 99,
+    "currency": "USD",
+    "scope": "one pet, one route, official-source research, personalized checklist, one30minuteconsultation",
+    "fulfillment": "scope/delivery/payment agreed after inquiry; reply24hours",
+    "paymentCollected": false
+  },
+  "changes": [
+    "Replaced visible old49/149tiers with single99offer",
+    "Homepage CTA",
+    "CSRFprotected inquiry uses established encrypted notificationoutbox",
+    "Nocharge success message24hours",
+    "Aggregate offer_view/request_submitted by whitelisted referral source, adminprotected report"
+  ],
+  "checks": [
+    "helper/script syntax",
+    "Mocked CSRFvalidation/attribution/servicehandoff/tokenrotation passed; no messages sent",
+    "EJSrender passed",
+    "Live offer/home/script HTTP200",
+    "Live invalidPOST403",
+    "Unauthenticatedanalytics302"
+  ],
+  "limits": [
+    "Direct checkout not configured; payment connection choice required",
+    "Purchase/conversion revenue and per-customer delivery cost not tracked yet",
+    "Browser visual inspection unavailable in prior session; responsiveCSS+render checks only",
+    "No ad launch/spend or external group replies"
+  ],
+  "next": [
+    "Choose existingShopify checkout orStripe for servicepayment",
+    "Record deliverytime andcost for first5 customers",
+    "Verify booking commissions and product margins separately",
+    "Ownerpaused Facebookgroup research awaits access; draft useful transparent answers with relevantlinks; no unsolicitedposting"
+  ],
+  "customerDataChanged": false
+}
