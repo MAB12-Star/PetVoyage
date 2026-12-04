@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "status": "published_live_verified",
+  "page": "https://www.petvoyage.ai/airlines/tap-portugal",
+  "source": "https://www.flytap.com/en-ie/information/traveling-with-animals/pets",
+  "sourceChecked": "2026-12-04",
+  "effectiveDate": "Not established; clarification of published guidance, not a newly announced rule",
+  "productionHead": "a93a99f1117172635a1a0162a945bcef3b4fc4e2",
+  "rollback": "/home/ec2-user/petvoyage-rollback/tap-questions-20261204-162959",
+  "prior": null,
+  "addedQuestions": [
+    {
+      "question": "What temperature does TAP publish for pets in the hold?",
+      "answer": "TAP describes a typical aircraft hold temperature range of 10–19°C. This is a published range, not a guarantee of conditions on an individual flight or during ground handling."
+    },
+    {
+      "question": "Does that temperature range explain how dogs are handled on the Toronto tarmac in winter?",
+      "answer": "No. The TAP pet policy reviewed does not specify Toronto aircraft-to-terminal transfer temperatures, heated vehicles or a maximum outdoor unloading delay. The hold temperature range does not establish those ground-handling conditions."
+    }
+  ],
+  "liveVerified": true,
+  "verificationError": null
+}
