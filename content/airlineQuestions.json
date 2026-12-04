@@ -60,10 +60,6 @@
       {
         "question": "What temperature does TAP publish for pets in the hold?",
         "answer": "TAP describes a typical aircraft hold temperature range of 10–19°C. This is a published range, not a guarantee of conditions on an individual flight or during ground handling."
-      },
-      {
-        "question": "Does that temperature range explain how dogs are handled on the Toronto tarmac in winter?",
-        "answer": "No. The TAP pet policy reviewed does not specify Toronto aircraft-to-terminal transfer temperatures, heated vehicles or a maximum outdoor unloading delay. The hold temperature range does not establish those ground-handling conditions."
       }
     ],
     "sources": [
@@ -73,6 +69,6 @@
       }
     ],
     "sourcesChecked": "2026-12-04",
-    "updatedAt": "2026-12-04T16:29:59.465150+00:00"
+    "updatedAt": "2026-12-04T16:50:05.070099+00:00"
   }
 }

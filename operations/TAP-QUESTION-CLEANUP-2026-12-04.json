@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-04",
+  "status": "published_live_verified",
+  "page": "https://www.petvoyage.ai/airlines/tap-portugal",
+  "change": "Removed unanswered Toronto ground-handling FAQ; retained sourced hold-temperature answer.",
+  "removed": [
+    {
+      "question": "Does that temperature range explain how dogs are handled on the Toronto tarmac in winter?",
+      "answer": "No. The TAP pet policy reviewed does not specify Toronto aircraft-to-terminal transfer temperatures, heated vehicles or a maximum outdoor unloading delay. The hold temperature range does not establish those ground-handling conditions."
+    }
+  ],
+  "prior": {
+    "questions": [
+      {
+        "question": "What temperature does TAP publish for pets in the hold?",
+        "answer": "TAP describes a typical aircraft hold temperature range of 10–19°C. This is a published range, not a guarantee of conditions on an individual flight or during ground handling."
+      },
+      {
+        "question": "Does that temperature range explain how dogs are handled on the Toronto tarmac in winter?",
+        "answer": "No. The TAP pet policy reviewed does not specify Toronto aircraft-to-terminal transfer temperatures, heated vehicles or a maximum outdoor unloading delay. The hold temperature range does not establish those ground-handling conditions."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.flytap.com/en-ie/information/traveling-with-animals/pets",
+        "title": "TAP Air Portugal: Traveling with pets"
+      }
+    ],
+    "sourcesChecked": "2026-12-04",
+    "updatedAt": "2026-12-04T16:29:59.465150+00:00"
+  },
+  "rollback": "/home/ec2-user/petvoyage-rollback/tap-question-cleanup-20261204-165005",
+  "liveVerified": true,
+  "researchBacklog": {
+    "question": "Does that temperature range explain how dogs are handled on the Toronto tarmac in winter?",
+    "status": "unanswered_private_research_only",
+    "needed": "Authoritative Toronto-specific TAP ground-handling details; do not infer from hold temperature."
+  }
+}
