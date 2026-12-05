@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "status": "PUBLISHED_LIVE_VERIFIED",
+  "baseCommit": "77f50a3f6ef5c4b40011b0dbbef377ec6e43a34c",
+  "publishedCommit": "f1b387995c71d1b383ab7fe819eac86a5f2565a1",
+  "changes": [
+    "Removed obsolete duplicate /styleSheets/stars.css reference from shared airline detail template; existing /css/stars.css remains loaded by base layout",
+    "Removed public error stack output; server errors show a generic message while404retains Page Not Found"
+  ],
+  "verification": [
+    "Scoped EJS render:500does not expose synthetic private message or stack;404retains expected heading",
+    "Scoped git diff whitespace check passed",
+    "Warm candidate deployment on3001, main app warmed on3000, original nginx configuration restored",
+    "Live Iberia page HTTP200 and no obsolete stylesheet reference",
+    "Live /css/stars.css HTTP200",
+    "Live missing-page request remains404 without stack, internal application paths or node_modules details"
+  ],
+  "rollback": "/home/ec2-user/petvoyage-release-20261205-restart/templates-before.tgz",
+  "preservedWork": "Existing operations/state.json and untracked marketing/operations/media files were neither overwritten nor included in app commit",
+  "customerDataChanged": false,
+  "productPublication": "Not part of this website release; fulfillment checks still pending",
+  "spend": 0
+}
