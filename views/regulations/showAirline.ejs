@@ -1,5 +1,5 @@
 <% layout('layouts/boilerplate'); const policy=airlinePolicyPage; %>
-<link rel="stylesheet" href="/styleSheets/stars.css">
+
 <main class="pv-wrap pv-airline-detail pv-policy-page">
  <a href="/regulations/airlineList">← All airline pet policies</a>
  <header class="pv-policy-heading pv-policy-heading-with-photo"><div><% if(airline.logo){ %><img src="<%= airline.logo %>" alt="" width="110" height="56" onerror="this.hidden=true"><% } %><p class="pv-policy-eyebrow">AIRLINE PET TRAVEL · <%= airline.airlineCode %></p><h1><%= airline.name %> pet policy</h1><p>Compare cabin, checked-pet and separate cargo requirements before choosing your flight.</p></div>
