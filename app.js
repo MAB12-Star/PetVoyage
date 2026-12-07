@@ -173,6 +173,8 @@ app.use((req, res, next) => {
 
 
 
+app.use(require('./helpers/conversionAnalytics').middleware);
+app.use(require('./helpers/conversionAnalytics').router);
 app.use(require('./helpers/bookingAnalytics').middleware);
 app.use(require('./helpers/bookingAnalytics').router);
 app.use(require("./helpers/petFlightConcierge").staffAlert);

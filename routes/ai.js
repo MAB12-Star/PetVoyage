@@ -36,6 +36,7 @@ router.post('/ask-question', async (req, res) => {
     const answer = r.choices?.[0]?.message?.content?.trim()
       || "Sorry—I'm not sure about that yet.";
 
+    if (r.choices?.[0]?.message?.content?.trim()) await require('../helpers/conversionAnalytics').record(req,'scout_answered');
     return res.status(200).json({ answer, question: user_question });
   } catch (err) {
     console.error('[AI] Error:', err?.response?.data || err);
