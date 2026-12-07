@@ -1,6 +1,6 @@
 <% layout('layouts/boilerplate'); const policy=airlinePolicyPage; %>
 
-<main class="pv-wrap pv-airline-detail pv-policy-page">
+<main class="pv-wrap pv-airline-detail pv-policy-page" data-airline="<%= airline.airlineCode %>">
  <a href="/regulations/airlineList">← All airline pet policies</a>
  <header class="pv-policy-heading pv-policy-heading-with-photo"><div><% if(airline.logo){ %><img src="<%= airline.logo %>" alt="" width="110" height="56" onerror="this.hidden=true"><% } %><p class="pv-policy-eyebrow">AIRLINE PET TRAVEL · <%= airline.airlineCode %></p><h1><%= airline.name %> pet policy</h1><p>Compare cabin, checked-pet and separate cargo requirements before choosing your flight.</p></div>
  <% if((typeof headerPhoto!=='undefined'&&headerPhoto)||(typeof familyPhotos!=='undefined'&&familyPhotos.length)){const photo=typeof headerPhoto!=='undefined'&&headerPhoto?headerPhoto:familyPhotos[0]; %><figure class="pv-policy-header-photo"><img src="<%= photo.src %>" srcset="<%= photo.small %> <%= photo.smallWidth %>w, <%= photo.src %> <%= photo.width %>w" sizes="(max-width:640px) calc(100vw - 60px), 340px" fetchpriority="high" alt="<%= photo.alt %>" width="<%= photo.smallWidth %>" height="<%= Math.round(photo.height*photo.smallWidth/photo.width) %>" decoding="async"><figcaption>From our own journeys</figcaption></figure><% } %>
@@ -56,4 +56,20 @@
 
 <style>
 .pv-policy-heading-with-photo{grid-template-columns:minmax(0,1fr) 340px;gap:12px 32px}.pv-policy-header-photo{display:block;align-self:center;background:transparent;padding:0;border:0;box-shadow:none;border-radius:0;overflow:visible;position:relative}.pv-policy-heading .pv-policy-header-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;margin:0;border:0;padding:0;border-radius:16px;box-shadow:none}.pv-policy-header-photo figcaption{position:absolute;bottom:10px;left:10px;margin:0;padding:5px 9px;background:rgba(255,255,255,.9);border-radius:5px;color:#284d4a;font-size:11px}@media(max-width:640px){.pv-policy-heading-with-photo{grid-template-columns:1fr;gap:12px}.pv-policy-header-photo{grid-column:1;grid-row:2;width:100%;max-width:360px}.pv-policy-heading-with-photo>form{grid-row:3;grid-column:1}.pv-policy-heading .pv-policy-header-photo img{height:auto;aspect-ratio:4/3}.pv-policy-header-photo figcaption{font-size:11px;text-align:left}}
+</style>
+
+<style id="pv-air-canada-destination-mobile">
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich table{display:table;width:100%;table-layout:fixed}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich th:first-child{width:28%}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich th,.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich td{overflow-wrap:normal;word-break:normal;hyphens:none;vertical-align:top;padding:12px}
+@media(max-width:640px){
+.pv-policy-page[data-airline="AC"] #destinations .table-responsive{overflow:visible}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich table,.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich tbody,.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich tr,.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich td{display:block;width:auto;max-width:100%}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich table{table-layout:auto;margin:0}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich thead{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich tbody tr{padding:14px 0;border-bottom:1px solid #d5e5e2}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich td{padding:0;border:0;box-shadow:none;background:transparent;line-height:1.6}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich td:first-child{font-weight:750;color:#245b63;margin-bottom:6px}
+.pv-policy-page[data-airline="AC"] #destinations .pv-policy-rich tbody tr:last-child{border-bottom:0}
+}
 </style>
