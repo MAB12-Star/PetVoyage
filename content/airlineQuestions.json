@@ -70,5 +70,21 @@
     ],
     "sourcesChecked": "2026-12-04",
     "updatedAt": "2026-12-04T16:50:05.070099+00:00"
+  },
+  "korean-air": {
+    "updatedAt": "2026-12-07T02:12:00Z",
+    "sourcesChecked": "2026-12-07",
+    "sources": [
+      {
+        "title": "Korean Air: flying with pets, U.S. entry restrictions",
+        "url": "https://www.koreanair.com/contents/plan-your-travel/special-assistance/travel-with-pets/guide"
+      }
+    ],
+    "questions": [
+      {
+        "question": "Can a foreign-rabies-vaccinated dog from a high-risk country arrive at LAX on Korean Air?",
+        "answer": "Korean Air states that dogs with a foreign rabies vaccination traveling to the United States from a high-risk country may enter on Korean Air only through Washington Dulles (IAD) or Atlanta (ATL). LAX is not included in that airline-specific acceptance policy. CDC entry requirements, including any required animal care facility reservation, remain additional. This restriction is not a general ban on all dogs arriving at LAX."
+      }
+    ]
   }
 }
