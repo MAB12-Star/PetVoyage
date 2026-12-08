@@ -10,6 +10,7 @@
     <p class="pv-fine-print">Add any details you know to update your itinerary.</p>
     <%- include('../partials/tripForm',{countries,airlines,plan,refineTrip:true}) %>
   </details>
+  <%- include('../partials/routeEvidence',{routeEvidence:typeof routeEvidence==='undefined'?null:routeEvidence}) %>
   <div id="journey-status" class="pv-scout-status" role="status" aria-live="polite" aria-busy="true"><span class="pv-ai-spinner" aria-hidden="true"></span><div><strong>Scout is putting your itinerary together</strong><p>Bringing destination requirements, airline guidance and preparation into one plan.</p></div></div>
   <div id="journey-result" hidden aria-busy="true"></div>
   <div id="scout-hotels"><%- include('../partials/scoutBookingSearch',{kind:'hotels',plan,destinationIdeas:requireIdeas}) %></div>

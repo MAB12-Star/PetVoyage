@@ -75,9 +75,9 @@ function planFrom(input, rows) {
   const checkedDeparture = departureDetails.check(input);
   if(checkedDeparture.error) return null;
   const {departureDate}=checkedDeparture.fields;
-  if (!origin || !destination || !['dog','cat','dog-and-cat','bird','other'].includes(petType) || (departureDate && !/^\d{4}-\d{2}-\d{2}$/.test(departureDate))) return null;
+  if (!origin || !destination || !['dog','cat','ferret','dog-and-cat','bird','other'].includes(petType) || (departureDate && !/^\d{4}-\d{2}-\d{2}$/.test(departureDate))) return null;
   const key = journey.speciesKey(destination, petType);
-  return { ...checkedDeparture.fields, ...(language ? {language} : {}), petPathway: input.petPathway==='assistance' ? 'assistance' : 'ordinary-pet', origin: origin.destinationCountry, destination: destination.destinationCountry, petType, departureDate, airlineId: /^[a-f0-9]{24}$/i.test(String(input.airline || input.airlineId || '')) ? String(input.airline || input.airlineId) : '', transit: String(input.transit || '').slice(0,200), countryUrl: key ? `/country/${encodeURIComponent(destination.destinationCountry)}?petType=${encodeURIComponent(slug(key))}` : '/getCountryRegulationList' };
+  return { ...checkedDeparture.fields, ...(language ? {language} : {}), petTravelMode:['cabin','hold','cargo'].includes(input.petTravelMode)?input.petTravelMode:'unknown', operatingCarrierConfirmed:input.operatingCarrierConfirmed==='yes'?'yes':'no', petPathway: input.petPathway==='assistance' ? 'assistance' : 'ordinary-pet', origin: origin.destinationCountry, destination: destination.destinationCountry, petType, departureDate, airlineId: /^[a-f0-9]{24}$/i.test(String(input.airline || input.airlineId || '')) ? String(input.airline || input.airlineId) : '', transit: String(input.transit || '').slice(0,200), countryUrl: key ? `/country/${encodeURIComponent(destination.destinationCountry)}?petType=${encodeURIComponent(slug(key))}` : '/getCountryRegulationList' };
 }
 router.get('/', async (req,res,next) => { try {
   const [rows, stories] = await Promise.all([countries(), Story.find({}).select('title slug summary photos authorName country createdAt').sort({createdAt:-1}).limit(3).lean()]);
@@ -127,7 +127,8 @@ router.get('/plan', async (req,res,next) => { try {
     Story.find({}).select('title slug summary photos authorName country createdAt').sort({createdAt:-1}).limit(3).lean()
       .catch(error => { console.warn('Planner stories unavailable', error.name); return []; })
   ]);
-  res.render('experience/plan',{ pageLanguage, translatePlanner, countries:rows, airlines:plannerAirlines, plannerStories, plan, savedJourney, requireIdeas:plan?require('../helpers/scoutDestinationIdeas').ideas(plan):[], transportDiscovery: plan ? discoverTransport(plan) : null, validationError: departureDetails.check(req.query).error, autoSearchId: plan ? require('../helpers/flightSearchIntent').match(req,plan) : null, title:'Your AI pet travel itinerary | PetVoyage', robots:'noindex, follow' });
+  const routeEvidence=plan?await require('../helpers/routeEvidence').build(plan,name=>Country.findOne({destinationCountry:name}).lean(),plan.airlineId?await Airline.findById(plan.airlineId).lean():null):null;
+  res.render('experience/plan',{routeEvidence, pageLanguage, translatePlanner, countries:rows, airlines:plannerAirlines, plannerStories, plan, savedJourney, requireIdeas:plan?require('../helpers/scoutDestinationIdeas').ideas(plan):[], transportDiscovery: plan ? discoverTransport(plan) : null, validationError: departureDetails.check(req.query).error, autoSearchId: plan ? require('../helpers/flightSearchIntent').match(req,plan) : null, title:'Your AI pet travel itinerary | PetVoyage', robots:'noindex, follow' });
 } catch(e) { next(e); } });
 router.post('/ai/journey/answers',require('../helpers/journeyAnswers').create({
  sameSite:allowedPlannerRequest,
@@ -151,6 +152,8 @@ router.post('/ai/journey', async (req,res) => {
     const sources=[...new Map(contexts.flatMap(context=>[
       ...context.destination.sources,...(context.airline?.sources || [])
     ]).map(source=>[source.url,source])).values()];
+    const routeEvidence=await require('../helpers/routeEvidence').build(plan,name=>Country.findOne({destinationCountry:name}).lean(),airline);
+    for(const context of contexts){context.routeEvidence=routeEvidence;context.unknowns.push(...routeEvidence.airline.messages);}
     const destinationChecklists=contexts.map(context=>require('../helpers/scoutDestinationRequirements').build(context));
     const evidence=contexts.length===1
       ? {country:contexts[0].destination,airline:contexts[0].airline}
@@ -159,12 +162,12 @@ router.post('/ai/journey', async (req,res) => {
       }))};
     const transportDiscovery=discoverTransport(plan);
     const key=process.env.OPENAI_API_KEY || process.env.openaiKey;
-    if(!key) return res.status(503).json({error:'Scout cannot generate an itinerary right now. Your available policy details are below; try again shortly.',evidence,sources,transportDiscovery,destinationChecklists});
+    if(!key) return res.status(503).json({error:'Scout cannot generate an itinerary right now. Your available policy details are below; try again shortly.',evidence,sources,transportDiscovery,destinationChecklists,routeEvidence});
     const now=Date.now(),day=new Date().toISOString().slice(0,10);
     if(day!==aiDay){aiDay=day;aiCount=0;}
     const limit=req.session.journeyUsage || {start:now,count:0};
     if(now-limit.start>3600000){limit.start=now;limit.count=0;}
-    if(limit.count>=8 || aiCount>=100 || inFlight>=3) return res.status(429).json({error:'Scout is busy. Please try again later; your policy details are still available below.',evidence,sources,transportDiscovery,destinationChecklists});
+    if(limit.count>=8 || aiCount>=100 || inFlight>=3) return res.status(429).json({error:'Scout is busy. Please try again later; your policy details are still available below.',evidence,sources,transportDiscovery,destinationChecklists,routeEvidence});
     limit.count++;req.session.journeyUsage=limit;aiCount++;inFlight++;
     let result;
     try {
@@ -172,9 +175,9 @@ router.post('/ai/journey', async (req,res) => {
       result=await journey.generateItinerary(contexts,new OpenAI({apiKey:key}));
     } catch(error) {
       console.warn('[journey] AI generation unavailable',error.status || error.name);
-      return res.status(503).json({error:'Scout could not finish your itinerary. Your policy details are available below. Try building it again shortly.',evidence,sources,transportDiscovery,destinationChecklists});
+      return res.status(503).json({error:'Scout could not finish your itinerary. Your policy details are available below. Try building it again shortly.',evidence,sources,transportDiscovery,destinationChecklists,routeEvidence});
     } finally {inFlight--;}
-    const value={id:randomUUID(),plan:{...plan,airlineName:airline?.name || ''},result,sources,evidence,transportDiscovery,destinationChecklists,preparation:require('../helpers/itineraryDeadlines').build(plan,airline),generatedAt:new Date().toISOString()};
+    const value={id:randomUUID(),plan:{...plan,airlineName:airline?.name || ''},result,sources,evidence,transportDiscovery,destinationChecklists,routeEvidence,preparation:require('../helpers/itineraryDeadlines').build(plan,airline),generatedAt:new Date().toISOString()};
     req.session.latestJourney=value;
     return res.json(value);
   } catch(error){console.warn('[journey] lookup failed',error.name);return res.status(500).json({error:'We could not load the policies for this route. Please try again.'});}

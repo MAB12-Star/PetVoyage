@@ -31,7 +31,7 @@ function contextFor(plan, destination, airline) {
   if(policyBlocked) airline={name:airline.name,airlineCode:airline.airlineCode,petPolicyURL:airline.petPolicyURL,ImprovedPetPolicySummary:'This airline policy is not verified. Do not infer acceptance, requirements, exemptions or prices from missing fields.'};
   const key=speciesKey(destination,plan.petType);
   const regs=key ? destination.regulationsByPetType[key] : null;
-  const airlineFields=['healthDocumentationDetails','destinationRestrictions','petCargoDetails','petPolicyCheckedAt','name','airlineCode','ImprovedPetPolicySummary','PetPolicySummary','inCompartment','inCompartmentAnimals','inCompartmentDetails','carrierCompartmentDetails','inCargo','inCargoAnimals','inCargoDetails','carrierCargoDetails','microchip','healthCertificate','dangerousBreeds','dangerousBreedList','brachycephalic','brachycephalicBreedList','serviceAnimalDetails','healthVaccinations'];
+  const airlineFields=['petItineraryRules','healthDocumentationDetails','destinationRestrictions','petCargoDetails','petPolicyCheckedAt','name','airlineCode','ImprovedPetPolicySummary','PetPolicySummary','inCompartment','inCompartmentAnimals','inCompartmentDetails','carrierCompartmentDetails','inCargo','inCargoAnimals','inCargoDetails','carrierCargoDetails','microchip','healthCertificate','dangerousBreeds','dangerousBreedList','brachycephalic','brachycephalicBreedList','serviceAnimalDetails','healthVaccinations'];
   return {
     route:plan,
     destination: {name:destination.destinationCountry,speciesCategory:key || null,requirements:plain(regs),originRequirements:plain(destination.originRequirements || {}),sources:safeLinks([...(destination.officialLinks || []),...(regs?.links || [])]),recordUpdatedAt:destination.updatedAt || null},

@@ -32,8 +32,7 @@ async function rules(item) {
       }
       const chip=plain(regs.microchip);if(chip&&chip!=='Not specified.')steps.push(category+' · Identification: '+chip);
     }
-    const originRule=record?.originRequirements?.[origin];
-    if(originRule&&(!originRule.appliesTo?.length||originRule.appliesTo.some(p=>pets.includes(String(p).toLowerCase()))))steps.push(plain(originRule.details));
+    for(const group of require('./routeEvidence').originGroups(record,pets.match(/dog|cat|ferret|bird|reptile/g)||[]))steps.push('Potential origin rule — applicability unconfirmed · '+group.name+': '+plain(group.details));
     if(!categories.length)steps.push('Detailed rules for this pet category need confirmation. Do not assume that the dog or cat requirements apply.');
     steps.push('Dates below are added only for verified route-specific rules. Any other timing in these requirements must be confirmed with your veterinarian for your pet before appointments are finalized.');
     const links=[{url:'/findAVet',label:'Find a travel veterinarian'},{url:'/country/'+encodeURIComponent(destination),label:destination+' requirements'},...(record?.officialLinks||[]).slice(0,8).map(l=>({url:l.url,label:l.name}))];
